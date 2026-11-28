@@ -1,0 +1,109 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Com 3 anos, esse dinossauro já pesava 400 quilos",
+  "gancho_tela": "COM 3 ANOS, ELE JÁ PESAVA 400 KG",
+  "referencia": "Short: Nyana rooiwalensis, sauropodomorfo de ~220 milhões de anos do Cabo Oriental (África do Sul), crânio quase completo de um jovem achado em 2018 perto da vila de Qhemegha; cortes dos ossos da perna mostram no máximo 2 linhas de parada de crescimento (pelo menos no 3º ano de vida, ainda crescendo); massa estimada ~400 kg pela circunferência do fêmur; mais de 4x o tamanho de jovens de Massospondylus e Mussaurus da mesma idade; adultos talvez com várias toneladas (Moopen et al., Royal Society Open Science, nov/2026) — CTA para o documentário mais recente do canal (ep5)",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Triassic period, about 220 million years ago, southern Africa: warm seasonal river floodplain with red mud banks, conifer trees, tree ferns, horsetails and cycads; only nature, rock and fossils; nothing modern, no people, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Com três anos, esse dinossauro já pesava quatrocentos quilos.",
+      "prompt_imagem": "young early sauropodomorph dinosaur Nyana, bipedal plant-eater with a small head, medium-long neck, bulky body, thick muscular hind legs, short arms with a big thumb claw, long tail, scaly olive-brown skin, extreme close up of its head and neck turned toward the camera, dramatic warm light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É o Nyana. Viveu há duzentos e vinte milhões de anos, na atual África do Sul.",
+      "prompt_imagem": "young early sauropodomorph dinosaur Nyana, bipedal plant-eater with a small head, medium-long neck, bulky body, thick hind legs, short arms, long tail, scaly olive-brown skin, walking on two legs along a red muddy riverbank among conifers and tree ferns, full body side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O fóssil foi achado em dois mil e dezoito, no Cabo Oriental.",
+      "prompt_imagem": "wild green rolling hills with layered red and grey rock outcrops under a blue sky in South Africa, no buildings, no roads, no people",
+      "busca_video": "south africa hills",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Um crânio quase completo, de um jovem, com uns vinte e um centímetros.",
+      "prompt_imagem": "an almost complete small fossil dinosaur skull with long jaws and leaf-shaped teeth, brown fossil bone, lying on black velvet, museum display lighting",
+      "acervo": "dinosaur skull fossil",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os cientistas cortaram fatias finíssimas dos ossos da perna.",
+      "prompt_imagem": "a fossil dinosaur leg bone cut in cross section, showing the inner bone texture with concentric growth rings, macro photo, dramatic side light, black background",
+      "vazia": true,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O osso cresce em anéis, como o tronco de uma árvore.",
+      "prompt_imagem": "extreme macro photo of a thin translucent slice of fossil bone under light, amber and brown concentric rings like tree rings, black background",
+      "vazia": true,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E os anéis contaram: ele tinha pelo menos três anos, e ainda crescia.",
+      "prompt_imagem": "young early sauropodomorph dinosaur Nyana, bipedal plant-eater with a small head, medium-long neck, bulky body, thick hind legs, scaly olive-brown skin, standing on its hind legs to reach leaves of a conifer branch, side view, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Era mais de quatro vezes maior que outros filhotes parecidos, da mesma idade.",
+      "prompt_imagem": "a large young early sauropodomorph dinosaur Nyana, bulky body, thick hind legs, small head on a medium-long neck, scaly olive-brown skin, walking beside a much smaller slender long-necked baby dinosaur on a river floodplain, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Adulto, ele talvez chegasse a várias toneladas.",
+      "prompt_imagem": "a huge adult early sauropodomorph dinosaur Nyana, massive bulky body, small head on a long neck, pillar-like hind legs, long tail, scaly olive-brown skin, walking through a misty conifer forest, low angle view, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele era do grupo que deu origem aos gigantes de pescoço comprido.",
+      "prompt_imagem": "a herd of giant long-necked sauropod dinosaurs, Brontosaurus, enormous bodies, very long necks and tails, grey wrinkled skin, walking across a wide river plain at sunset, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Tem documentário novo no canal. E, com três anos, esse dinossauro já pesava quatrocentos quilos.",
+      "prompt_imagem": "young early sauropodomorph dinosaur Nyana, bipedal plant-eater with a small head, medium-long neck, bulky body, scaly olive-brown skin, close up of its head in profile at dusk, orange sky, river behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Nyana rooiwalensis é um dinossauro herbívoro que viveu há cerca de 220 milhões de anos onde hoje fica o Cabo Oriental, na África do Sul. O fóssil — o crânio quase completo de um jovem, com 21,3 cm, e alguns ossos do corpo — foi achado em 2018. Cortes finíssimos dos ossos da perna mostraram os anéis de crescimento: ele estava pelo menos no terceiro ano de vida e ainda crescia. Pela grossura do fêmur, os pesquisadores estimam que já pesava uns 400 kg, mais de quatro vezes o tamanho de jovens de Massospondylus e Mussaurus da mesma idade — e o adulto talvez passasse de várias toneladas. Ele pertence aos sauropodomorfos, o grupo que deu origem aos gigantes de pescoço comprido. O estudo foi publicado em novembro na Royal Society Open Science. O documentário mais recente do Antes de Nós já está no canal.\n\nVocê sabia disso? Comente 👇",
+  "hashtags": [
+    "#história",
+    "#curiosidades",
+    "#dinossauros",
+    "#préhistória",
+    "#documentário"
+  ],
+  "fontes": [
+    "Moopen, A. et al. 2026, 'Nyana rooiwalensis: South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province', Royal Society Open Science 13 (11): 261002, DOI 10.1098/rsos.261002",
+    "Sci.News (12/11/2026) — crânio de 21,3 cm, achado em 2018 perto de Qhemegha (Cabo Oriental), Formação Elliot inferior, ~220 milhões de anos; no máximo 2 linhas de parada de crescimento, pelo menos no 3º ano de vida e ainda crescendo; mais de 4x o tamanho de jovens de Massospondylus e Mussaurus da mesma idade; adultos talvez com várias toneladas; bípede: https://www.sci.news/paleontology/nyana-rooiwalensis-15194.html",
+    "Science News Today (18/11/2026) — massa estimada de ~400 kg (880 libras) pela circunferência do fêmur: https://www.sciencenewstoday.org/this-young-dinosaur-weighed-880-pounds-at-just-3-years-old-and-was-still-growing"
+  ]
+}
