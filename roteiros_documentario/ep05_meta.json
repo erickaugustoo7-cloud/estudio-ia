@@ -1,0 +1,70 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Dia em Que os Dinossauros Morreram",
+ "titulo_youtube": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O DIA QUE",
+  "*DINOSSAUROS",
+  "MORRERAM"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a Tyrannosaurus rex, huge bipedal theropod dinosaur with a massive head and tiny arms, standing on a Cretaceous plain looking up at a giant fiery asteroid streaking across a dark orange sky, the left half of the frame dark and empty for text, realistic, 16:9, no text, no people, no person",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Late Cretaceous and early Paleocene, 66 million years ago; dinosaurs, ferns, conifers, cycads, shallow seas; no humans, no modern objects, no buildings, no machines, no roads, no electric lights, no text, no watermark",
+ "epoca_curta": "Late Cretaceous",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Há 66 milhões de anos, uma pedra do espaço de 10 a 15 km caiu no Iucatã, no México, e acabou com a era dos dinossauros. Neste documentário, reconstruímos aquele dia: a camada de irídio que Luis e Walter Alvarez acharam na Itália; a cratera de Chicxulub, descoberta em dados de petróleo da Pemex e esquecida por dez anos; o asteroide que veio de além de Júpiter (Science, 2024); os peixes de Tanis, em Dakota do Norte, que morreram em menos de uma hora com esferinhas de rocha nas guelras e revelaram que o fim veio na primavera (Nature, 2022); o estudo de julho de 2026 sobre a poeira que pode ter incendiado o céu; quem sobreviveu; e os dinossauros que nunca foram extintos.\n\nSe você pudesse ver um único animal do mundo antes de nós, qual seria? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#documentário",
+  "#asteroide",
+  "#préhistória",
+  "#história",
+  "#curiosidades",
+  "#paleontologia"
+ ],
+ "fontes": [
+  "Alvarez, L. W., Alvarez, W., Asaro, F. & Michel, H. V. (1980), 'Extraterrestrial cause for the Cretaceous-Tertiary extinction', Science 208; resumo em NHM 'How an asteroid ended the age of the dinosaurs' (66,0 milhões de anos; 10–15 km; ~75% dos animais; todos os animais terrestres >25 kg; Traps do Decã; mamíferos grandes ~15 milhões de anos depois): https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+  "JSTOR Daily (2016) — Gubbio, irídio raro na Terra e vindo de meteoritos: https://daily.jstor.org/how-we-know-what-killed-the-dinosaurs",
+  "Wikipedia — Glen Penfield (levantamentos para a Pemex 1978–1981, estrutura de ~180 km, Camargo, congresso SEG 1981): https://en.wikipedia.org/wiki/Glen_Penfield",
+  "Mexico News Daily (2025) — palestra de 1981 numa sala quase vazia; Hildebrand; anel de cenotes (debatido): https://mexiconewsdaily.com/culture/chicxulub-crater-the-day-the-world-ended-in-mexico/",
+  "Hildebrand, A. R., Penfield, G. T., Kring, D. A. et al. (1991), Geology 19(9): 867–871 — estrutura circular de 180 km no Iucatã: https://experts.arizona.edu/en/publications/chicxulub-crater-a-possible-cretaceoustertiary-boundary-impact-cr/",
+  "Fischer-Gödde, M. et al. (2024), Science, doi:10.1126/science.adk4868 — rutênio: condrito carbonáceo de além de Júpiter (amostras da Espanha, Itália e Dinamarca): https://www.nhm.ac.uk/discover/news/2024/august/dinosaur-killing-chicxulub-asteroid-came-from-edge-solar-system.html",
+  "During, M. et al. (2022), 'The Mesozoic terminated in boreal spring', Nature, doi:10.1038/s41586-022-04446-1 — Tanis, esturjões e peixes-espátula, esferinhas nas guelras, morte em menos de 60 min: https://www.uu.se/en/news/2022/2022-02-25-the-reign-of-the-dinosaurs-ended-in-spring",
+  "National Geographic (2022) — tremores em 15–30 min, tectitos ~15 min após o impacto, 'pior estação': https://www.nationalgeographic.com/science/article/dinosaur-killing-asteroid-most-likely-struck-in-spring",
+  "Johnson, B. C. et al. (2026), 'Heat and wildfires during the K-Pg mass extinction enhanced by fine dust', JGR Biogeosciences 131(7), doi:10.1029/2026JG009837 — calor 3,5x maior com a poeira; hipótese contestada: https://news.agu.org/press-release/chicxulub-impact-dust-set-the-dinosaurs-world-on-fire/",
+  "Lowery, C. M. et al. (2018), Nature — vida na cratera em 2–3 anos, ecossistema em 30 mil anos, 800 m de rocha perfurados em 2016: https://www.imperial.ac.uk/news/186670/surprisingly-fast-recovery-life-dinosaur-killing-asteroid/",
+  "Universidade de Glasgow (02/07/2026) — sistema hidrotermal da cratera durou milhões de anos a mais: https://www.gla.ac.uk/colleges/scienceengineering/news/headline_1280651_en.html",
+  "AMNH — 'Dinosaurs Survive!' (aves são dinossauros, >18.000 espécies; >80% das tartarugas sobreviveram): https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/extinction/dinosaurs-survive"
+ ],
+ "short_isca": {
+  "texto_topo": "PEDRAS NAS GUELRAS",
+  "titulo": "Esses peixes morreram minutos depois do asteroide",
+  "hashtags": [
+   "dinossauros",
+   "asteroide",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 75,
+  "o_que": "Nem todos os dinossauros morreram: as aves são dinossauros — e você provavelmente viu um hoje"
+ }
+}

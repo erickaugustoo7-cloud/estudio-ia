@@ -1,0 +1,652 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Dia em Que os Dinossauros Morreram",
+ "titulo_youtube": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O DIA QUE",
+  "*DINOSSAUROS",
+  "MORRERAM"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a Tyrannosaurus rex, huge bipedal theropod dinosaur with a massive head and tiny arms, standing on a Cretaceous plain looking up at a giant fiery asteroid streaking across a dark orange sky, the left half of the frame dark and empty for text, realistic, 16:9, no text, no people, no person",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Late Cretaceous and early Paleocene, 66 million years ago; dinosaurs, ferns, conifers, cycads, shallow seas; no humans, no modern objects, no buildings, no machines, no roads, no electric lights, no text, no watermark",
+ "epoca_curta": "Late Cretaceous",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Há 66 milhões de anos, uma pedra do espaço de 10 a 15 km caiu no Iucatã, no México, e acabou com a era dos dinossauros. Neste documentário, reconstruímos aquele dia: a camada de irídio que Luis e Walter Alvarez acharam na Itália; a cratera de Chicxulub, descoberta em dados de petróleo da Pemex e esquecida por dez anos; o asteroide que veio de além de Júpiter (Science, 2024); os peixes de Tanis, em Dakota do Norte, que morreram em menos de uma hora com esferinhas de rocha nas guelras e revelaram que o fim veio na primavera (Nature, 2022); o estudo de julho de 2026 sobre a poeira que pode ter incendiado o céu; quem sobreviveu; e os dinossauros que nunca foram extintos.\n\nSe você pudesse ver um único animal do mundo antes de nós, qual seria? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#documentário",
+  "#asteroide",
+  "#préhistória",
+  "#história",
+  "#curiosidades",
+  "#paleontologia"
+ ],
+ "fontes": [
+  "Alvarez, L. W., Alvarez, W., Asaro, F. & Michel, H. V. (1980), 'Extraterrestrial cause for the Cretaceous-Tertiary extinction', Science 208; resumo em NHM 'How an asteroid ended the age of the dinosaurs' (66,0 milhões de anos; 10–15 km; ~75% dos animais; todos os animais terrestres >25 kg; Traps do Decã; mamíferos grandes ~15 milhões de anos depois): https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+  "JSTOR Daily (2016) — Gubbio, irídio raro na Terra e vindo de meteoritos: https://daily.jstor.org/how-we-know-what-killed-the-dinosaurs",
+  "Wikipedia — Glen Penfield (levantamentos para a Pemex 1978–1981, estrutura de ~180 km, Camargo, congresso SEG 1981): https://en.wikipedia.org/wiki/Glen_Penfield",
+  "Mexico News Daily (2025) — palestra de 1981 numa sala quase vazia; Hildebrand; anel de cenotes (debatido): https://mexiconewsdaily.com/culture/chicxulub-crater-the-day-the-world-ended-in-mexico/",
+  "Hildebrand, A. R., Penfield, G. T., Kring, D. A. et al. (1991), Geology 19(9): 867–871 — estrutura circular de 180 km no Iucatã: https://experts.arizona.edu/en/publications/chicxulub-crater-a-possible-cretaceoustertiary-boundary-impact-cr/",
+  "Fischer-Gödde, M. et al. (2024), Science, doi:10.1126/science.adk4868 — rutênio: condrito carbonáceo de além de Júpiter (amostras da Espanha, Itália e Dinamarca): https://www.nhm.ac.uk/discover/news/2024/august/dinosaur-killing-chicxulub-asteroid-came-from-edge-solar-system.html",
+  "During, M. et al. (2022), 'The Mesozoic terminated in boreal spring', Nature, doi:10.1038/s41586-022-04446-1 — Tanis, esturjões e peixes-espátula, esferinhas nas guelras, morte em menos de 60 min: https://www.uu.se/en/news/2022/2022-02-25-the-reign-of-the-dinosaurs-ended-in-spring",
+  "National Geographic (2022) — tremores em 15–30 min, tectitos ~15 min após o impacto, 'pior estação': https://www.nationalgeographic.com/science/article/dinosaur-killing-asteroid-most-likely-struck-in-spring",
+  "Johnson, B. C. et al. (2026), 'Heat and wildfires during the K-Pg mass extinction enhanced by fine dust', JGR Biogeosciences 131(7), doi:10.1029/2026JG009837 — calor 3,5x maior com a poeira; hipótese contestada: https://news.agu.org/press-release/chicxulub-impact-dust-set-the-dinosaurs-world-on-fire/",
+  "Lowery, C. M. et al. (2018), Nature — vida na cratera em 2–3 anos, ecossistema em 30 mil anos, 800 m de rocha perfurados em 2016: https://www.imperial.ac.uk/news/186670/surprisingly-fast-recovery-life-dinosaur-killing-asteroid/",
+  "Universidade de Glasgow (02/07/2026) — sistema hidrotermal da cratera durou milhões de anos a mais: https://www.gla.ac.uk/colleges/scienceengineering/news/headline_1280651_en.html",
+  "AMNH — 'Dinosaurs Survive!' (aves são dinossauros, >18.000 espécies; >80% das tartarugas sobreviveram): https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/extinction/dinosaurs-survive"
+ ],
+ "short_isca": {
+  "texto_topo": "PEDRAS NAS GUELRAS",
+  "titulo": "Esses peixes morreram minutos depois do asteroide",
+  "hashtags": [
+   "dinossauros",
+   "asteroide",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 75,
+  "o_que": "Nem todos os dinossauros morreram: as aves são dinossauros — e você provavelmente viu um hoje"
+ },
+ "cenas": [
+  {
+   "trecho": "Os peixes morreram com pedrinhas de vidro presas nas guelras. Eles nadavam num rio do lugar que hoje chamamos de Dakota do Norte, nos Estados Unidos.",
+   "prompt_imagem": "fossil sturgeon fish skeletons lying together in layered grey mudstone, paleontology dig, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, em menos de uma hora, estavam todos mortos e enterrados na lama. Aquelas pedrinhas tinham caído do céu. Eram gotas de rocha derretida, lançadas a milhares de quilômetros de distância, no instante em que uma pedra do espaço atingiu a Terra.",
+   "prompt_imagem": "tiny round black tektite beads embedded in the gill area of a fossil fish, macro close up, scientific photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi o dia em que a era dos dinossauros acabou. E, no final deste documentário, eu vou te mostrar uma coisa que quase ninguém imagina: nem todos os dinossauros morreram naquele dia.",
+   "prompt_imagem": "a wide prehistoric river with fern and conifer forest banks under a darkening orange sky, Late Cretaceous North America, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E é bem provável que você tenha visto um deles hoje. Mas antes, nós vamos reconstruir esse dia, quase minuto a minuto, com o que a ciência descobriu nos últimos quarenta anos.",
+   "prompt_imagem": "a fiery asteroid streaking through the atmosphere above a Cretaceous forest, glowing trail, dramatic dusk sky, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Vamos descobrir de onde veio essa pedra, onde ela caiu, em que estação do ano o mundo acabou e por que o céu pode ter pegado fogo.",
+   "prompt_imagem": "documentary reconstruction, fossil fish, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil fish"
+  },
+  {
+   "trecho": "Volte comigo sessenta e seis milhões de anos no tempo. O mundo era quente. Não havia gelo nos polos. O nível do mar era mais alto, e um mar raso cortava a América do Norte de cima a baixo.",
+   "prompt_imagem": "a warm shallow inland sea with lush green coastal forest at sunrise, Late Cretaceous, no people, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nas florestas e nas planícies ao lado desse mar viviam alguns dos dinossauros mais famosos de todos os tempos. O Tiranossauro, um caçador enorme, de cabeça gigante e braços curtos.",
+   "prompt_imagem": "Tyrannosaurus rex, huge bipedal theropod dinosaur with a massive head, powerful jaws, tiny two-fingered arms, thick tail, walking through a fern clearing, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Tricerátops, com seus três chifres e um escudo de osso atrás da cabeça. E bandos de dinossauros de bico de pato, comendo plantas na beira dos rios.",
+   "prompt_imagem": "Triceratops, four-legged horned dinosaur with three horns and a large bony neck frill, grazing ferns beside a river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No céu voavam os pterossauros, répteis de asas de pele. Nos mares nadavam répteis marinhos gigantes e as amonites, parentes das lulas, dentro de conchas em espiral.",
+   "prompt_imagem": "a herd of duck-billed hadrosaur dinosaurs with flat broad beaks drinking at a riverbank, Late Cretaceous, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, escondidos no meio de tudo isso, viviam bichos pequenos e peludos. Os mamíferos. Nossos parentes distantes. A maioria era do tamanho de um gambá, ou menor.",
+   "prompt_imagem": "Quetzalcoatlus pterosaurs with long leathery wings and long beaks flying over a coastline, Late Cretaceous, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo o Museu de História Natural de Londres, os dinossauros dominavam a Terra havia cerca de cento e oitenta milhões de anos. Era um mundo que parecia que ia durar para sempre.",
+   "prompt_imagem": "documentary reconstruction, ammonite, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "ammonite"
+  },
+  {
+   "trecho": "E então, num único dia, tudo mudou. Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "a small furry shrew-like early mammal hiding among fern roots at night, Cretaceous forest floor, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A história de como descobrimos o que aconteceu começa bem longe do Tiranossauro. Começa num desfiladeiro da Itália, perto da cidade de Gubbio. Ali, as rochas formam camadas, como as páginas de um livro.",
+   "prompt_imagem": "layered pink and white limestone rock strata in a narrow Italian mountain gorge, geology outcrop, no people, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Cada camada é um pedaço do tempo. E, no meio delas, existe uma faixa fina de argila que marca exatamente o fim da era dos dinossauros.",
+   "prompt_imagem": "a thin dark clay layer between pale limestone beds in a rock outcrop, geology close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Abaixo dela, as rochas estão cheias de fósseis minúsculos de seres do mar. Acima dela, quase todos desaparecem. No fim dos anos setenta, o geólogo americano Walter Alvarez quis saber quanto tempo aquela camada tinha levado para se formar.",
+   "prompt_imagem": "microscopic fossil plankton shells, foraminifera, scientific microscope photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E pediu ajuda ao pai, Luis Alvarez, um físico que já tinha ganhado o Prêmio Nobel. Eles tiveram uma ideia: medir um metal chamado irídio. O irídio é raríssimo na superfície da Terra.",
+   "prompt_imagem": "a geologist's rock hammer resting beside a thin clay boundary layer in a limestone cliff, no people, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quase todo o irídio que chega aqui vem do espaço, trazido por meteoritos, que caem devagar e sem parar. Se a camada tivesse pouco irídio, teria se formado rápido.",
+   "prompt_imagem": "documentary reconstruction, meteorite, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "meteorite"
+  },
+  {
+   "trecho": "Se tivesse muito, teria levado muito tempo. O resultado assustou todo mundo. A argila tinha uma quantidade de irídio muito maior do que o esperado. E o mesmo apareceu em rochas da Dinamarca e de outros lugares do mundo.",
+   "prompt_imagem": "an iron meteorite with a metallic pitted surface on dark velvet, museum photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e oitenta, a equipe dos Alvarez publicou uma ideia ousada: uma pedra gigante, vinda do espaço, tinha atingido a Terra e espalhado esse irídio pelo planeta inteiro.",
+   "prompt_imagem": "white chalk sea cliffs on a Danish coast with a thin dark band of clay, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Muitos cientistas não acreditaram. Afinal, se uma pedra desse tamanho tinha caído, onde estava o buraco?",
+   "prompt_imagem": "documentary reconstruction, sunrise mountains, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sunrise mountains"
+  },
+  {
+   "trecho": "A resposta já estava sendo encontrada, sem que quase ninguém soubesse. Entre mil novecentos e setenta e oito e mil novecentos e oitenta e um, o geofísico americano Glen Penfield trabalhava num levantamento para a Pemex, a empresa de petróleo do México.",
+   "prompt_imagem": "flat green limestone plain of the Yucatan peninsula meeting the turquoise sea, aerial view, no buildings, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A missão dele era medir o magnetismo e a gravidade das rochas da península de Iucatã, à procura de petróleo. Nos dados, ele viu uma coisa estranha.",
+   "prompt_imagem": "a huge faint circular ring in the landscape, half on the flat Yucatan jungle and half under the shallow sea, aerial view from very high, no buildings, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um enorme arco, quase perfeito, centrado perto de uma vila chamada Chicxulub. Metade em terra. Metade embaixo do mar. Penfield e o colega mexicano Antonio Camargo desconfiaram que aquilo era uma cratera de impacto, enterrada por centenas de metros de rocha mais nova.",
+   "prompt_imagem": "drill cores of broken shocked rock breccia laid in wooden core boxes, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e oitenta e um, eles apresentaram a ideia num congresso de geofísica. Mas a sala estava quase vazia. E a descoberta ficou esquecida por quase dez anos.",
+   "prompt_imagem": "a round turquoise cenote sinkhole in the Yucatan jungle with hanging roots, aerial view, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Só no começo dos anos noventa um jovem pesquisador canadense, Alan Hildebrand, ligou os pontos. Ele procurava a cratera dos Alvarez e encontrou o trabalho de Penfield.",
+   "prompt_imagem": "a deep cenote cave pool with sunbeams falling into clear blue water, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e noventa e um, Hildebrand, Penfield, Camargo e outros colegas publicaram o artigo que mudou a história. Ali, enterrada no Iucatã, havia uma estrutura circular de cerca de cento e oitenta quilômetros de diâmetro.",
+   "prompt_imagem": "documentary reconstruction, tektite, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "tektite"
+  },
+  {
+   "trecho": "Era a cratera de Chicxulub. Uma das maiores da Terra. Hoje, na superfície, quase não se vê nada. Mas há um detalhe curioso: os cenotes, aqueles poços de água azul famosos no México, formam um anel em volta de parte da cratera.",
+   "prompt_imagem": "aerial view of the coast of the Yucatan peninsula with mangroves and shallow sea, no buildings, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Alguns cientistas acham que esse anel foi moldado pelo impacto, mas isso ainda é debatido.",
+   "prompt_imagem": "flat green limestone plain of the Yucatan peninsula meeting the turquoise sea, aerial view, no buildings, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E que pedra era essa? Os cientistas estimam que ela tinha entre dez e quinze quilômetros de largura. Isso é mais alto que o Monte Everest.",
+   "prompt_imagem": "a giant dark rocky carbon-rich asteroid drifting in deep space with the Sun far away, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Uma montanha inteira, viajando pelo espaço. Por muito tempo, ninguém sabia de onde ela tinha vindo. Era um cometa? Um pedaço de um asteroide quebrado aqui perto?",
+   "prompt_imagem": "a dark asteroid passing the planet Jupiter in space, distant Sun, cinematic, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em agosto de dois mil e vinte e quatro, um estudo publicado na revista Science trouxe uma pista forte. Os pesquisadores analisaram um metal raro, o rutênio, nas rochas da camada do fim dos dinossauros, em amostras da Espanha, da Itália e da Dinamarca.",
+   "prompt_imagem": "a black carbonaceous chondrite meteorite fragment with tiny round chondrules, macro museum photo, dark background",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Cada tipo de pedra espacial tem uma espécie de assinatura química. E a assinatura daquela camada combinava com um tipo de asteroide rico em carbono, chamado condrito carbonáceo.",
+   "prompt_imagem": "documentary reconstruction, meteorite, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "meteorite"
+  },
+  {
+   "trecho": "Esse tipo de asteroide, segundo os autores, se formou nas regiões mais distantes do sistema solar, além da órbita de Júpiter. Ou seja, a pedra que acabou com os dinossauros provavelmente nasceu muito longe daqui.",
+   "prompt_imagem": "the asteroid belt with many rocky asteroids glowing in sunlight, deep space, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, por algum motivo, há sessenta e seis milhões de anos, o caminho dela cruzou o caminho da Terra.",
+   "prompt_imagem": "a huge asteroid approaching a blue Earth with clouds, seen from space, cinematic, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora imagine aquela manhã no golfo do México. O mar está calmo. Na praia, talvez alguns dinossauros andem na areia. E, lá em cima, uma luz começa a crescer no céu.",
+   "prompt_imagem": "a calm shallow tropical sea at dawn under a clear sky, Late Cretaceous coastline with cycads, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A pedra entra na atmosfera numa velocidade enorme. Em poucos segundos, atravessa o ar e atinge o mar raso e a rocha do Iucatã. O impacto abre um buraco imenso na crosta da Terra.",
+   "prompt_imagem": "a tiny bright light growing in the dawn sky over a calm Cretaceous sea, ominous, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Rochas são vaporizadas. Uma nuvem de rocha derretida e poeira é lançada para cima, tão alto que parte dela sai da atmosfera. O chão treme como nunca.",
+   "prompt_imagem": "a giant asteroid impact explosion in a shallow sea, a colossal fireball and a column of molten rock and dust rising, seen from far away, Late Cretaceous, cinematic",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o mar se levanta em ondas gigantes, que correm pelo golfo do México. Nada que estivesse perto sobreviveu. Mas o mais impressionante é o que aconteceu longe dali.",
+   "prompt_imagem": "a towering mushroom-shaped plume of dust and vapor rising above the Earth's curve, seen from high altitude, cinematic",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Porque aquelas gotas de rocha derretida, lançadas para o alto, começaram a cair de volta. Sobre o continente inteiro. A milhares de quilômetros de distância. E um lugar guardou esse momento como uma fotografia.",
+   "prompt_imagem": "a colossal tsunami wave rolling across a shallow sea toward a forested coast, Late Cretaceous, dramatic, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Esse lugar se chama Tanis. Fica em Dakota do Norte, nos Estados Unidos, a milhares de quilômetros da cratera. Sessenta e seis milhões de anos atrás, ali corria um rio.",
+   "prompt_imagem": "badlands hills with layered grey and tan sediment in North Dakota, dry grass, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E foi nesse rio que os paleontólogos encontraram algo que ninguém tinha visto antes. Um amontoado de peixes fossilizados. Esturjões e peixes-espátula, misturados com plantas, troncos e lama, tudo depositado de uma vez só.",
+   "prompt_imagem": "a meandering Cretaceous river flanked by conifers and ferns under a clear sky, Late Cretaceous North America, aerial view, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo os pesquisadores, o tremor do impacto chegou até ali em cerca de quinze a trinta minutos. E a água do rio se agitou com violência, jogando tudo para fora do leito.",
+   "prompt_imagem": "a jumbled mass of fossil fish, sturgeons and paddlefish, with fossil plant stems and tree trunks in layered mudstone, paleontology dig, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mais ou menos ao mesmo tempo, começaram a cair do céu as esferinhas de rocha derretida, que viram vidro quando esfriam. Os peixes respiravam a água cheia dessas esferinhas.",
+   "prompt_imagem": "a paddlefish with a long flat paddle-shaped snout swimming in a murky prehistoric river, underwater view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E elas ficaram presas nas guelras deles. É por isso que os cientistas sabem que esses peixes morreram em menos de uma hora depois do impacto. Eles viram o fim chegar. E guardaram a prova dentro do próprio corpo.",
+   "prompt_imagem": "a prehistoric river surging violently out of its banks, muddy water churning, Cretaceous forest, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas aqueles peixes guardaram mais uma informação. Uma que ninguém esperava encontrar. Em dois mil e vinte e dois, uma equipe liderada pela paleontóloga Melanie During, da Universidade de Uppsala, na Suécia, publicou um estudo na revista Nature.",
+   "prompt_imagem": "an extremely thin translucent slice of fossil fish bone under a microscope showing growth rings, scientific photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles cortaram fatias finíssimas dos ossos desses peixes e examinaram tudo com raios X muito potentes, num laboratório na França. Os ossos dos peixes crescem em camadas, como os anéis de uma árvore.",
+   "prompt_imagem": "a fossil fish bone glowing under blue X-ray light on a dark background, scientific image, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Uma camada mais grossa quando há muita comida, outra mais fina quando a comida é pouca. Cada ano deixa a sua marca. Olhando para a última camada, a que estava se formando quando os peixes morreram, os cientistas conseguiram ver em que época do ano eles estavam.",
+   "prompt_imagem": "concentric annual growth rings in a cross section of fossil bone, macro, scientific photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a resposta foi: primavera. No hemisfério norte, o mundo dos dinossauros acabou na primavera. Isso importa mais do que parece. Na primavera, muitos animais estão tendo filhotes, cuidando de ninhos, crescendo.",
+   "prompt_imagem": "a Late Cretaceous spring morning in a flowering forest by a river, fresh green leaves, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo a própria pesquisadora, dificilmente haveria uma estação pior para uma catástrofe. Enquanto isso, no hemisfério sul, onde hoje fica o Brasil, era outono. E alguns estudos sugerem, com cautela, que a vida do sul pode ter se recuperado mais rápido. Os cientistas ainda investigam essa diferença.",
+   "prompt_imagem": "a hadrosaur dinosaur nest with oval eggs and tiny hatchlings in a ring of mud and leaves, Late Cretaceous, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o que aconteceu com os animais que estavam longe da cratera, mas debaixo daquele céu? Aqui entra uma descoberta bem recente. Em julho de dois mil e vinte e seis, pesquisadores da Universidade Purdue, nos Estados Unidos, publicaram um estudo sobre o que aconteceu nas primeiras horas depois do impacto.",
+   "prompt_imagem": "the whole sky glowing deep red and orange above a Cretaceous forest after the asteroid impact, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando aquelas bilhões de esferinhas de rocha caíram de volta pela atmosfera, elas esquentaram o ar, como pequenos meteoros. E o céu inteiro começou a brilhar de calor.",
+   "prompt_imagem": "countless streaks of tiny glowing meteors falling through a dark red sky over a prehistoric landscape",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A novidade do estudo foi a poeira. Os pesquisadores calcularam que uma camada fina de poeira, espalhada pelo céu do planeta, funcionou como um cobertor. Ela segurou o calor e mandou de volta para o chão.",
+   "prompt_imagem": "a thin brown dust haze covering the sky above a Late Cretaceous plain, the sun a dim red disk, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com essa poeira, o calor na superfície teria sido cerca de três vezes e meia mais forte do que se pensava. Forte o bastante para acender incêndios em florestas e queimar animais que estivessem a céu aberto.",
+   "prompt_imagem": "a vast wildfire burning through a Cretaceous conifer forest at night, flames and sparks, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um dos autores chegou a dizer que, em alguns lugares, quase tudo pode ter morrido logo na primeira ou na segunda hora. Mas atenção: isso é uma hipótese, e nem todos concordam.",
+   "prompt_imagem": "documentary reconstruction, forest fire, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "forest fire"
+  },
+  {
+   "trecho": "As melhores provas de incêndios vêm da América do Norte. Outros pesquisadores lembram que ainda não há sinais claros de um fogo do mesmo tamanho no planeta inteiro.",
+   "prompt_imagem": "a Triceratops dinosaur running from a wall of wildfire smoke across a fern plain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Animais que conseguiram se esconder em tocas, debaixo da terra ou dentro da água tiveram mais chance de escapar desse primeiro golpe.",
+   "prompt_imagem": "charcoal fragments and soot layer in Cretaceous sediment, geology close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Só que o pior ainda estava por vir. Depois do fogo, a poeira e a fuligem ficaram no céu. A luz do Sol que chegava ao chão diminuiu.",
+   "prompt_imagem": "a dim grey world under a thick dark sky, bare dead trees and ash-covered ground, Late Cretaceous after the impact, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E isso pode ter durado anos, talvez décadas. Com menos luz, as plantas cresciam menos. E o planeta esfriou de forma brusca, depois de milhões de anos de calor.",
+   "prompt_imagem": "a cold snowy dusting on dead Cretaceous ferns under a dark sky, gloomy, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pense numa cadeia alimentar. As plantas fazem a comida a partir da luz. Os herbívoros comem as plantas. Os carnívoros comem os herbívoros. Quando a luz falta, a cadeia inteira desmorona, de baixo para cima.",
+   "prompt_imagem": "withered pale plants in dim light on a prehistoric plain, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os animais grandes, que precisavam de muita comida todos os dias, foram os que mais sofreram. Segundo o Museu de História Natural de Londres, todos os animais terrestres com mais de vinte e cinco quilos desapareceram.",
+   "prompt_imagem": "a lone Tyrannosaurus rex, huge bipedal theropod dinosaur with massive head and tiny arms, standing in a grey ash-covered dead forest under a dark sky, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No mar, aconteceu algo parecido. As amonites, que viviam havia centenas de milhões de anos, sumiram para sempre. Os grandes répteis marinhos também. No total, os cientistas estimam que cerca de três quartos das espécies de animais da Terra foram extintas.",
+   "prompt_imagem": "ammonites with spiral shells sinking into a dark empty ocean, underwater, gloomy",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E existe mais uma peça nessa história. Na Índia, naquela mesma época, enormes erupções vulcânicas despejavam lava sobre uma área imensa, numa região chamada Traps do Decã.",
+   "prompt_imagem": "documentary reconstruction, ammonite, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "ammonite"
+  },
+  {
+   "trecho": "Muitos pesquisadores acham que esses vulcões já vinham estressando a vida no planeta. O asteroide teria sido o golpe final.",
+   "prompt_imagem": "a mosasaur, giant marine reptile with a long jaw, flippers and a shark-like tail, swimming in a dark ocean, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, se três quartos das espécies sumiram, um quarto ficou. E é aí que a história fica interessante. Quem sobreviveu ao fim do mundo? Os crocodilos sobreviveram.",
+   "prompt_imagem": "a crocodile resting half submerged in a muddy prehistoric river, Paleocene, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As tartarugas também, e muito bem: segundo o Museu Americano de História Natural, mais de oitenta por cento das espécies de tartarugas conhecidas daquela época passaram pela catástrofe.",
+   "prompt_imagem": "an ancient turtle swimming in a murky freshwater pond, underwater, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Sapos, salamandras, lagartos e cobras também atravessaram o desastre como grupo. Muitos vivem perto da água, se escondem em tocas e conseguem passar bastante tempo com pouca comida.",
+   "prompt_imagem": "a frog and a salamander on wet moss beside a stream, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As plantas sofreram menos que os animais. As sementes e o pólen conseguem esperar no solo por muito tempo, até a luz voltar. E os mamíferos sobreviveram.",
+   "prompt_imagem": "a lizard basking on a rock among new green ferns after a catastrophe, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Aqueles bichinhos pequenos, que comiam um pouco de tudo e viviam escondidos, estavam no lugar certo para resistir. Ser pequeno, comer de tudo, se esconder e precisar de pouca comida. Essa foi a receita para atravessar o fim de um mundo.",
+   "prompt_imagem": "documentary reconstruction, fossil turtle, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil turtle"
+  },
+  {
+   "trecho": "E onde a vida voltou primeiro? A resposta surpreendeu até os cientistas. Em dois mil e dezesseis, uma expedição internacional perfurou o fundo do mar bem em cima da cratera de Chicxulub.",
+   "prompt_imagem": "a calm turquoise sea at sunset above the buried Chicxulub crater, Yucatan coast on the horizon, no buildings, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles tiraram de lá cerca de oitocentos metros de rocha. Analisando essas rochas, uma equipe liderada pelo geólogo Christopher Lowery, da Universidade do Texas, descobriu algo inesperado.",
+   "prompt_imagem": "long cylindrical rock cores of pink granite and breccia laid out in a row, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os primeiros seres microscópicos voltaram a viver dentro da cratera dois ou três anos depois do impacto. E, uns trinta mil anos depois, já havia ali um ecossistema cheio de vida.",
+   "prompt_imagem": "microscopic fossil plankton and tiny burrows inside a rock core, scientific microscope photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Enquanto isso, em outras partes do oceano, a recuperação levou até trezentos mil anos. Ou seja, o lugar exato da explosão não foi o último a se recuperar.",
+   "prompt_imagem": "a shallow tropical sea teeming with plankton and small fish in sunbeams, underwater, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi um dos primeiros. Em julho de dois mil e vinte e seis, pesquisadores da Universidade de Glasgow, na Escócia, sugeriram mais um detalhe. O impacto criou, embaixo da cratera, um sistema de água quente circulando pelas rochas.",
+   "prompt_imagem": "hot water springs and mineral vents bubbling inside cracked rocks on a shallow seafloor, underwater, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E esse sistema pode ter durado milhões de anos a mais do que se imaginava. A cicatriz do fim do mundo virou, aos poucos, um berço de vida nova.",
+   "prompt_imagem": "documentary reconstruction, fossil shell, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil shell"
+  },
+  {
+   "trecho": "E agora chegou a hora daquela revelação que eu prometi no começo. Nem todos os dinossauros morreram naquele dia. Um grupo de dinossauros sobreviveu. Eram pequenos, tinham penas e bico, e muitos podiam voar.",
+   "prompt_imagem": "a small feathered dinosaur with a beak perched on a branch, Late Cretaceous forest, close up, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eram as aves. Durante muito tempo, isso pareceu exagero. Mas os fósseis não deixam dúvida. Os paleontólogos encontraram dinossauros com penas, dinossauros com ossos ocos, dinossauros que chocavam ovos em ninhos, sentados como galinhas.",
+   "prompt_imagem": "an early toothless bird with a short beak flying low over a prehistoric lake at dawn, Paleocene, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Hoje, os cientistas classificam as aves como dinossauros. Não como parentes distantes. Como dinossauros de verdade, a única linhagem que atravessou a catástrofe. Segundo o Museu Americano de História Natural, existem hoje mais de dezoito mil espécies de aves.",
+   "prompt_imagem": "documentary reconstruction, archaeopteryx, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "archaeopteryx"
+  },
+  {
+   "trecho": "Ou seja, ainda existem milhares de espécies de dinossauros vivas no planeta. Por que justamente elas sobreviveram? Os cientistas ainda discutem. Uma ideia é que eram pequenas, tinham bico e podiam comer sementes, que ficaram guardadas no solo quando quase todo o resto acabou.",
+   "prompt_imagem": "Oviraptor, a feathered bird-like dinosaur with a short toothless beak and a crest, sitting on a nest of eggs with its arms spread, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, da próxima vez que você vir um pombo na praça, uma galinha no quintal ou um bem-te-vi no fio, lembre-se: você está olhando para um descendente dos dinossauros que viram o asteroide cair.",
+   "prompt_imagem": "a feathered dinosaur fossil in a stone slab showing feather impressions, museum photo, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Depois do impacto, a Terra ficou com espaço sobrando. Sem os grandes dinossauros, os mamíferos começaram a crescer e a ocupar lugares que antes não podiam.",
+   "prompt_imagem": "a quiet Paleocene forest with new trees and small mammals moving through the undergrowth, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas foi devagar. Segundo o Museu de História Natural de Londres, os mamíferos realmente grandes só apareceram uns quinze milhões de anos depois. Dessa linhagem de bichinhos escondidos, milhões de anos mais tarde, surgiram os primatas.",
+   "prompt_imagem": "a large early mammal grazing in a misty forest clearing, Eocene, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, muito depois, surgimos nós. Muitos cientistas acham que, sem aquela pedra vinda de além de Júpiter, os mamíferos talvez nunca tivessem tido essa chance. É uma hipótese, mas é difícil não pensar nela.",
+   "prompt_imagem": "an early primate with big eyes and long tail clinging to a tree branch at night, Paleocene, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tudo isso foi descoberto com pistas pequenas. Um metal raro num desfiladeiro da Itália. Um arco escondido em dados de petróleo no México. E alguns peixes, num rio antigo de Dakota do Norte, que morreram com pedrinhas de vidro nas guelras, numa manhã de primavera.",
+   "prompt_imagem": "layered limestone cliff with a thin dark boundary layer at golden hour, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora eu quero saber de você. Se você pudesse voltar no tempo e ver um único animal daquele mundo antes de nós, qual seria? O Tiranossauro, o Tricerátops ou um pterossauro?",
+   "prompt_imagem": "documentary reconstruction, dinosaur fossil, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "dinosaur fossil"
+  },
+  {
+   "trecho": "Escreva nos comentários. E se você gostou dessa viagem, inscreva-se no Antes de Nós. Toda semana tem um documentário novo sobre o mundo antes de nós.",
+   "prompt_imagem": "a fossil fish in layered mudstone lit by warm light, close up, no people",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Pedras dentro das guelras"
+  },
+  {
+   "cena": 5,
+   "titulo": "O mundo antes do fim"
+  },
+  {
+   "cena": 12,
+   "titulo": "A camada estranha"
+  },
+  {
+   "cena": 20,
+   "titulo": "O buraco que ninguém via"
+  },
+  {
+   "cena": 28,
+   "titulo": "A pedra que veio de longe"
+  },
+  {
+   "cena": 34,
+   "titulo": "O impacto"
+  },
+  {
+   "cena": 39,
+   "titulo": "Tanis, a fotografia do fim"
+  },
+  {
+   "cena": 44,
+   "titulo": "A primavera do fim"
+  },
+  {
+   "cena": 49,
+   "titulo": "O céu em chamas"
+  },
+  {
+   "cena": 56,
+   "titulo": "Os anos sem sol"
+  },
+  {
+   "cena": 63,
+   "titulo": "Quem sobreviveu"
+  },
+  {
+   "cena": 68,
+   "titulo": "A vida volta à cratera"
+  },
+  {
+   "cena": 74,
+   "titulo": "Os dinossauros que não morreram"
+  },
+  {
+   "cena": 79,
+   "titulo": "Depois do fim"
+  }
+ ]
+}
