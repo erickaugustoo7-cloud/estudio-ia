@@ -1,0 +1,68 @@
+{
+  "titulo": "Oração para quando o dinheiro não fecha o mês",
+  "gancho_tela": "O dinheiro não fecha?",
+  "referencia": "Filipenses 4:19",
+  "serie": "Oração de 20 segundos",
+  "tipo": "tiktok",
+  "fonte_imagem": "kaggle",
+  "opcoes_imagem": 2,
+  "duracao_max": 40,
+  "volume_musica": 0.12,
+  "plataformas": [
+    "facebook"
+  ],
+  "estilo_imagem": "cinematic photorealistic epic film still, soft night and dawn light, dramatic volumetric god rays, ancient Judea hill country, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Ancient Judea, stone house, clay oil lamps, clay jars, linen and wood only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "O dinheiro não fecha o mês? Ore comigo agora.",
+      "prompt_imagem": "a few old copper coins on a rough wooden table beside a small burning clay oil lamp in a dark ancient stone room, close-up",
+      "vazia": true,
+      "animar": true,
+      "prompt_movimento": "the small flame flickers gently, warm light trembling over the copper coins, slow push in"
+    },
+    {
+      "trecho": "Senhor, tu vês as contas, a mesa e os meus filhos.",
+      "prompt_imagem": "a simple wooden table in an ancient stone house with a few clay bowls and one small loaf of bread, soft evening light from a small window",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Eu faço a conta de novo, e o medo volta.",
+      "prompt_imagem": "an almost empty clay storage jar on a stone floor, a thin ray of moonlight falling into it, dim ancient room at night",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Mas a tua Palavra diz: o meu Deus suprirá todas as vossas necessidades.",
+      "prompt_imagem": "an old parchment scroll partly unrolled on a rough wooden table, warm golden ray of dawn light across it",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Então eu entrego esta casa a ti, e durmo em paz. Amém.",
+      "prompt_imagem": "golden sunrise breaking over a small stone house in the quiet hills of Judea, volumetric god rays through morning mist, wide high view",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Siga o Mensageiro de Fé para orar comigo todos os dias.",
+      "prompt_imagem": "ancient stone courtyard with a full clay water jar and a basket of bread in warm morning light, god rays through the dust, calm and peaceful",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Para quem está fazendo a conta e ela não fecha: \"O meu Deus, segundo as suas riquezas, suprirá todas as vossas necessidades em glória, por Cristo Jesus\" (Filipenses 4:19). Por qual necessidade da sua casa você quer que a gente ore? Comente 👇",
+  "hashtags": [
+    "#Oração",
+    "#Fé",
+    "#Deus",
+    "#Bíblia",
+    "#Cristão"
+  ],
+  "fontes": [
+    "Filipenses 4:19 — Almeida (domínio público): \"O meu Deus, segundo as suas riquezas, suprirá todas as vossas necessidades em glória, por Cristo Jesus.\""
+  ]
+}
