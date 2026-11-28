@@ -1,0 +1,67 @@
+{
+  "titulo": "Deus falou isso de Jesus antes de qualquer milagre",
+  "gancho_tela": "Antes de qualquer milagre",
+  "estilo": "pintura",
+  "narracao": "Deus disse que se agradava de Jesus antes de um único milagre. Foi no rio Jordão, em Mateus, capítulo três. Mas por que o céu falou justo ali? Jesus tinha cerca de trinta anos. Ainda não tinha curado ninguém. Ele veio de Nazaré da Galileia para ser batizado por João. João tentou impedir: eu é que preciso ser batizado por ti, e tu vens a mim? Jesus respondeu: deixe assim por enquanto. Jesus saiu da água e, enquanto orava, o céu se abriu. O Espírito desceu sobre ele como uma pomba. E veio uma voz do céu: Tu és o meu Filho amado; em ti me agrado. Nenhum milagre ainda. O primeiro sinal viria depois, em Caná. O Pai falou antes de qualquer conquista. Logo depois, Jesus foi levado ao deserto e tentado. Entrou na luta sabendo de quem era filho. Talvez você nunca tenha ouvido isso de um pai. Talvez sinta que precisa provar seu valor todo dia. Mas quem recebe Jesus é chamado filho de Deus. E esse amor chega antes de qualquer milagre seu. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+  "cenas": [
+    {
+      "trecho": "Deus disse que se agradava de Jesus antes de um único milagre.",
+      "busca_imagem": "",
+      "prompt_imagem": "a man in ancient robes seen from behind standing waist-deep in a river at sunrise, the sky above split open by brilliant golden light streaming down, a white dove descending, mist on the water, strong contrast"
+    },
+    {
+      "trecho": "Foi no rio Jordão, em Mateus, capítulo três. Mas por que o céu falou justo ali?",
+      "busca_imagem": "Jordan river reeds dawn",
+      "prompt_imagem": "the Jordan river winding through reeds and desert hills at dawn, golden light on calm water, ancient landscape, no people"
+    },
+    {
+      "trecho": "Jesus tinha cerca de trinta anos. Ainda não tinha curado ninguém.",
+      "busca_imagem": "man walking dusty road",
+      "prompt_imagem": "a lone man in simple ancient robes seen from behind walking on a dusty road between Galilean hills, warm afternoon light, long shadow"
+    },
+    {
+      "trecho": "Ele veio de Nazaré da Galileia para ser batizado por João.",
+      "busca_imagem": "crowd riverbank ancient",
+      "prompt_imagem": "a man in simple ancient robes seen from behind approaching a riverbank where a crowd gathers around a rugged man in camel-hair clothing standing in the water, golden light"
+    },
+    {
+      "trecho": "João tentou impedir: eu é que preciso ser batizado por ti, e tu vens a mim? Jesus respondeu: deixe assim por enquanto.",
+      "busca_imagem": "two men river water",
+      "prompt_imagem": "two robed men standing in a river facing each other in silhouette against the morning light, one in camel-hair clothing raising a hand in hesitation, faces in shadow"
+    },
+    {
+      "trecho": "Jesus saiu da água e, enquanto orava, o céu se abriu. O Espírito desceu sobre ele como uma pomba.",
+      "busca_imagem": "dove light clouds",
+      "prompt_imagem": "a white dove descending through a break in dark clouds, rays of divine golden light pouring onto a robed figure seen from behind standing at the edge of a river"
+    },
+    {
+      "trecho": "E veio uma voz do céu: Tu és o meu Filho amado; em ti me agrado. Nenhum milagre ainda. O primeiro sinal viria depois, em Caná. O Pai falou antes de qualquer conquista.",
+      "busca_imagem": "sky light rays river",
+      "prompt_imagem": "an open sky full of radiant golden light above a quiet river valley, a small robed figure seen from behind on the shore, awe and peace"
+    },
+    {
+      "trecho": "Logo depois, Jesus foi levado ao deserto e tentado. Entrou na luta sabendo de quem era filho.",
+      "busca_imagem": "desert rocks sunset",
+      "prompt_imagem": "a lone robed man seen from behind walking into a vast rocky desert wilderness at sunset, long shadow, determined, warm orange light"
+    },
+    {
+      "trecho": "Talvez você nunca tenha ouvido isso de um pai. Talvez sinta que precisa provar seu valor todo dia. Mas quem recebe Jesus é chamado filho de Deus. E esse amor chega antes de qualquer milagre seu. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+      "busca_imagem": "man sunset hill hope",
+      "prompt_imagem": "a tired working man in ancient robes seen from behind sitting on a hill at dusk looking at a golden sky, light breaking through the clouds over him, peaceful and hopeful"
+    }
+  ],
+  "legenda": "Pai, obrigado por me chamar de filho 🙏😭\nMateus 3:13-17 · Marcos 1:9-13\nComente \"Amém\" e envie para alguém que precisa ouvir isso.",
+  "hashtags": [
+    "#batismodeJesus",
+    "#FilhoAmado",
+    "#paternidade",
+    "#amordeDeus"
+  ],
+  "fontes": [
+    "Mateus 3:13-17 (Jesus vem da Galileia ao Jordão; João tenta impedir; 'deixe assim por enquanto'; o céu se abre, o Espírito como pomba, a voz)",
+    "Marcos 1:9-13 (de Nazaré da Galileia; 'Tu és o meu Filho amado; de ti me agrado'; o Espírito o leva ao deserto, quarenta dias de tentação)",
+    "Lucas 3:21-23 (enquanto orava, o céu se abriu; 'em ti me agrado'; cerca de trinta anos ao começar o ministério)",
+    "João 2:11 (Caná, o primeiro sinal que Jesus realizou)",
+    "João 1:12 (aos que o receberam, deu o direito de se tornarem filhos de Deus)"
+  ]
+}
