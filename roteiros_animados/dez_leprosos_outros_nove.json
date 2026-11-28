@@ -1,0 +1,95 @@
+{
+  "titulo": "Dez foram curados. Jesus perguntou pelos outros nove",
+  "gancho_tela": "Dez curados. Só um voltou.",
+  "referencia": "Lucas 17:17",
+  "serie": "Os milagres de Jesus",
+  "parte": 9,
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Galilee and Samaria, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "First century AD, the border between Samaria and Galilee, terraced limestone hills, olive trees, small villages of stone houses with flat roofs, dirt roads, stone, clay, wood and linen only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Dez leprosos foram curados no caminho. Só um voltou para agradecer.",
+      "prompt_imagem": "a dusty road through green terraced hills at dawn seen from high above, ten tiny distant figures walking away on the road, one tiny distant figure walking back the other way, golden god rays",
+      "prompt_movimento": "golden light rays shimmer, dust drifts over the road, slow aerial camera push in",
+      "vazia": false
+    },
+    {
+      "trecho": "Divisa entre Samaria e Galileia. Jesus seguia a caminho de Jerusalém.",
+      "prompt_imagem": "aerial view of terraced limestone hills and a small stone village with flat roofs, a winding dirt road heading south, morning haze in the valleys",
+      "prompt_movimento": "slow aerial camera glide forward, morning haze drifts through the valleys",
+      "vazia": true
+    },
+    {
+      "trecho": "Pela lei, o leproso morava fora do povoado, longe da família.",
+      "prompt_imagem": "rough stone shelters and a dark cave on a barren hillside outside an ancient village wall, a torn linen cloth hanging at the entrance, cold grey light",
+      "prompt_movimento": "the torn cloth flutters in the wind, dust blows across the hillside, camera pulls back slowly",
+      "vazia": true
+    },
+    {
+      "trecho": "Por isso os dez ficaram de longe e gritaram: Jesus, Mestre, tem piedade de nós!",
+      "prompt_imagem": "the stone gate of a small first century village seen from high above, ten tiny distant figures standing far away on the rocky slope, dust floating in beams of light",
+      "prompt_movimento": "dust floats in the light beams, very slow aerial camera descending",
+      "vazia": false
+    },
+    {
+      "trecho": "Jesus apenas respondeu: vão mostrar-se aos sacerdotes.",
+      "prompt_imagem": "an ancient stone road leading over the hills toward a distant walled city on a mountain, a beam of light breaking through heavy clouds",
+      "prompt_movimento": "clouds drift slowly, the beam of light widens, camera moves forward along the road",
+      "vazia": true
+    },
+    {
+      "trecho": "Era o sacerdote quem declarava o leproso puro. E eles foram ainda doentes.",
+      "prompt_imagem": "a stone altar and a large bronze basin in an ancient temple courtyard, incense smoke rising through a shaft of pale light",
+      "prompt_movimento": "incense smoke curls upward slowly, the light shaft shimmers",
+      "vazia": true
+    },
+    {
+      "trecho": "Enquanto iam pela estrada, a pele ficou limpa. Os dez foram purificados.",
+      "prompt_imagem": "a long dusty road between olive trees seen from very high above, ten tiny distant figures on the road, bright sunlight breaking through the clouds onto them",
+      "prompt_movimento": "sunlight spreads slowly across the road, olive leaves sway, slow aerial camera rising",
+      "vazia": false
+    },
+    {
+      "trecho": "Um deles voltou, louvando a Deus em alta voz, e se prostrou aos pés de Jesus.",
+      "prompt_imagem": "a dusty road among olive trees seen from high and far away, one tiny distant figure kneeling before a tiny distant figure in white, warm golden god rays",
+      "prompt_movimento": "golden light glows softly, dust drifts in the air, olive leaves sway, very slow camera push in",
+      "vazia": false
+    },
+    {
+      "trecho": "Lucas anota: este era samaritano. Um estrangeiro que os judeus evitavam.",
+      "prompt_imagem": "the hills of Samaria at sunset with a distant stone village below a large mountain, long shadows across the valley",
+      "prompt_movimento": "long shadows stretch slowly, clouds drift over the mountain, camera pans gently",
+      "vazia": true
+    },
+    {
+      "trecho": "Jesus perguntou: não foram purificados os dez? Onde estão os outros nove?",
+      "prompt_imagem": "an empty dirt road stretching far into the distance between low stone walls, fresh footprints in the dust, wind lifting the dust",
+      "prompt_movimento": "wind lifts the dust slowly along the road, camera moves forward low over the footprints",
+      "vazia": true
+    },
+    {
+      "trecho": "E disse a ele: levante-se e vá; a sua fé o salvou. Lucas, dezessete.",
+      "prompt_imagem": "a radiant sunrise over the terraced hills of Galilee, a dirt road shining gold, mist rising from the valleys",
+      "prompt_movimento": "the sun rises slowly, mist lifts from the valleys, slow aerial camera rising",
+      "vazia": true
+    },
+    {
+      "trecho": "Deus já respondeu alguma oração sua? Volte e agradeça. Siga para ver o próximo milagre.",
+      "prompt_imagem": "a small stone village at dusk with clay oil lamps glowing in the windows, a golden sky over the hills",
+      "prompt_movimento": "lamp flames flicker softly, the golden sky fades slowly, camera pulls back",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, obrigado por tudo o que já fizeste por mim 🙏 (Parte 9)\nLucas 17:11-19\nComente Amém e siga a série 🙏",
+  "hashtags": ["#Jesus", "#milagresdeJesus", "#gratidão", "#Lucas17", "#fé"],
+  "fontes": [
+    "Lucas 17:11-19 — NVI (bibliaon.com/versiculo/lucas_17_11-19)",
+    "Levítico 13:45-46 — o leproso morava sozinho, fora do arraial",
+    "Levítico 14:2-3 — o sacerdote examinava e declarava o leproso purificado",
+    "João 4:9 — judeus não se davam com samaritanos"
+  ]
+}
