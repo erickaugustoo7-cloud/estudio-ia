@@ -1,0 +1,65 @@
+{
+  "titulo": "A Lua está fugindo da Terra",
+  "gancho_tela": "A Lua está fugindo da Terra",
+  "narracao": "A Lua está fugindo da Terra, e isso já foi medido. São quase quatro centímetros por ano. E esse afastamento mexe até com a duração do seu dia. É mais ou menos a velocidade com que a sua unha cresce. A medida vem das missões Apollo. Os astronautas deixaram espelhos na Lua. Até hoje, observatórios disparam lasers neles e cronometram a volta da luz, que leva uns dois segundos e meio. O culpado são as marés. A Lua puxa os oceanos, e esse vai e vem freia a rotação da Terra aos pouquinhos, enquanto empurra a Lua para longe. Por isso os dias já foram mais curtos. Há um bilhão e quatrocentos milhões de anos, um dia durava pouco mais de dezoito horas. Como uma patinadora que gira mais devagar ao abrir os braços. E vamos perder algo bonito. O Sol é quase quatrocentas vezes maior que a Lua, mas está quase quatrocentas vezes mais longe. Por isso os dois parecem do mesmo tamanho no céu. Com a Lua encolhendo no céu, os eclipses totais devem começar a falhar daqui a uns seiscentos e vinte milhões de anos. O último viria em cerca de um bilhão e duzentos milhões de anos. Você preferia um dia de dezoito horas ou de vinte e quatro? Siga para descobrir uma curiosidade nova todo dia.",
+  "cenas": [
+    {
+      "trecho": "A Lua está fugindo da Terra, e isso já foi medido.",
+      "busca_imagem": "Moon Earth Galileo",
+      "prompt_imagem": "the Moon and the Earth together in deep space, the Moon slightly drifting away, cinematic lighting"
+    },
+    {
+      "trecho": "São quase quatro centímetros por ano. E esse afastamento mexe até com a duração do seu dia.",
+      "busca_imagem": "full Moon Lunar Reconnaissance Orbiter",
+      "prompt_imagem": "a detailed full Moon glowing against black space, gray craters, dramatic light"
+    },
+    {
+      "trecho": "É mais ou menos a velocidade com que a sua unha cresce. A medida vem das missões Apollo.",
+      "busca_imagem": "Apollo 11 lunar surface",
+      "prompt_imagem": "astronaut equipment on the gray lunar surface, black sky, Apollo era, no recognizable faces"
+    },
+    {
+      "trecho": "Os astronautas deixaram espelhos na Lua. Até hoje, observatórios disparam lasers neles e cronometram a volta da luz, que leva uns dois segundos e meio.",
+      "busca_imagem": "lunar laser ranging retroreflector",
+      "prompt_imagem": "a green laser beam shooting from an observatory telescope at night toward the Moon"
+    },
+    {
+      "trecho": "O culpado são as marés. A Lua puxa os oceanos, e esse vai e vem freia a rotação da Terra aos pouquinhos, enquanto empurra a Lua para longe.",
+      "busca_imagem": "ocean tide coast",
+      "prompt_imagem": "ocean waves at high tide under a bright Moon at night, dramatic coastline"
+    },
+    {
+      "trecho": "Por isso os dias já foram mais curtos. Há um bilhão e quatrocentos milhões de anos, um dia durava pouco mais de dezoito horas. Como uma patinadora que gira mais devagar ao abrir os braços.",
+      "busca_imagem": "Earth rotation from space",
+      "prompt_imagem": "the ancient Earth spinning fast in space with a large Moon close by, primitive oceans"
+    },
+    {
+      "trecho": "E vamos perder algo bonito. O Sol é quase quatrocentas vezes maior que a Lua, mas está quase quatrocentas vezes mais longe. Por isso os dois parecem do mesmo tamanho no céu.",
+      "busca_imagem": "total solar eclipse corona",
+      "prompt_imagem": "a total solar eclipse with glowing white corona around the black disk of the Moon"
+    },
+    {
+      "trecho": "Com a Lua encolhendo no céu, os eclipses totais devem começar a falhar daqui a uns seiscentos e vinte milhões de anos. O último viria em cerca de um bilhão e duzentos milhões de anos.",
+      "busca_imagem": "annular solar eclipse ring",
+      "prompt_imagem": "an annular solar eclipse showing a bright ring of fire around a dark Moon"
+    },
+    {
+      "trecho": "Você preferia um dia de dezoito horas ou de vinte e quatro? Siga para descobrir uma curiosidade nova todo dia.",
+      "busca_imagem": "Earthrise Apollo 8",
+      "prompt_imagem": "the Earth rising over the lunar horizon, blue planet against black space"
+    }
+  ],
+  "legenda": "A Lua se afasta quase 4 cm (3,8 cm) por ano — e há 1,4 bilhão de anos o dia na Terra tinha só 18 horas. 🌙\nVocê preferia um dia de 18 ou de 24 horas? Comenta aqui 👇",
+  "hashtags": [
+    "#Lua",
+    "#Apollo",
+    "#eclipse",
+    "#NASA"
+  ],
+  "fontes": [
+    "NASA — Laser Beams Reflected Between Earth and Moon Boost Science (2020): afastamento de 3,8 cm/ano, 'na velocidade com que as unhas crescem', refletores das Apollo 11, 14 e 15, ida e volta da luz ~2,5 s",
+    "NASA/JPL — Apollo 11 Experiment Continues to Return Valuable Data (1999): afastamento ~3,8 cm/ano medido por laser; marés influenciam a órbita da Lua",
+    "Universidade de Wisconsin-Madison (2018, Meyers & Malinverno, PNAS): há 1,4 bilhão de anos o dia durava pouco mais de 18 horas; analogia da patinadora",
+    "Eos/AGU — The End of the Eclipse (2024) e Sky & Telescope: Sol ~400x maior e ~400x mais distante; eclipses totais começam a falhar em ~620 milhões de anos e o último em ~1,2 bilhão (estimativas de Jean Meeus)"
+  ]
+}
