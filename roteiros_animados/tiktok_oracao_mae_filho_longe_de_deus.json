@@ -1,0 +1,68 @@
+{
+  "titulo": "Oração da mãe pelo filho que se afastou de Deus",
+  "gancho_tela": "Seu filho se afastou?",
+  "referencia": "Isaías 49:25",
+  "serie": "Oração de 20 segundos",
+  "tipo": "tiktok",
+  "fonte_imagem": "kaggle",
+  "opcoes_imagem": 2,
+  "duracao_max": 40,
+  "volume_musica": 0.12,
+  "plataformas": [
+    "facebook"
+  ],
+  "estilo_imagem": "cinematic photorealistic epic film still, soft night lamplight turning into warm dawn light, dramatic volumetric light, ancient Judea village, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Ancient Israel village, stone house, clay jars and oil lamps, woven mats, linen, wool and wood only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Seu filho se afastou de Deus? Ore comigo agora.",
+      "prompt_imagem": "a small clay oil lamp burning on the sill of an open wooden door of a stone house at night, a dusty road disappearing into the dark hills beyond, warm flickering light",
+      "vazia": true,
+      "animar": true,
+      "prompt_movimento": "the small flame of the clay oil lamp flickers in the night wind, thin smoke drifting toward the dark road"
+    },
+    {
+      "trecho": "Senhor, meu filho tomou outro caminho e meu coração de mãe dói.",
+      "prompt_imagem": "an empty dusty road winding between olive trees under deep blue moonlight, wide high view, ancient Judea hills",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Eu já falei, já chorei. Agora entrego ele em Tuas mãos.",
+      "prompt_imagem": "close-up of a folded small wool tunic resting on a wooden table beside a clay lamp, soft lamplight in a quiet stone room",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tua Palavra diz: os teus filhos eu remirei.",
+      "prompt_imagem": "an old parchment scroll partly unrolled on a wooden table beside a burning clay oil lamp, warm light falling across it",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Vai atrás dele onde eu não alcanço e traz meu filho de volta para casa. Amém.",
+      "prompt_imagem": "first golden rays of sunrise falling on the open wooden door of a stone house and the dusty road leading back to it, olive trees glowing",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Siga o Mensageiro de Fé para orar comigo todos os dias.",
+      "prompt_imagem": "a quiet ancient village of flat-roofed stone houses at dawn, olive trees and hills in soft light, wide high view, peaceful sky",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Para a mãe que espera o filho voltar: \"porque eu contenderei com os que contendem contigo, e os teus filhos eu remirei\" (Isaías 49:25). Qual o nome do seu filho? Comente que eu oro junto 👇",
+  "hashtags": [
+    "#Oração",
+    "#OraçãoDeMãe",
+    "#Fé",
+    "#Deus",
+    "#Filhos"
+  ],
+  "fontes": [
+    "Isaías 49:25 — Almeida Corrigida Fiel: \"Mas assim diz o Senhor: Por certo que os presos se tirarão ao poderoso, e a presa do tirano escapará; porque eu contenderei com os que contendem contigo, e os teus filhos eu remirei.\" (conferido em bibliaonline.com.br/acf/is/49)"
+  ]
+}
