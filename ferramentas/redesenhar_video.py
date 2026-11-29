@@ -48,8 +48,9 @@ def _capa(seed, thumb):
 
 
 if os.getenv("CAPA_PROMPT") and PREVIA:
+    pv = Path("dados/design/previas"); pv.mkdir(parents=True, exist_ok=True)
     for sd in (7, 21, 42):
-        print("previa", sd, _capa(sd, Path(f"thumb_nova_{sd}.jpg")))
+        print("previa", sd, _capa(sd, pv / f"{vid}_{sd}.jpg"))
     sys.exit(0)
 
 if os.getenv("CAPA_PROMPT"):
