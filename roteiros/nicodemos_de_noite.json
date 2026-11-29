@@ -1,0 +1,67 @@
+{
+  "titulo": "O homem que procurou Jesus de noite",
+  "gancho_tela": "O versículo mais famoso nasceu à noite",
+  "estilo": "pintura",
+  "narracao": "O versículo mais famoso da Bíblia aparece numa conversa à noite. O homem era Nicodemos, em João, capítulo três. Mas o que ele fez no dia da cruz é ainda mais forte. Era fariseu e autoridade entre os judeus. Mesmo assim, foi procurar Jesus de noite. E Jesus não o mandou embora. Disse que era preciso nascer de novo. Nicodemos não entendeu: como alguém pode nascer de novo, sendo velho? Nessa conversa está escrito: Deus amou tanto o mundo que deu o seu Filho, para que todo aquele que nele crê tenha a vida eterna. Depois, quando os líderes queriam prender Jesus, Nicodemos levantou a voz: a nossa lei condena alguém sem primeiro ouvi-lo? João, sete. Mas a virada veio na cruz. Muitos tinham fugido. Nicodemos apareceu com José de Arimateia. Levou muita mirra e aloés e ajudou a envolver o corpo de Jesus em linho. João, dezenove. O homem que chegou de noite saiu para a luz. Se você procura Jesus escondido, com medo ou dúvidas, ele também não manda você embora. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+  "cenas": [
+    {
+      "trecho": "O versículo mais famoso da Bíblia aparece numa conversa à noite.",
+      "busca_imagem": "oil lamp night window",
+      "prompt_imagem": "a single clay oil lamp burning on a stone rooftop ledge at night in an ancient city, its warm golden flame glowing against a deep blue starry sky, an open scroll beside it, strong contrast, intimate and luminous"
+    },
+    {
+      "trecho": "O homem era Nicodemos, em João, capítulo três. Mas o que ele fez no dia da cruz é ainda mais forte.",
+      "busca_imagem": "ancient jerusalem night",
+      "prompt_imagem": "ancient Jerusalem at night seen from high above, flat stone rooftops lit by scattered oil lamps, the temple walls glowing faintly under the moon"
+    },
+    {
+      "trecho": "Era fariseu e autoridade entre os judeus. Mesmo assim, foi procurar Jesus de noite.",
+      "busca_imagem": "scrolls lamp study",
+      "prompt_imagem": "close-up of hands in fine ancient robes resting on rolled parchment scrolls on a wooden table, lit by a flickering clay oil lamp, deep shadows around"
+    },
+    {
+      "trecho": "E Jesus não o mandou embora. Disse que era preciso nascer de novo. Nicodemos não entendeu: como alguém pode nascer de novo, sendo velho?",
+      "busca_imagem": "stone stairs night moon",
+      "prompt_imagem": "a narrow stone staircase leading up to an ancient rooftop under the moon, two small distant figures sitting by a tiny lamp far away, quiet night breeze in a hanging cloth"
+    },
+    {
+      "trecho": "Nessa conversa está escrito: Deus amou tanto o mundo que deu o seu Filho, para que todo aquele que nele crê tenha a vida eterna.",
+      "busca_imagem": "starry sky desert",
+      "prompt_imagem": "a vast starry night sky over the dark hills of Judea, the first faint golden glow of dawn on the horizon, an ancient olive tree in the foreground, awe-inspiring"
+    },
+    {
+      "trecho": "Depois, quando os líderes queriam prender Jesus, Nicodemos levantou a voz: a nossa lei condena alguém sem primeiro ouvi-lo? João, sete.",
+      "busca_imagem": "temple columns council",
+      "prompt_imagem": "a grand ancient stone hall with tall columns inside the temple, shafts of golden light falling across the polished floor, rolled scrolls on a long stone bench"
+    },
+    {
+      "trecho": "Mas a virada veio na cruz. Muitos tinham fugido. Nicodemos apareceu com José de Arimateia.",
+      "busca_imagem": "cross hill sunset",
+      "prompt_imagem": "three wooden crosses on a distant hill against a dramatic red and gold sunset, dark storm clouds parting, seen from far away"
+    },
+    {
+      "trecho": "Levou muita mirra e aloés e ajudou a envolver o corpo de Jesus em linho. João, dezenove.",
+      "busca_imagem": "linen myrrh spices",
+      "prompt_imagem": "close-up of hands folding long strips of white linen beside clay jars of myrrh and aloes spices on a stone slab, warm lamplight, solemn and tender"
+    },
+    {
+      "trecho": "O homem que chegou de noite saiu para a luz. Se você procura Jesus escondido, com medo ou dúvidas, ele também não manda você embora. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+      "busca_imagem": "garden tomb sunrise",
+      "prompt_imagem": "an ancient garden with a rock-cut tomb at sunrise, golden light breaking over the olive trees, morning mist, peaceful and hopeful"
+    }
+  ],
+  "legenda": "Senhor, eu também te procuro no escuro 🙏\nJoão 3:1-16 · 7:50-51 · 19:39-40\nComente \"Amém\" e envie para alguém que precisa ouvir isso.",
+  "hashtags": [
+    "#Nicodemos",
+    "#João316",
+    "#nascerdenovo",
+    "#amordeDeus"
+  ],
+  "fontes": [
+    "João 3:1-4 NVI (Nicodemos, fariseu e autoridade entre os judeus, vem a Jesus à noite; 'é necessário nascer de novo'; 'Como alguém pode nascer, sendo velho?')",
+    "João 3:16 (Deus tanto amou o mundo que deu o seu Filho Unigênito, para que todo o que nele crer não pereça, mas tenha a vida eterna)",
+    "João 7:45-51 NVI (os guardas não prendem Jesus; Nicodemos: 'A nossa lei condena alguém, sem primeiro ouvi-lo...?')",
+    "João 19:38-40 (José de Arimateia pede o corpo; Nicodemos, 'aquele que antes tinha visitado Jesus à noite', traz cerca de cem libras de mirra e aloés; envolvem o corpo em faixas de linho com as especiarias)",
+    "Mateus 26:56 (os discípulos o abandonaram e fugiram)"
+  ]
+}
