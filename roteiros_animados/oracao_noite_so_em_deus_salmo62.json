@@ -1,0 +1,477 @@
+{
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+  "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+  "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+  "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+  "fonte_imagem": "cloudflare",
+  "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+  "tipo": "oracao",
+  "fundo_video": "pixabay",
+  "titulo": "Oração para dormir: só em Deus a minha alma descansa (Salmo 62)",
+  "titulo_youtube": "Se a Sua Alma Está Cansada, Descanse Só em Deus Esta Noite | Salmo 62",
+  "gancho_tela": "Só em Deus a alma descansa",
+  "referencia": "Salmo 62",
+  "cena_capa": 46,
+  "texto_capa": [
+    "ALMA",
+    "*CANSADA?",
+    "DESCANSE EM DEUS"
+  ],
+  "selo_capa": "Oração da noite",
+  "capa_prompt": "a tired Brazilian woman in her forties sitting by a window at night with hands together praying, soft moonlight on her face, eyes closed, a calm expression of relief, cinematic photo",
+  "legenda": "\"A minha alma espera somente em Deus; dele vem a minha salvação\" (Salmo 62:1). Davi escreveu o Salmo 62 cercado de gente que \"com a boca bendiz, mas nas entranhas maldiz\" (v.4) — e, sem pedir nada, só declarou em quem confiava. Nesta oração para dormir você ouve a história do salmo e ora comigo pela mente cansada, pela família e pelos filhos, pelas contas, pela saúde e pelo perdão. No fim, a palavra que some entre o versículo 2 e o versículo 6. Escreva nos comentários \"só em Deus\" e o seu pedido de oração. Se esta oração te ajudar, inscreva-se para orarmos juntos toda noite. 🙏",
+  "hashtags": [
+    "#Salmo62",
+    "#OraçãoParaDormir",
+    "#SóEmDeus",
+    "#Fé",
+    "#OraçãoDaNoite"
+  ],
+  "fontes": [
+    "Salmo 62:1-12 (título: 'segundo Jedutum. De Davi') — Almeida Corrigida Fiel, conferido em bibliaonline.com.br/acf/sl/62; ARC (bible.com) idêntica nos vv. 1, 2, 5-8",
+    "Salmo 62:2 'não serei grandemente abalado' x 62:6 'não serei abalado' — Enduring Word (D. Guzik, citando A. Maclaren): 'Confidence has grown'; o salmo 'asks God for nothing'",
+    "Salmo 62:1 — hebraico dumiyah ('silêncio'): 'a minha alma está em silêncio diante de Deus' (cf. ARA/ESV 'waits in silence')",
+    "Salmo 62:3 — NVI: 'como se ele fosse um muro inclinado, uma cerca prestes a cair'",
+    "Isaías 26:3; Salmo 4:8; Mateus 11:28; 1 Pedro 5:7 — Almeida (ARC)"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "Davi cercado de falsos amigos"
+    },
+    {
+      "cena": 8,
+      "titulo": "O salmo que não pede nada"
+    },
+    {
+      "cena": 12,
+      "titulo": "Oração do jeito que eu estou"
+    },
+    {
+      "cena": 17,
+      "titulo": "Pela mente e pelas feridas"
+    },
+    {
+      "cena": 22,
+      "titulo": "Pela casa e pelos filhos"
+    },
+    {
+      "cena": 27,
+      "titulo": "Pelas contas e pelo trabalho"
+    },
+    {
+      "cena": 31,
+      "titulo": "Pela saúde e pelo perdão"
+    },
+    {
+      "cena": 36,
+      "titulo": "Promessas para a noite"
+    },
+    {
+      "cena": 41,
+      "titulo": "A palavra que sumiu"
+    },
+    {
+      "cena": 48,
+      "titulo": "Bênção final"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 1,
+    "entrega_cena": 41,
+    "o_que": "no v.2 Davi diz 'não serei grandemente abalado'; no v.6 a mesma frase volta sem 'grandemente' ('não serei abalado'): nada mudou do lado de fora, a confiança cresceu no silêncio diante de Deus"
+  },
+  "short_isca": {
+    "cenas": [
+      46
+    ],
+    "texto_topo": "SEM FORÇAS HOJE?",
+    "titulo": "Se hoje você chegou ao fim do dia sem forças, ouça isto 🙏",
+    "hashtags": [
+      "salmo62",
+      "oracao",
+      "consolo"
+    ]
+  },
+  "cenas": [
+    {
+      "trecho": "Só em Deus a sua alma cansada pode descansar esta noite. Davi descobriu isso cercado de gente que queria derrubá-lo. E talvez você também tenha chegado aqui sem forças, cansado de segurar tudo sozinho.",
+      "prompt_imagem": "a huge granite rock cliff by a calm sea at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Tem uma palavra no Salmo sessenta e dois que aparece no começo… e some no meio do caminho. Davi não fez isso por acaso. No fim desta oração, eu vou te mostrar qual é essa palavra, e o que ela diz sobre a sua noite.",
+      "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Então ajeite o travesseiro. Deixe o celular de lado, se puder. Respire devagar… e só escute. Você não precisa fazer nada agora. Só ficar aqui, na presença de Deus, comigo.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "O Salmo sessenta e dois começa assim: \"A minha alma espera somente em Deus; dele vem a minha salvação.\" Repare na palavra \"somente\". Davi não disse \"também\". Disse somente.",
+      "prompt_imagem": "a gentle waterfall in a green rainforest with soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "No hebraico, essa primeira frase fala de silêncio. É como se Davi dissesse: diante de Deus, a minha alma fica quieta. Para de discutir, para de calcular, para de se defender.",
+      "prompt_imagem": "ocean waves rolling slowly onto a sandy beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E ele precisava disso. No versículo quatro, Davi conta o que estava vivendo: gente que só pensava em como derrubá-lo. Gente que, com a boca, abençoava… e por dentro, amaldiçoava.",
+      "prompt_imagem": "a field of wildflowers in a quiet valley at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Você sabe como é isso? Um sorriso na frente, e um comentário pelas costas. Alguém da família, do trabalho, até da igreja… que parece estar do seu lado, mas não está.",
+      "prompt_imagem": "snowy mountain peaks reflected in a still lake at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "No versículo três aparece a imagem de uma parede inclinada, de uma cerca prestes a cair. Algumas traduções entendem que essa parede era o próprio Davi, empurrado de todos os lados.",
+      "prompt_imagem": "a slow river winding through a green valley under soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E tem uma coisa neste salmo que pouca gente nota. Davi não pede nada. Nenhum \"livra-me\", nenhum \"socorre-me\". Ele está cercado… e mesmo assim só declara em quem confia.",
+      "prompt_imagem": "the northern lights over a quiet frozen lake at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Ele fala de Deus, fala com o povo… e, no versículo cinco, fala com a própria alma: \"Ó minha alma, espera somente em Deus, porque dele vem a minha esperança.\"",
+      "prompt_imagem": "a moonlit beach with calm water and silver reflections",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Às vezes é isso que a gente precisa fazer à noite. Conversar com a própria alma. Dizer para o coração agitado: calma. Espera. Deus ainda está aqui.",
+      "prompt_imagem": "rolling green hills covered in morning fog",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se esta palavra já está falando com você, inscreva-se no canal. Toda noite nós oramos juntos aqui. Agora, vamos orar.",
+      "prompt_imagem": "a rocky desert canyon at sunset with warm orange light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Feche os olhos. Coloque a mão no peito. Respire fundo… solte o ar devagar. E repita comigo, no seu coração.",
+      "prompt_imagem": "a quiet forest stream flowing over smooth stones",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor… eu chego aqui do jeito que eu estou. Cansado. Com a cabeça cheia. Eu não vou fingir que está tudo bem, porque Tu já sabes que não está.",
+      "prompt_imagem": "a huge granite rock cliff by a calm sea at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Hoje eu tentei segurar tudo. A casa, o trabalho, as pessoas, os problemas. E agora, no fim do dia, eu percebo que as minhas mãos não aguentam mais.",
+      "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Então eu faço o que Davi fez. Eu fico quieto diante de Ti. Paro de discutir com os meus pensamentos. A minha alma espera somente em Ti.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Fica comigo mais um pouco. Lembra da palavra que some no meio do salmo? Ela vai fazer sentido daqui a pouco. Mas antes, vamos entregar o que pesa.",
+      "prompt_imagem": "a gentle waterfall in a green rainforest with soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, eu Te entrego a minha mente. Esses pensamentos que não param. As conversas que eu repito na cabeça. O medo do que pode acontecer amanhã.",
+      "prompt_imagem": "ocean waves rolling slowly onto a sandy beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Tu disseste na Tua Palavra: \"Tu conservarás em paz aquele cuja mente está firme em ti.\" Então firma a minha mente em Ti esta noite, Senhor. Não no problema. Em Ti.",
+      "prompt_imagem": "a field of wildflowers in a quiet valley at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Onde eu fui ferido por palavras, cura. Onde alguém me sorriu na frente e me feriu pelas costas, guarda o meu coração da amargura. Eu não quero dormir com raiva.",
+      "prompt_imagem": "snowy mountain peaks reflected in a still lake at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Davi disse: \"Só ele é a minha rocha e a minha salvação.\" Senhor, eu não tenho outra rocha. As pessoas falham. Eu falho. Mas Tu não mudas.",
+      "prompt_imagem": "a slow river winding through a green valley under soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Guarde essa frase. Ela aparece duas vezes no salmo, quase igual. Quase. E é justamente nessa pequena diferença que está a palavra que eu prometi te mostrar.",
+      "prompt_imagem": "the northern lights over a quiet frozen lake at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora, Senhor, eu coloco diante de Ti a minha casa. Cada pessoa que dorme debaixo do meu teto. E as que eu amo e que estão longe.",
+      "prompt_imagem": "a moonlit beach with calm water and silver reflections",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Cuida dos meus filhos. Dos que estão perto e dos que se afastaram. Onde eu não consigo chegar, chega Tu. Onde a minha voz não alcança, fala Tu ao coração deles.",
+      "prompt_imagem": "rolling green hills covered in morning fog",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se o meu casamento está frio, aquece. Se há um silêncio ruim dentro de casa, transforma em paz. Se alguém da minha família está doente, coloca a Tua mão sobre ele agora.",
+      "prompt_imagem": "a rocky desert canyon at sunset with warm orange light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Davi escreveu: \"Confiai nele, ó povo, em todos os tempos; derramai perante ele o vosso coração.\" Então eu derramo, Senhor. Sem arrumar as palavras. Do jeito que está.",
+      "prompt_imagem": "a quiet forest stream flowing over smooth stones",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se você tem um pedido pela sua família, escreva nos comentários agora. O nome de quem você ama. Eu vou ler e orar por cada um.",
+      "prompt_imagem": "a huge granite rock cliff by a calm sea at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, eu Te entrego também as contas. O dinheiro que não fecha o mês. O trabalho que cansa, ou o trabalho que falta. Tu vês a minha mesa.",
+      "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Davi avisou no versículo dez: \"se as vossas riquezas aumentam, não ponhais nelas o coração.\" E quando elas diminuem, Senhor, que o meu coração também não se perca. Ele está em Ti.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Eu não sei como vai ser o mês que vem. Mas eu sei quem é a minha rocha. E eu escolho deitar esta noite confiando que o sustento vem de Ti.",
+      "prompt_imagem": "a gentle waterfall in a green rainforest with soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Ainda falta um pedaço importante. Tem uma parte do salmo que fala de algo que Deus disse uma vez… e Davi ouviu duas. Já vamos chegar lá.",
+      "prompt_imagem": "ocean waves rolling slowly onto a sandy beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, eu Te entrego o meu corpo cansado. As dores que eu carrego e não conto. Os exames, os remédios, o medo de uma notícia ruim. Toca em mim esta noite.",
+      "prompt_imagem": "a field of wildflowers in a quiet valley at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E eu Te entrego a culpa. As coisas que eu disse e não devia. As que eu deixei de fazer. Tu és rico em misericórdia. Eu recebo o Teu perdão agora.",
+      "prompt_imagem": "snowy mountain peaks reflected in a still lake at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E eu perdoo também. Quem me feriu, quem falou de mim, quem me decepcionou. Não porque mereceu… mas porque eu não quero carregar esse peso para a cama.",
+      "prompt_imagem": "a slow river winding through a green valley under soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "No versículo onze, Davi escreve: \"Deus falou uma vez; duas vezes ouvi isto: que o poder pertence a Deus.\" E logo depois: \"A ti também, Senhor, pertence a misericórdia.\"",
+      "prompt_imagem": "the northern lights over a quiet frozen lake at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Poder e misericórdia. As duas coisas na mesma mão. A mão que pode resolver o seu problema é a mesma que te segura com carinho. Ele é forte… e é bom.",
+      "prompt_imagem": "a moonlit beach with calm water and silver reflections",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora respire comigo. Puxe o ar devagar… segure um pouco… e solte. Mais uma vez. Deixe os ombros caírem. Deixe a testa relaxar.",
+      "prompt_imagem": "rolling green hills covered in morning fog",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Você não precisa resolver nada esta noite. Não precisa responder ninguém. Não precisa ser forte. A sua alma pode ficar quieta… em Deus.",
+      "prompt_imagem": "a rocky desert canyon at sunset with warm orange light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Ouça a promessa: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Salmo quatro, versículo oito.",
+      "prompt_imagem": "a quiet forest stream flowing over smooth stones",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "E Jesus disse: \"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.\" Ele não disse: primeiro se organizem. Disse: venham.",
+      "prompt_imagem": "a huge granite rock cliff by a calm sea at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "E Pedro escreveu: \"lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.\" Toda. Não só uma parte. Toda.",
+      "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Agora, a palavra que eu prometi. Volte comigo ao versículo dois. Davi diz: \"Só ele é a minha rocha e a minha salvação; é a minha defesa; não serei grandemente abalado.\"",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Grandemente abalado. Ou seja: Davi estava dizendo, eu posso balançar… mas não vou cair de vez. É a fé de quem ainda está tremendo.",
+      "prompt_imagem": "a gentle waterfall in a green rainforest with soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Agora o versículo seis. A mesma frase, quase igual: \"Só ele é a minha rocha e a minha salvação; é a minha defesa; não serei abalado.\"",
+      "prompt_imagem": "ocean waves rolling slowly onto a sandy beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Você percebeu? A palavra \"grandemente\" sumiu. Entre o versículo dois e o seis, Davi não ganhou nenhuma batalha. Os inimigos continuavam lá. O que mudou foi a confiança dele.",
+      "prompt_imagem": "a field of wildflowers in a quiet valley at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Ele ficou em silêncio diante de Deus… e a fé cresceu. Primeiro: não vou cair de vez. Depois: não vou ser abalado. Nada mudou do lado de fora. Tudo mudou do lado de dentro.",
+      "prompt_imagem": "snowy mountain peaks reflected in a still lake at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Se hoje você chegou ao fim do dia sem forças, ouça isto: você pode até balançar esta noite. Mas Deus continua sendo a sua rocha. E amanhã a sua fé pode acordar maior.",
+      "prompt_imagem": "a slow river winding through a green valley under soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Talvez hoje você só consiga orar o versículo dois: \"não serei grandemente abalado\". Tudo bem. Ore assim. Fique em silêncio com Deus. O versículo seis vem.",
+      "prompt_imagem": "the northern lights over a quiet frozen lake at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Senhor, obrigado por este dia, mesmo com o que pesou. Obrigado porque Tu és a minha rocha. Eu entrego esta noite nas Tuas mãos. Guarda o meu sono e a minha casa.",
+      "prompt_imagem": "a moonlit beach with calm water and silver reflections",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "E se você está longe de Deus, saiba: ainda dá tempo. Ele não está esperando você se arrumar. Diga agora, baixinho: Senhor, eu quero voltar. Ele ouve.",
+      "prompt_imagem": "rolling green hills covered in morning fog",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "Se esta oração tocou você, escreva nos comentários \"só em Deus\" e o seu pedido de oração. Eu leio e oro por cada um.",
+      "prompt_imagem": "a rocky desert canyon at sunset with warm orange light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "E inscreva-se no canal, para orarmos juntos de novo amanhã à noite.",
+      "prompt_imagem": "a quiet forest stream flowing over smooth stones",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "Durma em paz. A sua alma pode descansar. Só Deus é a sua rocha, e Ele não dorme. Em nome de Jesus… amém.",
+      "prompt_imagem": "a huge granite rock cliff by a calm sea at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    }
+  ]
+}
