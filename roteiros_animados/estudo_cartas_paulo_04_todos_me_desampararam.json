@@ -1,0 +1,570 @@
+{
+  "titulo": "As Cartas de Paulo — Ep. 4: 2 Timóteo 4, quando todos me desampararam",
+  "serie": "As Cartas de Paulo",
+  "parte": 4,
+  "titulo_youtube": "As Cartas de Paulo — Ep. 4: Quando Todos Te Abandonam, o Senhor Fica (2 Timóteo 4)",
+  "gancho_tela": "Todos abandonaram Paulo no fim",
+  "referencia": "2 Timóteo 4:6-18; 2 Timóteo 1:3-17",
+  "tipo": "estudo",
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "cena_capa": 33,
+  "texto_capa": [
+    "NINGUÉM",
+    "*FICOU",
+    "COM PAULO"
+  ],
+  "selo_capa": "As Cartas de Paulo",
+  "capa_prompt": "cinematic photo of a dark ancient stone prison cell with a heavy iron chain on the floor, one soft beam of golden light from a small high window on the right, a folded wool cloak and a scroll beside the chain, the left two thirds dark and empty for text, shallow depth of field, 16:9, no people, no text",
+  "estilo_imagem": "cinematic real photography, warm natural light, ultra detailed, horizontal 16:9, no people, no text",
+  "prefixo_imagem": "cinematic photo:",
+  "prefixo_video": "Slow gentle cinematic motion.",
+  "epoca_imagem": "real objects and natural landscapes; no people, no modern things, no text",
+  "fonte_imagem": "cloudflare",
+  "fundo_video": "pixabay",
+  "estilo_voz": "maduro, acolhedor, firme e contemplativo, como um professor que ama a Bíblia e fala com carinho a quem está sofrendo; ritmo calmo, com pausas",
+  "legenda": "Preso em Roma, perto da morte, Paulo escreveu: \"todos me desampararam\". Neste quarto episódio da série As Cartas de Paulo, estudamos 2 Timóteo, a última carta do apóstolo: escrita da segunda prisão em Roma, sob Nero (por volta do ano 67, segundo a tradição), ao seu filho na fé Timóteo, provavelmente em Éfeso. Vemos os que se afastaram (Fígelo, Hermógenes, Demas), o amigo que procurou Paulo pelas prisões de Roma (Onesíforo), a vida \"oferecida por aspersão de sacrifício\", o bom combate, a capa e os pergaminhos antes do inverno, a primeira defesa em que ninguém ficou — e o Senhor que ficou. E, no final, o homem que um dia abandonou Paulo e que Paulo chama para perto na hora da morte.\n\n\"Mas o Senhor assistiu-me e fortaleceu-me.\" — 2 Timóteo 4:17 (Almeida Revista e Corrigida)\n\nSe você se sente abandonado, escreva \"o Senhor fica\" nos comentários: vamos orar por você. Inscreva-se e ative o sininho para acompanhar toda a série.",
+  "hashtags": [
+    "#2Timoteo",
+    "#ApostoloPaulo",
+    "#EstudoBiblico",
+    "#CartasDePaulo",
+    "#BibliaSagrada"
+  ],
+  "fontes": [
+    "2 Timóteo 4:6-22 — Almeida Revista e Corrigida (conferido em bible.com/bible-verses/212/2TI.4.ARC e bibliaonline.com.br/arc+kjv/2tm/4)",
+    "2 Timóteo 1:4-5, 7, 15-17 — Almeida Revista e Corrigida (bible.com/bible-verses/212/2TI.1.ARC)",
+    "2 Timóteo 2:9 — sofrimento \"como um malfeitor\" e a palavra de Deus não presa (parafraseado)",
+    "Atos 16:1 — Timóteo de Listra, mãe judia crente e pai grego; Atos 28:30-31 — primeira prisão em Roma, dois anos em casa alugada",
+    "1 Timóteo 1:3; 2 Timóteo 1:18; 4:19 — Timóteo provavelmente em Éfeso",
+    "Atos 12:25; 13:13; 15:37-39 — João Marcos deixa Paulo e Barnabé em Perge; separação de Paulo e Barnabé",
+    "Colossenses 4:10, 14; Filemom 24 — Marcos e Demas como cooperadores de Paulo; Lucas, o médico",
+    "Números 15:1-10 e Filipenses 2:17 — a oferta de bebida (libação); grego análysis (partida) em 2Tm 4:6",
+    "Salmo 22:21 — \"livra-me da boca do leão\"; Lucas 23:34 e Atos 7:60 — perdão de Jesus e de Estêvão",
+    "Tácito, Anais 15.44 — Nero culpa os cristãos pelo incêndio de Roma (64 d.C.)",
+    "Eusébio, História Eclesiástica 2.22 e 2.25 — segunda prisão de Paulo e morte em Roma sob Nero; 3.39 — Papias sobre Marcos como autor do Evangelho",
+    "Navegação no Mediterrâneo fechada no inverno (Atos 27:9-12; 28:11)",
+    "Autoria de 2 Timóteo discutida por parte dos estudiosos modernos; a carta se apresenta como de Paulo (2Tm 1:1) e foi recebida assim pela igreja antiga"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "Todos abandonaram Paulo"
+    },
+    {
+      "cena": 4,
+      "titulo": "Roma, Nero e a segunda prisão"
+    },
+    {
+      "cena": 9,
+      "titulo": "Timóteo, as lágrimas e a fé da mãe e da avó"
+    },
+    {
+      "cena": 13,
+      "titulo": "Os que se afastaram e Onesíforo (2Tm 1)"
+    },
+    {
+      "cena": 17,
+      "titulo": "Deus não nos deu espírito de temor (2Tm 1:7)"
+    },
+    {
+      "cena": 19,
+      "titulo": "Combati o bom combate (2Tm 4:6-8)"
+    },
+    {
+      "cena": 26,
+      "titulo": "Só Lucas está comigo (2Tm 4:9-13)"
+    },
+    {
+      "cena": 33,
+      "titulo": "Ninguém me assistiu… mas o Senhor (2Tm 4:16-18)"
+    },
+    {
+      "cena": 40,
+      "titulo": "O homem que um dia abandonou Paulo"
+    },
+    {
+      "cena": 47,
+      "titulo": "Três coisas para guardar"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 2,
+    "entrega_cena": 40,
+    "o_que": "o homem que Paulo pede para trazerem (2Tm 4:11) é João Marcos, que anos antes abandonou Paulo e Barnabé em Perge (Atos 13:13) e causou a separação dos dois (Atos 15:37-39); Deus restaurou Marcos, que voltou a ser cooperador (Cl 4:10; Fm 24), e a tradição (Papias) diz que ele escreveu o Evangelho de Marcos"
+  },
+  "short_isca": {
+    "cenas": [
+      39
+    ],
+    "texto_topo": "SE TODOS FORAM EMBORA",
+    "titulo": "Se todo mundo foi embora, ouça isto 🙏",
+    "hashtags": [
+      "2timoteo",
+      "apostolopaulo",
+      "estudobiblico"
+    ]
+  },
+  "loops": [
+    {
+      "cenas": [
+        46
+      ],
+      "texto_topo": "SUA HISTÓRIA NÃO ACABOU",
+      "titulo": "Se você falhou, a sua história não acabou 🙏"
+    },
+    {
+      "cenas": [
+        23
+      ],
+      "texto_topo": "GUARDEI A FÉ",
+      "titulo": "Às vezes vencer é não soltar a mão de Deus 🙏"
+    },
+    {
+      "cenas": [
+        32
+      ],
+      "texto_topo": "SE É INVERNO EM VOCÊ",
+      "titulo": "Para quem está num inverno por dentro 🙏"
+    },
+    {
+      "cenas": [
+        48
+      ],
+      "texto_topo": "VOCÊ NÃO ESTÁ PERDIDO",
+      "titulo": "Com Deus, ninguém está perdido para sempre 🙏"
+    }
+  ],
+  "cenas": [
+    {
+      "trecho": "Todos abandonaram Paulo no momento em que ele mais precisou. Preso em Roma, perto da morte, ele escreveu: \"Ninguém me assistiu na minha primeira defesa; antes, todos me desampararam.\"",
+      "busca_video": "prison stone wall",
+      "prompt_imagem": "a heavy iron chain lying on a cold stone floor in a dim cell lit by a single beam of light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Talvez você saiba exatamente o que é isso. A pessoa em quem você confiava foi embora. No hospital, no luto, na separação, na dívida… você olhou para o lado, e não tinha ninguém.",
+      "busca_video": "rain stone",
+      "prompt_imagem": "rain falling on an empty ancient stone courtyard at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Mas, nessa mesma carta, Paulo pede que tragam até ele um homem que, anos antes, tinha abandonado o próprio Paulo no meio do caminho. No final deste estudo, eu vou te mostrar quem é esse homem… e o que isso diz sobre você.",
+      "busca_video": "candle flame dark",
+      "prompt_imagem": "a single oil lamp flame glowing in a dark stone room",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Este é o quarto episódio da série As Cartas de Paulo. Hoje vamos abrir a segunda carta a Timóteo: a última carta de Paulo que nós temos, escrita quando ele já sabia que ia morrer.",
+      "busca_video": "old book pages",
+      "prompt_imagem": "an ancient papyrus scroll partly unrolled on a rough wooden table beside a clay ink pot",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "Vamos começar pelo lugar. Roma, por volta do ano sessenta e sete depois de Cristo. O imperador é Nero. Depois do grande incêndio de Roma, no ano sessenta e quatro, os cristãos passaram a ser perseguidos na capital do império.",
+      "busca_video": "fire night",
+      "prompt_imagem": "a distant ancient city glowing with fire under a dark night sky, seen from a hill",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "O historiador romano Tácito conta que Nero pôs a culpa do incêndio nos cristãos e mandou matar muitos deles. É nesse clima que Paulo está preso.",
+      "busca_video": "embers fire",
+      "prompt_imagem": "glowing embers and ashes drifting in the dark",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Paulo já tinha ficado preso em Roma antes. O fim do livro de Atos conta que ele morou dois anos numa casa alugada, recebendo todos que o visitavam. Mas esta segunda prisão é diferente.",
+      "busca_video": "ancient ruins rome",
+      "prompt_imagem": "ancient roman ruins and stone columns at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Agora ele está acorrentado. No capítulo dois, ele diz que sofre até prisões, como se fosse um malfeitor. E logo completa, com uma coragem impressionante: mas a palavra de Deus não está presa.",
+      "busca_video": "chains",
+      "prompt_imagem": "a rusty iron chain hanging on a rough stone wall, warm light from a small window",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "A carta começa com o nome de Paulo, e a igreja antiga sempre a recebeu como dele. Alguns estudiosos modernos discutem a autoria, mas o texto se apresenta como a voz de um apóstolo preso, se despedindo.",
+      "busca_video": "parchment",
+      "prompt_imagem": "old parchment sheets and a reed pen on a wooden desk lit by an oil lamp",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "E para quem ele escreve? Para Timóteo. Um jovem de Listra, filho de uma mulher judia que cria e de pai grego, como conta Atos dezesseis. Paulo o chama de filho amado.",
+      "busca_video": "hills sunrise",
+      "prompt_imagem": "rolling green hills of anatolia at sunrise with an ancient dirt road",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Timóteo estava longe, provavelmente em Éfeso. E Paulo lembra dele com uma ternura que parte o coração: \"desejando muito ver-te, lembrando-me das tuas lágrimas, para me encher de gozo\".",
+      "busca_video": "tears rain drops",
+      "prompt_imagem": "rain drops on green leaves in soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se este estudo está falando com você, inscreva-se no canal e ative o sininho. Cada episódio desta série é uma carta de Paulo, explicada com calma.",
+      "busca_video": "clouds sky",
+      "prompt_imagem": "white clouds drifting slowly across a blue sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "Paulo também lembra da avó e da mãe de Timóteo. Ele fala da fé não fingida \"que habitou primeiro em tua avó Loide e em tua mãe Eunice\". Mães e avós que oram fazem história, sem saber.",
+      "busca_video": "olive tree",
+      "prompt_imagem": "an old olive tree with a woven basket beside it in golden afternoon light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora, por que essa carta foi escrita? Porque Paulo estava ficando sozinho. Ele mesmo diz: \"Bem sabes isto: que os que estão na Ásia todos se apartaram de mim; entre os quais foram Fígelo e Hermógenes.\"",
+      "busca_video": "empty road",
+      "prompt_imagem": "an empty ancient dirt road disappearing into the hills at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Imagine ler isso. Os irmãos da região onde Paulo mais trabalhou se afastaram dele. Ser amigo de um prisioneiro de Nero era perigoso. Muitos preferiram não ser vistos perto dele.",
+      "busca_video": "dark clouds",
+      "prompt_imagem": "dark grey clouds rolling over a lonely hill",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Mas um homem fez diferente. Paulo escreve: \"O Senhor conceda misericórdia à casa de Onesíforo, porque muitas vezes me recreou e não se envergonhou das minhas cadeias\".",
+      "busca_video": "sunlight forest",
+      "prompt_imagem": "sunbeams breaking through a dark forest",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E Paulo conta onde Onesíforo o encontrou: \"vindo ele a Roma, com muito cuidado me procurou e me achou\". Ele foi atrás. Numa cidade enorme, procurou de prisão em prisão, até achar o amigo.",
+      "busca_video": "ancient street",
+      "prompt_imagem": "a narrow ancient stone alley with oil lamps glowing at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "É também nesta carta que está um dos versículos mais amados da Bíblia: \"Porque Deus não nos deu o espírito de temor, mas de fortaleza, e de amor, e de moderação.\" Quem escreveu isso estava acorrentado.",
+      "busca_video": "sunrise mountain",
+      "prompt_imagem": "golden sunrise over rugged mountains with mist in the valleys",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Paulo não escreveu isso de um lugar confortável. Escreveu do lugar onde o medo seria a reação mais natural do mundo. Por isso essa frase pesa tanto.",
+      "busca_video": "storm sea",
+      "prompt_imagem": "waves crashing on dark rocks under a stormy sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "Agora vamos ao capítulo quatro, versículo seis. Paulo diz: \"Porque eu já estou sendo oferecido por aspersão de sacrifício, e o tempo da minha partida está próximo.\"",
+      "busca_video": "wine pouring",
+      "prompt_imagem": "red wine pouring from a clay jug onto a rough stone altar",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Aspersão de sacrifício é a oferta de bebida: o vinho derramado sobre o altar, como manda a lei em Números quinze. Paulo diz: a minha vida está sendo derramada, até a última gota, como oferta a Deus.",
+      "busca_video": "stone altar",
+      "prompt_imagem": "an ancient stone altar with a thin trail of smoke rising in morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "E a palavra partida, no grego, é análysis. Ela era usada para soltar as amarras de um barco ou desmontar o acampamento. Paulo não fala de fim. Fala de alguém soltando o barco para voltar para casa.",
+      "busca_video": "boat harbor",
+      "prompt_imagem": "an ancient wooden boat untied at a stone harbor at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Versículo sete: \"Combati o bom combate, acabei a carreira, guardei a fé.\" Três imagens. A luta de um atleta. A corrida até a linha de chegada. E um guarda que não abandona o posto.",
+      "busca_video": "running track",
+      "prompt_imagem": "an ancient stone stadium track at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Repare bem: ele não diz \"venci todas as batalhas\". Ele diz \"guardei a fé\". Às vezes, a sua maior vitória do dia é simplesmente não soltar a mão de Deus.",
+      "busca_video": "hand holding",
+      "prompt_imagem": "two hands clasped over a rough wooden table in warm lamplight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Versículo oito: \"Desde agora, a coroa da justiça me está guardada, a qual o Senhor, justo juiz, me dará naquele Dia\". E Paulo faz questão de dizer: não só a ele, mas a todos os que amam a vinda do Senhor.",
+      "busca_video": "laurel",
+      "prompt_imagem": "a laurel wreath resting on a stone ledge in golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Nos jogos da época, o vencedor ganhava uma coroa de folhas que murchava em poucos dias. Paulo fala de uma coroa que ninguém tira. E ele diz: ela está guardada para você também.",
+      "busca_video": "leaves sunlight",
+      "prompt_imagem": "green leaves glowing in sunlight with a gentle breeze",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Agora vem a parte mais humana da carta. Versículo nove: \"Procura vir ter comigo depressa.\" O grande apóstolo, no fim, só pede uma coisa: um amigo do lado.",
+      "busca_video": "doorway light",
+      "prompt_imagem": "an old wooden door half open with warm light spilling out",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E ele explica: \"Porque Demas me desamparou, amando o presente século, e foi para Tessalônica\". Demas não era um estranho. Em Colossenses e Filemom, ele aparece como companheiro de Paulo.",
+      "busca_video": "road leaving",
+      "prompt_imagem": "an ancient road leading away into a foggy valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Crescente foi para a Galácia, Tito para a Dalmácia, Tíquico para Éfeso. Esses foram em missão. Mas Demas foi embora porque amou mais este mundo.",
+      "busca_video": "fog valley",
+      "prompt_imagem": "a misty valley with distant hills at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E então Paulo escreve uma frase curta e dolorida: \"Só Lucas está comigo.\" Lucas, o médico, o mesmo que escreveu o Evangelho e o livro de Atos. Um único amigo ficou.",
+      "busca_video": "single lamp",
+      "prompt_imagem": "a single oil lamp burning on a stone windowsill at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Versículo treze: \"Quando vieres, traze a capa que deixei em Trôade, em casa de Carpo, e os livros, principalmente os pergaminhos.\" Uma capa de lã para o frio. E as Escrituras para a alma.",
+      "busca_video": "wool cloak",
+      "prompt_imagem": "a folded brown wool cloak beside old parchment scrolls on a wooden bench",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E no versículo vinte e um ele insiste: \"Procura vir antes do inverno.\" No inverno, os navios quase não viajavam pelo Mediterrâneo. Se Timóteo demorasse, talvez não encontrasse Paulo vivo.",
+      "busca_video": "winter sea",
+      "prompt_imagem": "a cold grey sea under winter clouds with waves on the rocks",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Talvez você também esteja num inverno. Sentindo frio por dentro, pedindo baixinho para alguém vir logo, para alguém ficar. Paulo sentiu isso. E ele não teve vergonha nenhuma de pedir.",
+      "busca_video": "snow forest",
+      "prompt_imagem": "a quiet snowy forest with soft light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora, o centro da carta. Versículo dezesseis: \"Ninguém me assistiu na minha primeira defesa; antes, todos me desampararam. Que isto lhes não seja imputado.\"",
+      "busca_video": "courtroom ancient",
+      "prompt_imagem": "an empty ancient roman basilica hall with tall stone columns and beams of light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "A primeira defesa era a primeira audiência do processo no tribunal romano. Era a hora de alguém se levantar e dizer: eu conheço esse homem. E ninguém se levantou.",
+      "busca_video": "columns light",
+      "prompt_imagem": "tall stone columns casting long shadows in late afternoon light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E veja o que Paulo faz. Ele não amaldiçoa ninguém. Ele ora: que isto não seja cobrado deles. Igual a Jesus na cruz, igual a Estêvão quando era apedrejado.",
+      "busca_video": "cross hill",
+      "prompt_imagem": "a wooden cross on a lonely hill at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Mas a frase não termina no abandono. Versículo dezessete: \"Mas o Senhor assistiu-me e fortaleceu-me, para que, por mim, fosse cumprida a pregação e todos os gentios a ouvissem\".",
+      "busca_video": "sun rays clouds",
+      "prompt_imagem": "powerful rays of sunlight breaking through dark clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Todos saíram da sala. O Senhor ficou. A mesma palavra: ninguém me assistiu… mas o Senhor me assistiu. E naquela audiência, com o tribunal cheio de pagãos, Paulo pregou o evangelho.",
+      "busca_video": "light temple",
+      "prompt_imagem": "a beam of golden light falling into an empty stone hall",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E ele acrescenta: \"fiquei livre da boca do leão\". É uma imagem dos Salmos para dizer: escapei da morte naquele dia. E Paulo completa: \"E o Senhor me livrará de toda má obra e guardar-me-á para o seu Reino celestial\".",
+      "busca_video": "lion den rocks",
+      "prompt_imagem": "a dark rocky cave entrance with sunlight outside",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Se você está na sala vazia hoje, ouça: quando todo mundo vai embora, o Senhor fica do seu lado. Ele não sai da sala. Ele te fortalece, e você vai atravessar isso.",
+      "busca_video": "sunrise field",
+      "prompt_imagem": "a field of wildflowers at sunrise with light mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora, a promessa do começo. Lembra do homem que Paulo pede para trazerem? Está no versículo onze: \"Toma Marcos e traze-o contigo, porque me é muito útil para o ministério.\"",
+      "busca_video": "scroll light",
+      "prompt_imagem": "an ancient scroll lit by a warm beam of light on a wooden table",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Quem é Marcos? Uns vinte anos antes, ele saiu com Paulo e Barnabé na primeira viagem missionária. Mas em Perge, Atos treze conta que ele se apartou deles e voltou para Jerusalém.",
+      "busca_video": "ancient harbor",
+      "prompt_imagem": "an ancient mediterranean harbor with wooden boats at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Paulo ficou tão magoado que, na viagem seguinte, não quis levá-lo de jeito nenhum. Atos quinze diz que a discussão foi tão forte que Paulo e Barnabé se separaram por causa dele.",
+      "busca_video": "stormy road",
+      "prompt_imagem": "a forked dirt road under dark storm clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Marcos era, para Paulo, o rapaz que desistiu no meio do caminho. O que abandonou. Mas Deus não tinha terminado com Marcos.",
+      "busca_video": "seed soil",
+      "prompt_imagem": "a small green sprout pushing through dry cracked soil in morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Anos depois, nas cartas aos Colossenses e a Filemom, Marcos aparece de novo ao lado de Paulo, como cooperador. E agora, na última carta, preso e quase sozinho, Paulo diz: tragam o Marcos. Ele me é muito útil.",
+      "busca_video": "sunrise sea",
+      "prompt_imagem": "golden sunrise over a calm sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "O homem que um dia abandonou Paulo é um dos que Paulo chama para perto na hora da morte. E a tradição antiga da igreja, registrada por Papias, diz que esse mesmo Marcos escreveu o Evangelho de Marcos.",
+      "busca_video": "old book light",
+      "prompt_imagem": "an ancient codex open on a stone table in a beam of light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Você entende o que isso significa? Se você é quem foi abandonado, Deus pode trazer de volta gente que você achou perdida. E se você é quem falhou, quem desistiu, quem foi embora… a sua história não acabou.",
+      "busca_video": "dawn light",
+      "prompt_imagem": "first light of dawn spreading over quiet hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "O mesmo Deus que fez de Marcos um homem muito útil não desistiu de você. O seu pior capítulo não é o último. Ele ainda vai escrever coisas bonitas com a sua vida.",
+      "busca_video": "river sunlight",
+      "prompt_imagem": "a clear river flowing through a green valley in sunlight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Então guarde três coisas desta carta. Primeira: Deus não te deu espírito de medo. Segunda: quando todos saem, o Senhor fica e te fortalece. Terceira: com Deus, ninguém está perdido para sempre, nem você.",
+      "busca_video": "lake mountains",
+      "prompt_imagem": "a calm lake reflecting mountains at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Paulo terminou a carta assim: \"O Senhor Jesus Cristo seja com o teu espírito. A graça seja convosco. Amém!\" Segundo a tradição registrada por Eusébio, pouco tempo depois ele foi morto em Roma, sob Nero.",
+      "busca_video": "sunset sky",
+      "prompt_imagem": "a peaceful sunset sky with soft golden clouds over the sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Ele morreu sem quase ninguém por perto. Mas não morreu sozinho. E você também não está sozinho hoje.",
+      "busca_video": "starry sky",
+      "prompt_imagem": "a starry night sky over a quiet hill",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Se você se sente abandonado, escreva nos comentários: o Senhor fica. Eu vou orar por você.",
+      "busca_video": "candle window",
+      "prompt_imagem": "a small oil lamp glowing on a stone windowsill at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Se este estudo te consolou, inscreva-se no canal e ative o sininho para não perder a próxima carta de Paulo. Até o próximo estudo. MENSAGEIRO DE FÉ.",
+      "busca_video": "sunrise clouds",
+      "prompt_imagem": "golden sunrise breaking through clouds over green hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    }
+  ]
+}
