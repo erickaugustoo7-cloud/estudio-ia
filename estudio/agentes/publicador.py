@@ -517,6 +517,12 @@ def youtube_upload(video: Path, titulo: str, descricao: str, tags: list[str] | N
         "refresh_token": os.environ[token_env], "grant_type": "refresh_token"})
     tok.raise_for_status()
     auth = {"Authorization": f"Bearer {tok.json()['access_token']}"}
+    # trava (29/11): o token pode ter sido gerado no canal errado (ex.: canal pessoal) — nunca enviar para outro canal
+    ch = requests.get("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers=auth, timeout=30).json()
+    nome_canal = (ch.get("items") or [{}])[0].get("snippet", {}).get("title", "")
+    chave = "MENSAGEIRO" if "MENSAGEIRO" in marca.upper() else "ANTES DE N"
+    if chave not in nome_canal.upper():
+        raise RuntimeError(f"token {token_env} é do canal '{nome_canal}', não de {marca} — refaça o token escolhendo o canal certo")
     meta = {"snippet": {"title": titulo[:100], "description": descricao[:4900], "tags": [t.lstrip("#") for t in (tags or [])][:15],
                         "categoryId": "22", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": os.getenv("YT_PRIVACIDADE", "public"), "selfDeclaredMadeForKids": False,
