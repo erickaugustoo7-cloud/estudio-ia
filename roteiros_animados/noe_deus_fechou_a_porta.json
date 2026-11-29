@@ -1,0 +1,98 @@
+{
+  "titulo": "Deus fechou a porta da arca. E não esqueceu de Noé",
+  "gancho_tela": "Só água. E uma arca.",
+  "referencia": "Gênesis 8:1",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East before history, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "the ancient world of Genesis, a colossal rectangular wooden ark of rough timber planks sealed with black pitch, endless flood waters, the mountains of Ararat, wood, pitch, stone, clay and reed only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "O mundo inteiro debaixo d'água. E uma arca de madeira, sozinha no mar.",
+      "prompt_imagem": "a colossal rectangular wooden ark floating alone on an endless dark stormy sea seen from high above, heavy rain, a single beam of light breaking through black clouds",
+      "prompt_movimento": "waves roll slowly, rain falls, the light beam shimmers, slow aerial camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "A arca: trezentos côvados de madeira, coberta de betume.",
+      "prompt_imagem": "the enormous unfinished wooden hull of an ancient ark on dry land seen from high above, rough timber planks coated with black pitch, smoke from clay pots of pitch, golden dusty light",
+      "prompt_movimento": "smoke rises slowly from the pitch pots, dust floats in the light, camera glides along the hull",
+      "vazia": true
+    },
+    {
+      "trecho": "Noé entrou com a família e os animais. E o Senhor fechou a porta.",
+      "prompt_imagem": "the huge closed wooden side door of an ancient ark sealed with pitch, dark storm clouds gathering above, a few tiny distant animals on the muddy plain, first raindrops",
+      "prompt_movimento": "storm clouds churn slowly, first raindrops fall, slow camera pull back",
+      "vazia": true
+    },
+    {
+      "trecho": "As fontes do grande abismo romperam, e as comportas do céu se abriram.",
+      "prompt_imagem": "torrents of water bursting up from cracks in a rocky valley while heavy rain pours from a black sky, the dark shape of a wooden ark in the distance",
+      "prompt_movimento": "water bursts upward and rain pours down, mist rolls, camera slowly rises",
+      "vazia": true
+    },
+    {
+      "trecho": "Choveu quarenta dias e quarenta noites. A água cobriu os montes.",
+      "prompt_imagem": "the last rocky mountain peaks disappearing under rising flood waters seen from high above, endless rain, a wooden ark tiny in the distance",
+      "prompt_movimento": "water rises slowly over the peaks, rain streaks, very slow aerial camera drift",
+      "vazia": true
+    },
+    {
+      "trecho": "Por cento e cinquenta dias, só água. Nenhuma terra à vista.",
+      "prompt_imagem": "a vast calm grey ocean under low clouds stretching to the horizon, a lone wooden ark small in the middle, pale silver light",
+      "prompt_movimento": "gentle swells move slowly, clouds drift, camera pulls back very slowly",
+      "vazia": true
+    },
+    {
+      "trecho": "Deus se lembrou de Noé, e fez soprar um vento.",
+      "prompt_imagem": "golden god rays breaking through parting clouds onto a wooden ark on the sea, wind rippling the water surface, a bright opening in the sky",
+      "prompt_movimento": "clouds part slowly, wind ripples across the water, light rays widen, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "A arca pousou nos montes de Ararate. Mas Noé não saiu correndo.",
+      "prompt_imagem": "a massive wooden ark resting on a rocky mountain slope above receding water, the peaks of Ararat in morning mist, wet stone glistening",
+      "prompt_movimento": "mist drifts slowly across the peaks, water glistens, slow aerial camera orbit",
+      "vazia": true
+    },
+    {
+      "trecho": "Abriu a janela e soltou uma pomba. Ela não achou onde pousar e voltou.",
+      "prompt_imagem": "a small open wooden window high on the side of an ancient ark, a white dove flying out over endless water, soft morning light",
+      "prompt_movimento": "the dove glides slowly over the water, light shimmers on the waves, camera follows gently",
+      "vazia": true
+    },
+    {
+      "trecho": "Sete dias depois, ao entardecer, ela voltou com uma folha nova de oliveira.",
+      "prompt_imagem": "close-up of a white dove carrying a fresh green olive leaf in its beak landing on the wooden sill of an ancient ark window, warm sunset light",
+      "prompt_movimento": "the dove's feathers ruffle softly in the wind, the sunset glow shimmers, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Mais sete dias, e a pomba não voltou. A terra secava. Gênesis, oito.",
+      "prompt_imagem": "green hills and a young olive tree emerging from drying mud below a mountain, the wooden ark far up on the slope, bright sunrise",
+      "prompt_movimento": "the sun rises slowly, olive leaves sway, mist lifts from the valleys, slow aerial camera rising",
+      "vazia": true
+    },
+    {
+      "trecho": "Esperando a água baixar? Deus não esqueceu você. Siga para a próxima história.",
+      "prompt_imagem": "a radiant rainbow arching over washed green valleys and the mountains of Ararat, the wooden ark resting high on a slope, golden light",
+      "prompt_movimento": "the rainbow glows softly, clouds drift, slow camera pull back",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, enquanto a água não baixa, lembra de mim 🙏🕊️\nGênesis 7:11–8:12\nComente \"Amém\" se você está esperando e crê que Deus não esqueceu de você.",
+  "hashtags": [
+    "#Noé",
+    "#arcadeNoé",
+    "#fé",
+    "#Bíblia",
+    "#esperança"
+  ],
+  "fontes": [
+    "Gênesis 6:14-15 — arca de madeira coberta de betume, 300 x 50 x 30 côvados (NVI)",
+    "Gênesis 7:11-24 — fontes do abismo e comportas do céu; 40 dias de chuva; 'o Senhor fechou a porta' (7:16); 150 dias (NVI)",
+    "Gênesis 8:1-12 — Deus se lembrou de Noé; vento; Ararate; corvo e pomba; folha nova de oliveira ao entardecer; a pomba não voltou (NVI, bibliaonline.com.br/nvi/gn/8)"
+  ]
+}
