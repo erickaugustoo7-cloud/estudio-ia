@@ -1,0 +1,1 @@
+2026-11-29 19:48 UTC | update_trigger: ERRO recusado pelo sistema: alterar uma tarefa agendada durante uma execução agendada exige aprovação do usuário (nada foi alterado)
