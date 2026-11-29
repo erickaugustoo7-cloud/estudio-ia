@@ -1,0 +1,48 @@
+name: Designer — trocar capa/título de vídeo publicado
+on:
+  workflow_dispatch:
+    inputs:
+      video_id: {required: true}
+      canal: {default: biblico, description: "biblico ou antes_de_nos"}
+      novo_titulo: {default: ""}
+      capa_prompt: {default: "", description: "imagem da capa em inglês (vazio = não troca a capa)"}
+      capa_texto: {default: "", description: "3 linhas separadas por |, uma palavra com *"}
+      capa_selo: {default: ""}
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: Fontes
+        run: |
+          fc-list | grep -qi dejavu || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core)
+          mkdir -p assets/fontes
+          [ -f assets/fontes/Montserrat.ttf ] || curl -sSfL -o assets/fontes/Montserrat.ttf \
+            "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf" || true
+      - run: python ferramentas/redesenhar_video.py
+        env:
+          VIDEO_ID: ${{ inputs.video_id }}
+          CANAL: ${{ inputs.canal }}
+          NOVO_TITULO: ${{ inputs.novo_titulo }}
+          CAPA_PROMPT: ${{ inputs.capa_prompt }}
+          CAPA_TEXTO: ${{ inputs.capa_texto }}
+          CAPA_SELO: ${{ inputs.capa_selo }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CURIOSO: ${{ secrets.YT_REFRESH_TOKEN_CURIOSO }}
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with: {name: capa-nova, path: thumb_nova.jpg, if-no-files-found: ignore}
+      - run: |
+          git config user.name estudio-bot; git config user.email estudio-bot@users.noreply.github.com
+          git add dados/design && git commit -qm "design: capa/título trocados (${{ inputs.video_id }})" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
