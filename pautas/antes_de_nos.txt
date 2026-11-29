@@ -1,2 +1,5 @@
 # Pautas do Antes de Nós — o Radar semanal acrescenta temas em alta; a rotina usa a 1ª linha não comentada e a remove.
 # Formato: DOC | tema  ou  SHORT | tema
+# Gerente de crescimento 29/11: "sangue de dinossauro no Brasil" foi o Short que mais converteu (1.297 views, +9 inscritos); doc de dinossauros fez 314 views no 1º dia (outros docs: 15–58).
+DOC | Os dinossauros do Brasil: o que viveu aqui antes de nós (só fósseis e descobertas com fonte)
+DOC | Os maiores predadores que já existiram: do tiranossauro ao megalodonte
