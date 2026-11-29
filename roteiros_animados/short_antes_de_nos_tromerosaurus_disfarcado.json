@@ -1,0 +1,111 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
+  "gancho_tela": "ESSE TIRANOSSAURO ESTAVA DISFARÇADO",
+  "referencia": "Short: Tromerosaurus solumons, novo tiranossaurídeo da Formação Oldman (Alberta, Canadá), ~76 milhões de anos (Campaniano); esqueleto parcial (holótipo UALVP 52981, boa parte do crânio) escavado pela Universidade de Alberta em 2010–2011; maxilar com fenestra mais longa e pila promaxilar mais estreita que Gorgosaurus libratus; fósseis TMP 1994.012.0602 e TMP 1995.005.0001, antes atribuídos a Gorgosaurus, reatribuídos à nova espécie; adulto estimado em 7–9 m; nome: 'tromeros' = assustador + 'sauros' (Power et al., Journal of Vertebrate Paleontology, out/2026) — CTA para o documentário mais recente do canal (ep5)",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 76 million years ago, Alberta: warm humid coastal floodplain with winding rivers, conifer trees, ferns, cycads and horsetails; only nature, rock and fossils; nothing modern, no people, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Esse tiranossauro passou décadas disfarçado de outro dinossauro.",
+      "prompt_imagem": "tyrannosaurid dinosaur Tromerosaurus, large bipedal predator, massive deep skull with jaws full of serrated teeth, small bony horn above each eye, tiny two-fingered arms, powerful hind legs, long thick tail, scaly dark brown skin with a lighter belly, extreme close up of its head turned toward the camera, mouth slightly open, dramatic warm light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele se chama Tromerosaurus. O nome quer dizer lagarto assustador.",
+      "prompt_imagem": "tyrannosaurid dinosaur Tromerosaurus, large bipedal predator, massive deep skull with jaws full of serrated teeth, small bony horn above each eye, tiny two-fingered arms, powerful hind legs, long thick tail, scaly dark brown skin with a lighter belly, walking through a conifer forest on a river floodplain, full body side view, morning mist",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu há uns setenta e seis milhões de anos, onde hoje é Alberta, no Canadá.",
+      "prompt_imagem": "eroded badlands with layered grey and tan rock hills and a winding river under a big sky in Alberta, Canada, no buildings, no roads, no people",
+      "vazia": true,
+      "animar": false,
+      "busca_video": "badlands canyon"
+    },
+    {
+      "trecho": "Em dois mil e dez, pesquisadores acharam parte de um esqueleto, com boa parte do crânio.",
+      "prompt_imagem": "a large fossil tyrannosaur skull with long jaws and big serrated teeth, brown fossil bone, museum display lighting, black background",
+      "vazia": true,
+      "animar": false,
+      "acervo": "tyrannosaur skull fossil"
+    },
+    {
+      "trecho": "No começo, parecia um Gorgossauro, um parente do T. rex que vivia na mesma região.",
+      "prompt_imagem": "tyrannosaurid dinosaur Gorgosaurus, slender bipedal predator, long low skull with serrated teeth, tiny two-fingered arms, long legs, long tail, scaly grey-green skin, standing on a riverbank among ferns, full body side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas uma abertura no focinho era mais comprida, e o osso da frente, mais estreito.",
+      "prompt_imagem": "detail of a fossil tyrannosaur upper jaw bone with large openings in the snout and serrated teeth, macro photo, dramatic side light, black background",
+      "vazia": true,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Aí os cientistas reviram fósseis guardados no museu desde os anos noventa.",
+      "prompt_imagem": "a fossil dinosaur skeleton of a tyrannosaur mounted in a dimly lit natural history museum hall, dramatic low angle, no people",
+      "vazia": true,
+      "animar": false,
+      "acervo": "tyrannosaur skeleton"
+    },
+    {
+      "trecho": "E alguns ossos que eram chamados de Gorgossauro, na verdade, eram dele.",
+      "prompt_imagem": "tyrannosaurid dinosaur Tromerosaurus, large bipedal predator, massive deep skull with jaws full of serrated teeth, small bony horn above each eye, tiny two-fingered arms, powerful hind legs, long thick tail, scaly dark brown skin with a lighter belly, standing next to a slimmer grey-green tyrannosaur Gorgosaurus on a floodplain, both in side view, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Adulto, ele podia ter de sete a nove metros de comprimento.",
+      "prompt_imagem": "tyrannosaurid dinosaur Tromerosaurus, large bipedal predator, massive deep skull with jaws full of serrated teeth, small bony horn above each eye, tiny two-fingered arms, powerful hind legs, long thick tail, scaly dark brown skin with a lighter belly, huge adult walking toward the camera through tall ferns, low angle view, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário sobre o dia em que os dinossauros morreram está no canal.",
+      "prompt_imagem": "a glowing asteroid streaking through the sky above a Late Cretaceous conifer forest at dusk, a large dark brown tyrannosaur dinosaur standing in the foreground looking up at it, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E esse tiranossauro passou décadas disfarçado de outro dinossauro.",
+      "prompt_imagem": "tyrannosaurid dinosaur Tromerosaurus, large bipedal predator, massive deep skull with jaws full of serrated teeth, small bony horn above each eye, tiny two-fingered arms, powerful hind legs, long thick tail, scaly dark brown skin with a lighter belly, close up of its head in profile at dusk, orange sky, river behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Tromerosaurus solumons é um tiranossauro recém-descrito que viveu há cerca de 76 milhões de anos onde hoje fica Alberta, no Canadá. Um esqueleto parcial, com boa parte do crânio, foi escavado pela Universidade de Alberta em 2010 e 2011, na Formação Oldman. O maxilar tinha uma abertura mais comprida e uma ponta mais estreita que a do Gorgossauro, parente do T. rex que vivia na mesma região — e fósseis guardados desde os anos 1990, antes atribuídos ao Gorgossauro, foram reatribuídos à nova espécie. O nome vem do grego 'tromeros', assustador, e 'sauros', lagarto; o adulto podia ter de 7 a 9 metros, segundo as estimativas. O estudo saiu em outubro de 2026 no Journal of Vertebrate Paleontology. O documentário mais recente do Antes de Nós já está no canal.\n\nVocê sabia disso? Comente 👇",
+  "hashtags": [
+    "#história",
+    "#curiosidades",
+    "#dinossauros",
+    "#préhistória",
+    "#documentário"
+  ],
+  "fontes": [
+    "Power, M. J. et al. 2026, 'A new albertosaurine from the Oldman Formation, Alberta, Canada, illuminates ambiguity between albertosaurine and tyrannosaurine characteristics', Journal of Vertebrate Paleontology (online 02/10/2026), DOI 10.1080/02724634.2026.2728669",
+    "Everything Dinosaur (05/10/2026) — 'tromeros' = assustador + 'sauros'; ~76 Ma, Campaniano, Formação Oldman superior; esqueleto parcial achado em 2010, escavado em 2010–2011 pela Univ. de Alberta (holótipo UALVP 52981, boa parte do crânio); TMP 1994.012.0602 e TMP 1995.005.0001, antes Gorgosaurus, reatribuídos; adulto 7–9 m: https://blog.everythingdinosaur.com/blog/_archives/2026/10/05/remarkable-new-tyrannosaur-highlights-an-evolutionary-puzzle.html",
+    "Backyard Drunkard (04/10/2026) — JVP 02/10/2026, DOI, 76,7–76,3 Ma, fenestra maxilar mais longa e pila promaxilar mais estreita que Gorgosaurus libratus: https://backyarddrunkard.com/daily-trends/tromerosaurus-solumons-new-canadian-tyrannosaur-alberta/",
+    "Unboxholics (04/10/2026) — escavado em 2010 e 2011, Formação Oldman, ~76 Ma, semelhanças com Gorgosaurus e Daspletosaurus: https://unboxholics.com/en/news/tech/136442-new-tyrannosaur-species-discovered-in-canada",
+    "CTV News Edmonton (nov/2026) — pesquisadores da Universidade de Alberta acharam que era um dinossauro 'esquisito' e era uma espécie nova: https://www.ctvnews.ca/edmonton/article/new-bones-who-dis-new-tyrannosaur-species-discovered-in-alberta/"
+  ]
+}
