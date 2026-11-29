@@ -1,9 +1,13 @@
 name: Análise do canal
 on:
+  schedule:
+    - cron: "11 9 * * *"   # 06h11 em São Paulo — os dois canais
   workflow_dispatch:
     inputs:
       token:
         default: YT_REFRESH_TOKEN
+permissions:
+  contents: write
 jobs:
   analise:
     runs-on: ubuntu-latest
@@ -12,10 +16,18 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_REFRESH_TOKEN_CURIOSO: ${{ secrets.YT_REFRESH_TOKEN_CURIOSO }}
-      TOKEN_ENV: ${{ inputs.token }}
+      SALVAR: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests
-      - run: python ferramentas/analise_canal.py
+      - name: Analisar e salvar
+        run: |
+          if [ -n "${{ inputs.token }}" ]; then TOKENS="${{ inputs.token }}"; else TOKENS="YT_REFRESH_TOKEN YT_REFRESH_TOKEN_CURIOSO"; fi
+          for t in $TOKENS; do TOKEN_ENV=$t python ferramentas/analise_canal.py > /tmp/saida_$t.txt; grep -v ANALISE_JSON /tmp/saida_$t.txt; grep ANALISE_JSON /tmp/saida_$t.txt | cut -c1-200000; done
+      - name: Guardar no repositório
+        run: |
+          git config user.name estudio-bot; git config user.email estudio-bot@users.noreply.github.com
+          git add dados/analytics && git commit -qm "analytics: atualização diária dos canais" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

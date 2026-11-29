@@ -47,3 +47,33 @@ out["analytics"] = {
     "dispositivo": rel({"dimensions": "deviceType", "metrics": "views,estimatedMinutesWatched"}),
 }
 print("ANALISE_JSON:" + json.dumps(out, ensure_ascii=False))
+
+# Resumo salvo no repositório (alimenta o analista, o designer e o painel da empresa)
+if os.getenv("SALVAR"):
+    import re
+    from datetime import datetime, timezone
+    def seg(d):
+        m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+        return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
+    an = out["analytics"]
+    pv = {r[0]: r for r in an.get("por_video", {}).get("rows", [])}
+    vids = []
+    for v in out["videos"]:
+        r = pv.get(v["id"], [None, 0, 0, 0, 0, 0, 0, 0])
+        vids.append({"id": v["id"], "titulo": v["titulo"], "publicado": v["publicado"][:16], "dur_s": seg(v["dur"]),
+                     "views": v["viewCount"], "likes": v["likeCount"], "coment": v["commentCount"],
+                     "min_assistidos": r[2], "media_s": r[3], "retencao_pct": round(r[4] or 0, 1), "inscritos": r[5], "shares": r[7]})
+    longos = [v for v in vids if v["dur_s"] >= 300]
+    tipo = {r[0]: r for r in an.get("tipo_conteudo", {}).get("rows", [])}
+    resumo = {"gerado": datetime.now(timezone.utc).isoformat(timespec="minutes"), "canal": out["canal"]["titulo"],
+              "inscritos": int(out["canal"].get("subscriberCount", 0)), "views_total": int(out["canal"].get("viewCount", 0)),
+              "videos": len(vids), "periodo_dias": 90,
+              "horas_longos": round(sum(v["min_assistidos"] for v in longos) / 60, 1),
+              "views_shorts": (tipo.get("shorts") or [0, 0])[1], "views_longos": (tipo.get("videoOnDemand") or [0, 0])[1],
+              "por_dia": an.get("por_dia", {}).get("rows", [])[-30:],
+              "trafego": an.get("trafego", {}).get("rows", []),
+              "lista": sorted(vids, key=lambda x: x["publicado"], reverse=True)}
+    slug = "mensageiro" if "MENSAGEIRO" in out["canal"]["titulo"].upper() else "antes_de_nos"
+    os.makedirs("dados/analytics", exist_ok=True)
+    json.dump(resumo, open(f"dados/analytics/{slug}.json", "w"), ensure_ascii=False, indent=1)
+    print(f"salvo dados/analytics/{slug}.json")
