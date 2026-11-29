@@ -825,8 +825,16 @@ def _imagem_capa(r, canal, pasta):
         quem=random.choice(["woman in her thirties", "man in his forties", "woman in her fifties"]),
         ceu="deep blue night sky with stars and moonlight" if cauda else "golden sunrise")
     cena = {"prompt_imagem": prompt, "largura": 1344, "altura": 768, "trecho": "miniatura de oração"}
-    canal_c = {**canal, "estilo_visual": "photorealistic cinematic photography", "moderno": True,
-               "regra_visual_pessoas": "one person, natural face and hands, no deformities, no text"}
+    if r.get("capa_prompt") and r.get("tipo") in ("documentario", "estudo") and canal.get("nome", "").upper().startswith("ANTES"):
+        # documentário (29/11): a capa mostra o tema do título (dinossauro, pirâmide…). Antes a revisão usava a regra da
+        # oração ("uma pessoa de hoje"), reprovava o dinossauro e a capa caía numa cena qualquer (um peixe).
+        canal_c = {**canal, "estilo_visual": "photorealistic cinematic documentary image", "documentario": True,
+                   "regra_visual_pessoas": "no people, no modern objects, no text, no letters, no watermark",
+                   "epoca_imagem": r.get("epoca_imagem", "")}
+        cena["trecho"] = f"miniatura do documentário: {r.get('titulo', '')}"
+    else:
+        canal_c = {**canal, "estilo_visual": "photorealistic cinematic photography", "moderno": True,
+                   "regra_visual_pessoas": "one person, natural face and hands, no deformities, no text"}
     chave = os.getenv("GEMINI_API_KEY")
     for tent in range(3):
         bruta = pasta / f"capa_t{tent}.png"

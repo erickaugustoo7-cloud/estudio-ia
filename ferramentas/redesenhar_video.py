@@ -29,21 +29,33 @@ v = requests.get(f"{API}/videos", headers=H, params={"part": "snippet,statistics
 antes = {"titulo": v["snippet"]["title"], "views": int(v["statistics"].get("viewCount", 0))}
 feito = {}
 
-if os.getenv("CAPA_PROMPT"):
-    base = Path("/tmp/capa_base.png")
-    cena = {"prompt_imagem": os.environ["CAPA_PROMPT"], "largura": 1344, "altura": 768}
-    ok = visual._modelscope(cena, base, set(), canal, 7) or visual.gerar_uma(canal, cena, base, 7)
-    if not ok:
-        sys.exit("não consegui gerar a imagem da capa")
+PREVIA = os.getenv("PREVIA") == "1"  # só gera 3 opções (artefato capa-nova) sem mexer no YouTube
+
+
+def _capa(seed, thumb):
+    base = Path(f"/tmp/capa_base_{seed}.png")
+    cena = {"prompt_imagem": os.environ["CAPA_PROMPT"] + ", no text, no letters, no watermark", "largura": 1344, "altura": 768}
+    if not (visual._modelscope(cena, base, set(), canal, seed) or visual.gerar_uma(canal, cena, base, seed)):
+        return False
     linhas = [x.strip() for x in os.environ.get("CAPA_TEXTO", "").split("|") if x.strip()] or [antes["titulo"]]
-    thumb = Path("thumb_nova.jpg")
+    r = None
     if os.getenv("ESTILO", "emocional" if slug == "biblico" else "classica") == "emocional":
         r = publicador.capa_emocional(base, linhas, thumb, subtitulo=os.getenv("CAPA_SELO", ""), marca=canal.get("nome", ""),
                                       cor_veu=tuple(canal["cor_capa"]) if canal.get("cor_capa") else None)
-    else:
-        r = None
     if not r:
         publicador.capa_youtube(base, linhas, thumb, selo=os.getenv("CAPA_SELO", "Documentário"), rodape="")
+    return True
+
+
+if os.getenv("CAPA_PROMPT") and PREVIA:
+    for sd in (7, 21, 42):
+        print("previa", sd, _capa(sd, Path(f"thumb_nova_{sd}.jpg")))
+    sys.exit(0)
+
+if os.getenv("CAPA_PROMPT"):
+    thumb = Path("thumb_nova.jpg")
+    if not _capa(int(os.getenv("SEED", "7")), thumb):
+        sys.exit("não consegui gerar a imagem da capa")
     rr = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
                        headers={**H, "Content-Type": "image/jpeg"}, data=thumb.read_bytes(), timeout=120)
     print("capa:", rr.status_code, rr.text[:200])
