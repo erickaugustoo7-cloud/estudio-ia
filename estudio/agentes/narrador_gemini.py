@@ -116,8 +116,11 @@ def alinhar(audio: Path, texto: str) -> tuple[list[dict], float]:
             tempos[bloco.a + k] = (w.start, w.end)
             casadas += 1
     cobertura = casadas / max(1, len(roteiro))
-    extras = (len(b) - casadas) / max(1, len(roteiro))  # palavras faladas que não estão no roteiro
-    if extras > 0.1:
+    # Palavras arcaicas da Almeida ("instruir-te-ei", "sequidão") o Whisper transcreve errado: isso troca
+    # palavra por palavra e não aumenta o total. Improviso ou instrução lida AUMENTA o total de palavras.
+    extras = (len(b) - casadas) / max(1, len(roteiro))       # reconhecidas que não casaram
+    a_mais = (len(b) - len(roteiro)) / max(1, len(roteiro))  # palavras faladas além do roteiro
+    if a_mais > 0.08 or extras > 0.25:
         raise RuntimeError(f"a voz falou {len(b) - casadas} palavras fora do roteiro (leu instrução ou improvisou)")
     # preenche as não casadas interpolando entre as vizinhas
     for i, t in enumerate(tempos):
