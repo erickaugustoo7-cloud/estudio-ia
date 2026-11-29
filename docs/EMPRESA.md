@@ -48,3 +48,7 @@ compartilhadas; a cota do YouTube e a voz Gemini ficam com o Mensageiro, e o Ant
 - Horas assistidas em vídeos longos nos últimos 365 dias (meta 4.000) — hoje medimos a janela de 90 dias.
 - Taxa de cliques das capas dos vídeos longos (referência saudável: 4–10%; Mensageiro em 29/11: 1,5%).
 - Retenção dos Shorts ("continuaram assistindo"; Mensageiro em 29/11: 38,7%).
+
+
+## Qualidade — melhoria contínua (29/11)
+- **Vera** (rotina diária 21h47, trig_01Py7vw1ZFNDmFp8sGbdNRpM): audita produções, capas, prévias e publicações das últimas 24 h, corrige a causa (código ou manuais que os outros agentes leem) e registra em docs/melhoria_continua.md. O Eric não precisa apontar defeitos.
