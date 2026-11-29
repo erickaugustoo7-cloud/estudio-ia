@@ -5,7 +5,8 @@ on:
   workflow_dispatch:
     inputs:
       token:
-        default: YT_REFRESH_TOKEN
+        default: ""
+        description: "vazio = os dois canais"
 permissions:
   contents: write
 jobs:
