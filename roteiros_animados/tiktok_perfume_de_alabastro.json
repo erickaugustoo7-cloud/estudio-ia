@@ -1,0 +1,75 @@
+{
+  "titulo": "Jesus prometeu que o mundo nunca esqueceria esta mulher",
+  "gancho_tela": "O mundo lembraria dela",
+  "referencia": "Marcos 14:3-9",
+  "serie": "O que quase ninguém sabe",
+  "tipo": "tiktok",
+  "fonte_imagem": "kaggle",
+  "opcoes_imagem": 2,
+  "duracao_max": 40,
+  "volume_musica": 0.12,
+  "plataformas": [
+    "facebook"
+  ],
+  "estilo_imagem": "cinematic photorealistic epic film still, golden hour, dramatic volumetric god rays, ancient Judea 1st century, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Ancient Bethany village, 1st century, stone house, wooden table, clay, alabaster and linen only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Jesus prometeu que o mundo inteiro lembraria desta mulher.",
+      "prompt_imagem": "close-up of hands breaking the neck of a small white alabaster jar, golden perfumed oil pouring out, warm oil lamp light",
+      "vazia": false,
+      "animar": true,
+      "prompt_movimento": "golden perfumed oil slowly pours from the broken alabaster jar, glinting in the lamp light, soft dust drifting"
+    },
+    {
+      "trecho": "Em Betânia, ela quebrou um vaso de alabastro com nardo puro.",
+      "prompt_imagem": "a cracked white alabaster jar lying on a rough wooden table, glistening oil spreading, single clay oil lamp glowing",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Valia mais de trezentos denários. Quase um ano de trabalho.",
+      "prompt_imagem": "a small stack of ancient silver denarius coins beside a sealed alabaster jar on a linen cloth, soft warm light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Alguns murmuraram: que desperdício! Podia ser dado aos pobres.",
+      "prompt_imagem": "wide interior of an ancient stone house in Bethany at dusk, low wooden table with bread and clay cups, oil lamps, long shadows",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Jesus respondeu: deixai-a. Ela praticou uma boa ação para comigo.",
+      "prompt_imagem": "golden volumetric light falling through a small stone window onto spilled perfumed oil and alabaster shards on the floor",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E disse: onde o evangelho for pregado, ela será lembrada. Você acabou de lembrar.",
+      "prompt_imagem": "ancient stone road leading out of Bethany toward distant hills at sunrise, warm god rays, vast open sky",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Siga o Mensageiro de Fé para mais do que quase ninguém sabe.",
+      "prompt_imagem": "an empty ancient stone room at sunrise, alabaster shards on a wooden table, warm light through the dust",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Ela quebrou um perfume de mais de trezentos denários sobre a cabeça de Jesus, e Ele prometeu que o mundo lembraria dela (Marcos 14:3-9). O que você entregaria a Jesus sem pensar no preço? Comente 👇",
+  "hashtags": [
+    "#Jesus",
+    "#Bíblia",
+    "#Fé",
+    "#OQueQuaseNinguémSabe",
+    "#Cristão"
+  ],
+  "fontes": [
+    "Marcos 14:3-9 — Almeida (domínio público), conferido em https://ebible.com/almeida/section/1761",
+    "Denário = um dia de trabalho: Mateus 20:2"
+  ]
+}
