@@ -836,6 +836,15 @@ def _imagem_capa(r, canal, pasta):
         canal_c = {**canal, "estilo_visual": "photorealistic cinematic photography", "moderno": True,
                    "regra_visual_pessoas": "one person, natural face and hands, no deformities, no text"}
     chave = os.getenv("GEMINI_API_KEY")
+    # capa sem o LoRA do canal (ele "escreve" o nome do canal na imagem); volta no fim para as cenas
+    lora = {k: os.environ.pop(k) for k in ("MODELSCOPE_LORA", "MODELSCOPE_GATILHO") if k in os.environ}
+    try:
+        return _capa_tentativas(r, canal_c, cena, pasta, chave)
+    finally:
+        os.environ.update(lora)
+
+
+def _capa_tentativas(r, canal_c, cena, pasta, chave):
     for tent in range(3):
         bruta = pasta / f"capa_t{tent}.png"
         # capa (dos dois canais): ModelScope primeiro — é a imagem que mais pesa no clique; Cloudflare de reserva

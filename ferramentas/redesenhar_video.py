@@ -16,9 +16,8 @@ from estudio.base import carregar_canal  # noqa: E402
 vid = os.environ["VIDEO_ID"]
 slug = os.environ.get("CANAL", "biblico")
 canal = carregar_canal(slug)
-if canal.get("lora_modelscope"):
-    os.environ.setdefault("MODELSCOPE_LORA", canal["lora_modelscope"])
-    os.environ.setdefault("MODELSCOPE_GATILHO", canal.get("lora_gatilho", ""))
+# capa SEM o LoRA do canal: ele foi treinado com quadros que tinham letreiro e "escreve" o nome do canal na imagem
+os.environ.pop("MODELSCOPE_LORA", None); os.environ.pop("MODELSCOPE_GATILHO", None)
 token_env = "YT_REFRESH_TOKEN_CURIOSO" if slug == "antes_de_nos" else "YT_REFRESH_TOKEN"
 tok = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
     "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
