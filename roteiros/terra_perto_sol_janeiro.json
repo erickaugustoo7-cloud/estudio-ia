@@ -1,0 +1,66 @@
+{
+  "titulo": "A Terra fica mais perto do Sol em janeiro",
+  "gancho_tela": "Mais perto do Sol em janeiro",
+  "narracao": "A Terra fica mais perto do Sol justamente em janeiro. Mas não é por isso que faz calor no Brasil. E o verdadeiro motivo surpreende. A órbita da Terra não é um círculo perfeito. No ponto mais próximo, o periélio, ficamos a uns cento e quarenta e sete milhões de quilômetros do Sol. Em julho, no afélio, a distância passa de cento e cinquenta e dois milhões. São uns cinco milhões de quilômetros de diferença. Ali, a luz do Sol chega cerca de sete por cento mais forte. E a Terra corre mais rápido, a mais de trinta quilômetros por segundo. Só que, em janeiro, é inverno na Europa e nos Estados Unidos. Se a distância mandasse, o mundo todo teria verão junto. O segredo é a inclinação. O eixo da Terra é tombado cerca de vinte e três graus e meio. Em janeiro, o hemisfério sul fica virado para o Sol, e a luz bate mais de frente, como uma lanterna apontada direto. E tem uma reviravolta. O sul tem muito mais oceano, e a água esquenta devagar. Já o norte, cheio de continentes, esquenta rápido em julho. Resultado: a temperatura média do planeta é maior em julho, longe do Sol. Você sabia que o nosso verão acontece com a Terra mais perto do Sol? Siga para descobrir uma curiosidade nova todo dia.",
+  "cenas": [
+    {
+      "trecho": "A Terra fica mais perto do Sol justamente em janeiro.",
+      "busca_imagem": "Earth Sun perihelion",
+      "prompt_imagem": "planet Earth in deep space lit by a huge blazing Sun nearby, cinematic, dramatic lighting"
+    },
+    {
+      "trecho": "Mas não é por isso que faz calor no Brasil. E o verdadeiro motivo surpreende.",
+      "busca_imagem": "South America from space",
+      "prompt_imagem": "South America seen from orbit on a bright sunny day, clouds over the Amazon, realistic"
+    },
+    {
+      "trecho": "A órbita da Terra não é um círculo perfeito. No ponto mais próximo, o periélio, ficamos a uns cento e quarenta e sete milhões de quilômetros do Sol.",
+      "busca_imagem": "Earth orbit Sun diagram",
+      "prompt_imagem": "Earth travelling along a slightly elliptical orbit around the Sun, glowing orbital path, space view"
+    },
+    {
+      "trecho": "Em julho, no afélio, a distância passa de cento e cinquenta e dois milhões. São uns cinco milhões de quilômetros de diferença.",
+      "busca_imagem": "Sun SDO full disk",
+      "prompt_imagem": "the Sun seen small and distant from far away in black space, a tiny blue Earth in the foreground"
+    },
+    {
+      "trecho": "Ali, a luz do Sol chega cerca de sete por cento mais forte. E a Terra corre mais rápido, a mais de trinta quilômetros por segundo.",
+      "busca_imagem": "sunrise over Earth ISS",
+      "prompt_imagem": "intense sunlight flaring over the curved horizon of Earth seen from orbit"
+    },
+    {
+      "trecho": "Só que, em janeiro, é inverno na Europa e nos Estados Unidos. Se a distância mandasse, o mundo todo teria verão junto.",
+      "busca_imagem": "North America snow satellite",
+      "prompt_imagem": "satellite view of North America covered in snow in winter, white landscape, realistic"
+    },
+    {
+      "trecho": "O segredo é a inclinação. O eixo da Terra é tombado cerca de vinte e três graus e meio. Em janeiro, o hemisfério sul fica virado para o Sol, e a luz bate mais de frente, como uma lanterna apontada direto.",
+      "busca_imagem": "Earth axial tilt seasons",
+      "prompt_imagem": "planet Earth tilted on its axis with the southern hemisphere facing the Sun, sunlight falling directly on it"
+    },
+    {
+      "trecho": "E tem uma reviravolta. O sul tem muito mais oceano, e a água esquenta devagar. Já o norte, cheio de continentes, esquenta rápido em julho. Resultado: a temperatura média do planeta é maior em julho, longe do Sol.",
+      "busca_imagem": "Pacific Ocean from space",
+      "prompt_imagem": "view of Earth from space dominated by a vast blue ocean in the southern hemisphere"
+    },
+    {
+      "trecho": "Você sabia que o nosso verão acontece com a Terra mais perto do Sol? Siga para descobrir uma curiosidade nova todo dia.",
+      "busca_imagem": "Blue Marble Earth",
+      "prompt_imagem": "the full blue marble Earth glowing in sunlight against black space, stars in background"
+    }
+  ],
+  "legenda": "Em janeiro a Terra está a ~147 milhões de km do Sol; em julho, a ~152 milhões. Mesmo assim, a média de temperatura do planeta é maior em julho. 🌍☀️\nVocê sabia disso? Comenta aqui 👇",
+  "hashtags": [
+    "#periélio",
+    "#Terra",
+    "#estaçõesdoano",
+    "#Sol"
+  ],
+  "fontes": [
+    "EarthSky — Earth comes closest to sun every year in early January (periélio 2027: 3/jan 2:33 UTC, 147.104.598 km; ~30,5 km/s, ~1 km/s mais rápido que no afélio; inclinação causa as estações)",
+    "Ohio State University, Astronomy 161 — The Four Seasons (periélio 147,1 mi km, afélio 152,1 mi km, diferença ~5 mi km; ~7% de radiação; inclinação ~23,5°)",
+    "Spaceweather.com — Perihelion (luz ~7% mais intensa no periélio; oceanos espalham o calor; média global ~2,3 °C menor no periélio que no afélio — Roy Spencer)",
+    "Space.com — What is perihelion? (diferença ~5 milhões de km; estações pela inclinação do eixo)",
+    "timeanddate.com — Perihelion and aphelion (datas 2027: periélio 2–3/jan, afélio 5/jul)"
+  ]
+}
