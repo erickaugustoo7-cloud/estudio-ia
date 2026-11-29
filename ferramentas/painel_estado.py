@@ -35,9 +35,8 @@ for r in runs:
     nome = r.get("name", "")
     if nome not in ("Animar", "Produzir vídeos", "kaggle-wan") and "Animar" not in r.get("display_title", "") and "roteiros" not in r.get("display_title", ""):
         continue
-    item = {"id": r["id"], "titulo": nome_roteiro(r.get("display_title", "")), "canal": canal_do_titulo(r.get("display_title", "")),
-            "inicio": r.get("run_started_at") or r.get("created_at"), "status": r["status"], "resultado": r.get("conclusion"),
-            "url": r.get("html_url")}
+    item = {"titulo": nome_roteiro(r.get("display_title", "")), "canal": canal_do_titulo(r.get("display_title", "")),
+            "inicio": r.get("run_started_at") or r.get("created_at"), "status": r["status"], "resultado": r.get("conclusion")}
     (producao if r["status"] in ("in_progress", "queued", "waiting") else recentes).append(item)
 
 abertas = []
@@ -75,11 +74,11 @@ for slug in ("mensageiro", "antes_de_nos"):
             "horas_longos_90d": d["horas_longos"], "views_shorts_90d": d["views_shorts"], "views_longos_90d": d["views_longos"],
             "por_dia": [[r[0][5:], r[1], r[2], r[3]] for r in d.get("por_dia", [])][-21:],
             "top": [{"t": v["titulo"][:60], "v": v["views"], "r": v["retencao_pct"], "i": v["inscritos"], "longo": v["dur_s"] >= 300}
-                    for v in sorted(d["lista"], key=lambda x: -x["views"])[:6]],
+                    for v in sorted(d["lista"], key=lambda x: -x["views"])[:5]],
             "longos_recentes": [{"t": v["titulo"][:60], "v": v["views"], "r": v["retencao_pct"], "media_s": v["media_s"]}
                                 for v in longos[:5]],
         }
 
-print(json.dumps({"atualizado": AGORA.isoformat(timespec="minutes"), "producao": producao[:8], "recentes": recentes[:10],
-                  "aguardando_aprovacao": pend, "aprovacao_recente": recentes_aprov[:10], "fila": fila[:15],
-                  "publicados_36h": publicados[:15], "metricas": metricas}, ensure_ascii=False, separators=(",", ":")))
+print(json.dumps({"atualizado": AGORA.isoformat(timespec="minutes"), "producao": producao[:6], "recentes": recentes[:6],
+                  "aguardando_aprovacao": pend, "aprovacao_recente": recentes_aprov[:6], "fila": fila[:6],
+                  "publicados_36h": publicados[:8], "metricas": metricas}, ensure_ascii=False, separators=(",", ":")))
