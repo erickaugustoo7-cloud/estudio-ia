@@ -47,6 +47,7 @@ elif r.get("tipo") == "salmo":  # Salmos narrados: texto bíblico corrido sobre 
     lim_c, lim_p, lim_t = (3, 8), (120, 420), (8, 120)
 elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_LONGOS.md)
     lim_c, lim_p, lim_t, max_anim = ((30, 70), (1450, 1800), (12, 70), 6) if oracao else \
+                                    ((30, 70), (1450, 1800), (12, 70), 0) if r.get("tipo") == "estudo" else \
                                     ((60, 160), (2600, 6000), (12, 90), 0) if estudo else \
                                     ((60, 110), (900, 1400), (3, 30), 10)
     if estudo:
