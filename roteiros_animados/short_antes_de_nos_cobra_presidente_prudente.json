@@ -1,0 +1,117 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Acharam uma cobra da época dos dinossauros no meio de uma cidade",
+  "gancho_tela": "COBRA DOS DINOSSAUROS ACHADA NUMA CIDADE",
+  "referencia": "Short: Tametara mirim ('pequeno adorno'), serpente escavadora do Cretáceo Superior (85–75 milhões de anos), Formação Adamantina, Grupo Bauru, achada no Sítio Paleontológico José Martin Suárez, no meio de Presidente Prudente (SP), coletada em 2020; primeiro fóssil articulado de serpente do Brasil, 103 vértebras pré-sacrais (+100), ~42 cm de corpo preservado; microtomografia (Poli-USP) reconstruiu cérebro e ouvido interno → hábito escavador (Simões et al., Nature, 22/07/2026) — CTA para o documentário mais recente do canal (ep5)",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 80 million years ago, interior of Brazil: hot semi-arid plain with reddish sandy soil, sandbanks, seasonal rivers, low conifers and ferns; only nature, rock and fossils; nothing modern, no people, no hands, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Acharam uma cobra da época dos dinossauros no meio de uma cidade.",
+      "prompt_imagem": "small slender burrowing snake Tametara mirim, about 40 centimeters long, smooth shiny reddish-brown scales, small blunt head with a short ridge on top of the skull, tiny eyes, no legs, extreme close up of its head emerging from reddish sandy soil, looking at the camera, flicking its tongue, dramatic warm light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Foi em Presidente Prudente, no interior de São Paulo.",
+      "prompt_imagem": "wide view of red earth hills and dry grassland under a big blue sky in the interior of Brazil, no buildings, no roads, no people",
+      "vazia": true,
+      "animar": false,
+      "busca_video": "red soil landscape"
+    },
+    {
+      "trecho": "Ela se chama Tametara mirim. O nome quer dizer pequeno adorno.",
+      "prompt_imagem": "small slender burrowing snake Tametara mirim, about 40 centimeters long, smooth shiny reddish-brown scales, small blunt head with a short ridge on top of the skull, tiny eyes, no legs, full body coiled on reddish sand among ferns, side view, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu entre oitenta e cinco e setenta e cinco milhões de anos atrás.",
+      "prompt_imagem": "a large long-necked titanosaur sauropod dinosaur, grey wrinkled skin, walking across a hot reddish sandy plain beside a shallow river, low conifers, wide shot, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É o primeiro fóssil de cobra articulado já achado no Brasil.",
+      "prompt_imagem": "a fossil snake skeleton with a long chain of tiny vertebrae and ribs on a stone slab, museum display lighting, black background, no people",
+      "vazia": true,
+      "animar": false,
+      "acervo": "fossil snake skeleton"
+    },
+    {
+      "trecho": "São mais de cem vértebras, ainda no lugar.",
+      "prompt_imagem": "macro photo of a long articulated snake spine with many small vertebrae and thin curved ribs, museum display, dramatic side light, black background, no people",
+      "vazia": true,
+      "animar": false,
+      "acervo": "snake skeleton"
+    },
+    {
+      "trecho": "O que sobrou do corpo mede uns quarenta e dois centímetros.",
+      "prompt_imagem": "small slender burrowing snake Tametara mirim, about 40 centimeters long, smooth shiny reddish-brown scales, small blunt head with a short ridge on top of the skull, tiny eyes, no legs, stretched out straight on reddish sand, full body top-down view, beside small pebbles and a fern leaf",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os cientistas escanearam o crânio e reconstruíram até o cérebro e o ouvido.",
+      "prompt_imagem": "a small fossil snake skull with jaws, macro photo, museum display lighting, black background, no people",
+      "vazia": true,
+      "animar": false,
+      "acervo": "snake skull"
+    },
+    {
+      "trecho": "E o ouvido entregou o segredo: ela vivia cavando debaixo da terra.",
+      "prompt_imagem": "small slender burrowing snake Tametara mirim, about 40 centimeters long, smooth shiny reddish-brown scales, small blunt head with a short ridge on top of the skull, tiny eyes, no legs, cross-section view of underground reddish soil showing the snake moving through a narrow tunnel, roots above, soft light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Enquanto os dinossauros andavam por cima, ela se escondia por baixo.",
+      "prompt_imagem": "cutaway view of the ground: a huge titanosaur sauropod dinosaur foot stepping on the surface above, and below it a small slender reddish-brown burrowing snake in a tunnel in reddish soil, dramatic light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário sobre o dia em que os dinossauros morreram está no canal.",
+      "prompt_imagem": "a glowing asteroid streaking through the dusk sky above a Late Cretaceous plain with conifers, a long-necked titanosaur sauropod dinosaur standing and looking up at it, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E essa cobra da época dos dinossauros foi achada no meio de uma cidade.",
+      "prompt_imagem": "small slender burrowing snake Tametara mirim, about 40 centimeters long, smooth shiny reddish-brown scales, small blunt head with a short ridge on top of the skull, tiny eyes, no legs, close up of its head in profile peeking out of a hole in reddish soil at dusk, orange sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Tametara mirim, cujo nome quer dizer 'pequeno adorno', é uma serpente que viveu entre 85 e 75 milhões de anos atrás, na época dos dinossauros. O fóssil foi coletado em 2020 no Sítio Paleontológico José Martin Suárez, que fica no meio da cidade de Presidente Prudente, no interior de São Paulo. É o primeiro fóssil articulado de serpente encontrado no Brasil: são mais de 100 vértebras ainda no lugar e cerca de 42 centímetros de corpo preservado. Com microtomografia, os pesquisadores reconstruíram o cérebro e o ouvido interno — e a anatomia indica que ela vivia escavando o solo. O estudo saiu na revista Nature em julho de 2026, com participação da USP. O documentário mais recente do Antes de Nós já está no canal.\n\nVocê sabia disso? Comente 👇",
+  "hashtags": [
+    "#história",
+    "#curiosidades",
+    "#dinossauros",
+    "#préhistória",
+    "#documentário"
+  ],
+  "fontes": [
+    "Simões, T. R. et al. 2026, 'Exceptional brain and ecological diversity in the earliest snakes', Nature (22/07/2026), DOI 10.1038/s41586-026-10809-9",
+    "Jornal da USP (22/07/2026) — Tametara mirim = 'pequeno adorno' (crista sagital); Sítio Paleontológico José Martin Suárez, no meio da cidade de Presidente Prudente (SP); Formação Adamantina, Grupo Bauru; 85–75 milhões de anos; primeiro fóssil articulado de serpente do Brasil; mais de 100 vértebras articuladas; ~42 cm de corpo preservado; crânio estimado em 3,3 cm; microtomografia na Poli-USP reconstruiu cérebro, nervos e ouvido interno; hábito escavador, possivelmente mais extremo que o de muitas serpentes fossoriais atuais; coletado em 2020 por William Nava (Museu de Paleontologia de Marília): https://jornal.usp.br/ciencias/fossil-de-serpente-escavadora-brasileira-revela-caminhos-da-evolucao-nos-repteis/",
+    "CNN Brasil (23/07/2026) — 103 vértebras pré-sacrais, 419 mm de corpo preservado, metade posterior do crânio em 3D, estudo na Nature em 22/07: https://www.cnnbrasil.com.br/ciencia/como-pesquisadores-encontraram-fossil-de-serpente-ancestral-em-sp/",
+    "Revista Oeste (28/11/2026) — o fóssil voltou a circular: https://revistaoeste.com/oestegeral/2026/11/28/com-mais-de-100-vertebras-intactas-fossil-de-serpente-de-75-milhoes-de-anos-achado-no-brasil-intriga-cientistas/"
+  ]
+}
