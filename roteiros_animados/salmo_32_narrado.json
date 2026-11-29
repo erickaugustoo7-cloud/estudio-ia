@@ -1,0 +1,70 @@
+{
+  "titulo": "O pecado escondido que secava os ossos de Davi (Salmo 32)",
+  "gancho_tela": "DAVI ESCONDEU UM PECADO",
+  "referencia": "Salmos 32:1-8",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 32 🙏 Confessei-te o meu pecado e a minha maldade não encobri; e tu perdoaste a maldade do meu pecado.\nSalmos 32:1-8 (Almeida)\nEscreva \"Amém\" se você quer entregar a Deus o que está escondido no coração.",
+  "hashtags": [
+    "#Salmo32",
+    "#Salmos",
+    "#Perdão",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 32:1-8 — Almeida Revista e Corrigida (tradução de domínio público)"
+  ],
+  "cenas": [
+    {
+      "trecho": "Davi escondeu um pecado, e o silêncio começou a secar os seus ossos. Salmo trinta e dois. Ouça com calma.",
+      "prompt_imagem": "a cracked dry riverbed under a burning golden sun, dust drifting in the hot wind, a single withered tree, dramatic volumetric light, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Bem-aventurado aquele cuja transgressão é perdoada, e cujo pecado é coberto. Bem-aventurado o homem a quem o Senhor não imputa maldade, e em cujo espírito não há engano.",
+      "prompt_imagem": "soft morning light breaking over quiet green hills after rain, mist rising from the valley, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Enquanto eu me calei, envelheceram os meus ossos pelo meu bramido em todo o dia. Porque de dia e de noite a tua mão pesava sobre mim; o meu humor se tornou em sequidão de estio. O estio era o verão seco de Israel, quando a terra racha sem chuva.",
+      "prompt_imagem": "a parched rocky desert valley in harsh summer heat, cracked earth and dry thorn bushes, heavy dark clouds above that bring no rain",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Confessei-te o meu pecado e a minha maldade não encobri; dizia eu: Confessarei ao Senhor as minhas transgressões; e tu perdoaste a maldade do meu pecado.",
+      "prompt_imagem": "the first rain falling on dry cracked earth at golden hour, rays of sunlight breaking through the clouds, small green shoots rising from the ground",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Pelo que todo aquele que é santo orará a ti, a tempo de te poder achar; até no transbordar de muitas águas, estas a ele não chegarão. Tu és o lugar em que me escondo; tu me preservas da angústia; tu me cinges de alegres cantos de livramento.",
+      "prompt_imagem": "a sheltered rocky cave high on a mountainside overlooking a wide flooding river in a storm, warm golden light glowing inside the shelter of the rocks",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Instruir-te-ei e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos.",
+      "prompt_imagem": "an ancient dirt path winding through a green valley toward a bright sunrise, soft golden light and wildflowers along the way, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O silêncio secava os ossos. A confissão trouxe chuva e perdão. Se você quer entregar a Deus o que está escondido, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
