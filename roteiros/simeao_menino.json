@@ -1,0 +1,66 @@
+{
+  "titulo": "Deus prometeu a Simeão que ele não morreria sem ver o Salvador",
+  "gancho_tela": "E a promessa coube no colo dele",
+  "estilo": "pintura",
+  "narracao": "Deus prometeu a um homem: você não vai morrer sem ver. Esse homem era Simeão. Está em Lucas, capítulo dois. Mas ver o quê, exatamente? Simeão morava em Jerusalém. Era justo e esperava o dia em que Deus consolaria o seu povo. O Espírito Santo tinha revelado a ele: você não vai morrer antes de ver o Cristo do Senhor. Um dia, o Espírito o levou ao templo. Na mesma hora, um casal entrava com um bebê, para cumprir a lei. Não havia trombetas. Nem multidão. Só um menino nos braços dos pais. Mas Simeão reconheceu. Pegou o menino no colo e começou a louvar a Deus: Agora, Senhor, podes despedir em paz o teu servo, porque os meus olhos já viram a tua salvação. Os pais ficaram admirados. Aquele bebê era Jesus. A salvação prometida não chegou como um exército. Chegou pequena, cabendo no colo de um homem. Se você está esperando há tempo demais, Deus não esqueceu a promessa. Às vezes, ela chega de um jeito que só quem espera consegue reconhecer. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+  "cenas": [
+    {
+      "trecho": "Deus prometeu a um homem: você não vai morrer sem ver.",
+      "busca_imagem": "",
+      "prompt_imagem": "an old man in ancient robes seen from behind holding a newborn baby wrapped in white cloth up toward a beam of golden light inside a vast stone temple courtyard, dramatic contrast, warm glow around the child"
+    },
+    {
+      "trecho": "Esse homem era Simeão. Está em Lucas, capítulo dois. Mas ver o quê, exatamente?",
+      "busca_imagem": "old man jerusalem",
+      "prompt_imagem": "an elderly man in simple ancient robes seen from behind standing on a hill looking at the walls of ancient Jerusalem at dawn, soft golden light"
+    },
+    {
+      "trecho": "Simeão morava em Jerusalém. Era justo e esperava o dia em que Deus consolaria o seu povo.",
+      "busca_imagem": "man praying oil lamp",
+      "prompt_imagem": "an old man in ancient robes seen from behind kneeling in prayer in a small stone room lit by a single oil lamp, night, quiet devotion"
+    },
+    {
+      "trecho": "O Espírito Santo tinha revelado a ele: você não vai morrer antes de ver o Cristo do Senhor.",
+      "busca_imagem": "light through window",
+      "prompt_imagem": "a beam of soft heavenly light falling through a high window onto an old man in ancient robes seen in silhouette, a dove-like glow in the air, reverent atmosphere"
+    },
+    {
+      "trecho": "Um dia, o Espírito o levou ao templo. Na mesma hora, um casal entrava com um bebê, para cumprir a lei.",
+      "busca_imagem": "ancient temple courtyard",
+      "prompt_imagem": "a young couple in ancient robes seen from behind carrying a swaddled baby through the great columns of the ancient Jerusalem temple courtyard, morning sunlight, crowds in shadow"
+    },
+    {
+      "trecho": "Não havia trombetas. Nem multidão. Só um menino nos braços dos pais. Mas Simeão reconheceu.",
+      "busca_imagem": "baby swaddled mother arms",
+      "prompt_imagem": "close view of a swaddled newborn baby held in a parent's arms in ancient clothing, faces out of frame, warm golden light falling on the white cloth"
+    },
+    {
+      "trecho": "Pegou o menino no colo e começou a louvar a Deus: Agora, Senhor, podes despedir em paz o teu servo, porque os meus olhos já viram a tua salvação.",
+      "busca_imagem": "old man holding baby",
+      "prompt_imagem": "an old man in ancient robes seen from behind lifting a swaddled baby in his arms, head raised toward the sky in praise, golden rays in a stone temple, the parents in shadow nearby"
+    },
+    {
+      "trecho": "Os pais ficaram admirados. Aquele bebê era Jesus. A salvação prometida não chegou como um exército. Chegou pequena, cabendo no colo de um homem.",
+      "busca_imagem": "wrinkled hands baby",
+      "prompt_imagem": "old wrinkled hands gently holding a tiny swaddled baby's hand, ancient linen cloth, soft warm candlelight, peaceful"
+    },
+    {
+      "trecho": "Se você está esperando há tempo demais, Deus não esqueceu a promessa. Às vezes, ela chega de um jeito que só quem espera consegue reconhecer. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+      "busca_imagem": "man sunset hope",
+      "prompt_imagem": "a lone man in ancient robes seen from behind standing at the gate of an ancient city at sunset, looking at a warm golden horizon, peaceful and hopeful"
+    }
+  ],
+  "legenda": "Senhor, me ensina a esperar a tua promessa 🙏\nLucas 2:25-33\nComente \"Amém\" e envie para alguém que está esperando há tempo demais.",
+  "hashtags": [
+    "#Simeão",
+    "#meninoJesus",
+    "#Natal",
+    "#promessadeDeus"
+  ],
+  "fontes": [
+    "Lucas 2:25-26 (Simeão, justo e piedoso, esperava a consolação de Israel; o Espírito revelou que não morreria antes de ver o Cristo do Senhor)",
+    "Lucas 2:27-28 (movido pelo Espírito, foi ao templo quando os pais trouxeram o menino conforme a lei; tomou-o nos braços e louvou a Deus)",
+    "Lucas 2:29-30 ('Agora, Senhor, podes despedir em paz o teu servo... os meus olhos já viram a tua salvação')",
+    "Lucas 2:33 (os pais ficaram admirados)"
+  ]
+}
