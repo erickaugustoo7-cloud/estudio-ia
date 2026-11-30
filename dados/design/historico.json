@@ -55,5 +55,19 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-11-30T19:56+00:00",
+  "canal": "biblico",
+  "video": "6a3o6ixprYc",
+  "antes": {
+   "titulo": "As Cartas de Paulo — Ep. 3: Quando Deus Não Tira a Sua Dor (2 Coríntios 12)",
+   "views": 8
+  },
+  "novo_titulo": "",
+  "capa_texto": "PAULO OROU|*3 VEZES|PELA CURA",
+  "feito": {
+   "capa": true
+  }
  }
 ]
