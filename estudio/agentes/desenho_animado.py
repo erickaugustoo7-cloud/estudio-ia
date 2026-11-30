@@ -106,7 +106,6 @@ def clipe_animado(img: Path, destino: Path, seg: float, W: int, H: int, idx: int
             o["piv"] = (float(x + w / 2), float(y + h))  # balança e estica a partir dos pés
             o["fase"] = rng.uniform(0, 2 * math.pi)
             o["freq"] = rng.uniform(1.1, 1.6) * (1.6 if alegre else 1.0)
-            o["rgb"] = rgb.astype(np.float32)
             o["atraso"] = 0.08 * j                 # objetos entram um depois do outro
         cam = [(1.00, 1.05, 0.0, 0.0), (1.05, 1.00, 0.0, 0.0), (1.03, 1.03, -0.025, 0.025), (1.03, 1.03, 0.025, -0.025)][idx % 4]
         n = max(1, int(seg * FPS))
@@ -114,7 +113,8 @@ def clipe_animado(img: Path, destino: Path, seg: float, W: int, H: int, idx: int
                                  "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "19",
                                  "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", "30", str(destino)],
                                 stdin=subprocess.PIPE)
-        pose_cache = {}
+        rgbf = rgb.astype(np.float32)
+        pose_cache = {}  # só a pose atual de cada objeto (guardar todas estourava a memória do runner)
         for f in range(n):
             t = f / FPS
             tp = math.floor(t * 12) / 12            # poses "em dois": 12 por segundo
@@ -122,6 +122,8 @@ def clipe_animado(img: Path, destino: Path, seg: float, W: int, H: int, idx: int
             for o in objs:
                 chave = (id(o), round(tp, 4))
                 if chave not in pose_cache:
+                    for k_ in [k_ for k_ in pose_cache if k_[0] == id(o)]:
+                        del pose_cache[k_]
                     te = max(0.0, tp - o["atraso"])
                     # pop de entrada com leve exagero (0 → 1.08 → 1.0)
                     if te < 0.35:
@@ -144,10 +146,18 @@ def clipe_animado(img: Path, destino: Path, seg: float, W: int, H: int, idx: int
                     M[:, :2] = M[:, :2] @ np.diag([sx, sy])
                     M[:, 2] = [px - (M[0, 0] * px + M[0, 1] * py) + dx, py - (M[1, 0] * px + M[1, 1] * py) + dy]
                     a = cv2.warpAffine(o["m"], M, (Wc, Hc), flags=cv2.INTER_LINEAR)
-                    c = cv2.warpAffine(o["rgb"], M, (Wc, Hc), flags=cv2.INTER_LINEAR)
-                    pose_cache[chave] = (a[..., None], c)
-                a, c = pose_cache[chave]
-                quadro = quadro * (1 - a) + c * a
+                    c = cv2.warpAffine(rgbf, M, (Wc, Hc), flags=cv2.INTER_LINEAR)
+                    ys, xs = np.nonzero(a > 0.003)
+                    if len(ys) == 0:
+                        pose_cache[chave] = None
+                    else:  # só a caixa do objeto (bem mais rápido que compor a tela inteira)
+                        y1b, y2b, x1b, x2b = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+                        pose_cache[chave] = ((y1b, y2b, x1b, x2b), a[y1b:y2b, x1b:x2b, None], c[y1b:y2b, x1b:x2b])
+                pc = pose_cache[chave]
+                if pc is not None:
+                    (y1b, y2b, x1b, x2b), a, c = pc
+                    reg = quadro[y1b:y2b, x1b:x2b]
+                    quadro[y1b:y2b, x1b:x2b] = reg * (1 - a) + c * a
             # câmera lenta sobre tudo (fundo + personagens)
             k = _ease(t / max(seg, 0.1))
             z = cam[0] + (cam[1] - cam[0]) * k
@@ -158,8 +168,6 @@ def clipe_animado(img: Path, destino: Path, seg: float, W: int, H: int, idx: int
             corte = quadro[y1:y1 + int(hh), x1:x1 + int(ww)]
             out = cv2.resize(corte, (W, H), interpolation=cv2.INTER_LINEAR)
             proc.stdin.write(np.clip(out, 0, 255).astype(np.uint8).tobytes())
-            if len(pose_cache) > 400:
-                pose_cache.clear()
         proc.stdin.close()
         proc.wait()
         return destino if proc.returncode == 0 and destino.exists() else None
