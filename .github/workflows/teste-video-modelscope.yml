@@ -1,0 +1,19 @@
+name: Teste vídeo ModelScope (image-to-video)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: python ferramentas/teste_video_modelscope.py
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name estudio-bot; git config user.email estudio-bot@users.noreply.github.com
+          git add dados/teste_video && git commit -m "teste vídeo ModelScope" && git pull --rebase -q && git push -q || true
