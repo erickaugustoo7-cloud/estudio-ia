@@ -40,5 +40,20 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-11-30T17:32+00:00",
+  "canal": "biblico",
+  "video": "_8HAQPL2InI",
+  "antes": {
+   "titulo": "Não Durma Sem Orar o Salmo 91 | Proteção Para Você e Sua Família",
+   "views": 24
+  },
+  "novo_titulo": "Se Hoje Você Tem Medo, Ore o Salmo 91 Antes de Dormir | Proteção da Família",
+  "capa_texto": "PROTEÇÃO|PARA SUA|*FAMÍLIA",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
