@@ -1,50 +1,8 @@
 [
  [
-  "Wan-AI/Wan2.2-I2V-A14B",
-  "image_url",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.2-I2V-A14B\"},\"request_id\":\"78275a3e-0f56-47c2-a842-b481fecf82c3\",\"status\":\"FAILED\"}"
- ],
- [
-  "Wan-AI/Wan2.2-I2V-A14B",
-  "image",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.2-I2V-A14B\"},\"request_id\":\"39f40148-7e04-4e26-ae89-6d28d0676059\",\"status\":\"FAILED\"}"
- ],
- [
-  "Wan-AI/Wan2.2-TI2V-5B",
-  "image_url",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.2-TI2V-5B\"},\"request_id\":\"5ad4a18d-5f7c-43da-8ccf-9e3d78e759da\",\"status\":\"FAILED\"}"
- ],
- [
-  "Wan-AI/Wan2.2-TI2V-5B",
-  "image",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.2-TI2V-5B\"},\"request_id\":\"26ebe8a0-9ba3-4534-b877-5d6476734c22\",\"status\":\"FAILED\"}"
- ],
- [
-  "Wan-AI/Wan2.1-I2V-14B-480P",
-  "image_url",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.1-I2V-14B-480P\"},\"request_id\":\"069be6d8-7ae7-443c-9e4a-155b22abaa63\",\"status\":\"FAILED\"}"
- ],
- [
-  "Wan-AI/Wan2.1-I2V-14B-480P",
-  "image",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.1-I2V-14B-480P\"},\"request_id\":\"d67660e5-524f-4122-a9a8-5deffb6bdb8d\",\"status\":\"FAILED\"}"
- ],
- [
   "MiniMax/MiniMax-H3",
-  "image_url",
-  401,
-  "{\"errors\":{\"code\":401,\"message\":\"Authentication failed, please make sure that a valid ModelScope token is supplied.\"},\"request_id\":\"a6af1d40-3f23-4c63-a01f-20a44eefaf30\",\"status\":\"FAILED\"}"
- ],
- [
-  "MiniMax/MiniMax-H3",
-  "image",
-  401,
-  "{\"errors\":{\"code\":401,\"message\":\"Authentication failed, please make sure that a valid ModelScope token is supplied.\"},\"request_id\":\"48805e4b-18e0-46cb-8fe7-035120572ffd\",\"status\":\"FAILED\"}"
+  "media",
+  400,
+  "{\"errors\":{\"code\":400,\"message\":\"size width and height must be in [512, 1536]\"},\"request_id\":\"b36fbe15-583c-40cd-a32a-d2c0451dbf2b\",\"status\":\"FAILED\"}"
  ]
 ]
