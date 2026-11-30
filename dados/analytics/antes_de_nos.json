@@ -1,13 +1,13 @@
 {
- "gerado": "2026-11-29T14:56+00:00",
+ "gerado": "2026-11-30T09:38+00:00",
  "canal": "Antes de Nós",
- "inscritos": 22,
- "views_total": 8495,
- "videos": 19,
+ "inscritos": 31,
+ "views_total": 10367,
+ "videos": 20,
  "periodo_dias": 90,
- "horas_longos": 11.9,
- "views_shorts": 4714,
- "views_longos": 132,
+ "horas_longos": 12.0,
+ "views_shorts": 6276,
+ "views_longos": 139,
  "por_dia": [
   [
    "2026-11-19",
@@ -64,18 +64,25 @@
    784,
    9,
    3
+  ],
+  [
+   "2026-11-27",
+   1569,
+   717,
+   4,
+   1
   ]
  ],
  "trafego": [
   [
    "NO_LINK_OTHER",
-   12,
-   33
+   5,
+   0
   ],
   [
    "SUBSCRIBER",
-   22,
-   39
+   27,
+   40
   ],
   [
    "YT_CHANNEL",
@@ -84,18 +91,18 @@
   ],
   [
    "YT_SEARCH",
-   103,
-   99
+   123,
+   105
   ],
   [
    "RELATED_VIDEO",
-   80,
-   524
+   89,
+   559
   ],
   [
    "YT_OTHER_PAGE",
-   6,
-   1
+   8,
+   2
   ],
   [
    "EXT_URL",
@@ -109,18 +116,32 @@
   ],
   [
    "SHORTS",
-   4611,
-   1135
+   6150,
+   1843
   ]
  ],
  "lista": [
+  {
+   "id": "h_YxGNH7Hck",
+   "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
+   "publicado": "2026-11-29T20:49",
+   "dur_s": 62,
+   "views": 212,
+   "likes": 6,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
   {
    "id": "LGbwQqn4DlA",
    "titulo": "Com 3 anos, esse dinossauro já pesava 400 quilos",
    "publicado": "2026-11-29T14:49",
    "dur_s": 58,
-   "views": 0,
-   "likes": 0,
+   "views": 846,
+   "likes": 19,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -133,8 +154,8 @@
    "titulo": "Esses peixes morreram minutos depois do asteroide #shorts",
    "publicado": "2026-11-28T20:48",
    "dur_s": 12,
-   "views": 585,
-   "likes": 2,
+   "views": 643,
+   "likes": 3,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -147,7 +168,7 @@
    "titulo": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
    "publicado": "2026-11-28T19:22",
    "dur_s": 1165,
-   "views": 318,
+   "views": 379,
    "likes": 8,
    "coment": 0,
    "min_assistidos": 0,
@@ -161,8 +182,8 @@
    "titulo": "Esse dinossauro tinha um bico igual ao de um pássaro",
    "publicado": "2026-11-28T14:51",
    "dur_s": 66,
-   "views": 1028,
-   "likes": 21,
+   "views": 1047,
+   "likes": 25,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -175,12 +196,12 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 869,
+   "views": 918,
    "likes": 20,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 13,
+   "media_s": 34,
+   "retencao_pct": 54.1,
    "inscritos": 0,
    "shares": 0
   },
@@ -189,13 +210,13 @@
    "titulo": "Um satélite achou um prédio egípcio enterrado na lama",
    "publicado": "2026-11-27T14:50",
    "dur_s": 65,
-   "views": 1221,
+   "views": 1228,
    "likes": 39,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
+   "min_assistidos": 578,
+   "media_s": 56,
+   "retencao_pct": 87.6,
+   "inscritos": 3,
    "shares": 0
   },
   {
@@ -203,12 +224,12 @@
    "titulo": "Existiu uma cidade onde ninguém entrava pela porta #shorts",
    "publicado": "2026-11-26T19:50",
    "dur_s": 17,
-   "views": 402,
+   "views": 408,
    "likes": 8,
    "coment": 0,
-   "min_assistidos": 3,
-   "media_s": 17,
-   "retencao_pct": 102.6,
+   "min_assistidos": 32,
+   "media_s": 15,
+   "retencao_pct": 89.2,
    "inscritos": 0,
    "shares": 0
   },
@@ -217,12 +238,12 @@
    "titulo": "Qual Foi a Primeira Cidade do Mundo? A Resposta Surpreende | Documentário",
    "publicado": "2026-11-26T18:04",
    "dur_s": 1134,
-   "views": 58,
+   "views": 59,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 339,
-   "media_s": 402,
-   "retencao_pct": 35.5,
+   "min_assistidos": 340,
+   "media_s": 393,
+   "retencao_pct": 34.7,
    "inscritos": 0,
    "shares": 1
   },
@@ -234,9 +255,9 @@
    "views": 340,
    "likes": 10,
    "coment": 4,
-   "min_assistidos": 48,
-   "media_s": 33,
-   "retencao_pct": 51.8,
+   "min_assistidos": 98,
+   "media_s": 34,
+   "retencao_pct": 53.2,
    "inscritos": 0,
    "shares": 0
   },
@@ -245,13 +266,13 @@
    "titulo": "Acharam vestígios de sangue de dinossauro no Brasil",
    "publicado": "2026-11-26T10:51",
    "dur_s": 63,
-   "views": 1297,
+   "views": 1304,
    "likes": 54,
    "coment": 2,
-   "min_assistidos": 385,
-   "media_s": 31,
-   "retencao_pct": 50.7,
-   "inscritos": 9,
+   "min_assistidos": 427,
+   "media_s": 32,
+   "retencao_pct": 51.6,
+   "inscritos": 10,
    "shares": 0
   },
   {
@@ -259,7 +280,7 @@
    "titulo": "Acharam pegadas humanas dentro das pegadas de uma preguiça gigante #shorts",
    "publicado": "2026-11-24T23:50",
    "dur_s": 16,
-   "views": 717,
+   "views": 718,
    "likes": 6,
    "coment": 0,
    "min_assistidos": 74,
@@ -276,9 +297,9 @@
    "views": 15,
    "likes": 1,
    "coment": 2,
-   "min_assistidos": 17,
-   "media_s": 234,
-   "retencao_pct": 20.8,
+   "min_assistidos": 19,
+   "media_s": 182,
+   "retencao_pct": 16.2,
    "inscritos": 1,
    "shares": 0
   },
@@ -318,9 +339,9 @@
    "views": 1272,
    "likes": 39,
    "coment": 0,
-   "min_assistidos": 438,
+   "min_assistidos": 440,
    "media_s": 32,
-   "retencao_pct": 52.2,
+   "retencao_pct": 52.3,
    "inscritos": 2,
    "shares": 0
   },
@@ -343,7 +364,7 @@
    "titulo": "Você tem tantos pelos quanto um chimpanzé",
    "publicado": "2026-11-20T18:51",
    "dur_s": 62,
-   "views": 988,
+   "views": 989,
    "likes": 14,
    "coment": 2,
    "min_assistidos": 184,
@@ -357,7 +378,7 @@
    "titulo": "Os piolhos revelaram quando começamos a usar roupa #shorts",
    "publicado": "2026-11-19T16:58",
    "dur_s": 21,
-   "views": 384,
+   "views": 385,
    "likes": 10,
    "coment": 0,
    "min_assistidos": 17,
