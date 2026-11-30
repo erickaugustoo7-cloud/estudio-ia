@@ -1,7 +1,6 @@
 # Pautas do Antes de Nós — o Radar semanal acrescenta temas em alta; a rotina usa a 1ª linha não comentada e a remove.
 # Formato: DOC | tema  ou  SHORT | tema
 # Gerente de crescimento 29/11: "sangue de dinossauro no Brasil" foi o Short que mais converteu (1.297 views, +9 inscritos); doc de dinossauros fez 314 views no 1º dia (outros docs: 15–58).
-DOC | Os dinossauros do Brasil: o que viveu aqui antes de nós (só fósseis e descobertas com fonte)
 DOC | Os maiores predadores que já existiram: do tiranossauro ao megalodonte
 # Radar 29/11 — pesquisa de nicho: dinossauros (longos 1,15 mi), pré-história e animais pré-históricos com mais canais pequenos
 SHORT | Vértebra de 37 cm e mais de 220 milhões de anos achada em Loulé (Portugal) pode ser o dinossauro mais antigo da Península Ibérica (notícia 27/11; conferir Sci.News/Público)

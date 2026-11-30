@@ -1,0 +1,71 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Dinossauros do Brasil",
+ "titulo_youtube": "Os Dinossauros do Brasil: O Que Viveu Aqui Antes de Nós | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "DINOSSAUROS",
+  "*DO BRASIL"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a spinosaurid dinosaur with a long narrow crocodile-like snout and a crest, standing in a shallow lagoon under green plateau cliffs in Early Cretaceous northeastern Brazil at golden hour, a long-necked titanosaur sauropod far in the background, the left half of the frame dark and empty for text, realistic, 16:9, no text, no people, no person",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Triassic and Cretaceous Brazil, 233 to 66 million years ago; dinosaurs, ferns, conifers, cycads, lagoons, deserts and red earth; no humans, no modern objects, no buildings, no machines, no roads, no electric lights, no text, no watermark",
+ "epoca_curta": "prehistoric Brazil",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Alguns dos dinossauros mais antigos do mundo viveram no Brasil. Neste documentário, viajamos de fóssil em fóssil: o Estauricossauro, primeiro dinossauro brasileiro (1970); os dinossauros de 233 milhões de anos de Santa Maria (RS), como o Saturnália, o Nhandumirim e o Macrocollum, o pescoço longo mais antigo conhecido; o predador Gnathovorax; o Ubirajara, levado ilegalmente para a Alemanha e devolvido em 2023; o Aratassauro, que escapou do incêndio do Museu Nacional e, em novembro de 2026, revelou possíveis vestígios de glóbulos vermelhos (PNAS); o Vespersaurus, que andava num dedo só no deserto do Paraná; o Austroposeidon, de 25 metros, o maior dinossauro descrito no Brasil; Peirópolis (MG); e o Irritator, o dinossauro adulterado que ganhou nome de irritação e cuja volta ao Brasil foi acertada em abril de 2026.\n\nQual desses dinossauros brasileiros você gostaria de ver de perto? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#documentário",
+  "#dinossaurosdobrasil",
+  "#préhistória",
+  "#paleontologia",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Pesquisa FAPESP (mai/2019), 'A primeira terra dos dinossauros' — Santa Maria 233 Ma (zircões), Staurikosaurus 1970 até 2,5 m, Saturnalia (Langer, fim dos anos 90), Nhandumirim fev/2019 ~1,5 m, Buriolestes, Pampadromaeus, Bagualosaurus (Agudo), Macrocollum 2018 ~3,5 m com pescoço de 1 m, Pangeia árida: https://revistapesquisa.fapesp.br/a-primeira-terra-dos-dinossauros/",
+  "Jornal da USP (11/11/2019) — Gnathovorax cabreirai, São João do Polêsine 2014, Sérgio Cabreira, ~3 m, ~230 Ma, tomografia do cérebro (PeerJ): https://jornal.usp.br/ciencias/ciencias-biologicas/mandibula-voraz-conheca-o-dinossauro-predador-mais-antigo-do-brasil/",
+  "Wikipedia — Ubirajara jubatus (dez/2020, artigo retirado, #UbirajaraBelongstoBR, saída em 2006, SMNK 2009, devolução em 12/06/2023, Museu Plácido Cidade Nuvens/URCA, ~115 Ma, ~1 m): https://en.wikipedia.org/wiki/Ubirajara_jubatus",
+  "Agência Brasil (06/2023) — Alemanha devolve fóssil contrabandeado: https://agenciabrasil.ebc.com.br/en/geral/noticia/2023-06/germany-returns-brazil-dinosaur-fossil-smuggled-90s",
+  "Grice, K. et al. (2026), PNAS 123(46) e2614248123 — heme em glóbulos vermelhos mineralizados do Aratasaurus, 115 Ma: https://www.curtin.edu.au/research/news/dinosaur-blood-oldest-discovery-rewrites-what-fossils-can-reveal-about-the-past?type=media",
+  "Olhar Digital (13/07/2020) — Aratasaurus museunacionali, 'nascido do fogo', mina de Santana do Cariri 2008, ~3 m, incêndio do Museu Nacional: https://olhardigital.com.br/2020/07/13/noticias/dinossauro-carnivoro-nascido-do-fogo-e-descoberto-no-ceara/",
+  "Jornal da USP (26/06/2019) — Vespersaurus paranaensis, Cruzeiro do Oeste, pegadas de Leonardi nos anos 70, ~1,5 m, ~90 Ma, deserto, funcionalmente monodáctilo (Scientific Reports): https://jornal.usp.br/ciencias/ciencias-biologicas/nova-especie-de-dinossauro-e-descoberta-no-parana/",
+  "Agência Brasil (06/10/2016) — Austroposeidon magnificus ~25 m, coletado por Price nos anos 50 perto de Presidente Prudente, anéis de crescimento, Maxakalisaurus >13 m: https://agenciabrasil.ebc.com.br/en/pesquisa-e-inovacao/noticia/2016-10/fossil-brazils-biggest-dinosaur-unearthed",
+  "Jornal da USP (22/07/2026) — Tametara mirim, Presidente Prudente, 85–75 Ma, primeiro fóssil articulado de serpente do Brasil (Nature): https://jornal.usp.br/ciencias/fossil-de-serpente-escavadora-brasileira-revela-caminhos-da-evolucao-nos-repteis/",
+  "Wikipedia — Peirópolis (fêmur em 1945 em obras de ferrovia, casca de ovo de 15 cm em 1946, Price, museu e centro em 1991, Uberabatitan, Baurutitan, Trigonosaurus pricei): https://en.wikipedia.org/wiki/Peir%C3%B3polis",
+  "Pesquisa FAPESP — pegadas de dinossauros de Sousa (PB): https://revistapesquisa.fapesp.br/registros-do-cretaceo/",
+  "Kellner et al. (2011), Anais da Academia Brasileira de Ciências — Oxalaia quilombensis, Spinosauridae, Formação Alcântara, Ilha do Cajual (MA): https://doi.org/10.1590/S0001-37652011000100006",
+  "Wikipedia — Irritator challengeri (1996, focinho alongado artificialmente, nome por 'irritação', Prof. Challenger de O Mundo Perdido, ~113–110 Ma, 6–8 m, Schade et al. 2023 mandíbula como de pelicano): https://en.wikipedia.org/wiki/Irritator",
+  "Olhar Digital (26/04/2026) — holótipo do Irritator volta da Alemanha (Museu de Stuttgart, Baden-Württemberg), declaração de Hannover de 20/04/2026, ~7 m, ~110 Ma: https://olhardigital.com.br/2026/04/26/ciencia-e-espaco/fossil-de-dinossauro-roubado-deixa-a-alemanha-e-volta-ao-brasil-apos-30-anos/"
+ ],
+ "short_isca": {
+  "texto_topo": "DINOSSAUROS DO BRASIL",
+  "titulo": "Os dinossauros mais antigos do mundo viveram no Brasil",
+  "hashtags": [
+   "dinossauros",
+   "brasil",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 67,
+  "o_que": "O Irritator, dinossauro do Ceará levado ilegalmente e adulterado com massa, ganhou nome de irritação — e em abril de 2026 Brasil e Alemanha acertaram a volta dele"
+ }
+}

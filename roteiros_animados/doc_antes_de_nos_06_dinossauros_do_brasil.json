@@ -1,0 +1,596 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Dinossauros do Brasil",
+ "titulo_youtube": "Os Dinossauros do Brasil: O Que Viveu Aqui Antes de Nós | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "DINOSSAUROS",
+  "*DO BRASIL"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a spinosaurid dinosaur with a long narrow crocodile-like snout and a crest, standing in a shallow lagoon under green plateau cliffs in Early Cretaceous northeastern Brazil at golden hour, a long-necked titanosaur sauropod far in the background, the left half of the frame dark and empty for text, realistic, 16:9, no text, no people, no person",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Triassic and Cretaceous Brazil, 233 to 66 million years ago; dinosaurs, ferns, conifers, cycads, lagoons, deserts and red earth; no humans, no modern objects, no buildings, no machines, no roads, no electric lights, no text, no watermark",
+ "epoca_curta": "prehistoric Brazil",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Alguns dos dinossauros mais antigos do mundo viveram no Brasil. Neste documentário, viajamos de fóssil em fóssil: o Estauricossauro, primeiro dinossauro brasileiro (1970); os dinossauros de 233 milhões de anos de Santa Maria (RS), como o Saturnália, o Nhandumirim e o Macrocollum, o pescoço longo mais antigo conhecido; o predador Gnathovorax; o Ubirajara, levado ilegalmente para a Alemanha e devolvido em 2023; o Aratassauro, que escapou do incêndio do Museu Nacional e, em novembro de 2026, revelou possíveis vestígios de glóbulos vermelhos (PNAS); o Vespersaurus, que andava num dedo só no deserto do Paraná; o Austroposeidon, de 25 metros, o maior dinossauro descrito no Brasil; Peirópolis (MG); e o Irritator, o dinossauro adulterado que ganhou nome de irritação e cuja volta ao Brasil foi acertada em abril de 2026.\n\nQual desses dinossauros brasileiros você gostaria de ver de perto? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#documentário",
+  "#dinossaurosdobrasil",
+  "#préhistória",
+  "#paleontologia",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Pesquisa FAPESP (mai/2019), 'A primeira terra dos dinossauros' — Santa Maria 233 Ma (zircões), Staurikosaurus 1970 até 2,5 m, Saturnalia (Langer, fim dos anos 90), Nhandumirim fev/2019 ~1,5 m, Buriolestes, Pampadromaeus, Bagualosaurus (Agudo), Macrocollum 2018 ~3,5 m com pescoço de 1 m, Pangeia árida: https://revistapesquisa.fapesp.br/a-primeira-terra-dos-dinossauros/",
+  "Jornal da USP (11/11/2019) — Gnathovorax cabreirai, São João do Polêsine 2014, Sérgio Cabreira, ~3 m, ~230 Ma, tomografia do cérebro (PeerJ): https://jornal.usp.br/ciencias/ciencias-biologicas/mandibula-voraz-conheca-o-dinossauro-predador-mais-antigo-do-brasil/",
+  "Wikipedia — Ubirajara jubatus (dez/2020, artigo retirado, #UbirajaraBelongstoBR, saída em 2006, SMNK 2009, devolução em 12/06/2023, Museu Plácido Cidade Nuvens/URCA, ~115 Ma, ~1 m): https://en.wikipedia.org/wiki/Ubirajara_jubatus",
+  "Agência Brasil (06/2023) — Alemanha devolve fóssil contrabandeado: https://agenciabrasil.ebc.com.br/en/geral/noticia/2023-06/germany-returns-brazil-dinosaur-fossil-smuggled-90s",
+  "Grice, K. et al. (2026), PNAS 123(46) e2614248123 — heme em glóbulos vermelhos mineralizados do Aratasaurus, 115 Ma: https://www.curtin.edu.au/research/news/dinosaur-blood-oldest-discovery-rewrites-what-fossils-can-reveal-about-the-past?type=media",
+  "Olhar Digital (13/07/2020) — Aratasaurus museunacionali, 'nascido do fogo', mina de Santana do Cariri 2008, ~3 m, incêndio do Museu Nacional: https://olhardigital.com.br/2020/07/13/noticias/dinossauro-carnivoro-nascido-do-fogo-e-descoberto-no-ceara/",
+  "Jornal da USP (26/06/2019) — Vespersaurus paranaensis, Cruzeiro do Oeste, pegadas de Leonardi nos anos 70, ~1,5 m, ~90 Ma, deserto, funcionalmente monodáctilo (Scientific Reports): https://jornal.usp.br/ciencias/ciencias-biologicas/nova-especie-de-dinossauro-e-descoberta-no-parana/",
+  "Agência Brasil (06/10/2016) — Austroposeidon magnificus ~25 m, coletado por Price nos anos 50 perto de Presidente Prudente, anéis de crescimento, Maxakalisaurus >13 m: https://agenciabrasil.ebc.com.br/en/pesquisa-e-inovacao/noticia/2016-10/fossil-brazils-biggest-dinosaur-unearthed",
+  "Jornal da USP (22/07/2026) — Tametara mirim, Presidente Prudente, 85–75 Ma, primeiro fóssil articulado de serpente do Brasil (Nature): https://jornal.usp.br/ciencias/fossil-de-serpente-escavadora-brasileira-revela-caminhos-da-evolucao-nos-repteis/",
+  "Wikipedia — Peirópolis (fêmur em 1945 em obras de ferrovia, casca de ovo de 15 cm em 1946, Price, museu e centro em 1991, Uberabatitan, Baurutitan, Trigonosaurus pricei): https://en.wikipedia.org/wiki/Peir%C3%B3polis",
+  "Pesquisa FAPESP — pegadas de dinossauros de Sousa (PB): https://revistapesquisa.fapesp.br/registros-do-cretaceo/",
+  "Kellner et al. (2011), Anais da Academia Brasileira de Ciências — Oxalaia quilombensis, Spinosauridae, Formação Alcântara, Ilha do Cajual (MA): https://doi.org/10.1590/S0001-37652011000100006",
+  "Wikipedia — Irritator challengeri (1996, focinho alongado artificialmente, nome por 'irritação', Prof. Challenger de O Mundo Perdido, ~113–110 Ma, 6–8 m, Schade et al. 2023 mandíbula como de pelicano): https://en.wikipedia.org/wiki/Irritator",
+  "Olhar Digital (26/04/2026) — holótipo do Irritator volta da Alemanha (Museu de Stuttgart, Baden-Württemberg), declaração de Hannover de 20/04/2026, ~7 m, ~110 Ma: https://olhardigital.com.br/2026/04/26/ciencia-e-espaco/fossil-de-dinossauro-roubado-deixa-a-alemanha-e-volta-ao-brasil-apos-30-anos/"
+ ],
+ "short_isca": {
+  "texto_topo": "DINOSSAUROS DO BRASIL",
+  "titulo": "Os dinossauros mais antigos do mundo viveram no Brasil",
+  "hashtags": [
+   "dinossauros",
+   "brasil",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 67,
+  "o_que": "O Irritator, dinossauro do Ceará levado ilegalmente e adulterado com massa, ganhou nome de irritação — e em abril de 2026 Brasil e Alemanha acertaram a volta dele"
+ },
+ "cenas": [
+  {
+   "trecho": "Alguns dos dinossauros mais antigos do mundo viveram no Brasil. Não em outro continente. Não num filme. Aqui, no chão que hoje é o Rio Grande do Sul, há mais de duzentos e trinta milhões de anos.",
+   "prompt_imagem": "rolling red earth hills with exposed reddish sandstone gullies under a dramatic sky, southern Brazil, no buildings, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E eles não foram os únicos. Do Sul ao Nordeste, as rochas brasileiras guardam caçadores, gigantes de pescoço comprido e até um dinossauro que andava apoiado em um dedo só.",
+   "prompt_imagem": "a small slender bipedal carnivorous dinosaur, Staurikosaurus, lizard-like head with sharp teeth, long tail, running across a dry Triassic red plain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Neste documentário, nós vamos viajar pelo Brasil antes de nós, de fóssil em fóssil, com o que a ciência já confirmou. E, no final, eu vou te contar a história de um dinossauro brasileiro que foi levado escondido para fora do país, ganhou um nome que é quase um desabafo dos cientistas, e que, este ano, recebeu uma notícia que ninguém esperava.",
+   "prompt_imagem": "a dark fossil dinosaur skull with sharp teeth partly embedded in red sandstone rock, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para entender os primeiros dinossauros, primeiro a gente precisa esquecer o mapa do mundo. Há duzentos e trinta milhões de anos, no período que os cientistas chamam de Triássico, não existia oceano Atlântico.",
+   "prompt_imagem": "view of planet Earth from space showing the single supercontinent Pangaea surrounded by one ocean, Triassic period, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quase toda a terra firme do planeta estava unida num único supercontinente, a Pangeia. A parte de baixo desse supercontinente se chamava Gondwana. E o pedaço de terra que um dia seria a América do Sul ficava encostado no pedaço que um dia seria a África.",
+   "prompt_imagem": "a vast dry Triassic landscape with red sand, scattered conifers and a seasonal river, no people, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo a revista Pesquisa FAPESP, era um mundo de clima seco, com muitas regiões de deserto. Não havia flores. Não havia grama. As plantas eram samambaias, cavalinhas e árvores parecidas com pinheiros.",
+   "prompt_imagem": "dry sandy desert plain with low rocky outcrops under a hot sun, Triassic, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, entre os répteis daquele tempo, um grupo pequeno, quase sem importância, estava começando a aparecer. Os dinossauros. Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "ferns, horsetails and primitive conifer trees along a muddy riverbank, Triassic, no flowers, no grass, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A história dos dinossauros do Brasil começa com um nome: Estauricossauro. Em latim científico, Staurikosaurus pricei. Ele foi o primeiro dinossauro encontrado no Brasil e foi descrito em mil novecentos e setenta, a partir de ossos achados no Rio Grande do Sul.",
+   "prompt_imagem": "eroded red sandstone ravine with exposed rock layers in southern Brazil grassland, no buildings, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O segundo nome, pricei, é uma homenagem a Llewellyn Ivor Price, um dos pioneiros da paleontologia brasileira. Guarde esse nome, porque ele vai voltar nesta história.",
+   "prompt_imagem": "fossil leg bones and vertebrae of a small dinosaur laid out on a dark velvet tray, museum photo, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Estauricossauro era pequeno para a ideia que a gente tem de dinossauro. Chegava a uns dois metros e meio de comprimento, contando a cauda longa.",
+   "prompt_imagem": "Staurikosaurus, slender bipedal carnivorous dinosaur about two meters long, narrow head with serrated teeth, long whip-like tail, hunting in a Triassic floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Andava sobre duas patas e era carnívoro. Caçava animais menores que ele, em planícies cortadas por rios. Durante muito tempo, ele foi quase uma curiosidade solitária.",
+   "prompt_imagem": "Staurikosaurus dinosaur chasing a small lizard-like reptile across a dry riverbed, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um dinossauro antigo, num país que ninguém associava a dinossauros. Mas as rochas do Sul ainda tinham muito para mostrar. E há um motivo para isso.",
+   "prompt_imagem": "documentary reconstruction, dinosaur fossil, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "dinosaur fossil"
+  },
+  {
+   "trecho": "Para virar fóssil, um animal precisa ser coberto rápido por lama ou areia, antes que o tempo e os bichos destruam o corpo. Depois, milhões de anos de camadas por cima transformam essa lama em rocha.",
+   "prompt_imagem": "a Triassic river cutting through a red dry plain with scattered conifers at dusk, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, por fim, a chuva e os rios precisam desgastar a rocha até o osso aparecer de novo na superfície. No Rio Grande do Sul, as rochas do Triássico estão justamente expostas em barrancos, morros e beiras de estrada.",
+   "prompt_imagem": "layers of mud and sand slowly covering a fossil skeleton on a riverbed, cross-section illustration style, realistic",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Na região de Santa Maria, no centro do Rio Grande do Sul, existem rochas avermelhadas que se formaram no Triássico. Os cientistas dataram cristais minúsculos dessas rochas, chamados zircões.",
+   "prompt_imagem": "green rolling hills and reddish rock outcrops at golden hour, central Rio Grande do Sul, Brazil, no buildings, no people, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os resultados indicam que algumas camadas têm cerca de duzentos e trinta e três milhões de anos. Isso coloca os dinossauros dali entre os mais antigos já encontrados em todo o planeta.",
+   "prompt_imagem": "tiny zircon crystals under a microscope, scientific photo, colorful, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No fim dos anos noventa, o paleontólogo Max Langer encontrou o Saturnália, um dinossauro de pescoço um pouco mais longo, parente distante dos gigantes que viriam depois.",
+   "prompt_imagem": "Saturnalia, small slender long-necked early sauropodomorph dinosaur with a small head walking on two legs among ferns, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nos anos dois mil e dez apareceram outros. O Buriolestes. O Pampadromaeus. O Bagualossauro, achado em Agudo. Em fevereiro de dois mil e dezenove foi descrito o Nhandumirim, um carnívoro de no máximo um metro e meio, com cerca de duzentos e trinta e três milhões de anos.",
+   "prompt_imagem": "Buriolestes, small agile bipedal early dinosaur with leaf-shaped serrated teeth catching an insect, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, em dois mil e dezoito, veio o Macrocollum. Ele tinha cerca de três metros e meio de comprimento, com um pescoço de um metro. É considerado o dinossauro de pescoço longo mais antigo conhecido.",
+   "prompt_imagem": "Nhandumirim, tiny bipedal carnivorous dinosaur about one and a half meters long, running through a dry Triassic plain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pense nisso. Os enormes dinossauros de pescoço comprido, que um dia pesariam dezenas de toneladas, têm um dos seus primeiros parentes conhecidos aqui, no interior gaúcho.",
+   "prompt_imagem": "documentary reconstruction, fossil skeleton, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil skeleton"
+  },
+  {
+   "trecho": "Em dois mil e catorze, no município de São João do Polêsine, também no Rio Grande do Sul, o paleontólogo Sérgio Furtado Cabreira encontrou um esqueleto muito especial.",
+   "prompt_imagem": "Gnathovorax, herrerasaurid bipedal predator dinosaur three meters long with large jaws full of curved serrated teeth, stalking through Triassic ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Era um predador. E estava bastante completo, o mais bem preservado do seu tipo já encontrado no Brasil. Os cientistas o chamaram de Gnathovorax cabreirai. Gnathovorax quer dizer mandíbulas vorazes.",
+   "prompt_imagem": "a nearly complete dark fossil skeleton of a bipedal predator dinosaur lying in reddish rock, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O segundo nome homenageia quem o encontrou. Ele viveu há cerca de duzentos e trinta milhões de anos e chegava a três metros de comprimento. Com tomografia computadorizada, os pesquisadores reconstruíram parte do formato do cérebro dele.",
+   "prompt_imagem": "a 3D digital scan of a dinosaur skull glowing blue on a black background, CT scan visualization, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As regiões ligadas ao equilíbrio e à visão eram bem desenvolvidas. Isso sugere um caçador ativo, que enxergava bem e se movia com agilidade. Naquele mundo, o Gnathovorax era um dos maiores carnívoros entre os dinossauros.",
+   "prompt_imagem": "Gnathovorax dinosaur head close up, sharp eyes, open jaws with curved teeth, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas os dinossauros ainda não eram os donos do planeta. Eles dividiam espaço com muitos outros répteis. Esse domínio só viria milhões de anos depois. E, quando ele chegou, o mapa do mundo já estava mudando.",
+   "prompt_imagem": "documentary reconstruction, dinosaur skull, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "dinosaur skull"
+  },
+  {
+   "trecho": "Ao longo de dezenas de milhões de anos, a Pangeia começou a se rasgar. Primeiro, o norte se separou do sul. Depois, Gondwana também se partiu.",
+   "prompt_imagem": "view of Earth from space showing South America and Africa slowly separating with a narrow new ocean between them, Cretaceous, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, devagar, um mar novo começou a se abrir entre a América do Sul e a África. Esse mar é o oceano Atlântico. Ele ainda está crescendo, alguns centímetros por ano.",
+   "prompt_imagem": "a long rift valley with a narrow young sea flooding between two landmasses, aerial view, Early Cretaceous, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando o Atlântico ainda era jovem, no período Cretáceo, o Nordeste brasileiro tinha lagoas rasas, de água parada e pouco oxigênio. Na região que hoje é a Chapada do Araripe, no sul do Ceará, animais que morriam ali afundavam na lama fina.",
+   "prompt_imagem": "a calm shallow lagoon with still water and pale limestone banks, Early Cretaceous northeastern Brazil, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E muitos ficaram preservados com detalhes impressionantes. Peixes inteiros. Insetos com as asas. Pterossauros. E alguns dinossauros. Em alguns desses fósseis, ficaram preservadas até partes moles, como marcas de pele, de músculos e de penas.",
+   "prompt_imagem": "a fish sinking into fine pale mud at the bottom of a still lagoon, underwater view, Early Cretaceous",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Coisas que quase nunca resistem ao tempo. O Araripe se tornou um dos lugares mais ricos em fósseis do mundo. E, justamente por isso, também se tornou alvo de um problema antigo: o comércio ilegal de fósseis.",
+   "prompt_imagem": "a perfectly preserved fossil fish in a pale limestone concretion, Santana Formation, museum photo, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dezembro de dois mil e vinte, um artigo científico apresentou um pequeno dinossauro do Araripe, com cerca de cento e quinze milhões de anos. Ele tinha uma espécie de crina de filamentos finos nas costas e um par de fitas longas e rígidas saindo dos ombros.",
+   "prompt_imagem": "Ubirajara, small feathered dinosaur about one meter long with a mane of thin filaments along its back and two long stiff ribbon-like structures rising from its shoulders, Early Cretaceous lagoon shore, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Era um jovem, com cerca de um metro de comprimento. Os autores o chamaram de Ubirajara, que em tupi quer dizer senhor da lança. Mas havia um problema.",
+   "prompt_imagem": "a pale yellow limestone slab with the faint fossil impression of a small feathered dinosaur, museum photo, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O fóssil estava num museu de Karlsruhe, na Alemanha. E pesquisadores brasileiros questionaram como ele tinha saído do Brasil, já que a lei brasileira trata os fósseis como patrimônio da União.",
+   "prompt_imagem": "rows of fossil fish in pale limestone slabs on dark wooden drawers, museum photo, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Começou uma campanha nas redes, com a hashtag Ubirajara pertence ao Brasil. O artigo foi retirado. Uma investigação de dois mil e vinte e um indicou que o fóssil tinha saído do país em dois mil e seis e chegado ao museu alemão em dois mil e nove.",
+   "prompt_imagem": "close up of two long ribbon-like display structures on the shoulders of a small feathered dinosaur, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em doze de junho de dois mil e vinte e três, uma delegação do governo alemão devolveu o fóssil ao Brasil. Hoje, ele está no Museu de Paleontologia Plácido Cidade Nuvens, ligado à Universidade Regional do Cariri, no Ceará. Guarde essa história. Ela não é a única desse tipo.",
+   "prompt_imagem": "documentary reconstruction, feathered dinosaur, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "feathered dinosaur"
+  },
+  {
+   "trecho": "Do mesmo Ceará vem um dinossauro com uma história ainda mais dramática. Os ossos da pata dele foram achados em dois mil e oito, numa mina de Santana do Cariri.",
+   "prompt_imagem": "Aratasaurus, medium-sized bipedal carnivorous theropod dinosaur about three meters long with a long tail, walking along a lagoon shore, Early Cretaceous Brazil, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Era um carnívoro de cerca de três metros, que viveu há cerca de cento e quinze milhões de anos. O fóssil estava no Museu Nacional, no Rio de Janeiro, quando, em setembro de dois mil e dezoito, um incêndio destruiu grande parte do acervo do museu.",
+   "prompt_imagem": "fossil foot bones of a theropod dinosaur in pale rock, museum photo, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O fóssil escapou. E, quando a espécie foi descrita, em dois mil e vinte, recebeu o nome de Aratassauro, que quer dizer nascido do fogo. O segundo nome, museunacionali, homenageia o museu.",
+   "prompt_imagem": "bright orange flames and thick smoke against a black night sky, close up of fire, no buildings, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas a história não parou aí. Em novembro deste ano, um estudo publicado na revista PNAS anunciou que, dentro dos canais dos ossos desse dinossauro, havia esferas microscópicas do tamanho de glóbulos vermelhos.",
+   "prompt_imagem": "a charred fossil bone resting in ash and burned debris, close up, dramatic light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E nelas apareceram sinais químicos do heme, a parte do sangue que carrega o ferro. Não é sangue líquido. É a química do sangue presa dentro de minerais, como numa cápsula do tempo.",
+   "prompt_imagem": "documentary reconstruction, dinosaur bone, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "dinosaur bone"
+  },
+  {
+   "trecho": "Os próprios cientistas dizem que o resultado ainda precisa ser confirmado por outros grupos. Se for confirmado, um dinossauro brasileiro que sobreviveu a um incêndio guarda os indícios de glóbulos vermelhos de dinossauro mais antigos já vistos.",
+   "prompt_imagem": "thin cross section of fossil bone under a microscope showing vascular canals, scientific photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora vamos para o Paraná. Nos anos setenta, o paleontólogo Giuseppe Leonardi encontrou pegadas estranhas em rochas do município de Cruzeiro do Oeste. Pareciam marcas de um animal que pisava com um único dedo.",
+   "prompt_imagem": "fossil footprints with a single toe mark in reddish sandstone, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante décadas, ninguém soube quem tinha deixado aquelas marcas. Em junho de dois mil e dezenove, uma equipe de pesquisadores apresentou, na revista Scientific Reports, um dinossauro encontrado nas mesmas rochas.",
+   "prompt_imagem": "ancient sand dune cross-bedding in reddish sandstone rock outcrop, Parana Brazil, no people, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Vespersaurus paranaensis, o primeiro dinossauro do Paraná. Ele era um carnívoro pequeno, com pouco mais de um metro e meio, e viveu há cerca de noventa milhões de anos.",
+   "prompt_imagem": "Vespersaurus, small bipedal theropod dinosaur about one and a half meters long, walking on one large central toe with two smaller toes bearing blade-like claws, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o detalhe mais incrível estava nos pés. O peso do corpo ficava quase todo sobre o dedo do meio, mais ou menos como acontece com os cavalos de hoje.",
+   "prompt_imagem": "close up of a dinosaur foot standing on one big central toe in sand, sharp curved claws on the side toes, Cretaceous desert, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os dedos dos lados tinham garras grandes, em forma de lâmina. As rochas de Cruzeiro do Oeste se formaram num ambiente de deserto. Ou seja, no lugar onde hoje há lavouras e cidades no Paraná, existia um deserto de areia, e por ele corria um pequeno dinossauro apoiado num dedo só.",
+   "prompt_imagem": "a horse hoof print in sand beside a dinosaur single toe footprint, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Lembra do nome Llewellyn Ivor Price? Nos anos cinquenta, ele coletou ossos enormes perto da cidade de Presidente Prudente, no interior de São Paulo. Esses ossos ficaram guardados por décadas.",
+   "prompt_imagem": "huge fossil vertebrae of a giant sauropod dinosaur on a museum stand, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Só em outubro de dois mil e dezesseis, pesquisadores do Museu de Ciências da Terra, do Museu Nacional, da Petrobras e da Universidade Federal de Pernambuco apresentaram a espécie.",
+   "prompt_imagem": "Austroposeidon, enormous titanosaur sauropod dinosaur with a very long neck, long tail, small head and four column-like legs, walking across a Late Cretaceous plain in Brazil, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Era um titanossauro, um dos gigantes de pescoço e cauda compridos. Eles o chamaram de Austroposeidon magnificus. Os titanossauros andavam sobre quatro patas grossas, como colunas.",
+   "prompt_imagem": "a herd of titanosaur sauropod dinosaurs with long necks feeding on tall conifers, Late Cretaceous, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tinham a cabeça pequena para o tamanho do corpo e passavam o dia comendo plantas. Foram um dos grupos de dinossauros mais bem-sucedidos da América do Sul no fim do Cretáceo.",
+   "prompt_imagem": "concentric growth rings in a cross section of a giant fossil bone, macro, scientific photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nos ossos do Austroposeidon, os pesquisadores também encontraram anéis de crescimento, marcas que funcionam um pouco como os anéis de um tronco de árvore e ajudam a entender como o animal cresceu.",
+   "prompt_imagem": "documentary reconstruction, sauropod, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "sauropod"
+  },
+  {
+   "trecho": "Pela estimativa dos cientistas, ele tinha cerca de vinte e cinco metros de comprimento. É considerado o maior dinossauro já descrito no Brasil. Até então, o recorde era do Maxakalisaurus, de Minas Gerais, com mais de treze metros.",
+   "prompt_imagem": "Maxakalisaurus, titanosaur sauropod with long neck and bony armor plates on its back, drinking at a river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E Presidente Prudente continua surpreendendo. Em julho deste ano, um estudo na revista Nature descreveu a Tametara mirim, uma cobra escavadora que viveu ali entre oitenta e cinco e setenta e cinco milhões de anos atrás.",
+   "prompt_imagem": "a small burrowing snake with a tiny head pushing through reddish sandy soil, underground cross-section view, Late Cretaceous",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É o primeiro fóssil de cobra com o esqueleto articulado encontrado no Brasil. Enquanto os gigantes andavam por cima, ela vivia escondida debaixo da terra.",
+   "prompt_imagem": "hot semi-arid Late Cretaceous plain with reddish sandy soil, seasonal river and low conifers, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em Minas Gerais existe um lugar que mudou de vez a paleontologia brasileira. Peirópolis, um bairro rural de Uberaba. Em mil novecentos e quarenta e cinco, durante obras de uma ferrovia, apareceu ali um fêmur de titanossauro.",
+   "prompt_imagem": "rolling green hills and red earth of the Triangulo Mineiro at sunrise, Minas Gerais, Brazil, no buildings, no people, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Price foi até o local e, em mil novecentos e quarenta e seis, encontrou um pedaço de casca de ovo de cerca de quinze centímetros. Ele fez escavações extensas na região.",
+   "prompt_imagem": "a giant fossil femur of a titanosaur partly exposed in reddish sandstone, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E delas saíram vários titanossauros, como o Uberabatitan, o Baurutitan e o Trigonosaurus. O segundo nome do Trigonosaurus é pricei, mais uma homenagem a ele. Esses animais viveram no fim do Cretáceo, já perto do fim da era dos dinossauros.",
+   "prompt_imagem": "a fragment of fossil dinosaur eggshell on dark velvet, museum photo, macro",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e noventa e um, Peirópolis ganhou o Museu dos Dinossauros e um centro de pesquisas com o nome de Llewellyn Ivor Price. E o Brasil tem outros registros por todo lado.",
+   "prompt_imagem": "documentary reconstruction, dinosaur egg, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "dinosaur egg"
+  },
+  {
+   "trecho": "No sertão da Paraíba, na região de Sousa, há pegadas de dinossauros gravadas na rocha há mais de cem milhões de anos, num lugar que ficou conhecido como Vale dos Dinossauros.",
+   "prompt_imagem": "Uberabatitan, large titanosaur sauropod with a long neck and long tail, walking beside a river in Late Cretaceous Minas Gerais, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No litoral do Maranhão, na ilha do Cajual, foi descrito em dois mil e onze o Oxalaia, um espinossaurídeo, da família dos grandes caçadores de focinho comprido.",
+   "prompt_imagem": "dinosaur footprints preserved in a flat grey rock surface in the dry Brazilian sertao, wide shot, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E é nessa família que está o dinossauro que eu prometi lá no começo.",
+   "prompt_imagem": "Oxalaia, large spinosaurid dinosaur with a long crocodile-like snout and conical teeth wading in a coastal estuary, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nos anos noventa, um crânio de dinossauro do Araripe saiu do Brasil de forma ilegal e foi parar no Museu Estadual de História Natural de Stuttgart, na Alemanha.",
+   "prompt_imagem": "a fossil spinosaurid dinosaur skull with a long narrow snout embedded in pale limestone, museum photo, close up, dark background",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando os cientistas começaram a estudar o crânio, perceberam que alguma coisa estava errada. Quem vendeu o fóssil tinha mexido nele. Para deixar o crânio com aparência mais completa e valorizar a peça, partes foram cobertas com massa e o focinho foi alongado artificialmente, com pedaços de osso encaixados.",
+   "prompt_imagem": "a fossil skull partly covered with white plaster filling, close up, museum photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Só exames de tomografia revelaram a montagem. Em mil novecentos e noventa e seis, os pesquisadores deram ao animal um nome que é quase um desabafo: Irritator, que vem de irritação.",
+   "prompt_imagem": "a CT scan cross section of a fossil skull showing hidden plaster and bone, scientific image, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi o sentimento que eles tiveram ao descobrir que o focinho tinha sido alterado. O segundo nome, challengeri, homenageia o Professor Challenger, personagem do livro O Mundo Perdido, de Arthur Conan Doyle.",
+   "prompt_imagem": "Irritator, spinosaurid dinosaur about seven meters long with a long narrow crocodile-like snout, a crest on its head and conical teeth, standing in a shallow lagoon, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Irritator era um espinossaurídeo de cerca de sete metros, que viveu há cerca de cento e dez milhões de anos. Um estudo de dois mil e vinte e três indicou que a mandíbula dele podia se abrir para os lados, como a de um pelicano, o que ajudaria a engolir presas de uma vez.",
+   "prompt_imagem": "documentary reconstruction, spinosaurus, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "spinosaurus"
+  },
+  {
+   "trecho": "A mordida era fraca, mas rápida. Provavelmente ele caçava peixes nas lagoas do Araripe. E por quase trinta anos, a única peça original dessa espécie ficou na Alemanha.",
+   "prompt_imagem": "Irritator dinosaur opening its long jaws wide to swallow a fish, lagoon water splashing, Early Cretaceous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Até que, em abril deste ano, veio a notícia. Numa declaração conjunta entre o Brasil e a Alemanha, assinada em Hannover, ficou acertado que o crânio do Irritator vai voltar para o Brasil, com o acordo do estado alemão de Baden-Württemberg.",
+   "prompt_imagem": "a fossil skull resting in a padded transport case, close up, soft light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É o exemplar que define a espécie. A peça de referência para qualquer cientista do mundo que queira estudar o Irritator. Ou seja, o dinossauro que saiu do Brasil escondido, que foi adulterado para valer mais e que ganhou um nome de irritação, depois de três décadas fora, vai poder ser estudado de novo no país onde viveu.",
+   "prompt_imagem": "a museum display case with a single fossil dinosaur skull lit by spotlights, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E ele não é um caso isolado. Pesquisadores brasileiros seguem pedindo a volta de outros fósseis levados ilegalmente. Porque um fóssil não é só uma pedra bonita numa vitrine. Ele é uma página da história do lugar de onde saiu.",
+   "prompt_imagem": "the Chapada do Araripe plateau at golden hour with dry caatinga vegetation, Ceara, Brazil, no buildings, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora junte tudo. Há duzentos e trinta milhões de anos, no Rio Grande do Sul, alguns dos primeiros dinossauros do planeta caçavam em planícies secas. Há cento e quinze milhões de anos, no Ceará, pequenos dinossauros com fitas nos ombros e caçadores de focinho comprido viviam ao redor de lagoas.",
+   "prompt_imagem": "Gnathovorax predator dinosaur on a dry red Triassic plain at sunrise, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Há noventa milhões de anos, no Paraná, um dinossauro de um dedo só corria pelo deserto. E, no fim dessa era, gigantes de vinte e cinco metros caminhavam pelo interior de São Paulo e de Minas Gerais, enquanto cobras escavadoras viviam debaixo da terra.",
+   "prompt_imagem": "Ubirajara feathered dinosaur with ribbon-like shoulder structures at the edge of a lagoon, Early Cretaceous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foram mais de cem milhões de anos de dinossauros no território que um dia viraria o Brasil. Muito mais tempo do que a nossa espécie existe.",
+   "prompt_imagem": "Vespersaurus small theropod dinosaur running across red desert dunes at sunset, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nós, seres humanos, estamos aqui há uns trezentos mil anos. E a maior parte dessa história ainda está enterrada. Muitas espécies brasileiras foram descritas só nos últimos dez anos.",
+   "prompt_imagem": "two titanosaur sauropods with long necks crossing a river under a dramatic sunset, Late Cretaceous Brazil, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Cada obra, cada estrada e cada chuva forte pode revelar a próxima. Então eu quero saber: qual desses dinossauros brasileiros você gostaria de ver de perto?",
+   "prompt_imagem": "documentary reconstruction, fossil skeleton, prehistoric Brazil, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil skeleton"
+  },
+  {
+   "trecho": "Escreva nos comentários. E, se você quer continuar descobrindo o mundo antes de nós, inscreva-se no Antes de Nós. Um documentário novo toda semana.",
+   "prompt_imagem": "a fossil bone emerging from red earth after heavy rain, close up, no people",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O chão que você pisa"
+  },
+  {
+   "cena": 3,
+   "titulo": "Quando o Brasil não existia"
+  },
+  {
+   "cena": 7,
+   "titulo": "O primeiro dinossauro brasileiro"
+  },
+  {
+   "cena": 14,
+   "titulo": "A terra dos primeiros dinossauros"
+  },
+  {
+   "cena": 20,
+   "titulo": "Mandíbulas vorazes"
+  },
+  {
+   "cena": 25,
+   "titulo": "O continente se parte"
+  },
+  {
+   "cena": 30,
+   "titulo": "O senhor da lança"
+  },
+  {
+   "cena": 35,
+   "titulo": "Nascido do fogo"
+  },
+  {
+   "cena": 41,
+   "titulo": "O dinossauro de um dedo só"
+  },
+  {
+   "cena": 46,
+   "titulo": "Os gigantes do interior"
+  },
+  {
+   "cena": 54,
+   "titulo": "A vila dos dinossauros"
+  },
+  {
+   "cena": 61,
+   "titulo": "O dinossauro que irritou os cientistas"
+  },
+  {
+   "cena": 67,
+   "titulo": "A notícia de 2026"
+  },
+  {
+   "cena": 70,
+   "titulo": "O Brasil antes de nós"
+  }
+ ]
+}
