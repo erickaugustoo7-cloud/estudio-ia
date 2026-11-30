@@ -2,8 +2,7 @@
 # Modelo de sucesso: "O diabo citou o Salmo 91 para Jesus" (626 views em 4 h, 96,6% de retenção no YouTube).
 # Fila das animações (estilo cinematográfico): alterna 'Parte N' da série Os milagres de Jesus e 'Marcante' (passagens marcantes, sem selo de série).
 # A primeira linha não comentada é usada e removida.
-Parte 10 | Jesus ressuscita Lázaro (João 11:38-44)
+# pulada 30/11 (já há 'Jesus chorou' João 11:35 e o TikTok 'Por que Jesus chorou?' João 11:1-44): Parte 10 | Jesus ressuscita Lázaro (João 11:38-44)
 # Gerente de crescimento 29/11: o tema que venceu na semana foi falha/rejeição + o olhar de Jesus ("Jesus olhou para ele e o amou" 352 views; "Pedro e Judas" 203% de retenção).
-Marcante | O filho voltou sujo e sem nada. O pai correu ao encontro dele (Lucas 15:20-24)
-Parte 11 | Jesus cura a sogra de Pedro, e ela logo se levanta para servir (Marcos 1:29-31)
+# pulada 30/11 (roteiros/irmao_mais_velho_festa.json já conta a volta do filho e o pai correndo, Lucas 15): Marcante | O filho voltou sujo e sem nada. O pai correu ao encontro dele (Lucas 15:20-24)
 Marcante | Pedro chorou amargamente. Jesus já tinha orado por ele (Lucas 22:31-32; 22:61-62)

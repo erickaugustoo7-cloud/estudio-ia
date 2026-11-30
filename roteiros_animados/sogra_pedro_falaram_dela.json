@@ -1,0 +1,102 @@
+{
+  "titulo": "Ela não conseguia levantar. Alguém falou dela para Jesus",
+  "gancho_tela": "Alguém falou dela para Jesus",
+  "referencia": "Marcos 1:31",
+  "serie": "Os milagres de Jesus",
+  "parte": 10,
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Galilee, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "First century AD, Capernaum on the northwest shore of the Sea of Galilee, small houses of rough black basalt stone around open courtyards, flat roofs of wooden beams and dried mud, fishing boats and nets by the shore, stone, clay, wood and linen only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Ela estava de cama, com febre. E alguém falou dela para Jesus.",
+      "prompt_imagem": "a dim small room of black basalt stone, a straw sleeping mat with a rumpled linen blanket on the floor, a clay basin with a damp cloth beside it, one small clay oil lamp, a single shaft of light through a narrow window",
+      "prompt_movimento": "the lamp flame flickers, dust floats in the light shaft, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Cafarnaum, à beira do mar da Galileia. Era sábado, e Jesus saía da sinagoga.",
+      "prompt_imagem": "aerial view of a small fishing village of black basalt houses with flat roofs on the shore of a calm lake at morning, a larger stone synagogue among the houses, fishing boats pulled onto the beach, soft haze",
+      "prompt_movimento": "slow aerial camera glide forward, gentle ripples on the lake, morning haze drifts",
+      "vazia": true
+    },
+    {
+      "trecho": "Ele foi com Tiago e João à casa de Simão e André.",
+      "prompt_imagem": "a narrow lane between black basalt stone walls seen from high above, four tiny distant figures walking toward a wooden door, fishing nets drying on a low wall, warm sunlight",
+      "prompt_movimento": "the fishing nets sway slightly in the breeze, sunlight shimmers, slow aerial camera descending",
+      "vazia": false
+    },
+    {
+      "trecho": "As casas ali eram de pedra negra, com quartos em volta de um pátio.",
+      "prompt_imagem": "an open courtyard of an ancient house of black basalt stone seen from above, small rooms with wooden doors around it, a clay oven, water jars and a millstone, light falling into the courtyard",
+      "prompt_movimento": "thin smoke rises from the clay oven, light slowly brightens, camera descends gently",
+      "vazia": true
+    },
+    {
+      "trecho": "Lá dentro, a sogra de Simão ardia em febre. Lucas diz: febre alta.",
+      "prompt_imagem": "a dark basalt room interior, a rumpled linen blanket on a straw mat, a clay water jug and a cup on the floor, a heavy curtain at the doorway, faint warm light from a small oil lamp",
+      "prompt_movimento": "the curtain moves slightly in the air, the lamp flame trembles, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Sem remédio, uma febre forte podia levar à morte em poucos dias.",
+      "prompt_imagem": "a single clay oil lamp burning low on a stone ledge in a dark room, almost out of oil, thin smoke rising, deep shadows",
+      "prompt_movimento": "the small flame flickers weakly, thin smoke curls upward, camera holds still and drifts closer",
+      "vazia": true
+    },
+    {
+      "trecho": "Então falaram a respeito dela a Jesus.",
+      "prompt_imagem": "the doorway of a basalt house opening onto the sunlit courtyard seen from inside the dark room, a tiny distant figure in a white robe standing in the bright courtyard, volumetric light pouring through the door",
+      "prompt_movimento": "light rays pour slowly through the doorway, dust floats in the beam, very slow camera push in",
+      "vazia": false
+    },
+    {
+      "trecho": "Ele se aproximou, tomou-a pela mão e ajudou-a a levantar-se.",
+      "prompt_imagem": "close-up of two hands clasped over a woven linen blanket, a strong hand holding a thin older hand, warm golden light falling across them, dark basalt wall behind",
+      "prompt_movimento": "warm light slowly spreads over the hands, dust sparkles in the air, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Na mesma hora a febre a deixou. Ela se levantou e começou a servi-los.",
+      "prompt_imagem": "a low wooden table in a basalt courtyard set with round flat breads, a clay water jug, dried fish on a clay plate and small oil lamps, bright light falling onto the table",
+      "prompt_movimento": "lamp flames flicker softly, steam rises gently from the bread, slow camera glide around the table",
+      "vazia": true
+    },
+    {
+      "trecho": "Ao pôr do sol, a cidade inteira se reuniu à porta daquela casa.",
+      "prompt_imagem": "aerial view of a black basalt village by the lake at sunset, a tiny distant crowd gathered at the door of one house, many small oil lamps glowing, orange sky reflected on the water",
+      "prompt_movimento": "lamps flicker, the sunset glow fades slowly on the lake, slow aerial camera pulling back",
+      "vazia": false
+    },
+    {
+      "trecho": "Ela não conseguia ir até Jesus. Levaram o nome dela. Marcos, capítulo um.",
+      "prompt_imagem": "an open ancient scroll on a rough wooden table beside a clay oil lamp, a beam of warm light falling on the written lines, dark basalt wall behind",
+      "prompt_movimento": "the lamp flame flickers, the light beam shimmers over the scroll, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Tem alguém de cama que você ama? Fale dele a Jesus. Siga para o próximo milagre.",
+      "prompt_imagem": "the Sea of Galilee at dawn seen from high above the shore of Capernaum, golden god rays breaking through clouds onto calm water, fishing boats resting on the beach",
+      "prompt_movimento": "god rays widen slowly, gentle ripples on the water, slow aerial camera rising",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, eu te falo de quem eu amo e está doente 🙏 (Parte 10)\nMarcos 1:29-31\nComente Amém e siga a série 🙏",
+  "hashtags": [
+    "#Jesus",
+    "#milagresdeJesus",
+    "#cura",
+    "#Marcos1",
+    "#fé"
+  ],
+  "fontes": [
+    "Marcos 1:21 — Jesus ensinou na sinagoga de Cafarnaum no sábado",
+    "Marcos 1:29-33 — NVI (bibliaon.com/versiculo/marcos_1_29-33)",
+    "Lucas 4:38-39 — febre alta; ela se levantou imediatamente e passou a servi-los",
+    "Mateus 8:14-15 — tocou na mão dela",
+    "Arqueologia de Cafarnaum: casas de basalto com cômodos em volta de pátio (a chamada 'casa de Pedro')"
+  ]
+}
