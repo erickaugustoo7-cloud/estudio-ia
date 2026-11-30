@@ -1,8 +1,11 @@
 [
  [
+  "img",
+  "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/aigc/text-to-image/a3102b5c-8770-4bf9-8513-258fffc4c74e.png"
+ ],
+ [
   "MiniMax/MiniMax-H3",
-  "media",
-  400,
-  "{\"errors\":{\"code\":400,\"message\":\"media[0].url: reference URL host is not supported\"},\"request_id\":\"ce0f349c-1d23-4e62-a5dd-0968e2b0bc43\",\"status\":\"FAILED\"}"
+  429,
+  "{\"errors\":{\"code\":429,\"message\":\"insufficient balance\"},\"request_id\":\"a02e93d0-d9ef-4c16-a772-24e3278f7b7d\",\"status\":\"FAILED\"}"
  ]
 ]
