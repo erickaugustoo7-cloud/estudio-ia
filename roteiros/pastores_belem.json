@@ -1,0 +1,67 @@
+{
+  "titulo": "Os primeiros a saber que Jesus nasceu estavam trabalhando à noite",
+  "gancho_tela": "Os primeiros a saber trabalhavam à noite",
+  "estilo": "pintura",
+  "narracao": "Os primeiros a saber que Jesus nasceu estavam trabalhando à noite. Eram pastores, em Lucas, capítulo dois. Mas por que Deus escolheu justamente eles? Era noite nos campos perto de Belém. Eles vigiavam o rebanho. De repente, um anjo apareceu, e a glória do Senhor brilhou ao redor deles. Ficaram apavorados. O anjo disse: não tenham medo. Trago boas notícias de grande alegria para todo o povo. Hoje, na cidade de Davi, nasceu o Salvador, que é Cristo, o Senhor. E deu um sinal: um bebê envolto em panos, deitado numa manjedoura. Então uma multidão do exército celestial apareceu louvando: glória a Deus nas alturas, e paz na terra. Os pastores correram para Belém. Encontraram Maria, José e o menino na manjedoura. E contaram a todos o que tinham ouvido. Quem ouviu ficou admirado. Depois voltaram, glorificando e louvando a Deus. O Salvador não foi anunciado primeiro num palácio. Foi anunciado a homens trabalhando no escuro. Se você começa o dia cansado, no trabalho de sempre, essa notícia também é para você. Salve este vídeo para ouvir de novo quando precisar, e siga para receber uma palavra de fé todos os dias.",
+  "cenas": [
+    {
+      "trecho": "Os primeiros a saber que Jesus nasceu estavam trabalhando à noite.",
+      "busca_imagem": "",
+      "prompt_imagem": "a dark hillside pasture near ancient Bethlehem at night suddenly flooded by a brilliant column of golden heavenly light from the sky, a flock of sheep and a small campfire below, shepherds in rough robes seen from behind shielding their eyes, strong contrast of deep blue night and radiant gold"
+    },
+    {
+      "trecho": "Eram pastores, em Lucas, capítulo dois. Mas por que Deus escolheu justamente eles?",
+      "busca_imagem": "shepherd staff night",
+      "prompt_imagem": "a shepherd in rough ancient robes seen from behind leaning on a wooden staff on a rocky hill at night, a flock of sheep resting around a small fire, starry sky above"
+    },
+    {
+      "trecho": "Era noite nos campos perto de Belém. Eles vigiavam o rebanho.",
+      "busca_imagem": "sheep field night",
+      "prompt_imagem": "sheep sleeping in a stone sheepfold on the fields outside a small ancient hilltop town at night, distant oil lamps in the town, quiet moonlight"
+    },
+    {
+      "trecho": "De repente, um anjo apareceu, e a glória do Senhor brilhou ao redor deles. Ficaram apavorados.",
+      "busca_imagem": "bright light night sky",
+      "prompt_imagem": "a radiant angel made of golden light appearing in the night sky above a pasture, shepherds in silhouette fallen to their knees and covering their heads in fear, sheep scattering, dramatic glow"
+    },
+    {
+      "trecho": "O anjo disse: não tenham medo. Trago boas notícias de grande alegria para todo o povo. Hoje, na cidade de Davi, nasceu o Salvador, que é Cristo, o Senhor.",
+      "busca_imagem": "angel light clouds",
+      "prompt_imagem": "a glowing angelic figure of light above kneeling shepherds seen from behind, the light softening into warm gold, a peaceful hush over the fields at night"
+    },
+    {
+      "trecho": "E deu um sinal: um bebê envolto em panos, deitado numa manjedoura. Então uma multidão do exército celestial apareceu louvando: glória a Deus nas alturas, e paz na terra.",
+      "busca_imagem": "starry sky heavenly light",
+      "prompt_imagem": "the whole night sky over the Judean hills filled with countless shining heavenly figures of light, tiny silhouettes of shepherds and sheep on the hill below looking up in awe"
+    },
+    {
+      "trecho": "Os pastores correram para Belém. Encontraram Maria, José e o menino na manjedoura.",
+      "busca_imagem": "manger straw lamp",
+      "prompt_imagem": "a humble stone stable lit by a single oil lamp, a newborn baby wrapped in cloths lying in a wooden manger filled with straw, a mother and father seen from behind kneeling beside it, shepherds in shadow at the doorway, warm golden light"
+    },
+    {
+      "trecho": "E contaram a todos o que tinham ouvido. Quem ouviu ficou admirado. Depois voltaram, glorificando e louvando a Deus.",
+      "busca_imagem": "village dawn street",
+      "prompt_imagem": "shepherds in robes seen from behind walking down a narrow ancient village street at dawn with their staffs raised in joy, villagers in doorways in shadow, first golden light"
+    },
+    {
+      "trecho": "O Salvador não foi anunciado primeiro num palácio. Foi anunciado a homens trabalhando no escuro. Se você começa o dia cansado, no trabalho de sempre, essa notícia também é para você. Salve este vídeo para ouvir de novo quando precisar, e siga para receber uma palavra de fé todos os dias.",
+      "busca_imagem": "sunrise hills sheep",
+      "prompt_imagem": "a lone working man in simple ancient robes seen from behind on a hill at sunrise with his flock, golden morning light breaking over the hills of Bethlehem, hopeful and peaceful"
+    }
+  ],
+  "legenda": "Senhor, obrigado por vir até mim no meu trabalho de cada dia 🙏\nLucas 2:8-20\nComente \"Amém\" e salve para ouvir de novo quando precisar.",
+  "hashtags": [
+    "#Natal",
+    "#Advento",
+    "#nascimentodeJesus",
+    "#pastores"
+  ],
+  "fontes": [
+    "Lucas 2:8-9 NVI (pastores nos campos vigiando o rebanho à noite; o anjo; a glória do Senhor; ficaram aterrorizados)",
+    "Lucas 2:10-12 NVI ('Não tenham medo'; boas-novas de grande alegria para todo o povo; 'Hoje, na cidade de Davi, nasceu o Salvador, que é Cristo, o Senhor'; sinal: bebê envolto em panos e deitado numa manjedoura)",
+    "Lucas 2:13-14 (multidão do exército celestial: 'Glória a Deus nas alturas, e paz na terra')",
+    "Lucas 2:15-16 NVI (foram a Belém, correram e encontraram Maria, José e o bebê na manjedoura)",
+    "Lucas 2:17-18, 20 (contaram o que lhes fora dito sobre o menino; todos ficaram admirados; voltaram glorificando e louvando a Deus)"
+  ]
+}
