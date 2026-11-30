@@ -1,0 +1,66 @@
+{
+  "titulo": "O asteroide do caos vai passar numa sexta-feira 13",
+  "gancho_tela": "Asteroide mais perto que nossos satélites",
+  "narracao": "Numa sexta-feira treze, um asteroide vai passar mais perto que nossos satélites. É o Apófis, nome do deus egípcio do caos. Calma, ele não vai bater. Mas o que vai acontecer impressiona. Em treze de abril de dois mil e vinte e nove, ele passa a menos de trinta e dois mil quilômetros da superfície. Os satélites de TV ficam a uns trinta e seis mil. Ele tem cerca de trezentos e setenta e cinco metros, o tamanho de um navio de cruzeiro. Algo tão grande só chega tão perto uma vez a cada cinco a dez mil anos. E dará para ver a olho nu. Cerca de dois bilhões de pessoas na Europa, na África e em parte da Ásia vão ver um ponto brilhante como uma estrela. Quando foi descoberto, em dois mil e quatro, os cálculos chegaram a dar dois vírgula sete por cento de chance de impacto. Mas, em dois mil e vinte e um, o radar descartou colisão por pelo menos cem anos. O curioso é que quem vai sentir o encontro é o asteroide. A gravidade da Terra pode mudar o jeito como ele gira e provocar deslizamentos na superfície. Por isso a Agência Espacial Europeia vai mandar uma sonda para assistir de perto. Você viajaria para ver o Apófis passar? Siga para descobrir uma curiosidade nova todo dia.",
+  "cenas": [
+    {
+      "trecho": "Numa sexta-feira treze, um asteroide vai passar mais perto que nossos satélites.",
+      "busca_imagem": "Apophis asteroid",
+      "prompt_imagem": "a dark rocky asteroid approaching planet Earth in space, Earth glowing blue in the background, dramatic lighting"
+    },
+    {
+      "trecho": "É o Apófis, nome do deus egípcio do caos. Calma, ele não vai bater. Mas o que vai acontecer impressiona.",
+      "busca_imagem": "Apophis asteroid Earth flyby",
+      "prompt_imagem": "an elongated asteroid flying past Earth, ancient Egyptian serpent motif suggested by its shadow, cinematic space view"
+    },
+    {
+      "trecho": "Em treze de abril de dois mil e vinte e nove, ele passa a menos de trinta e dois mil quilômetros da superfície. Os satélites de TV ficam a uns trinta e seis mil.",
+      "busca_imagem": "geostationary satellite orbit",
+      "prompt_imagem": "a communications satellite orbiting high above Earth while a distant asteroid passes even closer to the planet"
+    },
+    {
+      "trecho": "Ele tem cerca de trezentos e setenta e cinco metros, o tamanho de um navio de cruzeiro. Algo tão grande só chega tão perto uma vez a cada cinco a dez mil anos.",
+      "busca_imagem": "Apophis radar Goldstone",
+      "prompt_imagem": "a peanut-shaped rocky asteroid about the size of a giant cruise ship, rough grey surface, deep space"
+    },
+    {
+      "trecho": "E dará para ver a olho nu. Cerca de dois bilhões de pessoas na Europa, na África e em parte da Ásia vão ver um ponto brilhante como uma estrela.",
+      "busca_imagem": "night sky stars Earth",
+      "prompt_imagem": "people looking up at a clear night sky over Africa, a single bright star-like point moving among the stars"
+    },
+    {
+      "trecho": "Quando foi descoberto, em dois mil e quatro, os cálculos chegaram a dar dois vírgula sete por cento de chance de impacto.",
+      "busca_imagem": "Kitt Peak observatory",
+      "prompt_imagem": "a large astronomical observatory dome open at night on a desert mountain, telescope pointed at the stars"
+    },
+    {
+      "trecho": "Mas, em dois mil e vinte e um, o radar descartou colisão por pelo menos cem anos.",
+      "busca_imagem": "Goldstone radar antenna",
+      "prompt_imagem": "a giant radio dish antenna at night beaming radar toward the sky, starry background"
+    },
+    {
+      "trecho": "O curioso é que quem vai sentir o encontro é o asteroide. A gravidade da Terra pode mudar o jeito como ele gira e provocar deslizamentos na superfície. Por isso a Agência Espacial Europeia vai mandar uma sonda para assistir de perto.",
+      "busca_imagem": "asteroid spacecraft Hera",
+      "prompt_imagem": "a small spacecraft with solar panels flying alongside a rocky asteroid, Earth visible in the distance"
+    },
+    {
+      "trecho": "Você viajaria para ver o Apófis passar? Siga para descobrir uma curiosidade nova todo dia.",
+      "busca_imagem": "Earth from space night",
+      "prompt_imagem": "planet Earth seen from space at night with a tiny bright asteroid passing nearby, stars in background"
+    }
+  ],
+  "legenda": "Em 13/04/2029, uma sexta-feira 13, o asteroide Apófis (~375 m) passa a menos de 32 mil km da Terra — mais perto que os satélites de TV — e sem risco de impacto. ☄️\nVocê viajaria para ver? Comenta aqui 👇",
+  "hashtags": [
+    "#Apófis",
+    "#asteroide",
+    "#defesaplanetária",
+    "#NASA"
+  ],
+  "fontes": [
+    "ESA — Apophis (https://www.esa.int/Space_Safety/Planetary_Defence/Apophis): ~375 m, <32 000 km da superfície, mais perto que satélites geoestacionários, risco chegou a 2,7%, descartado por 100+ anos em 2021, nome do deus egípcio do caos, forças de maré podem causar deslizamentos e mudar a rotação",
+    "ESA — Ramses, ESA's mission to asteroid Apophis (https://www.esa.int/Space_Safety/Ramses_ESA_s_mission_to_asteroid_Apophis): tamanho de navio de cruzeiro, ~2 bilhões de pessoas na Europa, África e parte da Ásia a olho nu, uma vez a cada 5 000–10 000 anos, chegada em fev/2029",
+    "The Planetary Society — Will Apophis hit Earth? (https://planetary.org/articles/will-apophis-hit-earth): sexta-feira 13, descoberta em 2004, magnitude 3,1",
+    "Space.com — Apophis (https://space.com/apophis): descoberta em junho de 2004 em Kitt Peak, 2,7%",
+    "Órbita geoestacionária: ~35 786 km de altitude (Wikipedia/NASA)"
+  ]
+}
