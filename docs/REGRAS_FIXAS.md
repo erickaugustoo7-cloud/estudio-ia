@@ -53,3 +53,16 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     `texto_topo` no mesmo tom ("PARA QUEM ESTÁ ESPERANDO"). NADA de mistério ("o detalhe que ninguém percebe",
     "a palavra escondida"): rendeu 10–100 views contra ~1.000 dos Shorts de consolo. Antes de Nós: continua laço aberto.
 19. **Uma chamada só no fim**, curta ("Siga para a parte 2", "A oração completa está no vídeo abaixo").
+
+## Lições do controle de qualidade (rotina "Melhoria contínua") — valem para os DOIS canais
+20. **`referencia` é curta (até ~60 caracteres) e só para versículo** ("Marcos 4:39"). Ela aparece ESCRITA na tela
+    nos últimos 3 s. Nos Shorts do Antes de Nós deixe `"referencia": ""`: nota científica, espécie, formação e
+    DOI vão em `fontes`/`legenda`. (29/11: Nyana e Tromerosaurus foram ao ar com um paredão de texto cobrindo a
+    última cena. O código agora barra, mas não escreva assim.)
+21. **Prompt de imagem sem negações de gente:** nada de "no people", "no hands", "nobody" em `prompt_imagem` nem em
+    `epoca_imagem` — o gerador não tem prompt negativo e DESENHA o que foi citado (29/11: pessoinhas de calça jeans
+    e mãos segurando objetos em 2 Shorts de dinossauro). Descreva só o que DEVE aparecer ("the animal alone in
+    untouched wilderness"). Bicho com "tiny arms" é normal: o código já não trata como cena de mãos.
+22. **Vídeo do banco (Pixabay) agora é conferido por imagem** (pessoa, prédio, trator, fio, texto → sai e vira
+    imagem gerada). `busca_video` deve ser natureza/objeto simples ("stone wall", "candle flame"), nunca ofício ou
+    lugar habitado ("leather tools" trouxe um homem com lenha; "prison stone wall", um prédio gótico).

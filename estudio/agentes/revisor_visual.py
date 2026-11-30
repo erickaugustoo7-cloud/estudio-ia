@@ -57,6 +57,14 @@ Não exija nada além da descrição: a imagem não precisa contar a história i
 Responda só com JSON: {{"ok": true|false, "motivo": "curto, citando o item que falhou", "novo_prompt": "prompt em inglês corrigido e mais simples (sem mencionar pessoas que não devem aparecer), se ok=false"}}"""
 
 
+PERGUNTA_STOCK = """Este é um quadro de um vídeo de banco de imagens (Pixabay) usado como fundo num vídeo do canal {canal}
+({regras}). Trecho narrado: "{trecho}". Examine a imagem inteira, inclusive fundo e cantos.
+Reprove SÓ se houver algo destes: pessoa (mesmo pequena ao fundo) ou parte do corpo; prédio, casa, igreja, castelo ou
+qualquer construção; veículo ou máquina (carro, trator, barco a motor, avião); poste, fio elétrico, cerca, estrada
+asfaltada; texto, letreiro, logotipo ou marca d'água. Paisagem natural, céu, mar, plantas e animais comuns estão OK.
+Responda só com JSON: {{"ok": true|false, "motivo": "curto"}}"""
+
+
 def _miniatura(img: Path, largura: int = 432) -> str:
     out = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(img), "-vf", f"scale={largura}:-2",
                           "-q:v", "5", "-f", "mjpeg", "-"], capture_output=True, check=True).stdout
@@ -92,7 +100,7 @@ Responda só JSON: {{"ok": true/false, "motivo": "curto, em português", "novo_p
 
 
 def _avaliar(chave, canal, cena, img, rigoroso=False) -> dict:
-    modelo_pergunta = PERGUNTA_DOCUMENTARIO if canal.get("documentario") else \
+    modelo_pergunta = PERGUNTA_STOCK if cena.get("stock") else PERGUNTA_DOCUMENTARIO if canal.get("documentario") else \
         PERGUNTA_NOVELA if canal.get("moderno") else (PERGUNTA_RIGOROSA if rigoroso else PERGUNTA)
     texto = modelo_pergunta.format(canal=canal["nome"], trecho=cena.get("trecho", ""),
                             epoca=cena.get("epoca_imagem") or canal.get("epoca_imagem", "a da narração"),

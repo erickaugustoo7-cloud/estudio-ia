@@ -405,18 +405,25 @@ def _checar_clipe(clipe: Path, cena: str) -> dict:
     return {"ok": False, "motivo": "checagem indisponível — por segurança vira ilustração com movimento de câmera"}
 
 
-_SEM_GENTE = re.compile(r",?\s*\b(no people|nobody[^,.]*|no faces?|faces? (?:not|never) visible|no crowd|no extra people[^,.]*|"
+_SEM_GENTE = re.compile(r",?\s*\b(no people|no humans?|no hands?|nobody[^,.]*|no faces?|faces? (?:not|never) visible|no crowd|no extra people[^,.]*|"
                         r"(?:tiny |small )?(?:distant )?(?:dark )?silhouettes? of [^,.]*|seen from behind|no modern objects|no glass)\b", re.I)
 
 
 def _prompt_imagem(base: str, estilo: str, vazia: bool = True,
-                   epoca: str = "Strictly first century objects of clay, stone, wood and cloth", moderno: bool = False) -> str:
+                   epoca: str = "Strictly first century objects of clay, stone, wood and cloth", moderno: bool = False,
+                   animal: bool = False) -> str:
     if moderno:  # novela: a descrição já traz os personagens; só junta lugar/época e estilo
         return f"{base.strip(' ,.')}. {epoca}. {estilo}"
     """O Z-Image não tem prompt negativo: escrever "no people" faz ele DESENHAR gente. Tira essas menções e descreve
     a cena como vazia (natureza-morta/ambiente) quando não há mãos em cena."""
     limpo = _SEM_GENTE.sub("", base).replace(" ,", ",").strip(" ,.")
-    if re.search(r"\bhands?\b|\barms?\b", limpo, re.I):
+    # 2026-11-29 (melhoria contínua): a época também vinha com "no people, no hands" (virava gente/mão na imagem)
+    epoca = _SEM_GENTE.sub("", epoca).replace(" ,", ",").replace(";,", ";").strip(" ,.;")
+    if animal:  # bicho extinto (Antes de Nós): "tiny arms" do T. rex virava "mãos em close" e o plano aberto
+        # pedia "figuras minúsculas ao longe" → mãos humanas e pessoinhas de calça jeans em 2 Shorts de 29/11
+        extra = ("wildlife photograph, the animal alone in untouched wilderness" if not vazia
+                 else "untouched wilderness, landscape only")
+    elif re.search(r"\bhands?\b|\barms?\b", limpo, re.I):
         extra = "close-up framing on the hands and objects only, cropped at the wrists"
     elif vazia:
         extra = "empty deserted scene, still life, environment only"
@@ -536,7 +543,10 @@ def _pixabay_video(prompt: str, seg: float, destino: Path, usados: set, horizont
                      "skyscraper", "dubai", "metropolis", "emirates", "uae", "abu dhabi", "hotel", "resort", "construction",
                      # cenas internas (o "homem na cadeira" olhando a janela): nada a ver com os dois canais
                      "window", "chair", "desk", "lamp", "indoor", "indoors", "table", "armchair", "sitting", "office",
-                     "computer", "laptop", "television", "tv", "interior", "room", "bed", "bedroom", "kitchen")
+                     "computer", "laptop", "television", "tv", "interior", "room", "bed", "bedroom", "kitchen",
+                     # 2026-11-29 (melhoria contínua): trator no 1º quadro do TikTok "perfume de alabastro" ('wheat field')
+                     "tractor", "harvester", "combine", "truck", "vehicle", "jeep", "machine", "machinery", "motorcycle",
+                     "bicycle", "airplane", "aircraft", "railway", "wind turbine", "windmill", "power line", "pylon")
         natureza = ("nature", "landscape", "water", "sea", "ocean", "forest", "tree", "mountain", "lake", "river",
                     "waterfall", "sky", "cloud", "sunset", "sunrise", "beach", "wave", "field", "flower", "grass",
                     "star", "night", "moon", "desert", "meadow", "hill", "rain", "valley", "aurora", "fog", "mist")
@@ -1046,6 +1056,25 @@ def main():
                                 str(jpg)], check=False)
                 if jpg.exists():
                     stock[i] = (v, jpg)
+        if stock and os.getenv("GEMINI_API_KEY"):
+            # 2026-11-29 (melhoria contínua): as etiquetas do Pixabay deixaram passar um trator (TikTok alabastro),
+            # um homem com lenha e fios (Estudo Ep.3) e um prédio gótico (Ep.4). Agora o quadro é OLHADO; reprovado
+            # sai do banco e a cena vai para a imagem gerada (reserva que já existia). Revisor fora do ar: mantém.
+            from estudio.agentes.revisor_visual import _avaliar as _av_stock
+            from concurrent.futures import ThreadPoolExecutor as _TP
+
+            def _olha_stock(i):
+                try:
+                    v = _av_stock(os.getenv("GEMINI_API_KEY"), {**canal, "nome": canal.get("nome", "")},
+                                  {"stock": True, "trecho": r["cenas"][i].get("trecho", "")}, stock[i][1])
+                    return i, bool(v.get("ok", True)), v.get("motivo", "")
+                except Exception as e:  # noqa: BLE001
+                    return i, True, f"revisão indisponível ({e})"
+            with _TP(max_workers=4) as ex:
+                for i, ok, mot in ex.map(_olha_stock, sorted(stock)):
+                    if not ok:
+                        log("wan", f"vídeo do banco da cena {i + 1} reprovado ({mot[:120]}) → imagem gerada")
+                        stock.pop(i, None)
         log("wan", f"vídeos reais de paisagem: {len(stock)}/{len(r['cenas'])} cenas")
     acervo_img = {}  # cena -> imagem de museu (CC0/domínio público/CC BY), com crédito na descrição
     if any(c.get("acervo") for c in r["cenas"]) and not os.getenv("SO_ISCA"):
@@ -1080,7 +1109,8 @@ def main():
                            "prompt": _prompt_imagem(base_p, estilo, cenas_img[i].get("vazia", True),
                                                     cenas_img[i].get("epoca_imagem") or
                                                     r.get("epoca_imagem", "Strictly first century objects of clay, stone, wood and cloth"),
-                                                    moderno=bool(r.get("moderno")) or r.get("tipo") == "documentario")}
+                                                    moderno=bool(r.get("moderno")) or r.get("tipo") == "documentario",
+                                                    animal=r.get("canal") == "antes_de_nos" or bool(cenas_img[i].get("reconstituicao")))}
                           for k in range(opcoes if rodada == 1 else max(opcoes, 2))]
             saida_img, rel_img = {"modal": _rodar_modal, "modelscope": _rodar_modelscope}.get(fonte, _rodar_kaggle)(
                 itens, pasta, f"imagens{rodada}")
@@ -1171,7 +1201,8 @@ def main():
             c = {**cenas_img[i], "largura": 1344 if horiz else 768, "altura": 768 if horiz else 1344,
                  "prompt_imagem": _prompt_imagem(cenas_img[i]["prompt_imagem"], "", cenas_img[i].get("vazia", True),
                                                  cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),
-                                                 moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")))}
+                                                 moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")),
+                                                 animal=r.get("canal") == "antes_de_nos" or bool(cenas_img[i].get("reconstituicao")))}
             motivo = ""
             for tent in range(3):
                 bruta = pasta / f"cena_{i}_t{tent}.png"
@@ -1190,7 +1221,8 @@ def main():
                 if res.get("novo_prompt"):
                     c["prompt_imagem"] = _prompt_imagem(f"{prefixo_img} {res['novo_prompt']}", "", c.get("vazia", True),
                                                         cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),
-                                                        moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")))
+                                                        moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")),
+                                                        animal=r.get("canal") == "antes_de_nos" or bool(cenas_img[i].get("reconstituicao")))
             return i, None, motivo
 
         with ThreadPoolExecutor(max_workers=3) as ex:
@@ -1361,7 +1393,9 @@ def main():
     if r.get("serie"):  # selo da série no topo durante todo o vídeo
         selo = f"{r['serie']} · Parte {r['parte']}" if r.get("parte") else r["serie"]
         t += f"Dialogue: 2,{_ts(0)},{_ts(total)},Serie,,0,0,0,,{selo.upper()}\n"
-    if r.get("referencia"):
+    # só referência CURTA vai para a tela (ex.: "Marcos 4:39"). 2026-11-29 (melhoria contínua): os Shorts do
+    # Antes de Nós usam "referencia" como nota científica longa e ela cobria a última cena com um paredão de texto
+    if r.get("referencia") and len(r["referencia"]) <= 80 and r.get("canal") != "antes_de_nos":
         t += f"Dialogue: 1,{_ts(max(0, total - 3.2))},{_ts(total)},Ref,,0,0,0,,{r['referencia'].upper()}\n"
     # convite VISUAL para seguir/inscrever-se (pedido do Eric, 16/11): no fim de todo vídeo e, nos longos, também no
     # começo (após a acolhida) e no meio — além do convite falado
@@ -1471,7 +1505,7 @@ def main():
         partes = [legenda]
         if len(caps) >= 3:
             partes.append("⏱️ Capítulos\n" + "\n".join(f"{_mmss(t)} {nome}" for t, nome in caps))
-        if r.get("referencia"):
+        if r.get("referencia") and r.get("canal") != "antes_de_nos":  # documentário não tem "leitura bíblica"
             partes.append(f"📖 Leitura bíblica: {r['referencia']}")
         partes.append(canal.get("cta_descricao") or ("🔔 Inscreva-se no Mensageiro de Fé e ative o sininho: toda noite "
                                                        "uma nova oração para dormir e toda semana um filme bíblico completo."))
