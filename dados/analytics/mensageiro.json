@@ -1,13 +1,13 @@
 {
- "gerado": "2026-11-30T19:46+00:00",
+ "gerado": "2026-11-30T22:26+00:00",
  "canal": "Mensageiro de Fé | Orações e Estudos Bíblicos",
- "inscritos": 117,
+ "inscritos": 118,
  "views_total": 16316,
  "videos": 97,
  "periodo_dias": 90,
- "horas_longos": 53.4,
- "views_shorts": 14867,
- "views_longos": 887,
+ "horas_longos": 55.1,
+ "views_shorts": 14923,
+ "views_longos": 968,
  "por_dia": [
   [
    "2026-11-08",
@@ -148,6 +148,13 @@
    293,
    3,
    0
+  ],
+  [
+   "2026-11-28",
+   137,
+   110,
+   0,
+   0
   ]
  ],
  "trafego": [
@@ -158,8 +165,8 @@
   ],
   [
    "SUBSCRIBER",
-   259,
-   147
+   325,
+   188
   ],
   [
    "YT_CHANNEL",
@@ -168,18 +175,18 @@
   ],
   [
    "YT_SEARCH",
-   589,
-   393
+   596,
+   394
   ],
   [
    "RELATED_VIDEO",
-   590,
-   2757
+   603,
+   2781
   ],
   [
    "YT_OTHER_PAGE",
-   37,
-   146
+   40,
+   185
   ],
   [
    "EXT_URL",
@@ -198,8 +205,8 @@
   ],
   [
    "SHORTS",
-   14089,
-   4373
+   14137,
+   4379
   ],
   [
    "SHORTS_CONTENT_LINKS",
@@ -213,8 +220,8 @@
    "titulo": "Se hoje você chegou ao fim do dia sem forças, ouça isto 🙏 #shorts",
    "publicado": "2026-11-30T10:50",
    "dur_s": 16,
-   "views": 116,
-   "likes": 11,
+   "views": 193,
+   "likes": 19,
    "coment": 1,
    "min_assistidos": 0,
    "media_s": 0,
@@ -227,8 +234,8 @@
    "titulo": "As Cartas de Paulo — Ep. 3: Quando Deus Não Tira a Sua Dor (2 Coríntios 12)",
    "publicado": "2026-11-30T10:36",
    "dur_s": 737,
-   "views": 8,
-   "likes": 1,
+   "views": 15,
+   "likes": 2,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -241,7 +248,7 @@
    "titulo": "Se a Sua Alma Está Cansada, Descanse Só em Deus Esta Noite | Salmo 62",
    "publicado": "2026-11-29T23:35",
    "dur_s": 693,
-   "views": 144,
+   "views": 146,
    "likes": 7,
    "coment": 2,
    "min_assistidos": 0,
@@ -283,12 +290,12 @@
    "titulo": "Se Hoje Foi Um Dia Pesado, Agradeça Comigo Antes de Dormir | Salmo 34",
    "publicado": "2026-11-28T23:35",
    "dur_s": 655,
-   "views": 78,
+   "views": 79,
    "likes": 4,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 1,
+   "media_s": 33,
+   "retencao_pct": 5.1,
    "inscritos": 0,
    "shares": 0
   },
@@ -300,9 +307,9 @@
    "views": 59,
    "likes": 2,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 1,
+   "media_s": 14,
+   "retencao_pct": 98.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -314,9 +321,9 @@
    "views": 26,
    "likes": 2,
    "coment": 2,
-   "min_assistidos": 11,
-   "media_s": 227,
-   "retencao_pct": 33.3,
+   "min_assistidos": 52,
+   "media_s": 224,
+   "retencao_pct": 32.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -328,9 +335,9 @@
    "views": 39,
    "likes": 2,
    "coment": 0,
-   "min_assistidos": 2,
-   "media_s": 16,
-   "retencao_pct": 102.4,
+   "min_assistidos": 3,
+   "media_s": 15,
+   "retencao_pct": 99.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -342,9 +349,9 @@
    "views": 34,
    "likes": 1,
    "coment": 2,
-   "min_assistidos": 5,
-   "media_s": 29,
-   "retencao_pct": 40.4,
+   "min_assistidos": 6,
+   "media_s": 27,
+   "retencao_pct": 37.2,
    "inscritos": 0,
    "shares": 0
   },
@@ -356,9 +363,9 @@
    "views": 139,
    "likes": 21,
    "coment": 0,
-   "min_assistidos": 52,
-   "media_s": 67,
-   "retencao_pct": 101.7,
+   "min_assistidos": 55,
+   "media_s": 65,
+   "retencao_pct": 98.7,
    "inscritos": 2,
    "shares": 5
   },
@@ -370,9 +377,9 @@
    "views": 55,
    "likes": 6,
    "coment": 0,
-   "min_assistidos": 3,
-   "media_s": 12,
-   "retencao_pct": 85.5,
+   "min_assistidos": 4,
+   "media_s": 13,
+   "retencao_pct": 92.2,
    "inscritos": 1,
    "shares": 0
   },
@@ -398,9 +405,9 @@
    "views": 154,
    "likes": 5,
    "coment": 0,
-   "min_assistidos": 12,
-   "media_s": 29,
-   "retencao_pct": 38.8,
+   "min_assistidos": 13,
+   "media_s": 28,
+   "retencao_pct": 37.8,
    "inscritos": 1,
    "shares": 0
   },
@@ -413,8 +420,8 @@
    "likes": 2,
    "coment": 0,
    "min_assistidos": 46,
-   "media_s": 245,
-   "retencao_pct": 34.5,
+   "media_s": 226,
+   "retencao_pct": 31.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -437,12 +444,12 @@
    "titulo": "Senhor, Edifica a Minha Casa Esta Noite | Oração Para Dormir Salmo 127",
    "publicado": "2026-11-25T22:01",
    "dur_s": 1195,
-   "views": 87,
+   "views": 88,
    "likes": 2,
    "coment": 0,
-   "min_assistidos": 75,
-   "media_s": 149,
-   "retencao_pct": 12.5,
+   "min_assistidos": 124,
+   "media_s": 158,
+   "retencao_pct": 13.2,
    "inscritos": 1,
    "shares": 0
   },
@@ -497,8 +504,8 @@
    "likes": 2,
    "coment": 0,
    "min_assistidos": 317,
-   "media_s": 231,
-   "retencao_pct": 20.1,
+   "media_s": 228,
+   "retencao_pct": 19.8,
    "inscritos": 0,
    "shares": 1
   },
@@ -594,7 +601,7 @@
    "views": 53,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 167,
+   "min_assistidos": 174,
    "media_s": 416,
    "retencao_pct": 32.8,
    "inscritos": 1,
@@ -637,8 +644,8 @@
    "likes": 0,
    "coment": 0,
    "min_assistidos": 91,
-   "media_s": 190,
-   "retencao_pct": 16.0,
+   "media_s": 184,
+   "retencao_pct": 15.5,
    "inscritos": 0,
    "shares": 1
   },
@@ -703,12 +710,12 @@
    "titulo": "O Pão dos Pobres nas Mãos de Jesus… Ore Isso Antes de Dormir | João 6",
    "publicado": "2026-11-20T10:24",
    "dur_s": 1217,
-   "views": 35,
+   "views": 36,
    "likes": 2,
    "coment": 0,
    "min_assistidos": 104,
-   "media_s": 184,
-   "retencao_pct": 15.2,
+   "media_s": 174,
+   "retencao_pct": 14.4,
    "inscritos": 1,
    "shares": 1
   },
@@ -787,7 +794,7 @@
    "titulo": "O Diabo Citou Este Salmo Para Jesus… Ore Ele Antes de Dormir | Salmo 91",
    "publicado": "2026-11-19T02:38",
    "dur_s": 1247,
-   "views": 138,
+   "views": 141,
    "likes": 3,
    "coment": 2,
    "min_assistidos": 404,
@@ -860,9 +867,9 @@
    "views": 72,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 191,
-   "media_s": 285,
-   "retencao_pct": 24.1,
+   "min_assistidos": 195,
+   "media_s": 284,
+   "retencao_pct": 24.0,
    "inscritos": 2,
    "shares": 1
   },
@@ -927,7 +934,7 @@
    "titulo": "Deus é o nosso refúgio e fortaleza (Salmo 46:1)",
    "publicado": "2026-11-17T00:52",
    "dur_s": 1061,
-   "views": 49,
+   "views": 50,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 152,

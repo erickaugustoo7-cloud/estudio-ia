@@ -1,13 +1,13 @@
 {
- "gerado": "2026-11-30T19:46+00:00",
+ "gerado": "2026-11-30T22:26+00:00",
  "canal": "Antes de Nós",
  "inscritos": 38,
  "views_total": 10877,
  "videos": 21,
  "periodo_dias": 90,
- "horas_longos": 12.0,
- "views_shorts": 6276,
- "views_longos": 139,
+ "horas_longos": 43.5,
+ "views_shorts": 9059,
+ "views_longos": 457,
  "por_dia": [
   [
    "2026-11-19",
@@ -71,42 +71,49 @@
    717,
    4,
    1
+  ],
+  [
+   "2026-11-28",
+   3101,
+   2582,
+   9,
+   2
   ]
  ],
  "trafego": [
   [
    "NO_LINK_OTHER",
-   5,
-   0
+   17,
+   53
   ],
   [
    "SUBSCRIBER",
-   27,
-   40
+   46,
+   53
   ],
   [
    "YT_CHANNEL",
-   7,
-   2
+   26,
+   9
   ],
   [
    "YT_SEARCH",
-   123,
-   105
+   217,
+   138
   ],
   [
    "RELATED_VIDEO",
-   89,
-   559
+   364,
+   2326
   ],
   [
    "YT_OTHER_PAGE",
-   8,
-   2
+   16,
+   38
   ],
   [
    "EXT_URL",
-   4,
+   5,
    15
   ],
   [
@@ -116,8 +123,8 @@
   ],
   [
    "SHORTS",
-   6150,
-   1843
+   8823,
+   2515
   ]
  ],
  "lista": [
@@ -126,8 +133,8 @@
    "titulo": "Acharam uma cobra da época dos dinossauros no meio de uma cidade",
    "publicado": "2026-11-30T14:52",
    "dur_s": 57,
-   "views": 1179,
-   "likes": 42,
+   "views": 1328,
+   "likes": 40,
    "coment": 1,
    "min_assistidos": 0,
    "media_s": 0,
@@ -140,8 +147,8 @@
    "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
    "publicado": "2026-11-29T20:49",
    "dur_s": 62,
-   "views": 313,
-   "likes": 8,
+   "views": 333,
+   "likes": 9,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -154,8 +161,8 @@
    "titulo": "Com 3 anos, esse dinossauro já pesava 400 quilos",
    "publicado": "2026-11-29T14:49",
    "dur_s": 58,
-   "views": 907,
-   "likes": 24,
+   "views": 914,
+   "likes": 25,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -168,12 +175,12 @@
    "titulo": "Esses peixes morreram minutos depois do asteroide #shorts",
    "publicado": "2026-11-28T20:48",
    "dur_s": 12,
-   "views": 647,
+   "views": 649,
    "likes": 3,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 30,
+   "media_s": 8,
+   "retencao_pct": 70.5,
    "inscritos": 0,
    "shares": 0
   },
@@ -185,24 +192,24 @@
    "views": 394,
    "likes": 8,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
-   "shares": 0
+   "min_assistidos": 1869,
+   "media_s": 383,
+   "retencao_pct": 32.9,
+   "inscritos": 2,
+   "shares": 2
   },
   {
    "id": "nracYRjokVE",
    "titulo": "Esse dinossauro tinha um bico igual ao de um pássaro",
    "publicado": "2026-11-28T14:51",
    "dur_s": 66,
-   "views": 1060,
+   "views": 1062,
    "likes": 28,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
+   "min_assistidos": 224,
+   "media_s": 22,
+   "retencao_pct": 33.8,
+   "inscritos": 3,
    "shares": 0
   },
   {
@@ -210,13 +217,13 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 923,
+   "views": 922,
    "likes": 20,
    "coment": 0,
-   "min_assistidos": 13,
-   "media_s": 34,
-   "retencao_pct": 54.1,
-   "inscritos": 0,
+   "min_assistidos": 332,
+   "media_s": 43,
+   "retencao_pct": 69.5,
+   "inscritos": 2,
    "shares": 0
   },
   {
@@ -227,10 +234,10 @@
    "views": 1231,
    "likes": 39,
    "coment": 0,
-   "min_assistidos": 578,
-   "media_s": 56,
-   "retencao_pct": 87.6,
-   "inscritos": 3,
+   "min_assistidos": 651,
+   "media_s": 52,
+   "retencao_pct": 81.4,
+   "inscritos": 4,
    "shares": 0
   },
   {
@@ -241,9 +248,9 @@
    "views": 408,
    "likes": 8,
    "coment": 0,
-   "min_assistidos": 32,
-   "media_s": 15,
-   "retencao_pct": 89.2,
+   "min_assistidos": 46,
+   "media_s": 14,
+   "retencao_pct": 86.3,
    "inscritos": 0,
    "shares": 0
   },
@@ -269,9 +276,9 @@
    "views": 340,
    "likes": 10,
    "coment": 4,
-   "min_assistidos": 98,
-   "media_s": 34,
-   "retencao_pct": 53.2,
+   "min_assistidos": 105,
+   "media_s": 33,
+   "retencao_pct": 51.0,
    "inscritos": 0,
    "shares": 0
   },
@@ -283,9 +290,9 @@
    "views": 1304,
    "likes": 54,
    "coment": 2,
-   "min_assistidos": 427,
+   "min_assistidos": 447,
    "media_s": 32,
-   "retencao_pct": 51.6,
+   "retencao_pct": 52.1,
    "inscritos": 10,
    "shares": 0
   },
@@ -297,9 +304,9 @@
    "views": 718,
    "likes": 6,
    "coment": 0,
-   "min_assistidos": 74,
+   "min_assistidos": 75,
    "media_s": 18,
-   "retencao_pct": 115.8,
+   "retencao_pct": 115.6,
    "inscritos": 1,
    "shares": 0
   },
@@ -311,9 +318,9 @@
    "views": 15,
    "likes": 1,
    "coment": 2,
-   "min_assistidos": 19,
-   "media_s": 182,
-   "retencao_pct": 16.2,
+   "min_assistidos": 39,
+   "media_s": 280,
+   "retencao_pct": 24.9,
    "inscritos": 1,
    "shares": 0
   },
@@ -325,9 +332,9 @@
    "views": 14,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 1,
-   "media_s": 24,
-   "retencao_pct": 41.5,
+   "min_assistidos": 2,
+   "media_s": 31,
+   "retencao_pct": 53.1,
    "inscritos": 0,
    "shares": 0
   },
@@ -340,8 +347,8 @@
    "likes": 0,
    "coment": 0,
    "min_assistidos": 0,
-   "media_s": 15,
-   "retencao_pct": 88.9,
+   "media_s": 19,
+   "retencao_pct": 117.1,
    "inscritos": 0,
    "shares": 0
   },
@@ -353,7 +360,7 @@
    "views": 1272,
    "likes": 39,
    "coment": 0,
-   "min_assistidos": 440,
+   "min_assistidos": 441,
    "media_s": 32,
    "retencao_pct": 52.3,
    "inscritos": 2,
@@ -381,9 +388,9 @@
    "views": 989,
    "likes": 14,
    "coment": 2,
-   "min_assistidos": 184,
+   "min_assistidos": 185,
    "media_s": 19,
-   "retencao_pct": 31.6,
+   "retencao_pct": 31.7,
    "inscritos": 0,
    "shares": 0
   },
@@ -397,7 +404,7 @@
    "coment": 0,
    "min_assistidos": 17,
    "media_s": 12,
-   "retencao_pct": 60.3,
+   "retencao_pct": 61.8,
    "inscritos": 1,
    "shares": 0
   },
