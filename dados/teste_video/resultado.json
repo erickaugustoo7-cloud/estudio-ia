@@ -3,6 +3,18 @@
   "MiniMax/MiniMax-H3",
   "media",
   400,
-  "{\"errors\":{\"code\":400,\"message\":\"size width and height must be in [512, 1536]\"},\"request_id\":\"b36fbe15-583c-40cd-a32a-d2c0451dbf2b\",\"status\":\"FAILED\"}"
+  "{\"errors\":{\"code\":400,\"message\":\"media[0].url: reference must be an HTTP(S) URL on a trusted media host without credentials\"},\"request_id\":\"2925e6d3-a56e-4703-b4b2-a6e031744863\",\"status\":\"FAILED\"}"
+ ],
+ [
+  "Wan-AI/Wan2.2-I2V-A14B",
+  "media",
+  400,
+  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.2-I2V-A14B\"},\"request_id\":\"3ee78021-243c-4fff-b4bf-dac9c9a34f44\",\"status\":\"FAILED\"}"
+ ],
+ [
+  "Wan-AI/Wan2.2-TI2V-5B",
+  "media",
+  400,
+  "{\"errors\":{\"code\":400,\"message\":\"unsupported video model: Wan-AI/Wan2.2-TI2V-5B\"},\"request_id\":\"a44b528e-f517-4610-9f04-058fccb76cb6\",\"status\":\"FAILED\"}"
  ]
 ]
