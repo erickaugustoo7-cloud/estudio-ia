@@ -10,14 +10,10 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q requests
       - run: python ferramentas/teste_video_modelscope.py
-        env:
-          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
-          MODELOS: MiniMax/MiniMax-H3
-      - run: python ferramentas/teste_video_modelscope.py
         continue-on-error: true
         env:
           MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
-          MODELOS: MiniMax/MiniMax-H3
+          MODELOS: MiniMax/MiniMax-H3,Wan-AI/Wan2.2-I2V-A14B,Wan-AI/Wan2.2-TI2V-5B
           BASE: https://api-inference.modelscope.ai
       - name: Guardar resultado
         if: always()
