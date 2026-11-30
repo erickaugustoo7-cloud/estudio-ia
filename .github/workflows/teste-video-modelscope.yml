@@ -13,7 +13,8 @@ jobs:
         continue-on-error: true
         env:
           MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
-          MODELOS: MiniMax/MiniMax-H3,Wan-AI/Wan2.2-I2V-A14B,Wan-AI/Wan2.2-TI2V-5B
+          MODELOS: MiniMax/MiniMax-H3
+          URL_IMG: https://raw.githubusercontent.com/erickaugustoo7-cloud/estudio-ia/main/dados/teste_video/entrada.jpg
           BASE: https://api-inference.modelscope.ai
       - name: Guardar resultado
         if: always()

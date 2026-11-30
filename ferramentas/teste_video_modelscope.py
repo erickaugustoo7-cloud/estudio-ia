@@ -12,7 +12,7 @@ prompt = "2D cartoon animation, the cartoon boy waves his hand and smiles, gentl
 log = []
 for modelo in os.getenv("MODELOS", "Wan-AI/Wan2.2-I2V-A14B,Wan-AI/Wan2.2-TI2V-5B,Wan-AI/Wan2.1-I2V-14B-480P,MiniMax/MiniMax-H3").split(","):
     for campo in ("media",):
-        corpo = {"model": modelo, "prompt": prompt, "media": [{"type": "image", "url": b64}], "size": os.getenv("TAM", "1024x576"), "duration": 5}
+        corpo = {"model": modelo, "prompt": prompt, "media": [{"type": "image", "url": os.getenv("URL_IMG", b64)}], "size": os.getenv("TAM", "1024x576"), "duration": 5}
         r = requests.post(f"{B}/v1/videos/generations", headers={**H, "X-ModelScope-Async-Mode": "true"}, data=json.dumps(corpo), timeout=60)
         print(modelo, campo, r.status_code, r.text[:300]); log.append([modelo, campo, r.status_code, r.text[:300]])
         if r.status_code != 200 or "task_id" not in r.text:
