@@ -1,0 +1,501 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "titulo": "Oração para dormir: Jesus olhou para ele e o amou. Ele foi embora (Marcos 10:17-27)",
+ "titulo_youtube": "Se Você Se Afastou de Deus, Ele Ainda Te Olha Com Amor | Marcos 10",
+ "gancho_tela": "Jesus o amou. Mesmo assim, ele foi embora",
+ "referencia": "Marcos 10:17-27",
+ "cena_capa": 48,
+ "texto_capa": [
+  "ELE AINDA",
+  "*TE AMA",
+  "MESMO LONGE"
+ ],
+ "selo_capa": "Oração da noite",
+ "capa_prompt": "a Brazilian woman in her forties sitting by a window at night, hands together praying, a single warm lamp lighting the dark room, eyes closed, gentle tearful smile of relief, cinematic photo",
+ "legenda": "\"E Jesus, olhando para ele, o amou\" (Marcos 10:21). Esta oração para dormir é a versão completa do Short \"Jesus olhou para ele e o amou. Ele foi embora\": a história do homem rico que correu até Jesus e saiu triste, e o que Jesus fez logo depois que ele virou as costas. Depois oramos juntos por quem se afastou de Deus, pelo que seguramos com força, pela família e por quem sente que é tarde demais. Escreva nos comentários \"eu voltei\" e o seu pedido de oração. 🙏",
+ "hashtags": [
+  "#Marcos10",
+  "#OraçãoParaDormir",
+  "#AmorDeDeus",
+  "#Fé",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Marcos 10:17-27 — Almeida (conferido em churchofjesuschrist.org/study/scriptures/nt/mark/10?lang=por e biblestudytools.com/aa/marcos/10-21 e 10-27)",
+  "ἐμβλέψας (emblépsas, Strong 1689): no evangelho de Marcos só em 10:21 e 10:27 (concordância em biblehub.com/greek/emblepsas_1689.htm)",
+  "'o amou' registrado só por Marcos (Ellicott: 'narrated by St. Mark only'; biblehub.com/commentaries/mark/10-21.htm); paralelos em Mateus 19:16-26 e Lucas 18:18-27",
+  "Mateus 6:21; Jeremias 31:3; Romanos 5:8; 1 João 4:19; Salmo 4:8 — Almeida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O homem que foi embora"
+  },
+  {
+   "cena": 3,
+   "titulo": "Ele correu e se ajoelhou"
+  },
+  {
+   "cena": 8,
+   "titulo": "Jesus olhou para ele e o amou"
+  },
+  {
+   "cena": 16,
+   "titulo": "Oração de quem se afastou"
+  },
+  {
+   "cena": 22,
+   "titulo": "Pelo que eu seguro com força"
+  },
+  {
+   "cena": 27,
+   "titulo": "Pela mente, saúde e sustento"
+  },
+  {
+   "cena": 32,
+   "titulo": "Pela família que se afastou"
+  },
+  {
+   "cena": 35,
+   "titulo": "Quando parece tarde demais"
+  },
+  {
+   "cena": 40,
+   "titulo": "O que Jesus fez depois"
+  },
+  {
+   "cena": 49,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 53,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 42,
+  "o_que": "a palavra grega do olhar de amor (emblépsas) aparece só duas vezes em Marcos: quando Jesus olhou para o homem e o amou (10:21) e logo depois que ele foi embora, quando Jesus fixou os olhos nos discípulos e disse 'para Deus todas as coisas são possíveis' (10:27); e só Marcos registrou 'o amou'"
+ },
+ "short_isca": {
+  "cenas": [
+   48
+  ],
+  "texto_topo": "SE AFASTOU DE DEUS?",
+  "titulo": "Se você se afastou de Deus, ouça isto 🙏",
+  "hashtags": [
+   "amordedeus",
+   "oracao",
+   "consolo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Jesus olhou para um homem e o amou. E ele foi embora. Talvez você também tenha se afastado. E esteja deitado agora achando que Jesus desistiu de você.",
+   "prompt_imagem": "golden sunrise over a calm sea with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo esta noite. Primeiro eu vou te contar o que aconteceu naquela estrada. Depois vamos orar juntos. E no fim eu vou te mostrar um detalhe escondido no grego desta história: o que Jesus fez logo depois que o homem foi embora.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Respire devagar. Você não precisa estar perto de Deus para ouvir isto. Só precisa vir do jeito que está.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Jesus estava saindo para o caminho. E Marcos conta que um homem veio correndo, se ajoelhou diante dele e perguntou: \"Bom Mestre, que farei para herdar a vida eterna?\"",
+   "prompt_imagem": "a long dirt road through golden wheat fields at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele saiu de casa naquela manhã cheio de perguntas. Talvez já tivesse ouvido falar de Jesus. Das curas, das palavras, do jeito como Ele olhava as pessoas. E não aguentou esperar.",
+   "prompt_imagem": "morning mist rising from a quiet green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare. Ele não chegou devagar. Ele correu. Um homem de muitas posses, ajoelhado na poeira da estrada. Por fora ele tinha tudo. Por dentro, faltava alguma coisa, e ele sabia.",
+   "prompt_imagem": "a quiet green valley with a small stream at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mateus conta que ele era jovem. Lucas o chama de príncipe. Rico, jovem e importante. E mesmo assim, inquieto.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Jesus lembrou os mandamentos: não matarás, não furtarás, honra teu pai e tua mãe. E ele respondeu: \"Mestre, tudo isso guardei desde a minha mocidade.\"",
+   "prompt_imagem": "rolling green hills under a soft pink dawn sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E então vem uma das frases mais bonitas dos Evangelhos. Marcos, capítulo dez, versículo vinte e um: \"E Jesus, olhando para ele, o amou.\"",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Antes de qualquer resposta. Antes de saber o que ele ia decidir. Jesus olhou para ele… e o amou. O amor veio primeiro.",
+   "prompt_imagem": "sunbeams through tall trees in an ancient forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E disse: \"Falta-te uma coisa: vai, vende tudo quanto tens, e dá-o aos pobres, e terás um tesouro no céu; e vem, segue-me.\"",
+   "prompt_imagem": "a calm turquoise sea over white sand at midday",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Não era um castigo. Era um convite. Jesus não queria tirar algo dele. Queria tirar o peso que o impedia de caminhar junto.",
+   "prompt_imagem": "a gentle river winding through a green meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas a Bíblia diz: \"ele, pesaroso com essa palavra, retirou-se triste, porque possuía muitas propriedades.\" Ele foi embora. Triste. Com tudo nas mãos… e o coração vazio.",
+   "prompt_imagem": "an empty beach at dusk with long shadows and grey clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Talvez o que você segura não seja dinheiro. Talvez seja uma mágoa. Um orgulho. Um medo. Um jeito antigo de viver. Ou só o cansaço de tentar e falhar.",
+   "prompt_imagem": "autumn leaves floating on a still dark pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E talvez, como aquele homem, você tenha dado as costas e ido embora triste. Achando que o olhar de Jesus ficou para trás.",
+   "prompt_imagem": "a foggy road disappearing into soft morning mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se essa história está falando com você, inscreva-se no canal agora, para orarmos juntos toda noite. E fica comigo, porque o que Jesus fez depois muda tudo.",
+   "prompt_imagem": "an old olive grove on a hillside at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora feche os olhos. Coloque a mão no peito. Respire fundo… solte o ar devagar. E repita comigo, no seu coração.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor Jesus… eu não vou fingir que estou perto. Faz tempo que eu me afastei. Não foi de uma vez. Foi aos poucos. Um dia sem orar virou uma semana. Uma semana virou um ano.",
+   "prompt_imagem": "gentle rain over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu fui embora triste, como aquele homem. Com as mãos cheias de coisas que eu não quis soltar. E hoje, à noite, eu sinto o vazio que ficou.",
+   "prompt_imagem": "a lone tree on a hill under a cloudy evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas a Tua Palavra diz que Tu olhaste para ele e o amaste. Então eu creio que Tu também olhas para mim assim. Não com raiva. Com amor.",
+   "prompt_imagem": "soft clouds glowing pink over a quiet bay",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Aqui eu estou, Senhor. Do jeito que eu estou. Sem máscara. Sem desculpa. Só voltando.",
+   "prompt_imagem": "candle-like warm sunset light over calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Guarde essa palavra, olhando. Ela vai aparecer de novo nesta história, num lugar que quase ninguém percebe. Já vamos chegar lá.",
+   "prompt_imagem": "a lighthouse beam over a calm sea at dusk seen from far away",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, Tu disseste: falta-te uma coisa. Eu sei o que eu seguro com força. Tu também sabes. Aquilo que eu chamo de segurança… e que, no fundo, me prende.",
+   "prompt_imagem": "a mountain stream flowing over smooth stones",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pode ser o dinheiro que nunca parece suficiente. A conta atrasada que me tira o sono. O trabalho que ocupou o lugar de tudo. Eu abro as mãos agora. Toma, Senhor.",
+   "prompt_imagem": "a wheat field moving in the wind at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pode ser uma mágoa. Alguém que me feriu, e eu guardei como quem guarda um tesouro. Eu não quero mais carregar isso. Eu solto essa pessoa nas Tuas mãos.",
+   "prompt_imagem": "a peaceful lake with water lilies in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pode ser o orgulho de achar que eu dou conta sozinho. Eu não dou, Senhor. Eu estou cansado. Ensina-me a depender de Ti outra vez.",
+   "prompt_imagem": "a quiet snowy forest under a soft blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "A Tua Palavra diz: \"onde estiver o vosso tesouro, aí estará também o vosso coração.\" Mateus, seis, vinte e um. Que o meu tesouro seja Tu.",
+   "prompt_imagem": "a starry night sky over a desert of sand dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, esta noite eu também Te entrego a minha mente. Os pensamentos que não param. A ansiedade que aperta o peito quando apago a luz. Acalma o meu coração.",
+   "prompt_imagem": "a calm lagoon at blue hour with still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E Te entrego o meu corpo cansado. A dor que eu sinto e não conto para ninguém. O exame que ainda não saiu. Tu me conheces por dentro, como conheceste aquele homem. Cuida de mim.",
+   "prompt_imagem": "a gentle waterfall in a mossy green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelo meu trabalho e pelo meu sustento, Senhor. Que eu trabalhe com as mãos abertas, sem medo de faltar. Tu sabes do que eu preciso amanhã. Eu descanso nisso.",
+   "prompt_imagem": "a golden field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Sabe, aquele homem tinha muitas propriedades, mas não tinha paz. Talvez você tenha pouco… e ainda assim possa ter o que ele não teve: Jesus olhando para você, e você ficando.",
+   "prompt_imagem": "clouds drifting slowly over a mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo mais uma vez. Aquele homem saiu triste… mas a história não termina com ele indo embora. Termina com um olhar. Daqui a pouco você vai entender.",
+   "prompt_imagem": "a calm river reflecting the evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, agora eu Te entrego a minha casa. Quem eu amo e também se afastou de Ti. Meu filho, minha filha, meu marido, minha esposa, meus pais.",
+   "prompt_imagem": "a flower meadow with soft morning sunlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se eles foram embora tristes, como aquele jovem, olha para eles do mesmo jeito que olhaste para ele. Com amor. E traz cada um de volta, no Teu tempo.",
+   "prompt_imagem": "rolling hills covered in green tea fields under mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem alguém assim no coração, escreva o nome dessa pessoa nos comentários. Eu vou orar por ela. E pelo seu pedido também.",
+   "prompt_imagem": "a calm ocean horizon under a soft pastel sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, a vergonha me diz que é tarde. Que eu fui embora vezes demais. Que eu conheço a Tua voz e mesmo assim virei as costas.",
+   "prompt_imagem": "dark storm clouds slowly parting over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas a Tua Palavra diz: \"Com amor eterno te amei; por isso, com benignidade te atraí.\" Jeremias, trinta e um, três. Eterno. Não acaba quando eu me afasto.",
+   "prompt_imagem": "a rainbow over a misty mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E diz mais: \"Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda pecadores.\" Romanos, cinco, oito. Ainda pecadores. Ainda longe.",
+   "prompt_imagem": "sunrise light spreading over a calm lake with fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não preciso me arrumar primeiro para Tu me amares. O Teu amor veio antes. Como naquela estrada. Antes da minha resposta.",
+   "prompt_imagem": "a forest path covered in golden autumn leaves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora presta atenção, porque eu vou te mostrar o que aconteceu depois que o homem virou as costas… e o detalhe que quase ninguém percebe.",
+   "prompt_imagem": "the last light of day over a quiet ocean bay",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Quando ele foi embora, Jesus olhou em redor e disse aos discípulos: \"Quão dificilmente entrarão no reino de Deus os que têm riquezas!\"",
+   "prompt_imagem": "waves gently rolling onto a rocky shore at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Disse que era mais fácil um camelo passar pelo fundo de uma agulha. Os discípulos se assustaram e perguntaram: \"Quem poderá, pois, salvar-se?\"",
+   "prompt_imagem": "a desert canyon at sunset with warm orange light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E aqui está o detalhe que eu prometi. Marcos usa uma palavra grega para aquele olhar de amor: emblépsas. Um olhar fixo, demorado, de quem olha por dentro.",
+   "prompt_imagem": "a clear night sky full of stars over a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Essa palavra aparece só duas vezes no evangelho de Marcos. A primeira, quando Jesus olhou para aquele homem e o amou.",
+   "prompt_imagem": "morning sun breaking through clouds over green mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A segunda, logo depois que ele foi embora. Jesus fixou os olhos nos discípulos e disse: \"Para os homens é impossível, mas não para Deus, porque para Deus todas as coisas são possíveis.\"",
+   "prompt_imagem": "golden sunbeams over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Entendeu? O mesmo olhar. A história não termina com as costas daquele homem. Termina com Jesus olhando e dizendo: para Deus, nada é impossível.",
+   "prompt_imagem": "a waterfall glowing in golden evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E tem mais. Só Marcos guardou a frase \"o amou\". Mateus e Lucas contam a mesma história, mas foi Marcos quem registrou que Jesus amou aquele homem.",
+   "prompt_imagem": "a quiet river at sunrise with mist over the water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Jesus amou quem foi embora. E a Bíblia não conta o fim daquele homem. A última palavra sobre ele ficou com Deus. Para Deus, todas as coisas são possíveis.",
+   "prompt_imagem": "a field of sunflowers under a bright blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você se afastou de Deus, ouça isto: Ele não parou de olhar para você. O mesmo olhar que te amou antes é o que te espera agora. Ainda dá para voltar.",
+   "prompt_imagem": "sunrise over the ocean with soft pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora respire devagar e só escute. \"Nós o amamos a ele porque ele nos amou primeiro.\" Primeira de João, quatro, dezenove.",
+   "prompt_imagem": "a calm mountain lake at twilight with soft reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Salmo quatro, oito.",
+   "prompt_imagem": "a moonlit beach with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Solte os ombros. Solte as mãos. O que você segurava com força, deixe com Ele esta noite. Você não precisa carregar nada até amanhã.",
+   "prompt_imagem": "a starry sky over a quiet pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Senhor, porque me amaste antes da minha resposta. Obrigado porque o Teu olhar não ficou para trás. Esta noite, eu volto para casa.",
+   "prompt_imagem": "soft fog over a calm river at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Se esta oração tocou você, escreva nos comentários \"eu voltei\" e o seu pedido de oração. Eu leio e oro por cada um.",
+   "prompt_imagem": "a peaceful lake under the northern lights",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Inscreva-se no canal, para orarmos juntos de novo amanhã à noite. Você não precisa estar perto para voltar. Só precisa voltar.",
+   "prompt_imagem": "the milky way over calm mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Durma em paz. O mesmo Jesus que olhou para aquele homem e o amou está olhando para você esta noite. Você não está sozinho. Em nome de Jesus, amém.",
+   "prompt_imagem": "a calm sea under a crescent moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  }
+ ]
+}
