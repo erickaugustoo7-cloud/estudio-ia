@@ -46,7 +46,7 @@ pend = {"mensageiro": 0, "antes_de_nos": 0, "curioso": 0}
 fila, recentes_aprov = [], []
 for i in abertas:
     labs = [l["name"] for l in i.get("labels", [])]
-    c = "antes_de_nos" if "canal:antes_de_nos" in labs else "curioso" if "canal:espaco" in labs else "mensageiro"
+    c = "antes_de_nos" if "canal:antes_de_nos" in labs else "e_se" if "canal:e_se" in labs else "curioso" if "canal:espaco" in labs else "mensageiro"
     t = re.sub(r"^\[[^\]]+\]\s*", "", i["title"])
     if "fila" in labs:
         fila.append({"n": i["number"], "titulo": t[:70], "canal": c})
@@ -59,7 +59,7 @@ desde = (AGORA - timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M:%SZ")
 publicados = []
 for i in gh(f"repos/{REPO}/issues?state=closed&labels=publicado&sort=updated&direction=desc&per_page=30&since={desde}") or []:
     labs = [l["name"] for l in i.get("labels", [])]
-    c = "antes_de_nos" if "canal:antes_de_nos" in labs else "curioso" if "canal:espaco" in labs else "mensageiro"
+    c = "antes_de_nos" if "canal:antes_de_nos" in labs else "e_se" if "canal:e_se" in labs else "curioso" if "canal:espaco" in labs else "mensageiro"
     publicados.append({"n": i["number"], "titulo": re.sub(r"^\[[^\]]+\]\s*", "", i["title"])[:70], "canal": c,
                        "quando": i.get("closed_at")})
 

@@ -99,8 +99,23 @@ Pessoas pré-históricas realistas são PERMITIDAS e desejadas quando a descriç
 Responda só JSON: {{"ok": true/false, "motivo": "curto, em português", "novo_prompt": "prompt corrigido em inglês, se reprovou"}}"""
 
 
+PERGUNTA_DESENHO = """Você é o controle de qualidade de um canal de vídeos explicativos em DESENHO 2D (cartum de traço grosso,
+cores fortes, personagens simples de cabeça redonda). Canal: {canal}.
+Trecho narrado nesta cena: "{trecho}"
+Descrição pedida para a imagem: "{prompt}"
+Mundo e regras: {epoca}. {regras}
+Responda com rigor, item por item:
+1. A imagem é um DESENHO 2D no estilo pedido (não foto, não 3D realista)? Se não for, reprove.
+2. Texto, letras, números, logotipos ou marca d'água desenhados na imagem? Reprove.
+3. Personagens com corpo quebrado (membros a mais, fundidos, cabeça cortada, rosto borrado)? Reprove.
+4. A cena mostra o que o trecho conta (ação, lugar, emoção)? Reprove só se estiver claramente diferente.
+5. Algo impróprio para todas as idades (sangue, violência gráfica, sensualidade)? Reprove.
+Responda só JSON: {{"ok": true/false, "motivo": "curto, em português", "novo_prompt": "prompt corrigido em inglês, se reprovou"}}"""
+
+
 def _avaliar(chave, canal, cena, img, rigoroso=False) -> dict:
-    modelo_pergunta = PERGUNTA_STOCK if cena.get("stock") else PERGUNTA_DOCUMENTARIO if canal.get("documentario") else \
+    modelo_pergunta = PERGUNTA_STOCK if cena.get("stock") else PERGUNTA_DESENHO if canal.get("desenho") else \
+        PERGUNTA_DOCUMENTARIO if canal.get("documentario") else \
         PERGUNTA_NOVELA if canal.get("moderno") else (PERGUNTA_RIGOROSA if rigoroso else PERGUNTA)
     texto = modelo_pergunta.format(canal=canal["nome"], trecho=cena.get("trecho", ""),
                             epoca=cena.get("epoca_imagem") or canal.get("epoca_imagem", "a da narração"),

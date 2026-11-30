@@ -1,0 +1,464 @@
+{
+ "canal": "e_se",
+ "titulo": "E se a Terra parasse de girar?",
+ "titulo_youtube": "E Se a Terra Parasse de Girar? O Que Aconteceria Com Você",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "imagens",
+ "texto_capa": [
+  "E SE",
+  "A TERRA",
+  "*PARASSE?"
+ ],
+ "selo_capa": "E Se…?",
+ "cena_capa": 0,
+ "capa_prompt": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on the right side on top of a small cartoon planet Earth that has a big red brake lever, his hair and shirt blown sideways by wind, terrified funny face, trees and a little house flying past, bright orange sunset sky, left half of the image simple sky for the title",
+ "estilo_imagem": "flat 2D cartoon illustration, thick clean black outlines, bold saturated colors, simple webcomic style, round-headed characters with big white eyes and dot pupils, thin stick-like limbs, soft cel shading, clean vector look, horizontal 16:9, no text, no letters, no numbers",
+ "prefixo_imagem": "cartoon illustration:",
+ "epoca_imagem": "present-day Earth drawn as a playful 2D cartoon world",
+ "epoca_curta": "cartoon world",
+ "estilo_voz": "narradora animada, bem-humorada e curiosa, ritmo de conversa",
+ "legenda": "Hoje o chão embaixo dos seus pés anda a uns 1.670 km/h no Equador. E se a Terra parasse? Neste vídeo: o primeiro segundo (vento quatro vezes mais forte que o recorde mundial), a primeira hora (oceanos correndo para o leste) e o que aconteceria se ela freasse devagar — dias de seis meses, um supercontinente no Equador e o Brasil no meio dele. E no fim: a Terra já está freando de verdade.\n\nQual \"e se\" você quer ver no próximo vídeo? Escreva nos comentários.",
+ "hashtags": [
+  "#ese",
+  "#curiosidades",
+  "#ciência",
+  "#terra",
+  "#planeta",
+  "#desenho",
+  "#espaço"
+ ],
+ "fontes": [
+  "Esri ArcUser — Witold Fraczek, 'If the Earth Stood Still: Modeling the Absence of Centrifugal Force' (1.667 km/h no Equador; diferença de 21,4 km; oceanos migram para os polos; megacontinente equatorial): https://www.esri.com/news/arcuser/0610/nospin.html",
+  "Mapas Milhaud — Canadá, Alasca, Rússia, Europa e Argentina submersos; fundos dos oceanos sobem: https://mapasmilhaud.com/en/curious-maps/map-of-the-world-if-the-earth-stopped-spinning-2010/",
+  "Popular Science (2010) — vales secos onde eram o Atlântico e o Pacífico; planeta mais esférico: https://www.popsci.com/science/article/2010-07/what-would-earth-look-if-it-stopped-spinning",
+  "IFLScience (2024) — ventos 4x o recorde de 408 km/h; Terra 21 km mais larga no Equador; um dia por ano: https://www.iflscience.com/what-if-the-earth-abruptly-stopped-spinning-74983",
+  "Astronomy (fev/2026) — 1.668 km/h no Equador; fórmula V = 1.036 cos(latitude) mph: https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/",
+  "Maptive — 0,3% de redução do peso no Equador: https://www.maptive.com/what-would-happen-if-the-earth-stopped-rotating/",
+  "Meyers & Malinverno (2018), PNAS — dia de ~18 h há 1,4 bilhão de anos; Lua se afasta 3,82 cm/ano: https://www.sciencedaily.com/releases/2018/06/180604151200.htm",
+  "Discover — dia aumenta ~2 milissegundos a cada 100 anos: https://www.discovermagazine.com/the-moons-gradual-retreat-is-lengthening-earth-days-37502"
+ ],
+ "short_isca": {
+  "texto_topo": "E SE A TERRA PARASSE?",
+  "titulo": "E se a Terra parasse de girar agora?",
+  "hashtags": [
+   "ese",
+   "curiosidades",
+   "ciencia"
+  ],
+  "cenas": [
+   7,
+   8,
+   12
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 50,
+  "o_que": "A Terra já está freando: a Lua alonga o dia ~2 ms por século; há 1,4 bilhão de anos o dia tinha ~18 h"
+ },
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "A pergunta"
+  },
+  {
+   "cena": 6,
+   "titulo": "O primeiro segundo"
+  },
+  {
+   "cena": 16,
+   "titulo": "A primeira hora"
+  },
+  {
+   "cena": 24,
+   "titulo": "Dias de seis meses"
+  },
+  {
+   "cena": 34,
+   "titulo": "O novo mapa do mundo"
+  },
+  {
+   "cena": 44,
+   "titulo": "Um planeta sem furacões"
+  },
+  {
+   "cena": 50,
+   "titulo": "A Terra já está freando"
+  },
+  {
+   "cena": 56,
+   "titulo": "Fim"
+  }
+ ],
+ "cenas": [
+  {
+   "trecho": "E se a Terra parasse de girar? Agora. Neste segundo.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on top of a small cartoon planet Earth that has a big red brake lever, looking shocked, starry space background",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Parece uma pergunta boba, porque a gente nem sente a Terra girar. Mas ela gira. E gira muito rápido.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs lying on green grass looking up at a blue sky with fluffy clouds, calm and bored expression",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Aqui na linha do Equador, o chão embaixo dos seus pés anda a uns mil seiscentos e setenta quilômetros por hora.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on a big spinning cartoon globe with a dotted equator line, wind lines around him, surprised face",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Isso é mais rápido do que um avião, e você não sente nada. E no final eu vou te contar algo que quase ninguém sabe: a Terra já está freando. De verdade.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs sitting on the surface of a cartoon Earth like a passenger, a cartoon airliner flying slower behind him, funny worried face",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Hoje eu vou te mostrar o que aconteceria no primeiro segundo, na primeira hora e no primeiro ano de uma Terra parada. E vou te dizer onde o Brasil ia parar nessa história.",
+   "prompt_imagem": "three cartoon panels side by side showing a clock, an hourglass and a calendar, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs pointing at them like a teacher",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então aperte o cinto. Vamos parar o planeta.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs buckling a cartoon seat belt while sitting on top of the Earth, determined face, a big red brake lever next to him",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pense num ônibus que freia de repente. O ônibus para, mas você continua indo para a frente.",
+   "prompt_imagem": "inside a cartoon city bus braking hard, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs and cartoon passengers flying forward holding the poles, funny expressions",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com a Terra seria igual. O planeta para, mas tudo que está em cima dele continua andando, na mesma velocidade de antes.",
+   "prompt_imagem": "a cartoon Earth that has stopped with a big STOP-like red sign shape without letters, houses and trees sliding sideways off the surface, motion lines",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No Equador, isso quer dizer pessoas, carros e casas indo para o leste a mais de mil e seiscentos quilômetros por hora.",
+   "prompt_imagem": "cartoon houses, cars and trees flying sideways in a straight line across a tropical landscape, strong motion lines, no gore, comedic",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Aqui no Brasil, que fica perto do Equador, a velocidade passaria fácil dos mil e quinhentos quilômetros por hora.",
+   "prompt_imagem": "cartoon map of South America from above with big swooshing arrows pointing east, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding on to a palm tree horizontally like a flag",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Se esse vídeo já te deixou com um frio na barriga, se inscreva no canal agora, porque a parte mais estranha ainda nem começou.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs giving a thumbs up and winking, standing next to a big glowing red round button with a white bell shape, no letters",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas o pior não seria o chão. Seria o ar. A atmosfera não para junto com o planeta.",
+   "prompt_imagem": "cartoon sky with huge swirling wind streaks, clouds being torn sideways, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding his hair down with both hands",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O vento mais forte já medido na Terra chegou a uns quatrocentos e oito quilômetros por hora, numa ilha da Austrália.",
+   "prompt_imagem": "a small cartoon island with palm trees bent completely sideways by wind, a cartoon weather station with spinning cups",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O vento de uma Terra parada seria umas quatro vezes mais rápido que esse recorde. No mundo inteiro, ao mesmo tempo.",
+   "prompt_imagem": "cartoon planet Earth seen from space completely wrapped in giant white wind swirls, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs floating nearby with mouth wide open",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele arrancaria árvores, prédios e até a camada de solo. Só ficaria o que está preso na rocha.",
+   "prompt_imagem": "cartoon landscape scraped down to bare grey rock, a single sturdy rock arch still standing, leaves and planks flying away",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Porque logo depois do vento vem a água.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs turning around slowly toward the horizon where a dark blue wall of water is rising, suspense",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os oceanos também estavam girando junto com a Terra. Quando ela para, toda essa água continua indo para o leste.",
+   "prompt_imagem": "cartoon ocean seen from above with the whole sea moving sideways in huge rolling waves, arrows of motion",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado seriam ondas muito maiores que qualquer tsunami da história, passando por cima dos continentes.",
+   "prompt_imagem": "a gigantic cartoon wave towering over a tiny cartoon coastal city, foam and spray, no people visible",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Terremotos também apareceriam, porque a própria crosta do planeta levaria um tranco enorme.",
+   "prompt_imagem": "cartoon ground cracking in zigzag lines, cartoon mountains shaking with wobble lines, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs jumping in the air surprised",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em poucas horas, a superfície da Terra ficaria irreconhecível. Florestas, cidades e praias, tudo raspado e misturado pela água e pelo vento.",
+   "prompt_imagem": "cartoon planet Earth from space looking messy and brown with swirling grey clouds, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs in a tiny spacesuit floating and facepalming",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então vamos ser justos com a pergunta. Uma parada de repente é praticamente impossível. Não existe força no Sistema Solar para frear a Terra num segundo.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs trying to stop a giant spinning cartoon Earth with his hands, sliding and failing, funny effort",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A pergunta mais interessante é outra: e se ela fosse freando devagar, ao longo de anos, até parar?",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs sitting and thinking with a hand on his chin, a thought bubble showing a slowly turning globe with a snail on top",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nesse caso, ninguém sairia voando. Mas o planeta mudaria tanto que o mapa do mundo ficaria de cabeça para baixo.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding a cartoon world map upside down with a confused face, question marks floating above",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E tudo começa com uma coisa que você nunca percebeu: a Terra não é uma bola perfeita.",
+   "prompt_imagem": "a cartoon Earth slightly squashed like a ball being pressed from top and bottom, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs measuring it with a giant tape measure",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Primeiro, o dia e a noite. Hoje o Sol nasce e se põe porque a Terra gira em torno de si mesma, uma volta completa mais ou menos a cada vinte e quatro horas.",
+   "prompt_imagem": "cartoon sunrise over green hills with the sun peeking, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs stretching his arms after waking up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Sem girar, o único movimento que sobra é a volta ao redor do Sol, que leva um ano.",
+   "prompt_imagem": "cartoon solar system diagram: a smiling-free plain yellow sun in the center and a small Earth on a dotted circle path, simple and clean",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então um dia completo duraria um ano inteiro. Seis meses de Sol direto. Seis meses de noite sem fim.",
+   "prompt_imagem": "split cartoon scene: left half bright scorching desert day, right half dark starry frozen night, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing exactly on the border",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Do lado de dia, o calor iria se acumulando por meses, como um carro estacionado no sol que nunca vai embora. Do lado da noite, o frio também iria se acumulando, mês após mês, sem nenhum raio de sol para esquentar.",
+   "prompt_imagem": "left: cartoon cracked dry ground with a thermometer bursting at the top; right: cartoon snowy ice field with a frozen thermometer; no numbers",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Imagine passar o seu aniversário, o Natal e as férias inteiras sem ver o Sol se pôr uma única vez.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs at a birthday party under a blazing sun wearing sunglasses and sweating, a melting cake on the table",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o ar quente de um lado tentando correr para o lado frio criaria ventos fortes e constantes.",
+   "prompt_imagem": "cartoon globe with big curved arrows flowing from a red hot side to a blue cold side, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs leaning against the wind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Seu peso também mudaria um pouquinho. A rotação faz você pesar uns três décimos por cento menos no Equador.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on a cartoon bathroom scale with a surprised face, the needle moving slightly, no numbers",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com a Terra parada, você ficaria um tiquinho mais pesado. Pequeno demais para sentir, mas os aparelhos de medida perceberiam.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs trying to jump and barely leaving the ground, comedic, a tiny cartoon scientist instrument blinking beside him",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas a mudança mais impressionante seria a dos oceanos.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs on a small boat in the middle of a calm blue cartoon ocean looking down at the water curiously",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E é aqui que entra aquela história da Terra não ser uma bola perfeita.",
+   "prompt_imagem": "a cartoon Earth cut in half showing it wider in the middle like a pumpkin, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs pointing at the bulge",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por causa da rotação, a Terra é mais larga na linha do Equador. A diferença chega a uns vinte e um quilômetros.",
+   "prompt_imagem": "cartoon Earth with a belt around its middle that looks too tight, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs trying to close the belt buckle",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os oceanos também fazem uma barriga ali. A rotação empurra a água para o meio do planeta.",
+   "prompt_imagem": "cartoon cross-section of Earth with blue water piled up thicker in the middle like a water belt",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um analista de mapas da empresa Esri, chamado Witold Fraczek, fez a conta no computador: o que acontece com essa água se a Terra parar?",
+   "prompt_imagem": "a cartoon map scientist at a desk with three computer monitors showing colorful globes, glasses, focused, simple style",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A resposta é surpreendente. A água iria escorrer do Equador para os polos.",
+   "prompt_imagem": "cartoon globe with blue water flowing from the middle toward the top and bottom like two waterfalls, arrows",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No fim, o planeta teria dois oceanos gigantes, um em cima e um embaixo, e um único continente enorme dando a volta pelo meio.",
+   "prompt_imagem": "cartoon globe with a huge brown-green continent wrapped around the middle like a belt and blue oceans covering the top and bottom",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pelo modelo, quase todo o Canadá, a Rússia, a Europa e a Argentina ficariam debaixo d'água.",
+   "prompt_imagem": "cartoon world map where the northern lands and the far south are covered by blue water, small cartoon fish swimming over them",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Já o fundo do Atlântico e do Pacífico perto do Equador viraria terra seca, com vales gigantescos onde antes havia mar.",
+   "prompt_imagem": "cartoon dry ocean floor canyon with old shells, coral and a sunken ship sitting on sand in the sun, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs walking through it amazed",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o Brasil? O Brasil fica perto do Equador. Então, em vez de afundar, ele ficaria bem no meio desse supercontinente, cercado de terra nova por todos os lados.",
+   "prompt_imagem": "cartoon map of the new equatorial supercontinent with South America in the middle, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs planting a small green-and-yellow flag without symbols",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo esse modelo, daria para atravessar a pé do Nordeste até a África, por onde hoje passam navios no meio do oceano. Uma caminhada longa, mas sem precisar de barco.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs with a backpack hiking across a vast dry valley, far away a cartoon savanna with an elephant and a baobab tree",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Depois de muito tempo, até a rocha iria se acomodando, e a Terra ficaria cada vez mais redonda.",
+   "prompt_imagem": "a cartoon Earth slowly becoming a perfect sphere, before-and-after arrows, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs polishing it with a cloth",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tem mais uma consequência curiosa. Os furacões giram por causa da rotação da Terra.",
+   "prompt_imagem": "cartoon hurricane seen from above as a big white spiral over the ocean, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs watching from a satellite window",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Sem a rotação, as grandes tempestades não teriam mais esse giro em espiral que a gente vê nas imagens de satélite.",
+   "prompt_imagem": "cartoon storm clouds with no spiral, just a straight gray band moving across, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs scratching his head",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O clima do planeta inteiro seria reorganizado, e quase tudo que a gente sabe sobre estações e chuvas mudaria.",
+   "prompt_imagem": "cartoon calendar pages flying in the wind, little cartoon sun, rain cloud and snowflake icons mixed up, no letters",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Plantas e animais que dependem do ciclo de dia e noite teriam que se adaptar, ou sumir. O galo, por exemplo, ia passar seis meses sem saber a hora de cantar.",
+   "prompt_imagem": "a confused cartoon rooster on a fence under a never-setting sun, a sleepy cartoon owl under the same sun",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Viver numa Terra parada provavelmente seria possível só em poucas faixas do planeta, perto da fronteira entre o dia e a noite, onde nem o calor nem o frio fossem extremos. Seria como morar para sempre num fim de tarde.",
+   "prompt_imagem": "cartoon globe with a narrow green ring zone between a red hot area and a blue frozen area, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing in the green ring",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora, a pergunta que você deve estar fazendo: isso pode acontecer?",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs looking straight at the viewer with a serious face, dramatic spotlight",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Parar de repente, não. Mas lembra que eu te prometi uma revelação? Aqui está: a Terra já está freando.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs pointing excitedly at a cartoon Earth that has a tiny brake pad glowing, sparkles around",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quem está puxando o freio é a Lua. As marés criadas por ela funcionam como um atrito que vai tirando a velocidade do planeta.",
+   "prompt_imagem": "cartoon Moon pulling the Earth's oceans with a rope like a tug of war, ocean bulge stretching toward the Moon",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por causa disso, o dia fica um pouquinho mais longo a cada século. Coisa de cerca de dois milésimos de segundo.",
+   "prompt_imagem": "a cartoon clock with a tiny extra sliver glowing on its face, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs looking at it with a magnifying glass",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Parece nada, mas some isso ao longo de bilhões de anos. Cientistas estimaram que, há um bilhão e quatrocentos milhões de anos, um dia durava só umas dezoito horas.",
+   "prompt_imagem": "a cartoon ancient Earth with purple sky and simple rocky landscape, a cartoon clock showing a shorter day, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs in a time-traveler helmet",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a Lua também está se afastando, cerca de três centímetros e oitenta por ano, mais ou menos a velocidade com que a sua unha cresce.",
+   "prompt_imagem": "cartoon Moon slowly moving away from Earth with a dotted arrow, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs comparing it with his growing fingernail, funny",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ou seja, a Terra parada é ficção. Mas a Terra freando é real, e está acontecendo enquanto você assiste este vídeo.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs sitting on top of a slowly turning cartoon Earth with a calm smile, watching the sunset",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A boa notícia é que esse freio é tão lento que nenhum de nós vai ver diferença. O seu dia de vinte e quatro horas está garantido.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs relaxing in a hammock between two palm trees on a sunny cartoon beach, giving a thumbs up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora me conta nos comentários: qual pergunta \"e se\" você quer que eu responda no próximo vídeo?",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding a big empty speech bubble and a pencil, looking at the viewer expectantly",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Se você gostou de imaginar o impossível com ciência de verdade, inscreva-se no E Se e ative o sininho.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs jumping happily next to a big glowing red round button with a white bell shape, confetti, no letters",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Inscreva-se, e até o próximo e se.",
+   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs waving goodbye standing on a small cartoon planet Earth under a starry sky",
+   "vazia": false,
+   "animar": false
+  }
+ ]
+}

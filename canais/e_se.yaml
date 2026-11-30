@@ -1,0 +1,46 @@
+slug: e_se
+nome: "E Se…?"
+idioma: pt-BR
+
+# ---------- Identidade editorial (canal criado em 30/11, piloto "E se a Terra parasse?") ----------
+persona: >
+  Narrador animado e bem-humorado que leva perguntas absurdas a sério: parte de um fato real, imagina o cenário
+  passo a passo com a ciência de verdade e termina com uma virada que surpreende. Fala como quem conta para um amigo.
+
+linha_editorial:
+  - Vídeos explicativos "E se…?" em desenho 2D, com um mascote próprio (o Tito) vivendo o cenário.
+  - O ponto de partida e cada consequência vêm de fontes confiáveis (NASA, universidades, artigos); o que é hipótese é dito como hipótese.
+  - Estrutura - gancho com a pergunta na 1ª frase; o que aconteceria no primeiro segundo, na primeira hora, no primeiro ano; promessa de uma virada no começo cumprida no fim.
+  - Pedir inscrição depois da primeira grande revelação e no fim; fechar com uma pergunta para os comentários ("e se…" sugerido pelo público).
+
+proibido:
+  - Inventar números, datas ou estudos.
+  - Apresentar hipótese como fato ou ciência falsa como verdade.
+  - Violência gráfica, sangue, morte mostrada de forma chocante (público de todas as idades).
+  - Personagens conhecidos de desenhos, marcas ou pessoas reais.
+
+cta: "Inscreva-se no E Se…? e deixe nos comentários o próximo 'e se'."
+cta_tela_longo: "INSCREVA-SE NO E SE…?  ·  UM 'E SE' NOVO TODA SEMANA"
+cta_tela_curto: "SIGA O E SE…?\\NVÍDEO COMPLETO NO CANAL"
+hashtags_fixas: ["#ese", "#curiosidades", "#ciência", "#desenho"]
+cor_capa: [12, 20, 40]
+
+# ---------- Visual ----------
+desenho: true
+regra_desenho: >
+  Mascote Tito (quando aparece): menino de desenho com cabeça grande e redonda cor de pêssego, olhos brancos grandes com
+  pupilas pretas de ponto, cabelo castanho bagunçado, camiseta vermelha, bermuda azul, braços e pernas finos de traço preto.
+  Outras pessoas no mesmo estilo simples. Sem texto na imagem.
+
+# ---------- Produção ----------
+voz: pt-BR-FranciscaNeural     # Edge TTS (grátis) — voz própria, diferente dos outros canais
+ritmo_voz: "+2%"
+vozes:
+  - pt-BR-FranciscaNeural
+
+# ---------- Publicação (o canal no YouTube ainda não existe: tudo fica aguardando) ----------
+publicar_em: [youtube]
+secret_token_youtube: YT_REFRESH_TOKEN_ESE
+cta_isca: "▶ VÍDEO COMPLETO NO CANAL"
+cta_descricao: "🔔 Inscreva-se no E Se…? e ative o sininho: perguntas impossíveis respondidas com ciência de verdade, em desenho."
+legenda_isca: "{titulo}. O vídeo completo está no vídeo relacionado. Inscreva-se no E Se…? para não perder os próximos."

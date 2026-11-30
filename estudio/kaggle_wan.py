@@ -835,7 +835,13 @@ def _imagem_capa(r, canal, pasta):
         quem=random.choice(["woman in her thirties", "man in his forties", "woman in her fifties"]),
         ceu="deep blue night sky with stars and moonlight" if cauda else "golden sunrise")
     cena = {"prompt_imagem": prompt, "largura": 1344, "altura": 768, "trecho": "miniatura de oração"}
-    if r.get("capa_prompt") and (r.get("tipo") == "documentario" or "no people" in r["capa_prompt"].lower()):
+    if r.get("capa_prompt") and canal.get("desenho"):  # E se…?: capa no mesmo desenho do vídeo
+        canal_c = {**canal, "estilo_visual": r.get("estilo_imagem", ""), "desenho": True,
+                   "regra_visual_pessoas": canal.get("regra_desenho", "") + " Capa: personagem grande e expressivo, cena clara, sem texto.",
+                   "epoca_imagem": r.get("epoca_imagem", "")}
+        cena["prompt_imagem"] = f"{r['capa_prompt']}. {r.get('estilo_imagem', '')}"
+        cena["trecho"] = f"miniatura (capa) do vídeo: {r.get('titulo', '')}"
+    elif r.get("capa_prompt") and (r.get("tipo") == "documentario" or "no people" in r["capa_prompt"].lower()):
         # documentário (29/11): a capa mostra o tema do título (dinossauro, pirâmide…). Antes a revisão usava a regra da
         # oração ("uma pessoa de hoje"), reprovava o dinossauro e a capa caía numa cena qualquer (um peixe).
         canal_c = {**canal, "estilo_visual": "photorealistic cinematic image", "documentario": r.get("tipo") == "documentario",
@@ -892,6 +898,9 @@ def main():
     if r.get("tipo") == "documentario":
         os.environ["SEM_PAISAGEM_RESERVA"] = "1"
         canal_img["documentario"] = True
+    if canal.get("desenho"):  # canal "E se…?" (30/11): explicativo em desenho 2D — revisão de desenho, mundo de hoje permitido
+        canal_img.update({"documentario": False, "desenho": True,
+                          "regra_visual_pessoas": canal.get("regra_desenho", "")})
     if r.get("tipo") == "documentario" and r.get("fonte_imagem") in ("kaggle", "modal", "modelscope"):
         # Antes de Nós (Eric autorizou em 18/11): imagens paradas de reconstituição no Kaggle, sem animação Wan;
         # Pixabay só para paisagens puras e museus para as peças

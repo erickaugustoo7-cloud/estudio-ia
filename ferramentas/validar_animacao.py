@@ -46,7 +46,8 @@ elif r.get("tipo") == "historia":  # história narrada com a voz do Eric, sem GP
 elif r.get("tipo") == "salmo":  # Salmos narrados: texto bíblico corrido sobre poucas imagens (1–2 min)
     lim_c, lim_p, lim_t = (3, 8), (120, 420), (8, 120)
 elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_LONGOS.md)
-    lim_c, lim_p, lim_t, max_anim = ((30, 70), (1450, 1800), (12, 70), 6) if oracao else \
+    lim_c, lim_p, lim_t, max_anim = ((40, 90), (1200, 1900), (6, 60), 0) if r.get("canal") == "e_se" else \
+                                    ((30, 70), (1450, 1800), (12, 70), 6) if oracao else \
                                     ((30, 70), (1450, 1800), (12, 70), 0) if r.get("tipo") == "estudo" else \
                                     ((60, 160), (2600, 6000), (12, 90), 0) if estudo else \
                                     ((60, 110), (900, 1400), (3, 30), 10)
@@ -170,7 +171,7 @@ for i, c in enumerate(cenas, 1):
     sem_neg = re.sub(r"silhouettes? of (the )?(palm|tree|hill|mountain|city|temple|pyramid|ship|boat|wall|tower)\w*", "", sem_neg)
     if not novela and r.get("tipo") != "documentario" and re.search(PESSOAS, sem_neg) and not re.search(PERMITIDO, sem_neg):
         erros.append(f"cena {i}: pessoa como assunto da imagem → conte pela cena/objeto ({re.search(PESSOAS, sem_neg).group(0)})")
-    if not novela and re.search(MODERNO, re.sub(r"\bno [a-z ]+", "", p)):
+    if not novela and r.get("canal") != "e_se" and re.search(MODERNO, re.sub(r"\bno [a-z ]+", "", p)):
         erros.append(f"cena {i}: objeto moderno no prompt")
     m = (c.get("prompt_movimento") or "").lower()
     if not novela and re.search(r"\b(turns?|walks?|raises?|bows?|looks? at|kneel|stands? up|sits? down)\b", m):
