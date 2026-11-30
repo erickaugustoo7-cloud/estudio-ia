@@ -12,6 +12,13 @@ jobs:
       - run: python ferramentas/teste_video_modelscope.py
         env:
           MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELOS: MiniMax/MiniMax-H3
+      - run: python ferramentas/teste_video_modelscope.py
+        continue-on-error: true
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELOS: MiniMax/MiniMax-H3
+          BASE: https://api-inference.modelscope.ai
       - name: Guardar resultado
         if: always()
         run: |
