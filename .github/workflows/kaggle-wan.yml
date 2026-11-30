@@ -100,6 +100,11 @@ jobs:
           python -c "import torch" 2>/dev/null || pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q transformers opencv-python-headless
           echo "PROFUNDIDADE=1" >> "$GITHUB_ENV"
+      - name: Desenho animado de recorte (E Se…?, CPU) — pedido do Eric em 30/11
+        if: contains(inputs.roteiro, 'ese_')
+        continue-on-error: true   # falhou: os vídeos saem com o movimento de câmera comum
+        timeout-minutes: 8
+        run: pip install -q rembg onnxruntime opencv-python-headless
       - name: Fontes
         run: |
           fc-list | grep -qi dejavu || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core)

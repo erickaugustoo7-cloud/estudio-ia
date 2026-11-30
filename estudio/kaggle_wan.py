@@ -899,6 +899,7 @@ def main():
         os.environ["SEM_PAISAGEM_RESERVA"] = "1"
         canal_img["documentario"] = True
     if canal.get("desenho"):  # canal "E se…?" (30/11): explicativo em desenho 2D — revisão de desenho, mundo de hoje permitido
+        os.environ["DESENHO_ANIMADO"] = "1"
         canal_img.update({"documentario": False, "desenho": True,
                           "regra_visual_pessoas": canal.get("regra_desenho", "")})
     if r.get("tipo") == "documentario" and r.get("fonte_imagem") in ("kaggle", "modal", "modelscope"):
@@ -1312,6 +1313,11 @@ def main():
     def _zoom(i: int, seg: float) -> Path:
         """Ilustração com movimento de câmera suave (aproxima, afasta ou desliza), variando de cena para cena."""
         fixo = pasta / f"clipe_fixo_{i}.mp4"
+        if os.getenv("DESENHO_ANIMADO") == "1":  # E Se…? (30/11): animação de recorte dos personagens, sem GPU
+            from estudio.agentes import desenho_animado
+            if desenho_animado.clipe_animado(imgs[i], fixo, seg, W, H, idx=i, trecho=r["cenas"][i].get("trecho", "")):
+                log("wan", f"clipe {i + 1}: desenho animado (recorte)")
+                return fixo
         if os.getenv("PROFUNDIDADE", "0") == "1":  # efeito 2.5D (profundidade) — ver estudio/agentes/profundidade.py
             from estudio.agentes import profundidade
             if profundidade.clipe_2d5(imgs[i], fixo, seg, W, H, mov=i):
@@ -1426,6 +1432,8 @@ def main():
              .replace("Style: Base,Montserrat,82,", "Style: Base,Montserrat,66,").replace("7,3,5,70,70,0,1", "7,3,5,120,120,0,1")
              .replace(",70,70,300,1", ",120,120,110,1").replace(",70,70,170,1", ",120,120,40,1")
              .replace(",70,70,330,1", ",120,120,190,1").replace("6,0,1,2,1,2,70,70,110,1", "6,0,1,2,1,2,70,70,28,1"))
+    if horiz and canal.get("desenho"):  # E Se…? (30/11): legenda embaixo, sem tapar o rosto do personagem
+        t = t.replace("7,3,5,120,120,0,1", "7,3,2,120,120,60,1")
     ass.write_text(t, encoding="utf-8")
 
     musica = pasta / "musica.mp3"

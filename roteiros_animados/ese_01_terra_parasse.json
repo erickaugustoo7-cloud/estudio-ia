@@ -20,8 +20,8 @@
  ],
  "selo_capa": "E Se…?",
  "cena_capa": 0,
- "capa_prompt": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on the right side on top of a small cartoon planet Earth that has a big red brake lever, his hair and shirt blown sideways by wind, terrified funny face, trees and a little house flying past, bright orange sunset sky, left half of the image simple sky for the title",
- "estilo_imagem": "flat 2D cartoon illustration, thick clean black outlines, bold saturated colors, simple webcomic style, round-headed characters with big white eyes and dot pupils, thin stick-like limbs, soft cel shading, clean vector look, horizontal 16:9, no text, no letters, no numbers",
+ "capa_prompt": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs standing on the right side on top of a small cartoon planet Earth that has a big red brake lever, his hair and shirt blown sideways by wind, terrified funny face, trees and a little house flying past, bright orange sunset sky, left half of the image simple sky for the title",
+ "estilo_imagem": "flat 2D cartoon illustration, thick clean black outlines, bold saturated colors, simple webcomic style, round-headed characters with big white eyes and dot pupils, thin stick-like limbs, soft cel shading, clean vector look, the planet Earth always drawn as a plain globe with no face and no eyes, horizontal 16:9, no text, no letters, no numbers",
  "prefixo_imagem": "cartoon illustration:",
  "epoca_imagem": "present-day Earth drawn as a playful 2D cartoon world",
  "epoca_curta": "cartoon world",
@@ -102,43 +102,43 @@
  "cenas": [
   {
    "trecho": "E se a Terra parasse de girar? Agora. Neste segundo.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on top of a small cartoon planet Earth that has a big red brake lever, looking shocked, starry space background",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs standing on top of a small cartoon planet Earth that has a big red brake lever, looking shocked, starry space background",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Parece uma pergunta boba, porque a gente nem sente a Terra girar. Mas ela gira. E gira muito rápido.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs lying on green grass looking up at a blue sky with fluffy clouds, calm and bored expression",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs lying on green grass looking up at a blue sky with fluffy clouds, calm and bored expression",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Aqui na linha do Equador, o chão embaixo dos seus pés anda a uns mil seiscentos e setenta quilômetros por hora.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on a big spinning cartoon globe with a dotted equator line, wind lines around him, surprised face",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs standing on a big spinning cartoon globe with a dotted equator line, wind lines around him, surprised face",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Isso é mais rápido do que um avião, e você não sente nada. E no final eu vou te contar algo que quase ninguém sabe: a Terra já está freando. De verdade.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs sitting on the surface of a cartoon Earth like a passenger, a cartoon airliner flying slower behind him, funny worried face",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs sitting on the surface of a cartoon Earth like a passenger, a cartoon airliner flying slower behind him, funny worried face",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Hoje eu vou te mostrar o que aconteceria no primeiro segundo, na primeira hora e no primeiro ano de uma Terra parada. E vou te dizer onde o Brasil ia parar nessa história.",
-   "prompt_imagem": "three cartoon panels side by side showing a clock, an hourglass and a calendar, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs pointing at them like a teacher",
+   "prompt_imagem": "three cartoon panels side by side showing a clock, an hourglass and a calendar, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs pointing at them like a teacher",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Então aperte o cinto. Vamos parar o planeta.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs buckling a cartoon seat belt while sitting on top of the Earth, determined face, a big red brake lever next to him",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs buckling a cartoon seat belt while sitting on top of the Earth, determined face, a big red brake lever next to him",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Pense num ônibus que freia de repente. O ônibus para, mas você continua indo para a frente.",
-   "prompt_imagem": "inside a cartoon city bus braking hard, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs and cartoon passengers flying forward holding the poles, funny expressions",
+   "prompt_imagem": "inside a cartoon city bus braking hard, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs and cartoon passengers flying forward holding the poles, funny expressions",
    "vazia": false,
    "animar": false
   },
@@ -156,19 +156,19 @@
   },
   {
    "trecho": "Aqui no Brasil, que fica perto do Equador, a velocidade passaria fácil dos mil e quinhentos quilômetros por hora.",
-   "prompt_imagem": "cartoon map of South America from above with big swooshing arrows pointing east, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding on to a palm tree horizontally like a flag",
+   "prompt_imagem": "cartoon map of South America from above with big swooshing arrows pointing east, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs holding on to a palm tree horizontally like a flag",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Se esse vídeo já te deixou com um frio na barriga, se inscreva no canal agora, porque a parte mais estranha ainda nem começou.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs giving a thumbs up and winking, standing next to a big glowing red round button with a white bell shape, no letters",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs giving a thumbs up and winking, standing next to a big glowing red round button with a white bell shape, no letters",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Mas o pior não seria o chão. Seria o ar. A atmosfera não para junto com o planeta.",
-   "prompt_imagem": "cartoon sky with huge swirling wind streaks, clouds being torn sideways, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding his hair down with both hands",
+   "prompt_imagem": "cartoon sky with huge swirling wind streaks, clouds being torn sideways, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs holding his hair down with both hands",
    "vazia": false,
    "animar": false
   },
@@ -180,7 +180,7 @@
   },
   {
    "trecho": "O vento de uma Terra parada seria umas quatro vezes mais rápido que esse recorde. No mundo inteiro, ao mesmo tempo.",
-   "prompt_imagem": "cartoon planet Earth seen from space completely wrapped in giant white wind swirls, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs floating nearby with mouth wide open",
+   "prompt_imagem": "cartoon planet Earth seen from space completely wrapped in giant white wind swirls, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs floating nearby with mouth wide open",
    "vazia": false,
    "animar": false
   },
@@ -192,7 +192,7 @@
   },
   {
    "trecho": "Porque logo depois do vento vem a água.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs turning around slowly toward the horizon where a dark blue wall of water is rising, suspense",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs turning around slowly toward the horizon where a dark blue wall of water is rising, suspense",
    "vazia": false,
    "animar": false
   },
@@ -210,43 +210,43 @@
   },
   {
    "trecho": "Terremotos também apareceriam, porque a própria crosta do planeta levaria um tranco enorme.",
-   "prompt_imagem": "cartoon ground cracking in zigzag lines, cartoon mountains shaking with wobble lines, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs jumping in the air surprised",
+   "prompt_imagem": "cartoon ground cracking in zigzag lines, cartoon mountains shaking with wobble lines, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs jumping in the air surprised",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Em poucas horas, a superfície da Terra ficaria irreconhecível. Florestas, cidades e praias, tudo raspado e misturado pela água e pelo vento.",
-   "prompt_imagem": "cartoon planet Earth from space looking messy and brown with swirling grey clouds, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs in a tiny spacesuit floating and facepalming",
+   "prompt_imagem": "cartoon planet Earth from space looking messy and brown with swirling grey clouds, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs in a tiny spacesuit floating and facepalming",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Então vamos ser justos com a pergunta. Uma parada de repente é praticamente impossível. Não existe força no Sistema Solar para frear a Terra num segundo.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs trying to stop a giant spinning cartoon Earth with his hands, sliding and failing, funny effort",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs trying to stop a giant spinning cartoon Earth with his hands, sliding and failing, funny effort",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "A pergunta mais interessante é outra: e se ela fosse freando devagar, ao longo de anos, até parar?",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs sitting and thinking with a hand on his chin, a thought bubble showing a slowly turning globe with a snail on top",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs sitting and thinking with a hand on his chin, a thought bubble showing a slowly turning globe with a snail on top",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Nesse caso, ninguém sairia voando. Mas o planeta mudaria tanto que o mapa do mundo ficaria de cabeça para baixo.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding a cartoon world map upside down with a confused face, question marks floating above",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs holding a cartoon world map upside down with a confused face, question marks floating above",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "E tudo começa com uma coisa que você nunca percebeu: a Terra não é uma bola perfeita.",
-   "prompt_imagem": "a cartoon Earth slightly squashed like a ball being pressed from top and bottom, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs measuring it with a giant tape measure",
+   "prompt_imagem": "a cartoon Earth slightly squashed like a ball being pressed from top and bottom, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs measuring it with a giant tape measure",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Primeiro, o dia e a noite. Hoje o Sol nasce e se põe porque a Terra gira em torno de si mesma, uma volta completa mais ou menos a cada vinte e quatro horas.",
-   "prompt_imagem": "cartoon sunrise over green hills with the sun peeking, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs stretching his arms after waking up",
+   "prompt_imagem": "cartoon sunrise over green hills with the sun peeking, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs stretching his arms after waking up",
    "vazia": false,
    "animar": false
   },
@@ -258,7 +258,7 @@
   },
   {
    "trecho": "Então um dia completo duraria um ano inteiro. Seis meses de Sol direto. Seis meses de noite sem fim.",
-   "prompt_imagem": "split cartoon scene: left half bright scorching desert day, right half dark starry frozen night, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing exactly on the border",
+   "prompt_imagem": "split cartoon scene: left half bright scorching desert day, right half dark starry frozen night, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs standing exactly on the border",
    "vazia": false,
    "animar": false
   },
@@ -270,43 +270,43 @@
   },
   {
    "trecho": "Imagine passar o seu aniversário, o Natal e as férias inteiras sem ver o Sol se pôr uma única vez.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs at a birthday party under a blazing sun wearing sunglasses and sweating, a melting cake on the table",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs at a birthday party under a blazing sun wearing sunglasses and sweating, a melting cake on the table",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "E o ar quente de um lado tentando correr para o lado frio criaria ventos fortes e constantes.",
-   "prompt_imagem": "cartoon globe with big curved arrows flowing from a red hot side to a blue cold side, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs leaning against the wind",
+   "prompt_imagem": "cartoon globe with big curved arrows flowing from a red hot side to a blue cold side, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs leaning against the wind",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Seu peso também mudaria um pouquinho. A rotação faz você pesar uns três décimos por cento menos no Equador.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing on a cartoon bathroom scale with a surprised face, the needle moving slightly, no numbers",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs standing on a cartoon bathroom scale with a surprised face, the needle moving slightly, no numbers",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Com a Terra parada, você ficaria um tiquinho mais pesado. Pequeno demais para sentir, mas os aparelhos de medida perceberiam.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs trying to jump and barely leaving the ground, comedic, a tiny cartoon scientist instrument blinking beside him",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs trying to jump and barely leaving the ground, comedic, a tiny cartoon scientist instrument blinking beside him",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Mas a mudança mais impressionante seria a dos oceanos.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs on a small boat in the middle of a calm blue cartoon ocean looking down at the water curiously",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs on a small boat in the middle of a calm blue cartoon ocean looking down at the water curiously",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "E é aqui que entra aquela história da Terra não ser uma bola perfeita.",
-   "prompt_imagem": "a cartoon Earth cut in half showing it wider in the middle like a pumpkin, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs pointing at the bulge",
+   "prompt_imagem": "a cartoon Earth cut in half showing it wider in the middle like a pumpkin, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs pointing at the bulge",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Por causa da rotação, a Terra é mais larga na linha do Equador. A diferença chega a uns vinte e um quilômetros.",
-   "prompt_imagem": "cartoon Earth with a belt around its middle that looks too tight, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs trying to close the belt buckle",
+   "prompt_imagem": "cartoon Earth with a belt around its middle that looks too tight, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs trying to close the belt buckle",
    "vazia": false,
    "animar": false
   },
@@ -342,37 +342,37 @@
   },
   {
    "trecho": "Já o fundo do Atlântico e do Pacífico perto do Equador viraria terra seca, com vales gigantescos onde antes havia mar.",
-   "prompt_imagem": "cartoon dry ocean floor canyon with old shells, coral and a sunken ship sitting on sand in the sun, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs walking through it amazed",
+   "prompt_imagem": "cartoon dry ocean floor canyon with old shells, coral and a sunken ship sitting on sand in the sun, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs walking through it amazed",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "E o Brasil? O Brasil fica perto do Equador. Então, em vez de afundar, ele ficaria bem no meio desse supercontinente, cercado de terra nova por todos os lados.",
-   "prompt_imagem": "cartoon map of the new equatorial supercontinent with South America in the middle, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs planting a small green-and-yellow flag without symbols",
+   "prompt_imagem": "cartoon map of the new equatorial supercontinent with South America in the middle, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs planting a small green-and-yellow flag without symbols",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Segundo esse modelo, daria para atravessar a pé do Nordeste até a África, por onde hoje passam navios no meio do oceano. Uma caminhada longa, mas sem precisar de barco.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs with a backpack hiking across a vast dry valley, far away a cartoon savanna with an elephant and a baobab tree",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs with a backpack hiking across a vast dry valley, far away a cartoon savanna with an elephant and a baobab tree",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Depois de muito tempo, até a rocha iria se acomodando, e a Terra ficaria cada vez mais redonda.",
-   "prompt_imagem": "a cartoon Earth slowly becoming a perfect sphere, before-and-after arrows, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs polishing it with a cloth",
+   "prompt_imagem": "a cartoon Earth slowly becoming a perfect sphere, before-and-after arrows, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs polishing it with a cloth",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Tem mais uma consequência curiosa. Os furacões giram por causa da rotação da Terra.",
-   "prompt_imagem": "cartoon hurricane seen from above as a big white spiral over the ocean, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs watching from a satellite window",
+   "prompt_imagem": "cartoon hurricane seen from above as a big white spiral over the ocean, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs watching from a satellite window",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Sem a rotação, as grandes tempestades não teriam mais esse giro em espiral que a gente vê nas imagens de satélite.",
-   "prompt_imagem": "cartoon storm clouds with no spiral, just a straight gray band moving across, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs scratching his head",
+   "prompt_imagem": "cartoon storm clouds with no spiral, just a straight gray band moving across, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs scratching his head",
    "vazia": false,
    "animar": false
   },
@@ -390,19 +390,19 @@
   },
   {
    "trecho": "Viver numa Terra parada provavelmente seria possível só em poucas faixas do planeta, perto da fronteira entre o dia e a noite, onde nem o calor nem o frio fossem extremos. Seria como morar para sempre num fim de tarde.",
-   "prompt_imagem": "cartoon globe with a narrow green ring zone between a red hot area and a blue frozen area, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs standing in the green ring",
+   "prompt_imagem": "cartoon globe with a narrow green ring zone between a red hot area and a blue frozen area, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs standing in the green ring",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Agora, a pergunta que você deve estar fazendo: isso pode acontecer?",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs looking straight at the viewer with a serious face, dramatic spotlight",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs looking straight at the viewer with a serious face, dramatic spotlight",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Parar de repente, não. Mas lembra que eu te prometi uma revelação? Aqui está: a Terra já está freando.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs pointing excitedly at a cartoon Earth that has a tiny brake pad glowing, sparkles around",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs pointing excitedly at a cartoon Earth that has a tiny brake pad glowing, sparkles around",
    "vazia": false,
    "animar": false
   },
@@ -414,49 +414,49 @@
   },
   {
    "trecho": "Por causa disso, o dia fica um pouquinho mais longo a cada século. Coisa de cerca de dois milésimos de segundo.",
-   "prompt_imagem": "a cartoon clock with a tiny extra sliver glowing on its face, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs looking at it with a magnifying glass",
+   "prompt_imagem": "a cartoon clock with a tiny extra sliver glowing on its face, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs looking at it with a magnifying glass",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Parece nada, mas some isso ao longo de bilhões de anos. Cientistas estimaram que, há um bilhão e quatrocentos milhões de anos, um dia durava só umas dezoito horas.",
-   "prompt_imagem": "a cartoon ancient Earth with purple sky and simple rocky landscape, a cartoon clock showing a shorter day, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs in a time-traveler helmet",
+   "prompt_imagem": "a cartoon ancient Earth with purple sky and simple rocky landscape, a cartoon clock showing a shorter day, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs in a time-traveler helmet",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "E a Lua também está se afastando, cerca de três centímetros e oitenta por ano, mais ou menos a velocidade com que a sua unha cresce.",
-   "prompt_imagem": "cartoon Moon slowly moving away from Earth with a dotted arrow, Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs comparing it with his growing fingernail, funny",
+   "prompt_imagem": "cartoon Moon slowly moving away from Earth with a dotted arrow, Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs comparing it with his growing fingernail, funny",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Ou seja, a Terra parada é ficção. Mas a Terra freando é real, e está acontecendo enquanto você assiste este vídeo.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs sitting on top of a slowly turning cartoon Earth with a calm smile, watching the sunset",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs sitting on top of a slowly turning cartoon Earth with a calm smile, watching the sunset",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "A boa notícia é que esse freio é tão lento que nenhum de nós vai ver diferença. O seu dia de vinte e quatro horas está garantido.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs relaxing in a hammock between two palm trees on a sunny cartoon beach, giving a thumbs up",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs relaxing in a hammock between two palm trees on a sunny cartoon beach, giving a thumbs up",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Agora me conta nos comentários: qual pergunta \"e se\" você quer que eu responda no próximo vídeo?",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs holding a big empty speech bubble and a pencil, looking at the viewer expectantly",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs holding a big empty speech bubble and a pencil, looking at the viewer expectantly",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Se você gostou de imaginar o impossível com ciência de verdade, inscreva-se no E Se e ative o sininho.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs jumping happily next to a big glowing red round button with a white bell shape, confetti, no letters",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs jumping happily next to a big glowing red round button with a white bell shape, confetti, no letters",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "Inscreva-se, e até o próximo e se.",
-   "prompt_imagem": "Tito, a cartoon boy with a big round peach head, big white eyes with black dot pupils, messy brown hair, red t-shirt, blue shorts, thin black stick arms and legs waving goodbye standing on a small cartoon planet Earth under a starry sky",
+   "prompt_imagem": "Tito, a 10-year-old cartoon boy with a big perfectly round head, light tan skin, short messy dark brown hair covering the top of the head, big round white eyes with black dot pupils, small mouth, red t-shirt, blue shorts, white sneakers, thin black stick arms and legs waving goodbye standing on a small cartoon planet Earth under a starry sky",
    "vazia": false,
    "animar": false
   }

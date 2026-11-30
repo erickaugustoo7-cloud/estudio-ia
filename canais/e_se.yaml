@@ -28,9 +28,9 @@ cor_capa: [12, 20, 40]
 # ---------- Visual ----------
 desenho: true
 regra_desenho: >
-  Mascote Tito (quando aparece): menino de desenho com cabeça grande e redonda cor de pêssego, olhos brancos grandes com
+  Mascote Tito (quando aparece): menino de desenho com cabeça grande e perfeitamente redonda (NÃO uma fruta), pele morena clara, olhos brancos grandes com
   pupilas pretas de ponto, cabelo castanho bagunçado, camiseta vermelha, bermuda azul, braços e pernas finos de traço preto.
-  Outras pessoas no mesmo estilo simples. Sem texto na imagem.
+  Outras pessoas no mesmo estilo simples. A Terra é um globo comum, SEM rosto nem olhos. Sem texto na imagem.
 
 # ---------- Produção ----------
 voz: pt-BR-FranciscaNeural     # Edge TTS (grátis) — voz própria, diferente dos outros canais
