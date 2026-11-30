@@ -1,0 +1,68 @@
+{
+  "titulo": "Oração para a mãe que acha que está falhando com os filhos",
+  "gancho_tela": "Acha que está falhando?",
+  "referencia": "Isaías 40:11",
+  "serie": "Oração de 20 segundos",
+  "tipo": "tiktok",
+  "fonte_imagem": "kaggle",
+  "opcoes_imagem": 2,
+  "duracao_max": 40,
+  "volume_musica": 0.12,
+  "plataformas": [
+    "facebook"
+  ],
+  "estilo_imagem": "cinematic photorealistic epic film still, deep night and warm lamplight, dramatic volumetric light, ancient Judea village, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Ancient Israel village at night, stone house, clay oil lamps, wooden cradle, linen, wool and wood only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Mãe, você acha que está falhando com seus filhos? Ore comigo.",
+      "prompt_imagem": "a small clay oil lamp burning beside an empty wooden cradle with a folded wool blanket in a dark ancient stone room at night, warm flickering light",
+      "vazia": true,
+      "animar": true,
+      "prompt_movimento": "the lamp flame flickers gently, warm light and soft shadows sway across the wooden cradle and stone wall"
+    },
+    {
+      "trecho": "Senhor, eu grito, eu erro, e de noite a culpa não me deixa dormir.",
+      "prompt_imagem": "a rumpled linen bedroll on a stone floor beside a nearly burned out clay oil lamp, moonlight through a small window, deep night",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Eu queria ser a mãe perfeita, e não consigo.",
+      "prompt_imagem": "close-up of two tired hands resting open on a rough wooden table beside a small wooden toy and a clay bowl, warm lamplight",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Mas a tua Palavra diz: as que amamentam, ele as guiará mansamente.",
+      "prompt_imagem": "a ewe and a small lamb resting together on a green hillside at dawn, soft golden god rays over the hills, wide high view",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Então guia a mim e aos meus filhos com o teu cuidado. Amém.",
+      "prompt_imagem": "a flock of sheep with lambs walking slowly along a dusty path between gentle hills under a calm golden sunrise, wide high view",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Siga o Mensageiro de Fé para orar comigo todos os dias.",
+      "prompt_imagem": "a quiet ancient village of flat-roofed stone houses at dawn, one warm lit window far away, peaceful sky",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Para você, mãe, que acha que está falhando: \"Como pastor ele apascentará o seu rebanho; entre os seus braços recolherá os cordeirinhos (...); as que amamentam, ele as guiará mansamente\" (Isaías 40:11). Por qual filho você quer que a gente ore? Comente 👇",
+  "hashtags": [
+    "#Oração",
+    "#Mãe",
+    "#Filhos",
+    "#Fé",
+    "#Deus"
+  ],
+  "fontes": [
+    "Isaías 40:11 — Almeida Atualizada (domínio público): \"Como pastor ele apascentará o seu rebanho; entre os seus braços recolherá os cordeirinhos, e os levará no seu regaço; as que amamentam, ele as guiará mansamente.\""
+  ]
+}
