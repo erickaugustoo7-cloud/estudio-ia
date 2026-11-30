@@ -1,0 +1,75 @@
+{
+  "titulo": "O filho dela morreu, e ela disse: vai bem",
+  "gancho_tela": "Ela disse: vai bem",
+  "referencia": "2 Reis 4:18-37",
+  "serie": "O que quase ninguém sabe",
+  "tipo": "tiktok",
+  "fonte_imagem": "kaggle",
+  "opcoes_imagem": 2,
+  "duracao_max": 40,
+  "volume_musica": 0.12,
+  "plataformas": [
+    "facebook"
+  ],
+  "estilo_imagem": "cinematic photorealistic epic film still, golden hour, dramatic volumetric god rays, ancient Israel, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Ancient village of Shunem in Israel, stone houses, wooden furniture, clay lamps, wheat fields, linen only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "O filho dela morreu no colo. E ela disse: vai bem.",
+      "prompt_imagem": "small rooftop stone room with a simple wooden bed, a folded linen blanket, a single clay oil lamp glowing, dusk light through a small window",
+      "vazia": true,
+      "animar": true,
+      "prompt_movimento": "the oil lamp flame flickers gently, warm light trembling on the linen blanket, fine dust drifting in the window light"
+    },
+    {
+      "trecho": "Era o filho prometido pelo profeta Eliseu.",
+      "prompt_imagem": "ancient stone house in Shunem on a hill at sunrise, a small upper room on the flat roof, warm god rays",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "No campo, gritou: a minha cabeça! Ao meio-dia, morreu.",
+      "prompt_imagem": "golden wheat field at harsh midday sun, sheaves and a wooden sickle lying on the ground, heat haze over distant hills",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ela o deitou na cama do profeta e partiu.",
+      "prompt_imagem": "a heavy wooden door of an ancient stone room closed shut, warm light leaking through the cracks",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Perguntaram: vai bem teu filho? E ela respondeu: vai bem.",
+      "prompt_imagem": "dusty ancient road leading to Mount Carmel at afternoon, vast sky, a tiny distant figure riding a donkey far away",
+      "vazia": false,
+      "animar": false
+    },
+    {
+      "trecho": "Eliseu orou. O menino espirrou sete vezes e abriu os olhos.",
+      "prompt_imagem": "bright morning light flooding the small rooftop room through the window onto the wooden bed and linen blanket, golden god rays",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ela disse vai bem antes do milagre. Siga o Mensageiro de Fé.",
+      "prompt_imagem": "wide view of the ancient village of Shunem at sunrise, stone houses and wheat fields, warm god rays across the valley",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "O filho da sunamita morreu no colo dela, e mesmo assim ela respondeu: vai bem (2 Reis 4:26). Deus devolveu o menino vivo. Por qual filho ou pessoa você ainda diz \"vai bem\" pela fé? Comente 👇",
+  "hashtags": [
+    "#Bíblia",
+    "#Fé",
+    "#Mãe",
+    "#OQueQuaseNinguémSabe",
+    "#Cristão"
+  ],
+  "fontes": [
+    "2 Reis 4:8-37 — Almeida (domínio público); 2 Reis 4:26 'Vai bem teu filho? Ela respondeu: Vai bem.' conferido em https://www.biblestudytools.com/aa/2-reis/4-26.html",
+    "Versículos 18-21 e 33-37 conferidos em https://www.bibliaonline.com.br/naa+acv/2rs/4"
+  ]
+}
