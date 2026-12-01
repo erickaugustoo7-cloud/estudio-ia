@@ -1,0 +1,73 @@
+{
+  "titulo": "O homem que criou Jesus não disse uma palavra na Bíblia",
+  "gancho_tela": "Ele criou Jesus. E não disse nada.",
+  "estilo": "pintura",
+  "narracao": "O homem que criou Jesus não diz uma única palavra na Bíblia. Esse homem era José. Está em Mateus, capítulo um. Mas o que ele fez fala mais alto. José estava noivo de Maria. Antes de viverem juntos, ela ficou grávida. E o filho não era dele. José era justo. Não quis expor Maria à vergonha. Decidiu deixá-la em segredo. Enquanto pensava nisso, um anjo apareceu a ele em sonho: não tenha medo de receber Maria. O filho vem do Espírito Santo. Ele vai se chamar Jesus, porque salvará o seu povo dos seus pecados. José acordou e obedeceu. Sem pedir provas. Depois, outro sonho: Herodes quer matar o menino. Fuja para o Egito. José se levantou, pegou o menino e a mãe, e partiu ainda de noite. O Filho de Deus foi protegido por um homem calado, que só sabia obedecer. Se você carrega uma família nas costas sem ninguém ver, Deus vê. A fé de um homem nem sempre se ouve. Ela se vê no que ele faz quando acorda. Salve este vídeo para ouvir de novo quando precisar, e siga para receber uma palavra de fé todos os dias.",
+  "cenas": [
+    {
+      "trecho": "O homem que criou Jesus não diz uma única palavra na Bíblia.",
+      "busca_imagem": "",
+      "prompt_imagem": "a man in ancient robes seen from behind holding a swaddled newborn baby close to his chest in a dark stone room, a single oil lamp casting warm golden light on the white cloth, strong contrast"
+    },
+    {
+      "trecho": "Esse homem era José. Está em Mateus, capítulo um. Mas o que ele fez fala mais alto.",
+      "busca_imagem": "man ancient robes silhouette",
+      "prompt_imagem": "a strong man in simple ancient robes seen from behind standing at the doorway of a small stone house in a village at dawn, golden light on the dusty road",
+      "sem_banco": true
+    },
+    {
+      "trecho": "José estava noivo de Maria. Antes de viverem juntos, ela ficou grávida. E o filho não era dele.",
+      "busca_imagem": "man sitting alone night",
+      "prompt_imagem": "a man in ancient robes seen from behind sitting alone on a stone bench under a starry night sky, head bowed, a small village in the distance"
+    },
+    {
+      "trecho": "José era justo. Não quis expor Maria à vergonha. Decidiu deixá-la em segredo.",
+      "busca_imagem": "oil lamp night room",
+      "prompt_imagem": "a man in ancient robes in silhouette sitting beside a flickering oil lamp in a simple stone room at night, hands clasped, deep in thought",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Enquanto pensava nisso, um anjo apareceu a ele em sonho: não tenha medo de receber Maria. O filho vem do Espírito Santo.",
+      "busca_imagem": "heavenly light night",
+      "prompt_imagem": "a man asleep on a simple straw mat in a dark stone room seen from behind, a radiant angelic figure of soft golden light standing above him, glowing rays filling the room",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Ele vai se chamar Jesus, porque salvará o seu povo dos seus pecados. José acordou e obedeceu. Sem pedir provas.",
+      "busca_imagem": "sunrise window light",
+      "prompt_imagem": "a man in ancient robes seen from behind rising from his mat and looking out a small window at the first golden light of sunrise, determined posture",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Depois, outro sonho: Herodes quer matar o menino. Fuja para o Egito.",
+      "busca_imagem": "dark palace torches",
+      "prompt_imagem": "the shadowy halls of an ancient royal palace at night lit by torches, armed soldiers in silhouette gathering at a great gate, ominous red and gold light",
+      "sem_banco": true
+    },
+    {
+      "trecho": "José se levantou, pegou o menino e a mãe, e partiu ainda de noite. O Filho de Deus foi protegido por um homem calado, que só sabia obedecer.",
+      "busca_imagem": "desert night moon",
+      "prompt_imagem": "a man in ancient robes seen from behind leading a donkey across a moonlit desert road at night, a woman holding a swaddled baby on the donkey, stars above, silver and gold light"
+    },
+    {
+      "trecho": "Se você carrega uma família nas costas sem ninguém ver, Deus vê. A fé de um homem nem sempre se ouve. Ela se vê no que ele faz quando acorda. Salve este vídeo para ouvir de novo quando precisar, e siga para receber uma palavra de fé todos os dias.",
+      "busca_imagem": "man sunrise hills",
+      "prompt_imagem": "a lone man in ancient robes seen from behind standing on a hill at sunrise looking over a quiet valley, warm golden light, peaceful and strong"
+    }
+  ],
+  "legenda": "Senhor, me ensina a obedecer mesmo sem entender 🙏\nMateus 1:18-25; 2:13-14\nComente \"Amém\" e salve para lembrar quando precisar.",
+  "hashtags": [
+    "#José",
+    "#Natal",
+    "#paidefamília",
+    "#obediência"
+  ],
+  "fontes": [
+    "Mateus 1:18 (Maria, noiva de José, achou-se grávida pelo Espírito Santo antes de se ajuntarem)",
+    "Mateus 1:19 (José, homem justo, não quis expô-la à vergonha e resolveu deixá-la secretamente)",
+    "Mateus 1:20-21 (anjo em sonho: não tema receber Maria; o que nela foi gerado é do Espírito Santo; chamarás Jesus, ele salvará o seu povo dos seus pecados)",
+    "Mateus 1:24 (José despertou e fez como o anjo ordenara)",
+    "Mateus 2:13-14 (anjo em sonho: Herodes procurará o menino para matá-lo, foge para o Egito; José levantou-se e partiu de noite com o menino e sua mãe)",
+    "Nenhuma fala de José é registrada nos Evangelhos"
+  ]
+}
