@@ -1,0 +1,100 @@
+{
+  "titulo": "Ela procurava um corpo. Jesus a chamou pelo nome",
+  "gancho_tela": "Ela procurava um corpo",
+  "referencia": "João 20:16",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "First century AD, a garden of old olive trees just outside the stone walls of Jerusalem, a tomb cut into a limestone rock face with a large round stone rolled aside, terraced hills, stone, clay, wood and linen only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Ela procurava um corpo. Jesus a chamou pelo nome.",
+      "prompt_imagem": "the dark open entrance of a tomb cut into limestone rock at dawn, a large round stone rolled aside, a beam of golden light falling into the empty tomb, morning mist among olive trees",
+      "prompt_movimento": "the light beam slowly grows brighter, mist drifts between the trees, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Jerusalém, domingo bem cedo. Ainda estava escuro quando Maria Madalena foi ao túmulo.",
+      "prompt_imagem": "aerial view of ancient Jerusalem before dawn, limestone walls and flat-roofed stone houses under a deep blue sky, a faint glow on the eastern horizon over the Mount of Olives",
+      "prompt_movimento": "the horizon glow slowly brightens, thin clouds drift, slow aerial camera glide forward",
+      "vazia": true
+    },
+    {
+      "trecho": "O túmulo era novo, cavado na rocha, num jardim. A pedra tinha sido removida.",
+      "prompt_imagem": "a quiet garden of gnarled olive trees seen from high above at first light, a tomb carved into a pale rock face, a huge round stone rolled away from the entrance, dew on the grass",
+      "prompt_movimento": "leaves tremble in a light breeze, early light spreads over the rock, slow aerial camera descending",
+      "vazia": true
+    },
+    {
+      "trecho": "Jesus tinha libertado Maria de sete demônios. Ela devia tudo a Ele.",
+      "prompt_imagem": "a small clay jar of spices and folded white linen cloths resting on a flat stone in a garden at dawn, soft golden light, olive leaves around",
+      "prompt_movimento": "the linen edges move slightly in the breeze, dust sparkles in the light, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "O corpo não estava lá. Ela ficou à entrada, chorando: levaram o meu Senhor.",
+      "prompt_imagem": "inside an empty rock-cut tomb, a stone bench with folded white linen burial cloths, a shaft of pale light entering through the low doorway, deep shadows",
+      "prompt_movimento": "the light shaft shimmers, dust floats slowly, camera holds still and drifts closer to the linen",
+      "vazia": true
+    },
+    {
+      "trecho": "Alguém atrás dela perguntou: Mulher, por que você está chorando? Quem você procura?",
+      "prompt_imagem": "the garden outside the tomb seen from the dark doorway, olive trees in soft dawn mist, a tiny distant figure in a white robe standing among the trees, volumetric light",
+      "prompt_movimento": "mist drifts slowly across the garden, light rays shift between the trunks, very slow camera push out",
+      "vazia": false
+    },
+    {
+      "trecho": "Ela pensou que fosse o jardineiro. Pediu: diga onde o colocou.",
+      "prompt_imagem": "a wooden digging tool and a woven basket leaning against an old olive tree in a stone-walled garden at sunrise, dew drops shining, warm low light",
+      "prompt_movimento": "dew sparkles, leaves sway gently, slow camera glide sideways",
+      "vazia": true
+    },
+    {
+      "trecho": "Então Ele disse só uma palavra: Maria!",
+      "prompt_imagem": "a garden of olive trees at sunrise seen from high above, golden god rays breaking through the branches, a tiny distant figure in a white robe standing in the light near the open tomb",
+      "prompt_movimento": "god rays widen slowly, leaves glitter in the light, slow aerial camera descending",
+      "vazia": false
+    },
+    {
+      "trecho": "Ela se virou e respondeu: Rabôni! Mestre! Era Jesus, vivo.",
+      "prompt_imagem": "the round stone of the tomb rolled aside, bathed in brilliant golden morning light, white flowers in the grass, the garden glowing, warm haze",
+      "prompt_movimento": "the golden light intensifies softly, petals tremble in the breeze, slow camera rising",
+      "vazia": true
+    },
+    {
+      "trecho": "Naquela época, palavra de mulher quase não valia como testemunho. Jesus a enviou primeiro.",
+      "prompt_imagem": "a narrow stone path leading from the garden toward the walls of ancient Jerusalem at morning, a tiny distant figure running on the path, sunlight on the city",
+      "prompt_movimento": "dust rises softly along the path, morning haze drifts, slow aerial camera following forward",
+      "vazia": false
+    },
+    {
+      "trecho": "Ela correu aos discípulos: Eu vi o Senhor! João, capítulo vinte.",
+      "prompt_imagem": "an open ancient scroll on a rough wooden table beside a clay oil lamp, a beam of warm morning light falling on the written lines, stone wall behind",
+      "prompt_movimento": "the lamp flame flickers, the light beam shimmers over the scroll, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Chorando sem ver saída? Ele está mais perto do que parece. E sabe o seu nome.",
+      "prompt_imagem": "the hills around Jerusalem at sunrise seen from high above, golden god rays breaking through clouds over olive groves and the empty garden tomb",
+      "prompt_movimento": "god rays widen slowly, clouds drift, slow aerial camera rising",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, chama o meu nome quando eu não te enxergar 🙏\nJoão 20:11-18\nComente Amém e envie para quem está chorando hoje 🙏",
+  "hashtags": [
+    "#Jesus",
+    "#ressurreição",
+    "#MariaMadalena",
+    "#João20",
+    "#fé"
+  ],
+  "fontes": [
+    "João 20:1 — no primeiro dia da semana, bem cedo, ainda escuro, Maria Madalena foi ao sepulcro",
+    "João 19:41-42 — no lugar da crucificação havia um jardim e nele um sepulcro novo",
+    "João 20:11-18 — NVI (bibliaon.com/versiculo/joao_20_11-18): chorando à entrada; 'Mulher, por que está chorando?'; pensou que fosse o jardineiro; 'Maria!' / 'Rabôni!' (Mestre); 'Eu vi o Senhor!'",
+    "Lucas 8:2; Marcos 16:9 — Maria Madalena, de quem saíram sete demônios",
+    "Contexto: no judaísmo do séc. I o testemunho de mulheres tinha pouco ou nenhum peso legal (Flávio Josefo, Antiguidades 4.8.15)"
+  ]
+}
