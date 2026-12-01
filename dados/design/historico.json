@@ -69,5 +69,19 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-12-01T00:54+00:00",
+  "canal": "biblico",
+  "video": "_8HAQPL2InI",
+  "antes": {
+   "titulo": "Se Hoje Você Tem Medo, Ore o Salmo 91 Antes de Dormir | Proteção da Família",
+   "views": 24
+  },
+  "novo_titulo": "",
+  "capa_texto": "PROTEÇÃO|PARA SUA|*FAMÍLIA",
+  "feito": {
+   "capa": true
+  }
  }
 ]
