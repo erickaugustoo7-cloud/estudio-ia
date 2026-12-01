@@ -1,0 +1,456 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "titulo": "Oração para dormir: até a cidade dele o rejeitou (Lucas 4:16-30)",
+ "titulo_youtube": "Se Te Rejeitaram, Durma Ouvindo Isto | Jesus em Nazaré, Lucas 4",
+ "gancho_tela": "Até a cidade dele o rejeitou",
+ "referencia": "Lucas 4:16-30",
+ "cena_capa": 47,
+ "texto_capa": [
+  "TE",
+  "*REJEITARAM?",
+  "ELE ENTENDE"
+ ],
+ "selo_capa": "Oração da noite",
+ "capa_prompt": "a Brazilian woman in her forties sitting alone on the edge of her bed at night, hands together praying, a single warm lamp lighting the dark room, eyes closed, tears on her cheeks but a calm expression, cinematic photo",
+ "legenda": "\"Ele, porém, passando pelo meio deles, retirou-se\" (Lucas 4:30). Esta oração para dormir é a versão completa do Short \"Até a cidade dele o rejeitou. Se te rejeitaram, ouça isto\": a história do sábado em que Nazaré, a cidade onde Jesus cresceu, quis jogá-lo de um penhasco — e a frase de Isaías que Jesus deixou de fora quando fechou o livro. Depois oramos juntos por quem foi rejeitado pela família, por quem se sente invisível, pelas feridas que ficaram e pelo perdão. Escreva nos comentários \"Ele me acolhe\" e o seu pedido de oração. 🙏",
+ "hashtags": [
+  "#Lucas4",
+  "#OraçãoParaDormir",
+  "#Rejeição",
+  "#Fé",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Lucas 4:16-31 — Almeida Revista e Corrigida (conferido em bibliaonline.com.br/roth+arc/lc/4)",
+  "Isaías 61:1-2 — Almeida (conferido em churchofjesuschrist.org/study/scriptures/ot/isa/61?lang=por): 'o ano aceitável do Senhor e o dia da vingança do nosso Deus'",
+  "Jesus encerra a leitura antes de 'o dia da vingança' (Isaías 61:2 x Lucas 4:19): enduringword.com/bible-commentary/pt/isaiah-61; biblehub.com/q/Isaiah_61_2_s_link_to_Luke_4_18-19.htm",
+  "Salmo 27:10 — ARC (bibliaonline.com.br/roth+arc/sl/27); João 6:37 — Almeida (biblestudytools.com/aa/joao/6-37.html)",
+  "João 1:11; Isaías 53:3; Salmo 4:8 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "A cidade que o rejeitou"
+  },
+  {
+   "cena": 3,
+   "titulo": "Um sábado em Nazaré"
+  },
+  {
+   "cena": 12,
+   "titulo": "A beira do penhasco"
+  },
+  {
+   "cena": 16,
+   "titulo": "A sua Nazaré"
+  },
+  {
+   "cena": 19,
+   "titulo": "Oração por quem a família rejeitou"
+  },
+  {
+   "cena": 25,
+   "titulo": "Por quem se sente invisível"
+  },
+  {
+   "cena": 30,
+   "titulo": "Cura das feridas e perdão"
+  },
+  {
+   "cena": 36,
+   "titulo": "A frase que Jesus não leu"
+  },
+  {
+   "cena": 41,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 46,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 37,
+  "o_que": "em Isaías 61:2 a frase continua 'e o dia da vingança do nosso Deus', mas Jesus fechou o livro em 'o ano aceitável do Senhor' (Lucas 4:19-20): diante de quem ia rejeitá-lo, anunciou só a graça; e quem Nazaré expulsou diz 'o que vem a mim de maneira nenhuma o lançarei fora' (João 6:37)"
+ },
+ "short_isca": {
+  "cenas": [
+   46
+  ],
+  "texto_topo": "TE REJEITARAM?",
+  "titulo": "Se você foi rejeitado por quem mais amava, ouça isto 🙏",
+  "hashtags": [
+   "rejeicao",
+   "oracao",
+   "consolo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Até a cidade onde Jesus cresceu o rejeitou. E talvez você saiba como dói ser deixado de lado justamente por quem deveria te acolher. Esta noite é para você.",
+   "prompt_imagem": "golden sunrise over a calm sea with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo até o fim. Primeiro eu vou te contar o que aconteceu naquele sábado em Nazaré. Depois vamos orar juntos. E no fim eu vou te mostrar o lugar exato onde Jesus fechou o livro… no meio de uma frase. O que ele deixou de fora foi pensando em gente como você.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Respire devagar. Solte os ombros. Você não precisa explicar nada para ninguém agora. Só escute, do jeito que você está.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Lucas, capítulo quatro. Jesus volta para Nazaré, a pequena cidade onde foi criado. Ali todo mundo o conhecia. Os vizinhos. Os amigos de infância. As famílias que viram aquele menino crescer na oficina de José.",
+   "prompt_imagem": "green rolling hills with olive trees at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A Bíblia diz que, chegando a Nazaré, onde fora criado, entrou num dia de sábado, segundo o seu costume, na sinagoga. E levantou-se para ler.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Entregaram a ele o livro do profeta Isaías. Jesus desenrolou e achou o lugar. E leu em voz alta: \"O Espírito do Senhor é sobre mim, pois que me ungiu para evangelizar os pobres.\"",
+   "prompt_imagem": "a wide river winding through a quiet valley at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E continuou: enviou-me a curar os quebrantados do coração, a apregoar liberdade aos cativos, dar vista aos cegos, pôr em liberdade os oprimidos… a anunciar o ano aceitável do Senhor.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então, cerrando o livro, ele o devolveu ao ajudante e se sentou. E a Bíblia diz que os olhos de todos na sinagoga estavam fitos nele. Silêncio total.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Jesus disse: \"Hoje se cumpriu esta Escritura em vossos ouvidos.\" No começo, todos se maravilharam das palavras de graça que saíam da sua boca.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas logo veio a pergunta: \"Não é este o filho de José?\" Como quem diz: nós sabemos quem você é. Você não é nada demais. Você é só o filho do carpinteiro.",
+   "prompt_imagem": "gentle rain falling over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta história já está falando com você, inscreva-se no canal. Todo dia tem uma oração nova aqui, para você não atravessar as próximas noites sozinho.",
+   "prompt_imagem": "a rocky cliff above a deep valley at sunset with warm light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Jesus respondeu com uma frase que dói até hoje: nenhum profeta é bem-recebido na sua pátria. E lembrou que Deus já tinha enviado Elias a uma viúva estrangeira, de Sarepta de Sidom, e curado Naamã, o siro, pelas mãos de Eliseu.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves on the sand",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Foi demais para eles. A Bíblia diz: \"E todos, na sinagoga, ouvindo essas coisas, se encheram de ira.\" A mesma gente que tinha se maravilhado minutos antes.",
+   "prompt_imagem": "a wheat field moving in the wind under a golden sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Levantaram-se, o expulsaram da cidade e o levaram até ao cume do monte onde Nazaré estava edificada, para dali o precipitarem. A cidade onde ele cresceu quis jogá-lo de um penhasco.",
+   "prompt_imagem": "the northern lights glowing over a calm frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas veja o versículo trinta: \"Ele, porém, passando pelo meio deles, retirou-se.\" Ninguém conseguiu tocar nele. E logo em seguida, ele desceu a Cafarnaum, cidade da Galileia, e continuou curando, ensinando, chamando gente.",
+   "prompt_imagem": "a small stream running over smooth stones in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A rejeição não teve a última palavra sobre Jesus. E esta noite eu quero que você ouça isto: a rejeição que você sofreu também não tem a última palavra sobre você.",
+   "prompt_imagem": "soft white clouds drifting over green mountains at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Talvez a sua Nazaré tenha nome. Um pai que nunca disse que tinha orgulho. Uma mãe distante. Irmãos que viraram as costas. Um casamento que acabou. Amigos que sumiram quando você mais precisava.",
+   "prompt_imagem": "a starry night sky over a quiet desert with gentle dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Ou talvez seja aquela frase que ainda ecoa: \"você não é nada demais\". \"Eu sei quem você é.\" Jesus ouviu a mesma coisa. Ele sabe exatamente como isso pesa no peito à noite.",
+   "prompt_imagem": "an old olive grove on a hillside in warm evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E guarde isto: Jesus estava lendo uma promessa para os quebrantados do coração quando foi rejeitado. Mas antes de chegarmos à frase que ele deixou de fora, vamos orar juntos.",
+   "prompt_imagem": "golden sunrise over a calm sea with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Feche os olhos. Coloque a mão no peito. Respire fundo… e repita comigo, no seu coração.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor Jesus… eu não vou fingir que estou bem. Fui rejeitado. E dói mais porque veio de quem eu amava. De quem deveria me proteger.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu sabes como é, Senhor. Os teus também não te receberam. A tua própria cidade te levou até a beira do penhasco. Então eu não preciso te explicar essa dor. Tu já a conheces por dentro.",
+   "prompt_imagem": "green rolling hills with olive trees at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu entrego a ti a minha família. Os que se afastaram. Os que falaram coisas que eu nunca esqueci. Eu não consigo consertar isso sozinho. Toca no coração deles… e no meu.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se a porta da minha casa se fechou para mim, cumpre a tua palavra: \"Porque, quando meu pai e minha mãe me desampararem, o Senhor me recolherá.\" Recolhe-me esta noite, Pai.",
+   "prompt_imagem": "a wide river winding through a quiet valley at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire. Ainda tem mais. Daqui a pouco eu vou te mostrar a frase que Jesus não leu naquele sábado. Mas primeiro, vamos levar a Deus a rejeição que acontece fora de casa.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, tem lugares onde eu me sinto invisível. No trabalho, onde ninguém vê o meu esforço. Entre amigos que não me chamam mais. Até na igreja, onde às vezes eu me sinto de fora.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Fui julgado pelo meu passado. Pela minha família. Pelo meu jeito. Como fizeram contigo: \"Não é este o filho de José?\" Senhor, tu sabes quem eu sou de verdade. E não desististe de mim.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu tiro de cima de mim, agora, os rótulos que colocaram. Fracassado. Difícil. Insuficiente. Eu solto essas palavras nas tuas mãos. Elas não são o meu nome.",
+   "prompt_imagem": "gentle rain falling over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tua Palavra diz que tu foste desprezado e o mais rejeitado entre os homens. Então, quando eu me sentir rejeitado, me lembra que eu estou em boa companhia… estou do teu lado.",
+   "prompt_imagem": "a rocky cliff above a deep valley at sunset with warm light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Fique aqui. A parte mais bonita desta noite ainda vai chegar. Agora, vamos orar pelas feridas que ficaram dentro da gente.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves on the sand",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, a rejeição deixou marcas em mim. Eu passei a me defender de todo mundo. A esperar o abandono antes que ele chegue. A me afastar primeiro, para não sofrer de novo.",
+   "prompt_imagem": "a wheat field moving in the wind under a golden sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Cura esse lugar machucado, Jesus. Tu vieste para curar os quebrantados do coração. Eu sou um deles. O meu coração está quebrado… e eu te entrego os pedaços.",
+   "prompt_imagem": "the northern lights glowing over a calm frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E me ajuda a perdoar. Não porque o que fizeram foi pequeno. Mas porque eu não quero carregar esse peso para a cama todas as noites. Eu solto a pessoa que me feriu nas tuas mãos. Tu és o juiz, não eu.",
+   "prompt_imagem": "a small stream running over smooth stones in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Escreva \"Ele me acolhe\" e o nome de quem você quer entregar a Deus esta noite. Eu vou orar pelo seu pedido.",
+   "prompt_imagem": "soft white clouds drifting over green mountains at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, olha também para os pais e as mães que estão sentindo o desprezo de um filho. Para quem foi trocado. Para quem foi esquecido num hospital, num asilo, num quarto escuro. Visita cada um deles agora.",
+   "prompt_imagem": "a starry night sky over a quiet desert with gentle dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo mais uma vez. Solte o ar devagar. Agora sim… vamos voltar àquela sinagoga em Nazaré. Ao momento em que Jesus fechou o livro.",
+   "prompt_imagem": "an old olive grove on a hillside in warm evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Lembra que Jesus leu até \"anunciar o ano aceitável do Senhor\"? E então cerrou o livro. Mas no livro de Isaías, a frase não termina ali.",
+   "prompt_imagem": "golden sunrise over a calm sea with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Em Isaías, capítulo sessenta e um, versículo dois, ela continua assim: \"o dia da vingança do nosso Deus\". Jesus parou no meio da frase. Ele fechou o livro antes da vingança.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Pense nisso. Diante das pessoas que logo iam tentar matá-lo, Jesus escolheu anunciar o tempo da graça. Não o castigo. A primeira coisa que ele leu em público foi um convite.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E veja a diferença. Nazaré o expulsou. O levou para fora. Mas Jesus disse depois: \"O que vem a mim de maneira nenhuma o lançarei fora.\" Eles quiseram jogá-lo do penhasco. Ele nunca vai te jogar fora.",
+   "prompt_imagem": "green rolling hills with olive trees at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Por isso ele leu aquelas palavras naquele dia. O ano aceitável do Senhor é hoje. É esta noite. Você pode ter sido rejeitado por muita gente. Mas para Jesus, você é aceito.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora deixe estas promessas caírem devagar sobre você. \"Veio para o que era seu, e os seus não o receberam.\" Ele entende.",
+   "prompt_imagem": "a wide river winding through a quiet valley at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Quando meu pai e minha mãe me desampararem, o Senhor me recolherá.\" Ele te recolhe.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Davi escreveu: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Ele guarda o seu sono.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire… Senhor, eu sou aceito. Expire… eu solto a rejeição. Inspire… tu não me lanças fora. Expire… eu descanso em ti.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Jesus, porque passaste pelo meio deles e seguiste em frente. Me ensina a fazer o mesmo. A não ficar preso no alto do penhasco que me fizeram. A descer para onde a vida continua.",
+   "prompt_imagem": "gentle rain falling over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você foi rejeitado por quem mais amava, ouça isto: Jesus sabe como é. A cidade dele também o expulsou. Mas ele nunca vai te lançar fora. Você é aceito. Você é amado.",
+   "prompt_imagem": "a rocky cliff above a deep valley at sunset with warm light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Que a paz de Cristo cubra a sua casa esta noite. Que os seus pensamentos se aquietem. E que você acorde amanhã lembrando de quem você é para Deus.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves on the sand",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e escreva \"Ele me acolhe\" nos comentários. Amanhã tem uma nova oração esperando por você.",
+   "prompt_imagem": "a wheat field moving in the wind under a golden sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. Em nome de Jesus… amém.",
+   "prompt_imagem": "the northern lights glowing over a calm frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  }
+ ]
+}

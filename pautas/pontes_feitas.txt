@@ -11,3 +11,4 @@ Pedro e Judas falharam na mesma noite. Só um voltou | Lucas 22:54-62; Mateus 27
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 34 — Os que olham para Ele são iluminados: agradecimento pelo dia  → roteiros_animados/oracao_noite_agradecer_dia_dificil_salmo34.json (28/11/2026)
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 62 — Só em Deus a minha alma descansa  → roteiros_animados/oracao_noite_so_em_deus_salmo62.json (29/11/2026)
 Jesus olhou para ele e o amou. Ele foi embora | Marcos 10:17-22 — Short "Jesus olhou para ele e o amou. Ele foi embora" (roteiros/jovem_rico_amou.json)  → roteiros_animados/oracao_noite_jesus_olhou_e_amou_marcos10.json (30/11/2026)
+Até a cidade dele o rejeitou. Se te rejeitaram, ouça isto | Lucas 4:16-30 — Short "Até a cidade dele o rejeitou. Se te rejeitaram, ouça isto" (270 views, relatório 30/11)  → roteiros_animados/oracao_noite_cidade_rejeitou_lucas4.json (01/12/2026)
