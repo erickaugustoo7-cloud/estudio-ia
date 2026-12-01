@@ -66,3 +66,9 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
 22. **Vídeo do banco (Pixabay) agora é conferido por imagem** (pessoa, prédio, trator, fio, texto → sai e vira
     imagem gerada). `busca_video` deve ser natureza/objeto simples ("stone wall", "candle flame"), nunca ofício ou
     lugar habitado ("leather tools" trouxe um homem com lenha; "prison stone wall", um prédio gótico).
+23. **Short isca de canal sem banco de vídeos (30/11):** "E Se…?" (desenho), Antes de Nós (reconstituição) e qualquer
+    roteiro com `fundo_video: "imagens"` NÃO usam Pixabay/Pexels no Short isca — o código agora só usa as imagens
+    próprias (antes saía praia e nuvem real num desenho). No documentário, só a cena com `busca_video` vai ao banco.
+24. **Cena que descreve lugar construído (casa, pátio, rua, sinagoga) sem `busca_video` cai em paisagem aleatória do
+    Pixabay** (30/11: "casas de pedra negra com pátio" virou pernas de calça e tênis numa trilha). Nesses roteiros,
+    marque a cena com `"sem_banco": true` para usar a imagem gerada (não use `reconstituicao` fora do Antes de Nós: liga o modo "bicho sozinho"); o revisor agora olha também o meio do clipe.

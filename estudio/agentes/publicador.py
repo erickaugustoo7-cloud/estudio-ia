@@ -55,14 +55,26 @@ def telegram_video(video: Path, legenda_curta: str, texto_post: str) -> bool:
             log("publicador", f"vídeo com {tam_mb:.0f} MB — acima do limite do Telegram")
             telegram_mensagem(f"{legenda_curta}\n⚠️ Vídeo com {tam_mb:.0f} MB, baixe pelo GitHub.")
             return False
-    with open(video, "rb") as f:
-        r = requests.post(
-            f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendVideo",
-            data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": legenda_curta[:1000],
-                  "supports_streaming": "true", "width": 1080, "height": 1920},
-            files={"video": (video.name, f, "video/mp4")},
-            timeout=300,
-        )
+    r = None
+    for tentativa in range(2):  # rede instável no envio não pode derrubar um vídeo já pronto (2026-11-30)
+        try:
+            with open(video, "rb") as f:
+                r = requests.post(
+                    f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendVideo",
+                    data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": legenda_curta[:1000],
+                          "supports_streaming": "true", "width": 1080, "height": 1920},
+                    files={"video": (video.name, f, "video/mp4")},
+                    timeout=300,
+                )
+            break
+        except requests.exceptions.RequestException as e:
+            log("publicador", f"Telegram: erro de rede no envio ({e.__class__.__name__}), tentativa {tentativa + 1}/2")
+    if r is None:
+        try:
+            telegram_mensagem(f"{legenda_curta}\n⚠️ Não consegui enviar o vídeo ao Telegram (rede); baixe pelo GitHub.")
+        except requests.exceptions.RequestException:
+            pass
+        return False
     if not r.ok:
         log("publicador", f"Telegram falhou: {r.text[:200]}")
         return False

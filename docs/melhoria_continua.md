@@ -27,3 +27,17 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Designer falhou 3x ("ffmpeg não encontrado") | os dois | runner sem ffmpeg | já corrigido em b521cd1 (16h56); execuções seguintes ok | corrigido |
 | Capas dos longos de hoje não conferidas por imagem | os dois | thumb.jpg só passou a ir para a branch previas às 17h19 (8786b27); artefatos não baixam daqui | a partir de amanhã a rotina olha thumb.jpg; pelo log, Salmo 62 e Ep.4 aprovadas, Ep.3 caiu em cena (pendência de ontem) | pendente |
 | Cota diária da voz gemini-3.8 esgotou no Ep.4 (trocou para 2.5, mesma voz) | Mensageiro | dia com 2 estudos + Salmo 32 refeito 3x | só observar | ok |
+
+## 2026-11-30
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Produção do TikTok "mãe que acha que falha" caiu no fim (vídeo pronto, sem Issue) | Mensageiro | erro de rede ao enviar o MP4 ao Telegram derrubava o processo inteiro | `publicador.telegram_video`: 2 tentativas e, se falhar, só avisa e segue (abre a Issue); produção redisparada | corrigido |
+| Short isca do "E Se…?" com praia e nuvens reais (Pixabay) num desenho 2D | E Se (teste) / vale p/ Antes de Nós | `_short_isca` sempre buscava Pexels/Pixabay, ignorando `fundo_video: imagens`, desenho e documentário | `_short_isca` só usa banco onde o vídeo longo usaria; REGRAS_FIXAS nº 23 | corrigido |
+| Short "sogra de Pedro" (#395, aguardando aprovação): pernas de calça jeans e tênis na cena do pátio de pedra | Mensageiro | cena de lugar construído sem `busca_video` caiu em paisagem do Pixabay; revisor só olhava o quadro de 1,5 s | revisor olha também o quadro do meio do clipe; nova marca `sem_banco` na cena; REGRAS_FIXAS nº 24. #395 não foi aprovado: Eric deve reprovar/refazer | corrigido (causa) / proposta (#395) |
+| Capa Ep.3 Cartas de Paulo caindo em cena qualquer (pendente de 29/11) | Mensageiro | — | trocada pelo designer (6a3o6ixprYc, opção com Paulo orando) | corrigido |
+| Capas de prévia do Salmo 91 (_8HAQPL2InI): rosto cortado e escondido atrás do texto | Mensageiro | prompt com pessoa no centro | nova prévia pedida com o assunto à direita (redesenhar previa=1) | em andamento |
+| Antes de Nós sem nenhum vídeo novo hoje; doc. ep.6 esperou 4 h na fila (cancelou-se e voltou 2x) | Antes de Nós | fila única do Kaggle ocupada por 3 produções de teste do "E Se…?" (uma com 5 h) | dar prioridade aos 2 canais principais na fila, ou testes só de madrugada → decisão do Eric | proposta |
+| 3ª produção do "E Se…?": 242 revisões de imagem com HTTP 429 (cota Gemini) e cota diária da Cloudflare esgotada → cenas com Tito errado/3D | E Se (teste) | 3 produções completas do mesmo roteiro no mesmo dia | evitar repetir a produção inteira no mesmo dia (gasta a cota dos outros canais) | proposta |
+| Cobra (youtu.be/pw-ha2-3m0g) publicado com o paredão de texto técnico (já registrado 29/11) | Antes de Nós | produzido antes da correção b8f4cac | refazer exige apagar/republicar → decisão do Eric | proposta |
+| Instagram 2207076/ProcessingFailedError voltou em todos os reenvios | Mensageiro | lado da Meta (ver 29/11) | conferir a conta no Meta Business Suite | proposta (repetida) |

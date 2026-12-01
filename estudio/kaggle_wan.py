@@ -653,8 +653,16 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
         if seg <= 0.2:
             continue
         n, pt = int(seg * 30) + 1, out / f"p{i}.mp4"
-        clipe = (_pexels_video(r["cenas"][i]["prompt_imagem"], seg, out / f"pexels_{i}.mp4", usados_px)
-                 or _pixabay_video(r["cenas"][i]["prompt_imagem"], seg, out / f"pixabay_{i}.mp4", usados_px))
+        # 2026-11-30 (melhoria contínua): o Short do "E se…?" (desenho 2D) saiu com praia/nuvens reais do Pixabay.
+        # Vídeo sem banco (fundo "imagens"), desenho, documentário ou cena de reconstituição: só as imagens próprias.
+        # Documentário: só a cena com "busca_video" (paisagem pura, mesma regra do vídeo longo).
+        c_i = r["cenas"][i]
+        sem_banco = (r.get("fundo_video") == "imagens" or canal.get("desenho") or c_i.get("reconstituicao")
+                     or c_i.get("sem_banco") or c_i.get("acervo") or (r.get("tipo") == "documentario" and not c_i.get("busca_video")))
+        clipe = None if sem_banco else (
+            _pexels_video(c_i["prompt_imagem"], seg, out / f"pexels_{i}.mp4", usados_px)
+            or _pixabay_video(c_i["prompt_imagem"], seg, out / f"pixabay_{i}.mp4", usados_px,
+                              busca=c_i.get("busca_video")))
         if clipe:  # vídeo real de paisagem: tela cheia 9:16, sem o áudio original
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(clipe), "-an", "-vf",
                             f"scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},fps=30,format=yuv420p",
@@ -1055,7 +1063,7 @@ def main():
                 continue
             if r.get("tipo") == "documentario" and not c.get("busca_video"):  # cena de reconstituição (imagem IA)
                 continue
-            if c.get("reconstituicao"):  # Short: o animal extinto vem da imagem IA, não de vídeo de paisagem
+            if c.get("reconstituicao") or c.get("sem_banco"):  # Short: o animal extinto / lugar construído vem da imagem IA
                 continue
             v = _pixabay_video(c["prompt_imagem"], min(tempos[i], 10), pasta / f"stock_{i}.mp4", usados_st, horizontal=horiz,
                                busca=c.get("busca_video"))
@@ -1066,6 +1074,13 @@ def main():
                                 str(jpg)], check=False)
                 if jpg.exists():
                     stock[i] = (v, jpg)
+                    # 2026-11-30 (melhoria contínua): Short da sogra de Pedro mostrou pernas de calça e tênis no MEIO
+                    # do clipe (o quadro de 1,5 s estava limpo). Agora o revisor olha também o quadro do meio.
+                    meio = pasta / f"stock_{i}_meio.jpg"
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(1.5, min(tempos[i], 10) / 2):.2f}",
+                                    "-i", str(v), "-frames:v", "1", "-vf",
+                                    f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", "-q:v", "2",
+                                    str(meio)], check=False)
         if stock and os.getenv("GEMINI_API_KEY"):
             # 2026-11-29 (melhoria contínua): as etiquetas do Pixabay deixaram passar um trator (TikTok alabastro),
             # um homem com lenha e fios (Estudo Ep.3) e um prédio gótico (Ep.4). Agora o quadro é OLHADO; reprovado
@@ -1074,12 +1089,16 @@ def main():
             from concurrent.futures import ThreadPoolExecutor as _TP
 
             def _olha_stock(i):
-                try:
-                    v = _av_stock(os.getenv("GEMINI_API_KEY"), {**canal, "nome": canal.get("nome", "")},
-                                  {"stock": True, "trecho": r["cenas"][i].get("trecho", "")}, stock[i][1])
-                    return i, bool(v.get("ok", True)), v.get("motivo", "")
-                except Exception as e:  # noqa: BLE001
-                    return i, True, f"revisão indisponível ({e})"
+                quadros = [stock[i][1]] + [q for q in [pasta / f"stock_{i}_meio.jpg"] if q.exists()]
+                for q in quadros:
+                    try:
+                        v = _av_stock(os.getenv("GEMINI_API_KEY"), {**canal, "nome": canal.get("nome", "")},
+                                      {"stock": True, "trecho": r["cenas"][i].get("trecho", "")}, q)
+                        if not v.get("ok", True):
+                            return i, False, v.get("motivo", "")
+                    except Exception as e:  # noqa: BLE001
+                        return i, True, f"revisão indisponível ({e})"
+                return i, True, ""
             with _TP(max_workers=4) as ex:
                 for i, ok, mot in ex.map(_olha_stock, sorted(stock)):
                     if not ok:
