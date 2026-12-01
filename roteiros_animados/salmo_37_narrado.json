@@ -1,0 +1,65 @@
+{
+  "titulo": "O conselho de Davi, já velho, para quem vê o injusto prosperar (Salmo 37)",
+  "gancho_tela": "DAVI JÁ ERA VELHO",
+  "referencia": "Salmos 37:1-7",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 37 🙏 Entrega o teu caminho ao Senhor; confia nele, e ele o fará.\nSalmos 37:1-7 (Almeida)\nEscreva \"Amém\" e entregue hoje a Deus o caminho que está pesando em você.",
+  "hashtags": [
+    "#Salmo37",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#Fé",
+    "#Oração"
+  ],
+  "fontes": [
+    "Salmos 37:1-7 — Almeida Revista e Corrigida, edição antiga (tradução de domínio público)",
+    "Salmos 37:25 — Davi diz que foi moço e agora é velho"
+  ],
+  "cenas": [
+    {
+      "trecho": "Davi já era velho quando escreveu este salmo. Ele tinha visto muito injusto prosperar, e deixou um conselho para você. Salmo trinta e sete. Ouça com calma.",
+      "prompt_imagem": "a lone ancient olive tree on a hillside at golden sunset, long shadows, warm volumetric rays through its twisted branches, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Não te indignes por causa dos malfeitores, nem tenhas inveja dos que praticam a iniquidade. Porque cedo serão ceifados como a erva, e murcharão como a verdura.",
+      "prompt_imagem": "a wide field of tall wild grass bending in the wind under a dramatic sky, some stalks dry and golden, soft evening light, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Confia no Senhor e faze o bem; habitarás na terra, e verdadeiramente serás alimentado. Deleita-te também no Senhor, e te concederá os desejos do teu coração.",
+      "prompt_imagem": "a fertile green valley with a gentle river winding through it at sunrise, morning mist over the fields, warm golden light, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Entrega o teu caminho ao Senhor; confia nele, e ele o fará. E ele fará sobressair a tua justiça como a luz, e o teu juízo como o meio-dia.",
+      "prompt_imagem": "an ancient dirt path winding between rocky hills toward a bright rising sun, beams of light spreading across the sky, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Descansa no Senhor, e espera nele; não te indignes por causa daquele que prospera em seu caminho, por causa do homem que executa astutos intentos.",
+      "prompt_imagem": "a still mountain lake at dusk perfectly reflecting the glowing sky, calm water, first stars appearing, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Davi viveu a vida inteira e não te manda vingar nem invejar. Manda entregar o caminho e descansar, porque Deus vê o que você vê, e Ele o fará. Se você entrega hoje o seu caminho, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
