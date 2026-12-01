@@ -1,0 +1,111 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um caçador de 227 milhões de anos foi achado em Portugal",
+  "gancho_tela": "UM CAÇADOR DE 227 MILHÕES DE ANOS EM PORTUGAL",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "wild Late Triassic southern Iberia, 227 million years ago: red mudflats, seasonal rivers, conifers, ferns and horsetails, no flowers, no grass; nothing modern, no people, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Um caçador de 227 milhões de anos foi achado em Portugal.",
+      "prompt_imagem": "early theropod dinosaur, slender two-legged carnivorous dinosaur, long narrow head with small sharp serrated teeth, long neck, three-fingered clawed hands, long stiff tail, scaly reddish-brown skin, close up, mouth open, stalking along a red muddy riverbank among horsetails, dramatic morning light",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Dele sobrou só uma vértebra das costas, com três centímetros e sete milímetros.",
+      "prompt_imagem": "single small fossilized dinosaur vertebra centrum lying on reddish sandstone, macro photo, dramatic side light, dark background",
+      "acervo": "dinosaur vertebra",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ela estava em rochas avermelhadas em Penina, no concelho de Loulé, no Algarve.",
+      "prompt_imagem": "eroded layered red sandstone outcrop on a dry hillside under a clear sky, warm late afternoon light, no buildings",
+      "busca_video": "red rock canyon",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Um estudante da Universidade Nova de Lisboa a encontrou quase por acaso, em trabalho de campo.",
+      "prompt_imagem": "close-up of a small dark fossil bone partly exposed in cracked red rock, a geologist rock hammer lying beside it, sunlight",
+      "busca_video": "red rock texture",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Era de um terópode, um dinossauro carnívoro que andava sobre duas patas.",
+      "prompt_imagem": "early theropod dinosaur, slender two-legged carnivorous dinosaur, long narrow head with small sharp teeth, long neck, three-fingered clawed hands, long stiff tail, scaly reddish-brown skin, running across a red mudflat, full body, side view, dust in the air",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os cientistas estimam que ele tinha até três metros, contando a cauda.",
+      "prompt_imagem": "early theropod dinosaur, slender two-legged carnivorous dinosaur, long narrow head, long neck, three-fingered clawed hands, very long stiff tail, scaly reddish-brown skin, standing still on a riverbank among ferns and conifers, full body from head to tail tip, golden hour",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Até então, aquelas rochas só tinham mostrado bichos de água, como um anfíbio gigante.",
+      "prompt_imagem": "extinct giant amphibian Metoposaurus, broad flat triangular skull, small eyes on top of the head, wide mouth with many small teeth, short sturdy legs, long flattened body, grey-green wrinkled skin, lying half submerged in a shallow muddy lake",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Esse caçador é o primeiro animal totalmente terrestre descrito ali.",
+      "prompt_imagem": "three-toed dinosaur footprints pressed into drying red mud next to a shallow lake, low sun casting long shadows",
+      "busca_video": "mud texture",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E é o primeiro osso de dinossauro do Triássico em toda a Península Ibérica.",
+      "prompt_imagem": "early theropod dinosaur, slender two-legged carnivorous dinosaur, long narrow head with small sharp teeth, scaly reddish-brown skin, standing on a ridge above a vast red Triassic plain with winding rivers, sunset sky",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Mas no Brasil há dinossauros ainda mais antigos, de 233 milhões de anos.",
+      "prompt_imagem": "small early dinosaur Saturnalia, slender two-legged dinosaur with small head, long neck and long tail, scaly brown skin, walking through a dry Triassic plain with conifers, dusty light",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Eles estão no documentário do canal. Tudo começou com um caçador de 227 milhões de anos.",
+      "prompt_imagem": "early theropod dinosaur, slender two-legged carnivorous dinosaur, long narrow head with small sharp teeth, scaly reddish-brown skin, close up of the head turning toward the camera, red riverbank at dawn",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Uma única vértebra das costas, com 3,7 cm, achada em rochas avermelhadas de Penina (Loulé, Algarve), é o primeiro osso de dinossauro do Triássico em toda a Península Ibérica. Era de um terópode carnívoro de até 3 metros que viveu há cerca de 227 milhões de anos — o primeiro animal totalmente terrestre descrito naquelas rochas, onde antes só apareciam bichos de água como o anfíbio gigante Metoposaurus. Os dinossauros mais antigos do Brasil, de 233 milhões de anos, estão no documentário completo do canal.\n\nVocê sabia que Portugal tinha dinossauros tão antigos? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#portugal",
+    "#préhistória",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Santos-Matos, R. T. & Mateus, O. (2026). Theropod vertebra from the Late Triassic of Algarve, Portugal – evidence of the oldest Iberian dinosaur. Fossil Imprint 82(1): 98–109. doi:10.37520/fi.2026.006",
+    "Sci.News (out/2026) — vértebra dorsal de 37 mm, neoterópode, Grupo de Silves, Penina (Loulé), primeiro dinossauro do Triássico da Península Ibérica e primeiro vertebrado totalmente terrestre desses depósitos: https://www.sci.news/paleontology/oldest-known-iberian-dinosaur-15140.html",
+    "ZAP/Lusa (29/11/2026) — cerca de 227 milhões de anos, 2,5–3 m com a cauda, achado por estudante da NOVA FCT em trabalho de campo, Metoposaurus algarvensis na mesma área: https://zap.aeiou.pt/dinossauro-loule-primeiros-peninsula-iberica-778496",
+    "Público (27/11/2026): https://www.publico.pt/2026/11/27/ciencia/noticia/descoberta-loule-vertebra-dinossauro-antigo-peninsula-iberica-2196553",
+    "233 milhões de anos (Santa Maria, RS) — fontes do doc ep.6 (roteiros_documentario/ep06_meta.json)"
+  ]
+}
