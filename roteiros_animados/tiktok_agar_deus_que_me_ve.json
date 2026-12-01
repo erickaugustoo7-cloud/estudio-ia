@@ -1,0 +1,68 @@
+{
+  "titulo": "Uma escrava fugida deu um nome a Deus",
+  "gancho_tela": "Ela deu nome a Deus",
+  "referencia": "Gênesis 16:13",
+  "serie": "O que quase ninguém sabe",
+  "tipo": "tiktok",
+  "fonte_imagem": "kaggle",
+  "opcoes_imagem": 2,
+  "duracao_max": 40,
+  "volume_musica": 0.12,
+  "plataformas": [
+    "facebook"
+  ],
+  "estilo_imagem": "cinematic photorealistic epic film still, golden hour, dramatic volumetric god rays, ancient Near East desert, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Ancient Negev desert road toward Shur, patriarchal era, sand, rock, palms, clay and linen only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Uma escrava grávida fugiu para o deserto. E deu um nome a Deus.",
+      "prompt_imagem": "small spring of clear water among rocks and two palm trees in a vast desert, dramatic golden light rays",
+      "vazia": true,
+      "animar": true,
+      "prompt_movimento": "gentle ripples spread on the spring water, palm leaves sway in the warm wind, sand drifting in the light"
+    },
+    {
+      "trecho": "Agar era serva de Sarai. Maltratada, fugiu sozinha pelo caminho de Sur.",
+      "prompt_imagem": "lonely dusty desert road winding between rocky hills, footprints in the sand, a clay water jar lying on its side, harsh afternoon light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O anjo do Senhor a achou junto a uma fonte no deserto.",
+      "prompt_imagem": "desert spring surrounded by stones, a column of soft heavenly light falling on the water, wide high shot",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E disse: o Senhor ouviu a tua aflição.",
+      "prompt_imagem": "clear water flowing over smooth stones in the desert at dusk, warm reflections, close-up",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Então ela chamou o Senhor assim: Tu és Deus que me vê.",
+      "prompt_imagem": "ancient stone well in the desert under a vast sky at sunrise, volumetric god rays",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ninguém a via. Deus viu. Siga o Mensageiro de Fé para mais do que quase ninguém sabe.",
+      "prompt_imagem": "wide desert landscape at sunrise with a small spring shining in the distance, warm golden rays",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Agar, uma serva maltratada e grávida, fugiu para o deserto, e ali chamou o Senhor de \"Deus que me vê\" (Gênesis 16:7-14). Já sentiu que só Deus te via? Comente 👇",
+  "hashtags": [
+    "#Jesus",
+    "#Bíblia",
+    "#Fé",
+    "#OQueQuaseNinguémSabe",
+    "#Cristão"
+  ],
+  "fontes": [
+    "Gênesis 16:6-14 — Almeida (domínio público)"
+  ]
+}
