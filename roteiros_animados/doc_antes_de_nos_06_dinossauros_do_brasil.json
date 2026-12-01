@@ -137,10 +137,9 @@
   },
   {
    "trecho": "Um dinossauro antigo, num país que ninguém associava a dinossauros. Mas as rochas do Sul ainda tinham muito para mostrar. E há um motivo para isso.",
-   "prompt_imagem": "documentary reconstruction, dinosaur fossil, prehistoric Brazil, natural light",
-   "vazia": true,
-   "animar": false,
-   "acervo": "dinosaur fossil"
+   "prompt_imagem": "Staurikosaurus, slender bipedal carnivorous dinosaur, narrow head with serrated teeth, long whip-like tail, standing alone on a red sandstone ridge above a dry Triassic plain at dusk, documentary reconstruction",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "Para virar fóssil, um animal precisa ser coberto rápido por lama ou areia, antes que o tempo e os bichos destruam o corpo. Depois, milhões de anos de camadas por cima transformam essa lama em rocha.",
@@ -278,10 +277,9 @@
   },
   {
    "trecho": "Em doze de junho de dois mil e vinte e três, uma delegação do governo alemão devolveu o fóssil ao Brasil. Hoje, ele está no Museu de Paleontologia Plácido Cidade Nuvens, ligado à Universidade Regional do Cariri, no Ceará. Guarde essa história. Ela não é a única desse tipo.",
-   "prompt_imagem": "documentary reconstruction, feathered dinosaur, prehistoric Brazil, natural light",
-   "vazia": true,
-   "animar": false,
-   "acervo": "feathered dinosaur"
+   "prompt_imagem": "Ubirajara, small feathered dinosaur with a mane of thin filaments along its back and two long stiff ribbon-like structures on its shoulders, resting among ferns at a lagoon edge at sunset, documentary reconstruction",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "Do mesmo Ceará vem um dinossauro com uma história ainda mais dramática. Os ossos da pata dele foram achados em dois mil e oito, numa mina de Santana do Cariri.",
@@ -309,10 +307,9 @@
   },
   {
    "trecho": "E nelas apareceram sinais químicos do heme, a parte do sangue que carrega o ferro. Não é sangue líquido. É a química do sangue presa dentro de minerais, como numa cápsula do tempo.",
-   "prompt_imagem": "documentary reconstruction, dinosaur bone, prehistoric Brazil, natural light",
-   "vazia": true,
-   "animar": false,
-   "acervo": "dinosaur bone"
+   "prompt_imagem": "macro photo of dark red iron-rich mineral grains inside the canals of cracked fossil bone, glowing rim light, scientific photo, no text",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "Os próprios cientistas dizem que o resultado ainda precisa ser confirmado por outros grupos. Se for confirmado, um dinossauro brasileiro que sobreviveu a um incêndio guarda os indícios de glóbulos vermelhos de dinossauro mais antigos já vistos.",
@@ -376,10 +373,9 @@
   },
   {
    "trecho": "Nos ossos do Austroposeidon, os pesquisadores também encontraram anéis de crescimento, marcas que funcionam um pouco como os anéis de um tronco de árvore e ajudam a entender como o animal cresceu.",
-   "prompt_imagem": "documentary reconstruction, sauropod, prehistoric Brazil, natural light",
-   "vazia": true,
-   "animar": false,
-   "acervo": "sauropod"
+   "prompt_imagem": "cross section of a giant fossil bone showing concentric growth rings like a tree trunk, macro, natural light, no text",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "Pela estimativa dos cientistas, ele tinha cerca de vinte e cinco metros de comprimento. É considerado o maior dinossauro já descrito no Brasil. Até então, o recorde era do Maxakalisaurus, de Minas Gerais, com mais de treze metros.",
@@ -419,10 +415,9 @@
   },
   {
    "trecho": "Em mil novecentos e noventa e um, Peirópolis ganhou o Museu dos Dinossauros e um centro de pesquisas com o nome de Llewellyn Ivor Price. E o Brasil tem outros registros por todo lado.",
-   "prompt_imagem": "documentary reconstruction, dinosaur egg, prehistoric Brazil, natural light",
-   "vazia": true,
-   "animar": false,
-   "acervo": "dinosaur egg"
+   "prompt_imagem": "a round fossil titanosaur egg partly embedded in reddish sandstone, close up, natural light, no text, no people",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "No sertão da Paraíba, na região de Sousa, há pegadas de dinossauros gravadas na rocha há mais de cem milhões de anos, num lugar que ficou conhecido como Vale dos Dinossauros.",
