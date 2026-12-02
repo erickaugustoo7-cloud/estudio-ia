@@ -1554,6 +1554,14 @@ def main():
     no_tg = publicador.telegram_video(video, f"{rotulo} {r['titulo']} · {total:.0f}s", texto_post)
     link = abrir_issue({**canal, "estilo_nome": "animação Wan 2.2"}, roteiro, texto_post, pasta, total,
                        avisos + [f"Kaggle: {resumo[:300]}"], r.get("referencia", r["titulo"]), no_tg)
+    # 02/12 (decisão do diretor): o que é produzido tem que ir ao ar sem depender de aprovação manual.
+    # Animações e salmos narrados do Mensageiro entram direto na fila (1 por horário, 4 horários por dia).
+    stem = Path(sys.argv[1]).stem
+    if link and canal.get("slug") == "biblico" and r.get("tipo") != "tiktok" and not total > 180 and \
+            not stem.startswith(("tiktok_", "oracao_", "estudo_", "ese_")):
+        n_issue = link.rstrip("/").rsplit("/", 1)[-1]
+        subprocess.run(["gh", "issue", "edit", n_issue, "--add-label", "fila"], capture_output=True)
+        log("wan", f"Issue {n_issue} entrou na fila de publicação automaticamente")
     if no_tg and link:
         destino = ", ".join(x.capitalize() for x in r["plataformas"]) if r.get("plataformas") else \
             ("YouTube" if total > 180 else "Instagram, Facebook e YouTube")
