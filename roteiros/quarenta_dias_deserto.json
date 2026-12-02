@@ -1,0 +1,68 @@
+{
+  "titulo": "Israel caiu em 40 anos. Jesus venceu em 40 dias",
+  "gancho_tela": "Israel caiu. Jesus venceu. Mesmo deserto.",
+  "estilo": "pintura",
+  "narracao": "Israel caiu em quarenta anos de deserto. Jesus venceu em quarenta dias. E venceu com três frases, todas do mesmo livro: Deuteronômio. Mateus, capítulo quatro. Mas por que esse livro? Jesus jejuou quarenta dias e teve fome. O tentador disse: se você é o Filho de Deus, transforme estas pedras em pães. Israel também teve fome no deserto, e reclamou. Deus o sustentou com o maná. Jesus respondeu com palavras de Moisés àquele povo: o ser humano não viverá só de pão, mas de toda palavra que procede da boca de Deus. Israel pôs Deus à prova por causa de água. No alto do templo, o diabo pediu que Jesus pulasse. Ele respondeu: não ponha à prova o Senhor, seu Deus. Israel adorou um bezerro de ouro. Jesus recusou os reinos do mundo: só Deus recebe adoração. Repare: onde o povo caiu, Jesus ficou de pé. Então vieram anjos e o serviram. Se você já caiu na mesma tentação muitas vezes, Jesus já esteve nesse deserto. Ele não venceu para te acusar. Venceu para te levantar. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+  "cenas": [
+    {
+      "trecho": "Israel caiu em quarenta anos de deserto. Jesus venceu em quarenta dias.",
+      "busca_imagem": "",
+      "prompt_imagem": "a lone robed man seen from behind standing tall on a rocky ridge in a vast golden desert at sunset, behind him in the far distance a long faded caravan of tiny figures and tents fading into dust, dramatic contrast of burning orange sky and deep shadow"
+    },
+    {
+      "trecho": "E venceu com três frases, todas do mesmo livro: Deuteronômio. Mateus, capítulo quatro. Mas por que esse livro?",
+      "busca_imagem": "ancient scroll oil lamp",
+      "prompt_imagem": "an ancient Hebrew scroll unrolled on a flat desert stone, lit by a small clay oil lamp at dusk, warm golden glow against a deep blue evening sky"
+    },
+    {
+      "trecho": "Jesus jejuou quarenta dias e teve fome. O tentador disse: se você é o Filho de Deus, transforme estas pedras em pães.",
+      "busca_imagem": "desert stones dusk",
+      "prompt_imagem": "a weary robed man seen from behind sitting on a rock in a barren desert, round smooth stones scattered at his feet looking like loaves of bread, a dark cloaked shadowy figure standing at a distance, low amber light"
+    },
+    {
+      "trecho": "Israel também teve fome no deserto, e reclamou. Deus o sustentou com o maná.",
+      "busca_imagem": "desert camp tents morning",
+      "prompt_imagem": "an ancient camp of many tents in a wide desert at early morning, people in robes seen from behind gathering small white flakes from the ground into baskets, soft golden dawn light"
+    },
+    {
+      "trecho": "Jesus respondeu com palavras de Moisés àquele povo: o ser humano não viverá só de pão, mas de toda palavra que procede da boca de Deus.",
+      "busca_imagem": "desert light rays",
+      "prompt_imagem": "a robed man seen from behind standing calm in the desert, turning away from the stones, golden rays of light breaking through clouds above him, the shadowy figure stepping back"
+    },
+    {
+      "trecho": "Israel pôs Deus à prova por causa de água. No alto do templo, o diabo pediu que Jesus pulasse.",
+      "busca_imagem": "temple wall height",
+      "prompt_imagem": "the top edge of a high ancient stone temple wall above Jerusalem at sunset, a robed silhouette standing at the edge, a dark cloaked figure beside him pointing down to the courtyards far below, dizzying height"
+    },
+    {
+      "trecho": "Ele respondeu: não ponha à prova o Senhor, seu Deus. Israel adorou um bezerro de ouro.",
+      "busca_imagem": "golden calf",
+      "prompt_imagem": "a gleaming golden calf idol on a stone altar in a desert camp at night, lit by torches, crowds of people in robes seen from behind around it, Moses silhouette on a distant mountain"
+    },
+    {
+      "trecho": "Jesus recusou os reinos do mundo: só Deus recebe adoração. Repare: onde o povo caiu, Jesus ficou de pé. Então vieram anjos e o serviram.",
+      "busca_imagem": "mountain view kingdoms",
+      "prompt_imagem": "a robed man seen from behind standing upright on a very high mountain, vast kingdoms and golden cities spread far below in the haze, the dark figure fleeing into shadow, luminous winged figures approaching in soft heavenly light"
+    },
+    {
+      "trecho": "Se você já caiu na mesma tentação muitas vezes, Jesus já esteve nesse deserto. Ele não venceu para te acusar. Venceu para te levantar. Envie para alguém que precisa ouvir isso, e siga para receber uma palavra de fé todos os dias.",
+      "busca_imagem": "man sunrise desert",
+      "prompt_imagem": "a man in simple ancient robes seen from behind rising from his knees on desert sand at sunrise, a warm golden horizon ahead, his long shadow stretching back over the dunes, hopeful light"
+    }
+  ],
+  "legenda": "Senhor, onde eu caí, tu ficaste de pé por mim 🙏\nMateus 4:1-11 · Deuteronômio 8:2-3\nComente \"Amém\" e envie para alguém que está lutando contra a mesma tentação.",
+  "hashtags": [
+    "#tentação",
+    "#Jesusnodeserto",
+    "#Deuteronômio",
+    "#recomeço"
+  ],
+  "fontes": [
+    "Mateus 4:1-11 (quarenta dias e quarenta noites; pedras em pães; 'não viverá só de pão'; pináculo do templo; 'Não ponha à prova o Senhor, seu Deus'; reinos do mundo; 'Adore o Senhor, seu Deus'; anjos o serviram)",
+    "Deuteronômio 8:2-3 (quarenta anos no deserto; fome e maná; 'o ser humano não viverá só de pão')",
+    "Deuteronômio 6:13 e 6:16 (as outras duas respostas de Jesus; 6:16 cita Massá)",
+    "Êxodo 16 (o povo reclama de fome; o maná)",
+    "Êxodo 17:1-7 (Massá e Meribá: falta de água; 'Está o Senhor no meio de nós, ou não?')",
+    "Êxodo 32:1-6 (o bezerro de ouro)"
+  ]
+}
