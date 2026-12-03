@@ -1,0 +1,115 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um anfíbio de 6 metros caçava antes dos dinossauros",
+  "gancho_tela": "UM ANFÍBIO DE 6 METROS ANTES DOS DINOSSAUROS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "wild Middle Triassic central Europe, 240 million years ago: warm lagoons and lakes, muddy shores, conifers, ferns and horsetails, no flowers, no grass; the animal alone in untouched wilderness; no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Um anfíbio de quase seis metros caçava antes dos dinossauros.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, close up, huge mouth wide open showing rows of conical teeth, lunging out of dark green lagoon water, splashing, dramatic light",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "O esqueleto dele apareceu no sul da Polônia, rachado dentro da rocha.",
+      "prompt_imagem": "large fossil skull of a giant amphibian, broad flat triangular skull with rows of conical teeth, partly embedded in grey rock, macro photo, dramatic side light, dark background",
+      "vazia": true,
+      "animar": false,
+      "acervo": "amphibian fossil skull"
+    },
+    {
+      "trecho": "Ele tem 240 milhões de anos, e o esqueleto pesa cerca de 1.300 quilos.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, full body from snout to tail tip, resting on a muddy lake shore among horsetails and ferns, misty morning",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os cientistas chamam esse caçador de Mastodonsaurus.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, swimming just below the surface of a calm Triassic lagoon, seen from the side, sunlight rays in the water",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Cabeça larga e achatada, mandíbulas compridas e dentes cônicos afiados.",
+      "prompt_imagem": "extreme close-up of the head of the extinct giant amphibian Mastodonsaurus, broad flat triangular skull, small eyes on top, long jaws lined with sharp conical teeth, wet grey-olive wrinkled skin, water droplets",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Parecia um crocodilo, mas era um anfíbio.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, lying half submerged in shallow water like a log, only the flat head and eyes above the surface, reeds and horsetails around",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ficava parado debaixo d'água e emboscava peixes e anfíbios menores.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, underwater ambush, jaws snapping shut on a large prehistoric fish, murky green water, bubbles",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Na Alemanha e na Rússia, os esqueletos achados têm dois ou três metros.",
+      "prompt_imagem": "mounted fossil skeleton of a temnospondyl amphibian with a broad flat skull, museum display, dark background, spotlight",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Mastodonsaurus"
+    },
+    {
+      "trecho": "Nenhum outro esqueleto conhecido dele é tão grande.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, huge adult on a riverbank seen from a low angle, towering over smaller amphibians nearby, golden hour",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Mais de duas mil pessoas ajudaram a soltar os ossos da rocha, milímetro por milímetro.",
+      "prompt_imagem": "close-up of a dark fossil bone being freed from grey rock matrix, fine rock dust, small chisel marks, laboratory light, macro photo",
+      "vazia": true,
+      "animar": false,
+      "acervo": "fossil bone in rock"
+    },
+    {
+      "trecho": "Ele viveu logo depois da maior extinção em massa conhecida.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, in a wide Middle Triassic landscape of lagoons, conifers and ferns under a dramatic sky, the animal small in the frame on the shore",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os maiores predadores estão no documentário do canal. Este caçava antes dos dinossauros.",
+      "prompt_imagem": "extinct giant temnospondyl amphibian Mastodonsaurus, enormous broad flat triangular skull, long jaws lined with sharp conical teeth, small eyes on top of the head, short sturdy legs, long heavy flattened body, wet grey-olive wrinkled skin, close up of the head turning toward the camera, mouth slightly open, emerging from dark lagoon water at dawn",
+      "vazia": false,
+      "reconstituicao": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Há cerca de 240 milhões de anos, antes de os dinossauros dominarem a Terra, um anfíbio de quase 6 metros caçava de emboscada nas lagoas da Europa: o Mastodonsaurus. O esqueleto achado no sul da Polônia em 2023 pesa cerca de 1.300 kg e, segundo o paleontólogo Tomasz Sulej (Academia Polonesa de Ciências), é o maior conhecido — os da Alemanha e da Rússia têm 2 a 3 metros. Mais de 2.000 voluntários ajudaram a separar os ossos da rocha no Centro de Ciência Copérnico, em Varsóvia. Os maiores predadores de todos os tempos estão no documentário completo do canal.\n\nVocê encararia esse bicho num lago? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#paleontologia",
+    "#triássico",
+    "#fósseis",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "AP (22–23/07/2026) — Mastodonsaurus de quase 6 m, ~240 milhões de anos, Triássico Médio, achado no sul da Polônia em 2023 por Tomasz Sulej (Instituto de Paleobiologia, PAN) e Wojciech Pawlak (Univ. de Varsóvia); esqueleto pesa 1.300 kg; mais de 2.000 voluntários no Centro de Ciência Copérnico; outros esqueletos (Alemanha, Rússia) com 2–3 m; caçador de emboscada de peixes e anfíbios menores; viveu após a maior extinção em massa conhecida: https://www.wcax.com/2026/07/23/2000-volunteers-join-painstaking-effort-restore-massive-skeleton-prehistoric-predator/",
+    "ABC News/AP: https://abcnews.com/International/wireStory/2000-volunteers-join-painstaking-effort-restore-massive-skeleton-134973944"
+  ]
+}
