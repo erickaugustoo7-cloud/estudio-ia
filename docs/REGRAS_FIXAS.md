@@ -76,3 +76,12 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     sozinhos na fila; a fila e o publicar.yml pulam Issues com `vetado` (antes não pulavam: o Short da sogra de Pedro,
     #395, foi ao ar em 01/12 com as pernas de calça jeans que a revisão de 30/11 tinha apontado). Quem achar o defeito
     (revisão de prévias, melhoria contínua, produtor) põe `vetado` — não basta escrever "Eric deve reprovar".
+
+## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
+O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:
+1. A 1ª frase prende em até 10–12 palavras e abre uma curiosidade ou toca uma dor concreta?
+2. Cada cena tem uma imagem que mostra exatamente o que a narração diz naquele momento?
+3. Existe alguma frase genérica sem conteúdo ("Deus é bom", "a ciência é incrível")? Troque por um fato concreto.
+4. A promessa feita no começo é cumprida no fim?
+5. Título e capa vendem a curiosidade (não um resumo nem uma aula), e a imagem da capa mostra o tema do título.
+Se algum item falhar, corrija antes de produzir. É melhor 1 vídeo bom do que 2 fracos.
