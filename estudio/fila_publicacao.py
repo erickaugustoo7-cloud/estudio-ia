@@ -15,7 +15,7 @@ import sys
 from estudio.base import log
 from estudio.produzir import MARCA_FIM, MARCA_INI
 
-FORA = {"publicado", "aprovado", "rejeitado", "publicando", "fila", "fila-erro"}
+FORA = {"publicado", "aprovado", "rejeitado", "vetado", "publicando", "fila", "fila-erro"}
 
 
 def gh(*args) -> str:
@@ -89,7 +89,7 @@ def _publicar_um(i: dict) -> bool:
 
 
 def publicar():
-    sem = {"publicado", "publicando"}
+    sem = {"publicado", "publicando", "vetado", "rejeitado"}  # 02/12: vídeo com defeito marcado "vetado" não vai ao ar
     fila = [i for i in _issues("open", "fila") if not {l["name"] for l in i["labels"]} & sem]
     erros = [i for i in _issues("open", "fila-erro") if not {l["name"] for l in i["labels"]} & sem]
     novos: dict[str, dict] = {}

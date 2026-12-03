@@ -859,6 +859,9 @@ def _imagem_capa(r, canal, pasta):
     else:
         canal_c = {**canal, "estilo_visual": "photorealistic cinematic photography", "moderno": True,
                    "regra_visual_pessoas": "one person, natural face and hands, no deformities, no text"}
+        # 02/12: idade/pose diferentes do pedido não são defeito (o revisor reprovava "parece 20 anos, não 40")
+        cena["trecho"] = ("miniatura de oração — reprove só deformidade, texto/letras, algo assustador ou impróprio; "
+                          "idade aparente, pose das mãos e roupa diferentes do pedido NÃO são motivo para reprovar")
     chave = os.getenv("GEMINI_API_KEY")
     # capa sem o LoRA do canal (ele "escreve" o nome do canal na imagem); volta no fim para as cenas
     lora = {k: os.environ.pop(k) for k in ("MODELSCOPE_LORA", "MODELSCOPE_GATILHO") if k in os.environ}
@@ -869,6 +872,7 @@ def _imagem_capa(r, canal, pasta):
 
 
 def _capa_tentativas(r, canal_c, cena, pasta, chave):
+    reserva = None
     for tent in range(3):
         bruta = pasta / f"capa_t{tent}.png"
         # capa (dos dois canais): ModelScope primeiro — é a imagem que mais pesa no clique; Cloudflare de reserva
@@ -885,7 +889,19 @@ def _capa_tentativas(r, canal_c, cena, pasta, chave):
         log("wan", f"foto da miniatura t{tent}: {'ok' if res.get('ok') else 'reprovada'} {res.get('motivo', '')[:150]}")
         if res.get("ok"):
             return jpg
-    return None
+        # 02/12: a oração de Lucas 4 perdeu a capa porque o revisor reprovou "aparenta 20 anos, não 40" e "mãos no
+        # rosto" — detalhes que não estragam a capa; caiu num quadro borrado de cena. Reprovação só por idade/pose/
+        # roupa fica como reserva (melhor que uma cena qualquer); deformidade, texto ou algo moderno nunca.
+        motivo = (res.get("motivo") or "").lower()
+        if reserva is None and not any(k in motivo for k in GRAVE_CAPA):
+            reserva = jpg
+    if reserva is not None:
+        log("wan", f"foto da miniatura: usando a reserva {reserva.name} (defeito leve, sem deformidade/texto)")
+    return reserva
+
+
+GRAVE_CAPA = ("deform", "distor", "borrad", "texto", "letra", "escrit", "letreiro", "logo", "dedo", "membro",
+              "moderno", "moderna", "celular", "rosto de jesus", "duplic", "extra", "nud", "assustador", "sangue")
 
 
 def main():

@@ -41,3 +41,13 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | 3ª produção do "E Se…?": 242 revisões de imagem com HTTP 429 (cota Gemini) e cota diária da Cloudflare esgotada → cenas com Tito errado/3D | E Se (teste) | 3 produções completas do mesmo roteiro no mesmo dia | evitar repetir a produção inteira no mesmo dia (gasta a cota dos outros canais) | proposta |
 | Cobra (youtu.be/pw-ha2-3m0g) publicado com o paredão de texto técnico (já registrado 29/11) | Antes de Nós | produzido antes da correção b8f4cac | refazer exige apagar/republicar → decisão do Eric | proposta |
 | Instagram 2207076/ProcessingFailedError voltou em todos os reenvios | Mensageiro | lado da Meta (ver 29/11) | conferir a conta no Meta Business Suite | proposta (repetida) |
+
+## 2026-12-02
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Quase nenhuma produção hoje: oração longa, animação, estudo Ep.5, TikTok, fiscal, Analista, Designer e as 2 do Antes de Nós não rodaram | os dois | tarefas agendadas pararam em segundos com "limite de uso da conta atingido" | Eric já desligou 5 rotinas e passou esta para seg/qua/sex às 21h18; amanhã cedo a oração das 05h13 depende de sobrar uso. Sugestão: priorizar oração + Antes de Nós e deixar o resto em dias alternados | proposta |
+| Capa da oração "Te rejeitaram? Ele entende" (youtu.be/lAVDQ9rr8uI) = quadro borrado de paisagem, sem o tema | Mensageiro | revisor reprovou as 3 fotos por "parece ter 20 anos, não 40" / "mãos no rosto" e a capa caiu numa cena | kaggle_wan: idade/pose não reprovam; foto com defeito leve vira reserva antes de cair em cena; capa refeita com prévia | corrigido |
+| Short da sogra de Pedro (#395) foi ao ar em 01/12 (youtu.be/8qFVEhLfPPc) com o defeito apontado em 30/11 | Mensageiro | o registro dizia "Eric deve reprovar", mas a fila não conhecia o label `vetado` | fila_publicacao e publicar.yml pulam `vetado`; REGRAS_FIXAS nº 25 | corrigido (causa) / apagar o Short = decisão do Eric |
+| Instagram 2207076 em todos os reenvios (4º dia) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Estudo Ep.4 (youtu.be/I8Pvnrddipg) com 3 views em 36 h (está público) | Mensageiro | capa/título fracos (Ep.3 teve 42) | Designer está desligado; trocar capa/título quando voltar | proposta |

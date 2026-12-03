@@ -72,3 +72,7 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
 24. **Cena que descreve lugar construído (casa, pátio, rua, sinagoga) sem `busca_video` cai em paisagem aleatória do
     Pixabay** (30/11: "casas de pedra negra com pátio" virou pernas de calça e tênis numa trilha). Nesses roteiros,
     marque a cena com `"sem_banco": true` para usar a imagem gerada (não use `reconstituicao` fora do Antes de Nós: liga o modo "bicho sozinho"); o revisor agora olha também o meio do clipe.
+25. **Vídeo com defeito conhecido recebe o label `vetado` na hora (02/12).** Animações e salmos agora entram
+    sozinhos na fila; a fila e o publicar.yml pulam Issues com `vetado` (antes não pulavam: o Short da sogra de Pedro,
+    #395, foi ao ar em 01/12 com as pernas de calça jeans que a revisão de 30/11 tinha apontado). Quem achar o defeito
+    (revisão de prévias, melhoria contínua, produtor) põe `vetado` — não basta escrever "Eric deve reprovar".
