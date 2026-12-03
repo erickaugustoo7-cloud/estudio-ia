@@ -1,0 +1,101 @@
+{
+  "titulo": "Ele se chamou de cão morto. O rei o pôs à sua mesa",
+  "gancho_tela": "Ele se chamou de cão morto",
+  "referencia": "2 Samuel 9:7",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "Ancient Israel around 1000 BC, the small hilltop City of David in Jerusalem with rough stone walls, a royal house of cedar beams and limestone, rocky hills of Gilead beyond the Jordan, stone, clay, wood, bronze and wool only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Ele se chamou de cão morto. O rei o colocou à sua mesa.",
+      "prompt_imagem": "a long royal wooden table in an ancient cedar hall set with bread, clay bowls and clay oil lamps, one empty seat bathed in a beam of golden light, dark stone walls",
+      "prompt_movimento": "the lamp flames flicker, dust floats in the light beam, very slow camera push in toward the empty seat",
+      "vazia": true
+    },
+    {
+      "trecho": "Israel, mil anos antes de Cristo. Saul e seu filho Jônatas morrem na batalha.",
+      "prompt_imagem": "a rocky mountain ridge at dusk seen from high above, broken spears and fallen bronze shields scattered on the slope, smoke rising, red sky",
+      "prompt_movimento": "smoke drifts slowly across the ridge, clouds move, slow aerial camera glide forward",
+      "vazia": true
+    },
+    {
+      "trecho": "Jônatas tinha um filho de cinco anos, Mefibosete. A ama fugiu com ele.",
+      "prompt_imagem": "the open wooden door of an ancient stone house at night, an overturned clay oil lamp on the threshold, a dusty path leading away into darkness under the moon",
+      "prompt_movimento": "the door sways slightly in the wind, dust blows along the path, very slow camera push out",
+      "vazia": true
+    },
+    {
+      "trecho": "Na pressa, o menino caiu. Ficou aleijado dos dois pés para sempre.",
+      "prompt_imagem": "worn ancient stone steps in moonlight, one tiny leather sandal lying alone on a step, cold blue light and deep shadows",
+      "prompt_movimento": "moonlight shifts softly over the stones, dust settles, camera holds still and drifts closer to the sandal",
+      "vazia": true
+    },
+    {
+      "trecho": "Naquele tempo, um novo rei costumava eliminar a família do rei anterior.",
+      "prompt_imagem": "an ancient hilltop stone fortress city at dusk seen from high above, torches burning on the walls, smoke rising over flat roofs",
+      "prompt_movimento": "torch flames flicker, smoke rises slowly, slow aerial camera descending",
+      "vazia": true
+    },
+    {
+      "trecho": "Ele cresceu longe, em Lo-Debar, na casa de outro homem, além do Jordão.",
+      "prompt_imagem": "a small poor stone village on dry rocky hills beyond a river valley, sparse grass, a single olive tree, pale afternoon haze, seen from far away",
+      "prompt_movimento": "heat haze shimmers, the olive leaves sway, slow aerial camera glide sideways",
+      "vazia": true
+    },
+    {
+      "trecho": "Anos depois, o rei Davi perguntou: ainda resta alguém da família de Saul?",
+      "prompt_imagem": "a royal hall of cedar beams and limestone, a carved wooden throne on a stone platform, sunlight streaming through a high window, dust in the air",
+      "prompt_movimento": "the sunbeam shimmers, dust drifts slowly, very slow camera push in toward the throne",
+      "vazia": true
+    },
+    {
+      "trecho": "Quero mostrar bondade a ele, por causa de Jônatas, meu amigo.",
+      "prompt_imagem": "an ancient leather bow and a folded wool cloak resting on a stone ledge in warm afternoon light, olive branches beside them",
+      "prompt_movimento": "the cloak edges move slightly in the breeze, light shifts slowly, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Mefibosete chegou e se prostrou com o rosto em terra, com medo.",
+      "prompt_imagem": "the great stone courtyard of an ancient royal house seen from high above, a tiny distant kneeling man on the paving stones, long shadows and a beam of light",
+      "prompt_movimento": "the light beam slowly widens across the courtyard, dust floats, slow aerial camera descending",
+      "vazia": false
+    },
+    {
+      "trecho": "Davi disse: não tenha medo. Você comerá sempre à minha mesa.",
+      "prompt_imagem": "warm golden light filling an ancient cedar hall, a table with bread and clay cups, a carved wooden seat pulled back from the table, clay lamps glowing",
+      "prompt_movimento": "the golden light grows softly, lamp flames flicker, slow camera glide along the table",
+      "vazia": true
+    },
+    {
+      "trecho": "Ele respondeu: quem sou eu, um cão morto? Segundo Samuel, capítulo nove.",
+      "prompt_imagem": "an open ancient scroll on a rough wooden table beside a clay oil lamp, a beam of warm light falling on the written lines, stone wall behind",
+      "prompt_movimento": "the lamp flame flickers, the light beam shimmers over the scroll, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Se sente quebrado e esquecido? Deus manda buscar você. Há lugar à mesa.",
+      "prompt_imagem": "ancient Jerusalem on its hill at sunrise seen from high above, golden god rays breaking through clouds over stone walls and the cedar royal house",
+      "prompt_movimento": "god rays widen slowly, clouds drift, slow aerial camera rising",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, obrigado por me buscar e me dar lugar à tua mesa 🙏\n2 Samuel 9:1-13\nComente Amém e envie para quem se sente esquecido 🙏",
+  "hashtags": [
+    "#Mefibosete",
+    "#Davi",
+    "#graça",
+    "#Bíblia",
+    "#fé"
+  ],
+  "fontes": [
+    "1 Samuel 31:2-6 — Saul e seus filhos, entre eles Jônatas, morrem na batalha do monte Gilboa",
+    "2 Samuel 4:4 — NVI (biblestudytools.com/nvip/2-samuel/4-4.html): Mefibosete tinha cinco anos quando veio a notícia; a ama fugiu com ele, ele caiu e ficou aleijado",
+    "2 Samuel 9:1-13 — NVI (bibleserver.com/NVIP/2 Samuel9): Davi pergunta se resta alguém da casa de Saul para mostrar bondade por causa de Jônatas; Lo-Debar, casa de Maquir; prostrou-se; 'não tenha medo'; comerá sempre à mesa do rei; 'um cão morto como eu'; aleijado dos dois pés",
+    "1 Samuel 20:14-17 — aliança de Davi e Jônatas: não retirar a bondade da casa de Jônatas",
+    "2 Samuel 17:27 — Maquir de Lo-Debar, junto a Maanaim, em Gileade (leste do Jordão)",
+    "Contexto: novos reis costumavam exterminar a casa do rei anterior (1 Reis 15:29; 2 Reis 10:11)"
+  ]
+}
