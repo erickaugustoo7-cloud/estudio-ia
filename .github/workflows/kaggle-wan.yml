@@ -126,6 +126,8 @@ jobs:
           if grep -q '"voz": *"eric"' "${{ inputs.roteiro }}"; then
             pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
             pip install -q chatterbox-tts demucs
+            # 03/12: o pacote "kernels" novo quebra o transformers ("Either a revision or a version must be specified")
+            pip uninstall -y -q kernels || true
           fi
       - name: Cache do modelo de voz clonada
         uses: actions/cache@v4
