@@ -1,0 +1,606 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Maiores Predadores Que Já Existiram",
+ "titulo_youtube": "Os Maiores Predadores Que Já Existiram: do Tiranossauro ao Megalodonte | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "OS MAIORES",
+  "*PREDADORES"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a Tyrannosaurus rex with massive jaws and serrated teeth roaring on the right side of the frame in a misty Late Cretaceous forest at dusk, the left half of the frame dark and empty for text, realistic, 16:9, no text, no people, no person",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "prehistoric Earth, from the Devonian seas to the Pliocene oceans; prehistoric animals, ancient forests, swamps, deserts and oceans; no humans, no modern objects, no buildings, no boats, no machines, no roads, no electric lights, no text, no watermark",
+ "epoca_curta": "prehistoric Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Quem foram os maiores predadores da história da vida na Terra? Neste documentário, viajamos mais de 300 milhões de anos: o Dunkleosteus, peixe de armadura do Devoniano (que encolheu para cerca de 4 m num estudo de 2023); o Inostrancevia, caçador de dentes de sabre antes dos dinossauros; o Tyrannosaurus rex e sua mordida de até 57 mil newtons; o Giganotossauro da Patagônia; o Espinossauro, cujo fóssil original foi destruído em 1944; o pliossauro e o mosassauro; a Titanoboa, serpente de 13 metros da Colômbia; o Purussaurus, jacaré de 12,5 metros da Amazônia; o Livyatan, cachalote com dentes de mais de 30 cm; e o megalodonte, com o novo estudo de 2025 que estima até 24 metros. E, no fim, o maior predador de todos — que está vivo hoje.\n\nDe todos esses predadores, qual você teria mais medo de encontrar? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#megalodonte",
+  "#documentário",
+  "#préhistória",
+  "#paleontologia",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Case Western Reserve University (09/03/2023) — Dunkleosteus terrelli, ~360 Ma, achado no lago Erie em 1867, comprimento revisto para 11–13 pés (3,4–4 m), antes até ~30 pés; Engelman, Diversity 2023: https://case.edu/news/chunky-dunk-clevelands-prehistoric-sea-monster-may-have-been-shorter-stouter-once-believed",
+  "Kammerer et al. (2023), Current Biology — Inostrancevia na África do Sul, fim do Permiano: https://doi.org/10.1016/j.cub.2023.04.007",
+  "National Geographic (28/02/2012) — mordida do T. rex 35.000–57.000 N, Karl Bates (Univ. de Liverpool), Biology Letters: https://www.nationalgeographic.com/science/article/120228-t-rex-bite-bates-science-biology-letters-dinosaurs",
+  "Field Museum — Sue, T. rex de ~12,3 m achado em 1990 em Dakota do Sul: https://www.fieldmuseum.org/blog/sue-t-rex",
+  "Wikipedia — Giganotosaurus carolinii (achado por Rubén Carolini em 1993, Neuquén; ~99–97 Ma; 12–13 m): https://en.wikipedia.org/wiki/Giganotosaurus",
+  "Scientific American — descoberta do Spinosaurus por Stromer (1915) e destruição em Munique (1944): https://www.scientificamerican.com/blog/tetrapod-zoology/the-discovery-and-early-interpretation-of-spinosaurus/",
+  "National Geographic (2020) — cauda do Spinosaurus, Ibrahim et al., Nature: https://www.nationalgeographic.com/science/article/first-spinosaurus-tail-found-confirms-dinosaur-was-swimming",
+  "Wikipedia — Research history of Mosasaurus (crânio de Maastricht levado a Paris em 1794) e Mosasaurus hoffmannii: https://en.wikipedia.org/wiki/Research_history_of_Mosasaurus",
+  "Smithsonian (2009) — Titanoboa cerrejonensis, mina de Cerrejón (Colômbia), ~13 m, ~1.135 kg, 58–60 Ma, Nature: https://www.si.edu/es/newsdesk/releases/world-s-largest-snake-discovered-fossilized-rainforest",
+  "Aureliano et al. (2015), PLOS ONE 10(2) e0117944 — Purussaurus brasiliensis ~12,5 m, ~8,4 t, mordida ~69.000 N, Mioceno Superior, Formação Solimões: https://pmc.ncbi.nlm.nih.gov/articles/PMC4331287",
+  "National Geographic (30/06/2010) — Livyatan melvillei, deserto de Pisco-Ica (Peru), crânio achado em nov/2008, ~12 Ma, 13,5–18,5 m, dentes de ~30 cm (Lambert et al., Nature): https://www.nationalgeographic.com/science/article/behold-leviathan-the-sperm-whale-that-killed-other-whales",
+  "DePaul University (10/03/2025) — Shimada et al., Palaeontologia Electronica: megalodonte da Bélgica ~16,4 m, máximo razoável 24,3 m e ~94 t, filhotes 3,6–3,9 m: https://www.depaul.edu/news/megalodon-study-2025",
+  "Griffiths et al. (2023), PNAS — megalodonte mesotérmico (corpo mais quente que a água): https://doi.org/10.1073/pnas.2218153120",
+  "Smithsonian Ocean (05/11/2021) — Savoca, Pyenson et al., Nature: baleia-azul do Pacífico Norte come ~16 t de krill por dia de alimentação: https://torch.si.edu/2021/11/some-whales-can-eat-upwards-of-16-tons-of-tiny-shrimp-a-day",
+  "Natural History Museum (03/2024) — orca sozinha mata tubarão-branco na África do Sul; orcas Port e Starboard desde 2017: https://www.nhm.ac.uk/discover/news/2024/march/solo-south-african-orcas-learn-how-hunt-great-white-sharks.html",
+  "National Geographic — orcas comem fígado de tubarões-brancos na África do Sul: https://www.nationalgeographic.com/animals/article/orcas-great-whites-sharks-livers-south-africa"
+ ],
+ "short_isca": {
+  "texto_topo": "OS MAIORES PREDADORES",
+  "titulo": "O maior predador que já existiu está vivo hoje",
+  "hashtags": [
+   "dinossauros",
+   "megalodonte",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 65,
+  "o_que": "O maior predador de todos os tempos é a baleia-azul, viva hoje: caça krill e come cerca de 16 toneladas num dia de alimentação (Savoca et al., Nature 2021)"
+ },
+ "cenas": [
+  {
+   "trecho": "O maior predador que já existiu na Terra está vivo hoje. Parece estranho, porque a gente cresce ouvindo falar de monstros do passado. O tiranossauro. O megalodonte.",
+   "prompt_imagem": "Tyrannosaurus rex, massive head with thick jaws and serrated teeth, small two-fingered arms, roaring toward the camera in a Late Cretaceous forest clearing, dramatic light, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Serpentes do comprimento de um ônibus. Jacarés gigantes na Amazônia. E todos eles existiram de verdade. Os fósseis estão aí para provar. Neste documentário, nós vamos fazer uma viagem de mais de trezentos milhões de anos, de predador em predador, para descobrir quem foram os maiores caçadores da história da vida.",
+   "prompt_imagem": "Livyatan melvillei, prehistoric raptorial sperm whale with a huge blunt head and enormous conical teeth in both jaws, open mouth, dark ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com o que os fósseis mostram, e dizendo com clareza o que ainda é estimativa. E, no final, eu vou te mostrar quem ocupa o primeiro lugar dessa lista.",
+   "prompt_imagem": "Otodus megalodon, prehistoric giant shark, dark grey body, wide mouth full of serrated triangular teeth, swimming in open blue ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um animal que você já viu em fotos, que está nadando neste exato momento, e que caça de um jeito que nenhum dos monstros do passado conseguiria.",
+   "prompt_imagem": "Titanoboa, enormous prehistoric boa snake with thick olive-brown scaly body, coiled in a dark tropical swamp, Paleocene, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Antes de começar, vale combinar uma coisa: o que é um predador? Predador é todo animal que caça e come outros animais. O leão é predador.",
+   "prompt_imagem": "Tyrannosaurus rex standing over a fallen horned dinosaur in a Cretaceous floodplain at dusk, documentary reconstruction, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A coruja é predadora. Até a joaninha, que come pulgões, é predadora. Os cientistas chamam de superpredador, ou predador de topo, o animal que está no alto da cadeia alimentar.",
+   "prompt_imagem": "a palaeontology dig site in desert badlands with a large dinosaur skeleton partly exposed in rock, brushes and tools on the ground, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Aquele que, quando adulto, quase não tem quem o cace. Medir o tamanho desses animais do passado não é simples. Quase nunca se encontra um esqueleto completo.",
+   "prompt_imagem": "a single large fossil theropod tooth with serrated edges on dark rock, macro close up, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Muitas vezes sobra um crânio, alguns dentes, algumas vértebras. A partir dessas peças, os paleontólogos comparam com parentes vivos e calculam. Por isso, você vai ouvir faixas de tamanho, e não um número exato.",
+   "prompt_imagem": "documentary reconstruction, dinosaur skull, prehistoric Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "dinosaur skull"
+  },
+  {
+   "trecho": "E, de vez em quando, uma estimativa antiga cai quando aparece um fóssil novo. Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "scattered fossil vertebrae of a giant reptile partly buried in grey rock, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A nossa viagem começa há cerca de trezentos e sessenta milhões de anos, no período Devoniano. Ainda não existiam dinossauros. A vida estava concentrada nos mares.",
+   "prompt_imagem": "Dunkleosteus, prehistoric armored placoderm fish with a heavy bony plated head and sharp bony blade-like jaws, short thick body, swimming in a murky Devonian sea, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E nesses mares nadava o Dunkleosteus. Um peixe com a cabeça e o peito cobertos por placas de osso, como uma armadura. Ele não tinha dentes de verdade.",
+   "prompt_imagem": "Dunkleosteus armored fish opening its bony blade jaws wide toward a small primitive shark, Devonian ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No lugar deles, tinha lâminas de osso afiadas, que funcionavam como uma tesoura gigante. Os primeiros restos dele foram encontrados em mil oitocentos e sessenta e sete, nas margens do lago Erie, perto da cidade de Cleveland, nos Estados Unidos.",
+   "prompt_imagem": "a Devonian seafloor with crinoids, sponges and primitive fish swimming above, dim blue light, underwater reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante décadas, livros e museus disseram que o Dunkleosteus chegava a nove metros. Mas, em dois mil e vinte e três, um estudo da Universidade Case Western Reserve refez as contas.",
+   "prompt_imagem": "documentary reconstruction, Dunkleosteus, prehistoric Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Dunkleosteus"
+  },
+  {
+   "trecho": "O resultado: ele tinha, provavelmente, entre três metros e meio e quatro metros. Bem menor do que se pensava. Mas muito mais robusto. Um corpo curto, grosso e pesado, quase todo músculo e armadura.",
+   "prompt_imagem": "grey shale cliffs along a calm lake shore under overcast sky, no buildings, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mesmo assim, ele foi um dos primeiros grandes superpredadores com coluna vertebral da história da Terra.",
+   "prompt_imagem": "Dunkleosteus armored fish close up of its heavy bony head plates and blade-like jaws, dark water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Avance mais uns cem milhões de anos. Agora estamos no período Permiano, e a vida já tinha conquistado a terra firme. Os donos do pedaço não eram dinossauros, nem répteis parecidos com eles.",
+   "prompt_imagem": "Inostrancevia, large Permian gorgonopsid predator, four-legged mammal-like reptile with a long skull and huge saber-like canine teeth, walking across a dry floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eram os gorgonopsídeos, parentes muito distantes dos mamíferos. O maior deles se chamava Inostrancevia. Tinha o corpo de um grande caçador de quatro patas, com cerca de três metros e meio de comprimento, e dentes caninos enormes, em forma de sabre.",
+   "prompt_imagem": "Inostrancevia gorgonopsid close up of its head showing long saber-like upper canine teeth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Fósseis dele foram encontrados na Rússia e, segundo um estudo publicado em dois mil e vinte e três, também na África do Sul. Só que o reinado dos gorgonopsídeos terminou de forma brutal.",
+   "prompt_imagem": "a dry Permian landscape with seed ferns, glossopteris trees and a muddy river, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Há cerca de duzentos e cinquenta e dois milhões de anos, aconteceu a maior extinção em massa conhecida, no fim do Permiano. A maior parte das espécies do planeta desapareceu. E foi no mundo que sobrou depois dessa catástrofe que os dinossauros apareceram.",
+   "prompt_imagem": "Inostrancevia gorgonopsid stalking a stocky herbivorous dicynodont with a beak and two tusks near a river, Permian, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora sim, vamos ao nome mais famoso desta lista. O Tyrannosaurus rex. Em português, o lagarto tirano rei. Ele viveu bem no fim da era dos dinossauros, entre sessenta e oito e sessenta e seis milhões de anos atrás, no oeste da América do Norte.",
+   "prompt_imagem": "Tyrannosaurus rex walking through a Late Cretaceous conifer forest, massive head, thick neck, small arms, long heavy tail, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O exemplar mais famoso se chama Sue. Foi encontrado em mil novecentos e noventa, no estado de Dakota do Sul, e hoje está no Museu Field, em Chicago.",
+   "prompt_imagem": "Tyrannosaurus rex head in profile, thick jaws with banana-shaped serrated teeth, textured scaly skin, close up, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tem pouco mais de doze metros de comprimento. Os cientistas estimam que um animal desses pesava em torno de oito ou nove toneladas. Mas o que torna o tiranossauro especial não é só o tamanho.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex skull, prehistoric Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex skull"
+  },
+  {
+   "trecho": "É a mordida. Em dois mil e doze, uma equipe liderada por Karl Bates, da Universidade de Liverpool, simulou os músculos da mandíbula do tiranossauro num computador.",
+   "prompt_imagem": "badlands of South Dakota with layered grey and tan eroded hills under a big sky, no people, no roads, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado, publicado na revista Biology Letters, foi uma força de mordida entre trinta e cinco mil e cinquenta e sete mil newtons nos dentes de trás.",
+   "prompt_imagem": "Tyrannosaurus rex biting down on a large bone, close up of jaws and teeth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para comparar: é muitas vezes mais forte do que a mordida de um leão. E isso combina com o que os fósseis mostram. Já foram encontrados ossos de outros dinossauros com marcas profundas de dentes de tiranossauro. Ele não só rasgava carne. Ele quebrava osso.",
+   "prompt_imagem": "Tyrannosaurus rex roaring at a Triceratops in a Cretaceous floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O tiranossauro é o mais famoso. Mas talvez não tenha sido o maior dinossauro carnívoro. Na Argentina, na Patagônia, em mil novecentos e noventa e três, um mecânico apaixonado por fósseis chamado Rubén Carolini encontrou os ossos de um caçador gigante.",
+   "prompt_imagem": "windswept Patagonian badlands with red and grey rock layers under a vast sky, no people, no roads, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele foi batizado de Giganotosaurus carolinii, o lagarto gigante do sul, em homenagem ao descobridor. Viveu há cerca de noventa e oito milhões de anos, muito antes do tiranossauro.",
+   "prompt_imagem": "Giganotosaurus, huge carnivorous theropod dinosaur with a long narrow skull, slender blade-like serrated teeth and a long tail, walking through a Cretaceous South American forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os dois nunca se encontraram. As estimativas colocam o Giganotossauro com doze a treze metros. Mais ou menos o tamanho do tiranossauro, talvez um pouco mais comprido, mas com um corpo mais esguio e uma mordida mais fraca.",
+   "prompt_imagem": "Giganotosaurus dinosaur close up of its long narrow head and thin serrated teeth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Enquanto o tiranossauro esmagava, o Giganotossauro cortava. Os dentes dele eram finos e serrilhados, como lâminas. E há um terceiro candidato ao título. Ele vivia no norte da África e tinha uma das histórias mais azaradas da paleontologia.",
+   "prompt_imagem": "Giganotosaurus hunting a long-necked titanosaur sauropod in a Cretaceous floodplain, documentary reconstruction, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e quinze, o paleontólogo alemão Ernst Stromer descreveu um dinossauro estranho, encontrado no deserto do Egito. Ele tinha espinhos enormes nas costas, que provavelmente formavam uma espécie de vela.",
+   "prompt_imagem": "Egyptian Western Desert with rocky sandstone hills and sand under harsh sun, no people, no buildings, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Stromer o chamou de Spinosaurus. O lagarto de espinhos. Os ossos foram levados para um museu em Munique, na Alemanha. E, em mil novecentos e quarenta e quatro, durante a Segunda Guerra Mundial, um bombardeio destruiu o museu.",
+   "prompt_imagem": "Spinosaurus, long-bodied theropod dinosaur with a narrow crocodile-like snout and a tall sail of spines on its back, standing in a shallow Cretaceous river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O fóssil original desapareceu para sempre. Sobraram desenhos e fotografias. Durante décadas, o Espinossauro foi quase um fantasma. Até que novos fósseis começaram a aparecer no Marrocos.",
+   "prompt_imagem": "a black and white archival style drawing of dinosaur bones and spines on old paper, no text",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte, uma equipe liderada pelo paleontólogo Nizar Ibrahim publicou na revista Nature a cauda do animal. Ela era alta e achatada, parecida com um remo.",
+   "prompt_imagem": "scattered charred fossil bone fragments in grey dust and ash, close up, dim light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para essa equipe, o Espinossauro nadava atrás de peixes. Outros cientistas discordam e acham que ele caçava andando na água rasa, como uma garça gigante. Esse debate continua aberto.",
+   "prompt_imagem": "Spinosaurus swimming in a murky river with its tall paddle-like tail, chasing a large fish, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O que quase todo mundo aceita é que ele foi um dos dinossauros carnívoros mais longos que já existiram, com estimativas que passam dos quatorze metros.",
+   "prompt_imagem": "Spinosaurus wading in shallow water like a heron, catching a fish in its narrow jaws, Cretaceous Morocco, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Enquanto os dinossauros dominavam a terra, os mares tinham seus próprios gigantes. E eles não eram dinossauros. Em dois mil e vinte e três, foi apresentado ao mundo um crânio que um colecionador de fósseis encontrou saindo de um penhasco na costa do sul da Inglaterra.",
+   "prompt_imagem": "dramatic grey chalk and shale sea cliffs on the southern English coast with waves below, no people, no buildings, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tinha cerca de dois metros de comprimento. Era de um pliossauro, um réptil marinho de cento e cinquenta milhões de anos atrás, com quatro nadadeiras e uma cabeça enorme cheia de dentes.",
+   "prompt_imagem": "a huge fossil marine reptile skull about two meters long with large conical teeth embedded in dark rock, close up, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os cientistas acreditam que ele caçava outros répteis marinhos. E, no fim da era dos dinossauros, o mar ganhou outro rei: o mosassauro. A história dele começa numa pedreira perto da cidade de Maastricht, na Holanda, no século dezoito.",
+   "prompt_imagem": "Pliosaurus, giant marine reptile with four large flippers, a massive crocodile-like head and huge conical teeth, chasing a smaller reptile in a Jurassic sea, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali foi encontrado um crânio gigante, que ficou conhecido como o grande animal de Maastricht. Quando as tropas francesas ocuparam a cidade, em mil setecentos e noventa e quatro, o crânio foi levado para Paris, onde está até hoje.",
+   "prompt_imagem": "Mosasaurus, giant marine lizard with a long streamlined body, four flippers, a shark-like tail fin and long jaws with conical teeth, swimming in a Late Cretaceous sea, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi um dos fósseis que ajudaram os cientistas a aceitar uma ideia nova e assustadora para a época: a de que espécies inteiras podiam desaparecer para sempre.",
+   "prompt_imagem": "documentary reconstruction, Mosasaurus, prehistoric Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Mosasaurus"
+  },
+  {
+   "trecho": "As estimativas mais recentes colocam o Mosasaurus hoffmannii com algo em torno de doze metros de comprimento. Um lagarto marinho, parente distante dos lagartos e das serpentes de hoje.",
+   "prompt_imagem": "an old limestone quarry tunnel with soft yellow rock walls, lantern light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Há sessenta e seis milhões de anos, um asteroide caiu onde hoje é o México. Os grandes dinossauros desapareceram. Os mosassauros e os pliossauros também. Mas a vaga de superpredador não ficou vazia por muito tempo.",
+   "prompt_imagem": "a giant asteroid streaking through the sky above a Cretaceous coastline, glowing fireball, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Poucos milhões de anos depois, nas florestas quentes e alagadas onde hoje é a Colômbia, vivia a maior serpente já encontrada. Os fósseis dela apareceram numa mina de carvão chamada Cerrejón.",
+   "prompt_imagem": "dense hot Paleocene tropical swamp forest with palms, standing water and mist, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e nove, cientistas do Smithsonian e de universidades parceiras a apresentaram ao mundo na revista Nature. O nome: Titanoboa cerrejonensis. A partir do tamanho das vértebras, eles estimaram que ela tinha cerca de treze metros e pesava mais de uma tonelada.",
+   "prompt_imagem": "Titanoboa, enormous prehistoric boa snake with a very thick olive-brown patterned body, swimming through a murky tropical river, Paleocene, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela viveu há uns sessenta milhões de anos. E, pelo ambiente em que vivia, os cientistas acham que ela passava boa parte do tempo na água, caçando peixes grandes e parentes antigos dos crocodilos.",
+   "prompt_imagem": "a row of large fossil snake vertebrae laid out on dark cloth, close up, no text, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A floresta da Titanoboa era tão quente que só uma serpente daquele tamanho conseguiria manter o corpo funcionando. Para os pesquisadores, o próprio tamanho dela é uma pista de como o clima daquele tempo era mais quente que o de hoje.",
+   "prompt_imagem": "Titanoboa giant snake catching a large lungfish in shallow swamp water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o Brasil também tem o seu monstro nesta lista. Há uns oito milhões de anos, a Amazônia não era como hoje. Em vez dos rios que conhecemos, boa parte do oeste da região era um enorme sistema de pântanos e lagos.",
+   "prompt_imagem": "a vast prehistoric Amazon wetland of shallow lakes, swamps and meandering channels with lush forest, Miocene, no people, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali vivia o Purussaurus brasiliensis. O nome vem do rio Purus, que corta o Acre e o Amazonas. Foi às margens dele que os primeiros fósseis foram encontrados, ainda no século dezenove.",
+   "prompt_imagem": "Purussaurus brasiliensis, giant prehistoric caiman with a broad heavy snout, bony armored back and powerful tail, resting on a muddy bank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele era um jacaré. Da mesma família dos jacarés que vivem hoje no Pantanal. Mas em outra escala. Em dois mil e quinze, um estudo publicado na revista PLOS ONE, com pesquisadores brasileiros, usou o crânio do animal para estimar o tamanho dele.",
+   "prompt_imagem": "Purussaurus giant caiman lunging out of swamp water with open jaws full of teeth, Miocene Amazon, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado: cerca de doze metros e meio de comprimento e em torno de oito toneladas. E a mordida? Os pesquisadores calcularam uma força de cerca de sessenta e nove mil newtons.",
+   "prompt_imagem": "a large fossil crocodilian skull with a broad snout and teeth on dark rock, close up, natural light, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mais do que as estimativas para o tiranossauro. Com esse tamanho, o Purussaurus provavelmente não tinha inimigos naturais quando adulto. Era o superpredador da Amazônia antes de nós.",
+   "prompt_imagem": "Purussaurus giant caiman swimming low in a calm Amazon lake with only its eyes and snout above the water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E até hoje, quando a seca baixa o nível dos rios do Acre, aparecem novos ossos de animais gigantes nas margens.",
+   "prompt_imagem": "exposed reddish clay riverbank of an Amazon river during the dry season, low water, fallen trees, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora vamos voltar para o mar. E para um animal com um nome tirado de um livro. Em dois mil e oito, no deserto de Pisco-Ica, no Peru, uma equipe de paleontólogos encontrou o crânio de um cachalote pré-histórico.",
+   "prompt_imagem": "Peruvian coastal desert with pale sand, wind-carved rock and fossil whale bones on the ground, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele foi descrito em dois mil e dez, na revista Nature, com o nome de Livyatan melvillei. Livyatan vem de Leviatã, o monstro marinho das lendas antigas.",
+   "prompt_imagem": "a huge fossil whale skull with very large conical teeth in upper and lower jaws, lying in desert sand, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E melvillei é uma homenagem a Herman Melville, o autor do livro Moby Dick, sobre a caça a um cachalote. O cachalote de hoje quase não usa os dentes de cima e caça lulas nas profundezas.",
+   "prompt_imagem": "Livyatan melvillei, prehistoric raptorial sperm whale with a huge blunt head and enormous conical teeth in both jaws, swimming in the Miocene ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Livyatan era diferente. Ele tinha dentes enormes nas duas mandíbulas. Os maiores passavam dos trinta centímetros. Os cientistas estimam que ele tinha entre treze e dezoito metros de comprimento e viveu há uns doze milhões de anos.",
+   "prompt_imagem": "Livyatan prehistoric sperm whale attacking a baleen whale in the open ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para os pesquisadores que o descreveram, ele provavelmente caçava presas grandes, possivelmente outras baleias. E ele dividia esses mares com outro gigante. Talvez o predador mais famoso da história depois do tiranossauro.",
+   "prompt_imagem": "an old leather-bound book on a wooden table next to an oil lamp, no text, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Otodus megalodon. O megalodonte. O nome quer dizer dente grande. E faz sentido, porque quase tudo o que sabemos sobre ele vem dos dentes. Tubarões têm esqueleto de cartilagem, que raramente vira fóssil.",
+   "prompt_imagem": "Otodus megalodon, prehistoric giant shark with a dark grey back, white belly and a wide mouth of serrated triangular teeth, swimming toward the camera in blue ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Já os dentes ficaram espalhados pelo fundo de todos os oceanos. Alguns passam dos quinze centímetros. Além dos dentes, os cientistas conhecem algumas colunas de vértebras, como uma encontrada na Bélgica.",
+   "prompt_imagem": "a large fossil megalodon tooth, triangular with fine serrations, dark grey enamel, on sand, macro close up, no text, no hand",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e cinco, um estudo liderado por Kenshu Shimada, da Universidade DePaul, nos Estados Unidos, com quase trinta pesquisadores, publicou uma nova análise do corpo do megalodonte.",
+   "prompt_imagem": "documentary reconstruction, megalodon tooth, prehistoric Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon tooth"
+  },
+  {
+   "trecho": "Segundo esse estudo, o indivíduo da Bélgica tinha uns dezesseis metros. E o maior tamanho razoável para a espécie chegaria a uns vinte e quatro metros, com cerca de noventa toneladas.",
+   "prompt_imagem": "a row of fossil shark vertebrae discs laid out on dark cloth, close up, no text, no people",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os próprios autores tratam esse número como o limite máximo, não como o tamanho comum. E os filhotes? Já nasciam com uns três metros e meio.",
+   "prompt_imagem": "Otodus megalodon chasing a small prehistoric baleen whale near the surface, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Maiores do que muitos tubarões adultos de hoje. Em dois mil e vinte e três, outro estudo, publicado na revista PNAS, analisou a química dos dentes e concluiu que o megalodonte mantinha o corpo mais quente que a água ao redor.",
+   "prompt_imagem": "a newborn megalodon pup shark swimming in a shallow warm coastal nursery, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Isso dava velocidade, mas exigia muita comida. O megalodonte desapareceu há cerca de três milhões e seiscentos mil anos. As causas ainda são estudadas: o resfriamento dos oceanos, a mudança das presas e, possivelmente, a competição com um tubarão menor e mais recente.",
+   "prompt_imagem": "Otodus megalodon gliding in cooling grey-green ocean water, dim light, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O tubarão-branco. E não, ele não está escondido no fundo do mar. Um animal desse tamanho, que precisava de tanta comida, deixaria rastros. E os dentes mais recentes têm milhões de anos.",
+   "prompt_imagem": "a great white shark swimming in clear blue water, underwater documentary photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Chegou a hora da revelação. Eu prometi no começo que o maior predador de todos os tempos está vivo hoje. Ele é a baleia-azul. Ela é o maior animal de que a ciência tem registro, em toda a história da vida.",
+   "prompt_imagem": "a blue whale surfacing and blowing a tall spout over a calm sea at sunrise, no boats, no people, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pode chegar perto dos trinta metros de comprimento. Maior do que qualquer dinossauro carnívoro, maior do que qualquer estimativa do megalodonte. E ela é, sim, um predador.",
+   "prompt_imagem": "a blue whale gliding underwater, long blue-grey mottled body and small dorsal fin, sunbeams, underwater documentary photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Só que as presas dela são minúsculas. A baleia-azul caça krill, pequenos crustáceos parecidos com camarões, de poucos centímetros. Ela não persegue um animal de cada vez.",
+   "prompt_imagem": "a dense swarm of tiny pink krill in blue water, macro underwater photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela acelera, abre a boca e engole de uma só vez uma quantidade de água que pode ser maior do que o próprio corpo. Depois expulsa a água pelas barbatanas da boca e fica com milhares de krill presos.",
+   "prompt_imagem": "a blue whale lunge feeding with its huge throat pleats expanded full of water and krill, underwater documentary photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e um, um estudo publicado na revista Nature, com Matthew Savoca e Nicholas Pyenson, mediu quanto as grandes baleias comem. Uma baleia-azul do Pacífico Norte pode comer cerca de dezesseis toneladas de krill num único dia de alimentação.",
+   "prompt_imagem": "a blue whale tail fluke rising above the ocean surface before a dive, no boats, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É mais ou menos o peso de um ônibus. Ou seja: o maior caçador que já existiu não precisa de dentes gigantes. A estratégia que venceu foi comer os menores animais, em quantidades enormes.",
+   "prompt_imagem": "a pod of orcas, black and white killer whales, swimming fast near the surface, underwater documentary photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, se você quer saber quem é o superpredador mais temido dos mares hoje, a resposta também é uma baleia. A orca. Desde dois mil e dezessete, na costa da África do Sul, cientistas documentam orcas que caçam tubarões-brancos e comem o fígado deles.",
+   "prompt_imagem": "an orca chasing a great white shark in murky green coastal water, underwater documentary photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e quatro, um estudo registrou uma orca sozinha matando um tubarão-branco em poucos minutos. E os tubarões-brancos passaram a fugir dos lugares onde as orcas aparecem.",
+   "prompt_imagem": "rocky South African coastline with kelp and rough sea, no people, no buildings, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora junte tudo. Um peixe de armadura nos mares do Devoniano. Um caçador de dentes de sabre antes dos dinossauros. O tiranossauro, que quebrava osso. O Espinossauro, que se perdeu numa guerra.",
+   "prompt_imagem": "Dunkleosteus armored fish in a dark Devonian sea, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Uma serpente de treze metros na Colômbia. Um jacaré de oito toneladas na Amazônia. Uma baleia que caçava baleias. E o megalodonte. Cada um deles foi o dono do seu mundo.",
+   "prompt_imagem": "Tyrannosaurus rex standing on a ridge at dawn overlooking a Cretaceous valley, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E cada um deles desapareceu. Nenhum superpredador é eterno. Quanto maior o caçador, mais comida ele precisa, e mais ele sofre quando o clima muda ou as presas somem.",
+   "prompt_imagem": "Spinosaurus with tall back sail walking along a misty river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o maior de todos, a baleia-azul, quase foi eliminado por nós. No século vinte, a caça comercial matou centenas de milhares de baleias-azuis, até que a caça foi proibida.",
+   "prompt_imagem": "Otodus megalodon passing a school of fish in deep blue water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela sobreviveu. Por pouco. Então eu quero saber: de todos esses predadores, qual você teria mais medo de encontrar? Escreva nos comentários. E, se você quer continuar descobrindo o mundo antes de nós, inscreva-se no Antes de Nós. Um documentário novo toda semana.",
+   "prompt_imagem": "a blue whale mother and calf swimming together in clear blue ocean, underwater documentary photo",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O maior de todos"
+  },
+  {
+   "cena": 4,
+   "titulo": "O que faz um superpredador"
+  },
+  {
+   "cena": 9,
+   "titulo": "O peixe de armadura"
+  },
+  {
+   "cena": 15,
+   "titulo": "Antes dos dinossauros"
+  },
+  {
+   "cena": 19,
+   "titulo": "O rei tirano"
+  },
+  {
+   "cena": 25,
+   "titulo": "Maior que o tiranossauro"
+  },
+  {
+   "cena": 29,
+   "titulo": "O fantasma do Egito"
+  },
+  {
+   "cena": 35,
+   "titulo": "Os monstros do mar"
+  },
+  {
+   "cena": 41,
+   "titulo": "Depois do asteroide"
+  },
+  {
+   "cena": 46,
+   "titulo": "O jacaré gigante da Amazônia"
+  },
+  {
+   "cena": 52,
+   "titulo": "A baleia que caçava baleias"
+  },
+  {
+   "cena": 57,
+   "titulo": "Megalodonte"
+  },
+  {
+   "cena": 65,
+   "titulo": "O verdadeiro número um"
+  },
+  {
+   "cena": 73,
+   "titulo": "O mundo antes de nós"
+  }
+ ]
+}

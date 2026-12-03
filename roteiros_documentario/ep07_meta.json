@@ -1,0 +1,73 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Maiores Predadores Que Já Existiram",
+ "titulo_youtube": "Os Maiores Predadores Que Já Existiram: do Tiranossauro ao Megalodonte | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "OS MAIORES",
+  "*PREDADORES"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a Tyrannosaurus rex with massive jaws and serrated teeth roaring on the right side of the frame in a misty Late Cretaceous forest at dusk, the left half of the frame dark and empty for text, realistic, 16:9, no text, no people, no person",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "prehistoric Earth, from the Devonian seas to the Pliocene oceans; prehistoric animals, ancient forests, swamps, deserts and oceans; no humans, no modern objects, no buildings, no boats, no machines, no roads, no electric lights, no text, no watermark",
+ "epoca_curta": "prehistoric Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Quem foram os maiores predadores da história da vida na Terra? Neste documentário, viajamos mais de 300 milhões de anos: o Dunkleosteus, peixe de armadura do Devoniano (que encolheu para cerca de 4 m num estudo de 2023); o Inostrancevia, caçador de dentes de sabre antes dos dinossauros; o Tyrannosaurus rex e sua mordida de até 57 mil newtons; o Giganotossauro da Patagônia; o Espinossauro, cujo fóssil original foi destruído em 1944; o pliossauro e o mosassauro; a Titanoboa, serpente de 13 metros da Colômbia; o Purussaurus, jacaré de 12,5 metros da Amazônia; o Livyatan, cachalote com dentes de mais de 30 cm; e o megalodonte, com o novo estudo de 2025 que estima até 24 metros. E, no fim, o maior predador de todos — que está vivo hoje.\n\nDe todos esses predadores, qual você teria mais medo de encontrar? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#megalodonte",
+  "#documentário",
+  "#préhistória",
+  "#paleontologia",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Case Western Reserve University (09/03/2023) — Dunkleosteus terrelli, ~360 Ma, achado no lago Erie em 1867, comprimento revisto para 11–13 pés (3,4–4 m), antes até ~30 pés; Engelman, Diversity 2023: https://case.edu/news/chunky-dunk-clevelands-prehistoric-sea-monster-may-have-been-shorter-stouter-once-believed",
+  "Kammerer et al. (2023), Current Biology — Inostrancevia na África do Sul, fim do Permiano: https://doi.org/10.1016/j.cub.2023.04.007",
+  "National Geographic (28/02/2012) — mordida do T. rex 35.000–57.000 N, Karl Bates (Univ. de Liverpool), Biology Letters: https://www.nationalgeographic.com/science/article/120228-t-rex-bite-bates-science-biology-letters-dinosaurs",
+  "Field Museum — Sue, T. rex de ~12,3 m achado em 1990 em Dakota do Sul: https://www.fieldmuseum.org/blog/sue-t-rex",
+  "Wikipedia — Giganotosaurus carolinii (achado por Rubén Carolini em 1993, Neuquén; ~99–97 Ma; 12–13 m): https://en.wikipedia.org/wiki/Giganotosaurus",
+  "Scientific American — descoberta do Spinosaurus por Stromer (1915) e destruição em Munique (1944): https://www.scientificamerican.com/blog/tetrapod-zoology/the-discovery-and-early-interpretation-of-spinosaurus/",
+  "National Geographic (2020) — cauda do Spinosaurus, Ibrahim et al., Nature: https://www.nationalgeographic.com/science/article/first-spinosaurus-tail-found-confirms-dinosaur-was-swimming",
+  "Wikipedia — Research history of Mosasaurus (crânio de Maastricht levado a Paris em 1794) e Mosasaurus hoffmannii: https://en.wikipedia.org/wiki/Research_history_of_Mosasaurus",
+  "Smithsonian (2009) — Titanoboa cerrejonensis, mina de Cerrejón (Colômbia), ~13 m, ~1.135 kg, 58–60 Ma, Nature: https://www.si.edu/es/newsdesk/releases/world-s-largest-snake-discovered-fossilized-rainforest",
+  "Aureliano et al. (2015), PLOS ONE 10(2) e0117944 — Purussaurus brasiliensis ~12,5 m, ~8,4 t, mordida ~69.000 N, Mioceno Superior, Formação Solimões: https://pmc.ncbi.nlm.nih.gov/articles/PMC4331287",
+  "National Geographic (30/06/2010) — Livyatan melvillei, deserto de Pisco-Ica (Peru), crânio achado em nov/2008, ~12 Ma, 13,5–18,5 m, dentes de ~30 cm (Lambert et al., Nature): https://www.nationalgeographic.com/science/article/behold-leviathan-the-sperm-whale-that-killed-other-whales",
+  "DePaul University (10/03/2025) — Shimada et al., Palaeontologia Electronica: megalodonte da Bélgica ~16,4 m, máximo razoável 24,3 m e ~94 t, filhotes 3,6–3,9 m: https://www.depaul.edu/news/megalodon-study-2025",
+  "Griffiths et al. (2023), PNAS — megalodonte mesotérmico (corpo mais quente que a água): https://doi.org/10.1073/pnas.2218153120",
+  "Smithsonian Ocean (05/11/2021) — Savoca, Pyenson et al., Nature: baleia-azul do Pacífico Norte come ~16 t de krill por dia de alimentação: https://torch.si.edu/2021/11/some-whales-can-eat-upwards-of-16-tons-of-tiny-shrimp-a-day",
+  "Natural History Museum (03/2024) — orca sozinha mata tubarão-branco na África do Sul; orcas Port e Starboard desde 2017: https://www.nhm.ac.uk/discover/news/2024/march/solo-south-african-orcas-learn-how-hunt-great-white-sharks.html",
+  "National Geographic — orcas comem fígado de tubarões-brancos na África do Sul: https://www.nationalgeographic.com/animals/article/orcas-great-whites-sharks-livers-south-africa"
+ ],
+ "short_isca": {
+  "texto_topo": "OS MAIORES PREDADORES",
+  "titulo": "O maior predador que já existiu está vivo hoje",
+  "hashtags": [
+   "dinossauros",
+   "megalodonte",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 65,
+  "o_que": "O maior predador de todos os tempos é a baleia-azul, viva hoje: caça krill e come cerca de 16 toneladas num dia de alimentação (Savoca et al., Nature 2021)"
+ }
+}
