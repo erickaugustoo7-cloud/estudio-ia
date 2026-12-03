@@ -1,0 +1,59 @@
+{
+  "titulo": "A oração de Davi depois que o profeta disse: Tu és este homem (Salmo 51)",
+  "gancho_tela": "DAVI FOI DESMASCARADO",
+  "referencia": "Salmos 51:1-12",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 51 🙏 Cria em mim, ó Deus, um coração puro e renova em mim um espírito reto.\nSalmos 51:1-12 (Almeida)\nEscreva \"Amém\" se você também pede a Deus um coração novo.",
+  "hashtags": [
+    "#Salmo51",
+    "#Salmos",
+    "#Perdão",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 51:1-12 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "2 Samuel 12:1-13 — o profeta Natã confronta Davi"
+  ],
+  "cenas": [
+    {
+      "trecho": "Davi foi desmascarado. O profeta Natã olhou para o rei e disse: Tu és este homem. Depois de esconder o seu pecado com Bate-Seba, Davi escreveu esta oração. Salmo cinquenta e um. Ouça com calma.",
+      "prompt_imagem": "a dramatic thunderstorm at night over dark rugged mountains, a bright lightning bolt splitting the sky, heavy rain sweeping across the valley, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tem misericórdia de mim, ó Deus, segundo a tua benignidade; apaga as minhas transgressões, segundo a multidão das tuas misericórdias. Lava-me completamente da minha iniquidade e purifica-me do meu pecado. Porque eu conheço as minhas transgressões, e o meu pecado está sempre diante de mim. Contra ti, contra ti somente pequei, e fiz o que a teus olhos é mal, para que sejas justificado quando falares e puro quando julgares.",
+      "prompt_imagem": "steady rain falling on a rocky desert valley at dawn, water running over dark stones, grey clouds parting with a first ray of light, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Eis que em iniquidade fui formado, e em pecado me concebeu minha mãe. Eis que amas a verdade no íntimo, e no oculto me fazes conhecer a sabedoria. Purifica-me com hissopo, e ficarei puro; lava-me, e ficarei mais alvo do que a neve. O hissopo era o pequeno ramo usado na Lei para purificar. Faze-me ouvir júbilo e alegria, para que gozem os ossos que tu quebraste.",
+      "prompt_imagem": "a snow-covered mountain peak glowing pure white at sunrise, fresh untouched snow sparkling in soft golden light, clear sky, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Esconde a tua face dos meus pecados e apaga todas as minhas iniquidades. Cria em mim, ó Deus, um coração puro e renova em mim um espírito reto. Não me lances fora da tua presença e não retires de mim o teu Espírito Santo. Torna a dar-me a alegria da tua salvação e sustém-me com um espírito voluntário.",
+      "prompt_imagem": "a clear spring of fresh water flowing over smooth stones in a green valley at sunrise, new grass and wildflowers, warm volumetric light, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Davi foi desmascarado, mas não foi rejeitado: Deus ouviu quem voltou de coração quebrantado. Se hoje você também precisa de um coração puro, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
