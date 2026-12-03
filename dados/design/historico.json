@@ -83,5 +83,19 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-12-03T01:00+00:00",
+  "canal": "biblico",
+  "video": "lAVDQ9rr8uI",
+  "antes": {
+   "titulo": "Se Te Rejeitaram, Durma Ouvindo Isto | Jesus em Nazaré, Lucas 4",
+   "views": 12
+  },
+  "novo_titulo": "",
+  "capa_texto": "TE|*REJEITARAM?|ELE ENTENDE",
+  "feito": {
+   "capa": true
+  }
  }
 ]
