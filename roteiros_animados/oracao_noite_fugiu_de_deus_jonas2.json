@@ -1,0 +1,466 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "titulo": "Oração para dormir: ele fugiu de Deus, e no fundo do mar Deus ainda ouviu (Jonas 1–2)",
+ "titulo_youtube": "Se Você Fugiu de Deus, Ele Ainda Te Ouve | Oração Para Dormir, Jonas 2",
+ "gancho_tela": "Ele fugiu de Deus",
+ "referencia": "Jonas 1–2",
+ "cena_capa": 47,
+ "texto_capa": [
+  "LONGE DE DEUS?",
+  "*VOLTE",
+  "ELE AINDA OUVE"
+ ],
+ "selo_capa": "Oração da noite",
+ "capa_prompt": "a Brazilian woman in her forties sitting on the floor beside her bed at night, hands together praying, a single warm lamp in a dark room, eyes closed, a tear on her cheek, a look of relief and peace, cinematic photo",
+ "legenda": "\"Na minha angústia clamei ao Senhor, e ele me respondeu\" (Jonas 2:2). Esta oração para dormir é a versão completa do Short \"Ele fugiu de Deus. No fundo do mar, Deus ainda ouviu\": a história de Jonas, que fugiu para Társis, dormiu no porão durante a tempestade e orou de dentro do grande peixe — e a palavra que se repete quatro vezes na fuga dele. Depois oramos juntos por quem se afastou de Deus, pela mente agitada, pelos filhos que estão longe e por quem acha que errou demais para voltar. Escreva nos comentários \"Deus ainda me ouve\" e o seu pedido de oração. 🙏",
+ "hashtags": [
+  "#Jonas",
+  "#OraçãoParaDormir",
+  "#VoltarParaDeus",
+  "#Fé",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Jonas 1:1–3:1 e 4:2 — Almeida Revista e Corrigida (conferido em bibliaonline.com.br/roth+arc/jn/1 e bibliaonline.com.br/arc+dour/jn/2; cotejado com Almeida Revisada)",
+  "Verbo hebraico yarad ('descer') em Jonas 1:3 (2x), 1:5 e 2:6 ('yaradti'), seguido de 'fizeste subir' em 2:6: Eli T. Evans, 'Wordplay in Jonah', biblestudytools.com/bible-study/topical-studies/wordplay-in-jonah.html; texto hebraico de Jonas 1–2",
+  "Nínive, capital da Assíria — contexto histórico geral",
+  "Salmo 4:8 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Ele fugiu de Deus"
+  },
+  {
+   "cena": 3,
+   "titulo": "A fuga para Társis"
+  },
+  {
+   "cena": 7,
+   "titulo": "A tempestade e o porão"
+  },
+  {
+   "cena": 13,
+   "titulo": "O grande peixe"
+  },
+  {
+   "cena": 18,
+   "titulo": "O seu fundo do mar"
+  },
+  {
+   "cena": 20,
+   "titulo": "Oração de quem se afastou"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pela mente e pela família"
+  },
+  {
+   "cena": 30,
+   "titulo": "Por quem acha que errou demais"
+  },
+  {
+   "cena": 35,
+   "titulo": "A palavra que se repete"
+  },
+  {
+   "cena": 42,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 47,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 36,
+  "o_que": "na fuga, Jonas 'desce' quatro vezes — a Jope, ao navio, ao porão (Jonas 1:3, 1:5) e 'desci até aos fundamentos dos montes' (2:6), sempre o mesmo verbo hebraico yarad — e quem finalmente faz Jonas subir é Deus: 'mas tu fizeste subir a minha vida da perdição' (2:6); e Deus lhe deu uma 'segunda vez' (3:1)"
+ },
+ "short_isca": {
+  "cenas": [
+   47
+  ],
+  "texto_topo": "LONGE DE DEUS?",
+  "titulo": "Se você se afastou de Deus e acha que é tarde demais, ouça isto 🙏",
+  "hashtags": [
+   "jonas",
+   "oracao",
+   "consolo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Ele fugiu de Deus. E, no fundo do mar, Deus ainda ouviu. Talvez você também tenha se afastado. Talvez esteja longe há tempo demais. Esta noite é para você.",
+   "prompt_imagem": "deep blue ocean at dusk with gentle waves under a soft purple sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo até o fim. Primeiro eu vou te contar a história de Jonas. Depois vamos orar juntos. E no fim eu vou te mostrar uma palavra que se repete quatro vezes nessa história… e a palavra com que Deus respondeu a ela.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Respire devagar. Solte os ombros. Você não precisa estar bem para ouvir isto. Pode vir do jeito que está, até de longe.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O livro de Jonas começa assim: \"E veio a palavra do Senhor a Jonas, filho de Amitai.\" Deus deu uma missão a ele: ir a Nínive, a grande cidade.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Nínive era a capital da Assíria, o império mais temido daquele tempo. O inimigo do povo de Jonas. E Deus queria que Jonas fosse até lá e clamasse contra a maldade dela.",
+   "prompt_imagem": "rolling green hills under a soft pink dawn sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas a Bíblia diz que Jonas se levantou para fugir da presença do Senhor, para Társis. Társis ficava do outro lado do mar. Exatamente na direção contrária.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele desceu até Jope, o porto. Achou um navio que ia para Társis. Pagou a passagem do próprio bolso. E desceu para dentro do navio. Fugir de Deus tem sempre um preço.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então o Senhor mandou um grande vento sobre o mar. Veio uma tempestade tão forte que o navio estava a ponto de se despedaçar. Os marinheiros, gente acostumada com o mar, tiveram medo.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Cada um clamava ao seu deus. Jogavam a carga no mar para aliviar o navio. E Jonas? Jonas tinha descido ao porão do navio. E dormia um sono profundo.",
+   "prompt_imagem": "gentle rain falling over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Às vezes é isso que a gente faz quando foge. Dorme. Se anestesia. Finge que não está acontecendo nada, enquanto a tempestade lá fora fica cada vez maior.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves on the sand",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O mestre do navio foi até Jonas e disse: \"Levanta-te, invoca o teu Deus.\" Um homem que nem conhecia o Senhor pedindo ao profeta que orasse.",
+   "prompt_imagem": "a wheat field moving in the wind under a golden sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Lançaram sortes, e a sorte caiu sobre Jonas. E ele confessou: \"Eu sou hebreu e temo ao Senhor, o Deus do céu, que fez o mar e a terra seca.\"",
+   "prompt_imagem": "the northern lights glowing over a calm frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E disse a eles: \"Levantai-me e lançai-me ao mar, e o mar se vos aquietará.\" Os marinheiros ainda remaram com força para voltar à terra. Não conseguiram.",
+   "prompt_imagem": "a small stream running over smooth stones in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então lançaram Jonas ao mar. E o mar parou a sua fúria. Pense nisso: Jonas afundando no escuro, sozinho, no meio do mar, longe de tudo.",
+   "prompt_imagem": "soft white clouds drifting over green mountains at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas a Bíblia diz: \"Preparou, pois, o Senhor um grande peixe, para que tragasse a Jonas.\" Deus não mandou o peixe para destruí-lo. Mandou para alcançá-lo.",
+   "prompt_imagem": "a starry night sky over a quiet desert with gentle dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se esta história já está falando com você, inscreva-se no canal. Todo dia tem uma oração nova aqui, para você não atravessar as próximas noites sozinho.",
+   "prompt_imagem": "sunlight rays shining through deep clear ocean water from below",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Três dias e três noites nas entranhas do peixe. Sem luz. Sem saída. Sem saber se ia viver. E foi ali, no lugar mais fundo, que Jonas fez a oração mais bonita da vida dele.",
+   "prompt_imagem": "deep blue ocean at dusk with gentle waves under a soft purple sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele disse: \"Na minha angústia clamei ao Senhor, e ele me respondeu.\" Repare: ele não esperou sair do peixe para orar. Orou de dentro do problema.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Talvez o seu fundo do mar tenha nome. Um vício. Uma escolha errada. Um casamento que esfriou. Uma fé que foi se apagando sem você perceber. Uma igreja que você deixou. Uma Bíblia que ficou fechada na gaveta.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Ou talvez você nem tenha fugido. Só foi afundando. Um dia de cada vez. E hoje acha que está longe demais para Deus ouvir. Fica comigo. Ainda vamos chegar àquela palavra.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Feche os olhos. Coloque a mão no peito. Respire fundo… e repita comigo, no seu coração.",
+   "prompt_imagem": "rolling green hills under a soft pink dawn sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor… eu não vou fingir que estou bem. Eu me afastei de ti. Às vezes por medo. Às vezes por orgulho. Às vezes só por cansaço. Mas eu estou aqui agora.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu conheces cada passo que eu dei para longe. Cada porta que eu fechei. E mesmo assim tu continuaste me procurando. Obrigado por não desistir de mim.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu confesso, Pai. Eu também já dormi no porão enquanto a tempestade crescia. Fingi que estava tudo bem. Me escondi de ti. Me perdoa. Me acorda, Senhor, como o mestre do navio acordou Jonas. Eu quero voltar a falar contigo.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire. Ainda tem mais. Daqui a pouco eu vou te mostrar a palavra que se repete na fuga de Jonas. Mas primeiro, vamos orar pelos pensamentos que não te deixam dormir.",
+   "prompt_imagem": "gentle rain falling over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, a minha mente está cheia. As águas me cercaram até a alma, como Jonas disse. Medo do amanhã. Culpa de ontem. Pensamentos que não param quando eu deito.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves on the sand",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Acalma esse mar dentro de mim, Senhor. Como tu acalmaste o mar naquela noite. Fala ao meu coração e diz: aquieta-te. Eu estou aqui. Eu não preciso resolver tudo hoje. Eu só preciso descansar em ti.",
+   "prompt_imagem": "a wheat field moving in the wind under a golden sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E pela minha casa, Pai. Pelos meus filhos. Por aquele filho que se afastou de ti e de nós. Tu sabes onde ele está agora. Prepara o caminho para alcançá-lo, como preparaste para Jonas. E enquanto ele não volta, guarda a vida dele e me dá paciência para esperar.",
+   "prompt_imagem": "the northern lights glowing over a calm frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelas mães que choram por um filho longe. Pelos pais que não sabem mais o que dizer. Senhor, onde a nossa voz não chega, a tua chega. Até no fundo do mar. E pelo trabalho e pelas contas que tiram o meu sono, eu também te entrego. Tu cuidas do meu amanhã.",
+   "prompt_imagem": "a small stream running over smooth stones in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Fique aqui. A parte mais bonita desta noite ainda vai chegar. Agora vamos orar por quem acha que errou demais para voltar.",
+   "prompt_imagem": "soft white clouds drifting over green mountains at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu tenho vergonha de algumas coisas que fiz. Às vezes eu acho que não tenho mais direito de pedir nada. Mas Jonas também fugiu… e tu ouviste a voz dele. Ele não mereceu o peixe. Foi graça. E é dessa mesma graça que eu preciso esta noite.",
+   "prompt_imagem": "a starry night sky over a quiet desert with gentle dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu digo como ele disse: \"Quando desfalecia em mim a minha alma, eu me lembrei do Senhor.\" Eu me lembro de ti esta noite. Me recebe de volta.",
+   "prompt_imagem": "sunlight rays shining through deep clear ocean water from below",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Escreva \"Deus ainda me ouve\" e o nome de quem você quer entregar a Deus esta noite. Eu vou orar pelo seu pedido.",
+   "prompt_imagem": "deep blue ocean at dusk with gentle waves under a soft purple sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, olha também para quem está longe de ti esta noite e nem sabe que alguém está orando por ele. Manda uma tempestade de amor. Manda o teu peixe. Mas não o deixa afundar.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo mais uma vez. Solte o ar devagar. Agora sim… vamos voltar ao começo da história de Jonas. Ao caminho que ele fez fugindo.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Lembra? Jonas desceu a Jope. Depois desceu para dentro do navio. Depois desceu ao porão. No hebraico, é a mesma palavra todas as vezes: descer. Cada passo de fuga era um degrau para baixo.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E dentro do peixe, ele mesmo diz: \"Eu desci até aos fundamentos dos montes.\" É a quarta vez. Ele chegou ao lugar mais baixo que um homem pode chegar.",
+   "prompt_imagem": "rolling green hills under a soft pink dawn sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mas ouça a próxima frase: \"mas tu fizeste subir a minha vida da perdição, ó Senhor, meu Deus.\" Depois de descer quatro vezes, finalmente alguém faz Jonas subir. E não é ele mesmo. É Deus.",
+   "prompt_imagem": "a full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Jonas desceu sozinho, degrau por degrau. Mas não subiu sozinho. Quem o levantou foi o Senhor. E repare: ele ainda estava dentro do peixe quando disse isso. Agradeceu antes de ver a saída.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E Jonas terminou a oração assim: \"Do Senhor vem a salvação.\" Logo no versículo seguinte, a Bíblia diz: falou o Senhor ao peixe, e o peixe vomitou Jonas na terra.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E depois veio uma frase linda: \"E veio a palavra do Senhor segunda vez a Jonas.\" Segunda vez. Deus não descartou Jonas. Deu a mesma missão de novo, a quem tinha fugido.",
+   "prompt_imagem": "gentle rain falling over a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então ouça: não importa quantos degraus você desceu. O fundo do seu mar não é longe demais para Deus. E ele ainda tem uma segunda vez para você.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves on the sand",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora deixe estas promessas caírem devagar sobre você. \"Na minha angústia clamei ao Senhor, e ele me respondeu.\" Ele te responde.",
+   "prompt_imagem": "a wheat field moving in the wind under a golden sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "O próprio Jonas disse a Deus: \"Eu sabia que és Deus piedoso e misericordioso, longânimo e grande em benignidade.\" Ele tem paciência com você.",
+   "prompt_imagem": "the northern lights glowing over a calm frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Davi escreveu: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Ele guarda o seu sono.",
+   "prompt_imagem": "a small stream running over smooth stones in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire… Senhor, eu volto para ti. Expire… eu solto a culpa. Inspire… tu me fazes subir. Expire… eu descanso em ti.",
+   "prompt_imagem": "soft white clouds drifting over green mountains at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Pai, porque a tua mão alcança mais fundo do que eu consigo cair. Obrigado pela segunda vez. Amanhã eu quero começar de novo contigo.",
+   "prompt_imagem": "a starry night sky over a quiet desert with gentle dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você se afastou de Deus e acha que é tarde demais, ouça isto: ele ouviu Jonas no fundo do mar. Ele ouve você aí, onde você está. Ainda dá para voltar.",
+   "prompt_imagem": "sunlight rays shining through deep clear ocean water from below",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Que a paz de Deus acalme o mar da sua mente esta noite. Que os seus pensamentos se aquietem. E que você acorde amanhã sabendo que existe uma segunda vez.",
+   "prompt_imagem": "deep blue ocean at dusk with gentle waves under a soft purple sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e escreva \"Deus ainda me ouve\" nos comentários. Amanhã tem uma nova oração esperando por você.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Durma em paz. Você não está longe demais. Em nome de Jesus… amém.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  }
+ ]
+}
