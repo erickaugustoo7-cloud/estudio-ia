@@ -97,5 +97,19 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-12-04T00:21+00:00",
+  "canal": "antes_de_nos",
+  "video": "qOeEQKGBXTs",
+  "antes": {
+   "titulo": "Os Maiores Predadores Que Já Existiram: do Tiranossauro ao Megalodonte | Documentário",
+   "views": 0
+  },
+  "novo_titulo": "O Predador Mais Forte da História Não Foi o T-Rex | Documentário",
+  "capa_texto": "",
+  "feito": {
+   "titulo": true
+  }
  }
 ]
