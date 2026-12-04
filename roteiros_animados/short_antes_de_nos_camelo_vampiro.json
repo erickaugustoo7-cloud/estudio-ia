@@ -1,0 +1,103 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Existiu um camelo com presas de vampiro",
+  "gancho_tela": "EXISTIU UM CAMELO COM PRESAS DE VAMPIRO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "wild Late Miocene North American plains (Texas and Oklahoma), about 10 million years ago: open grassland with scattered trees and shrubs, wide sky; the animal alone in untouched wilderness, nothing modern, no fences, no roads, no buildings, no people, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Existiu um camelo com presas de vampiro.",
+      "prompt_imagem": "extinct prehistoric camel Vampyrocamelus, slender camelid head with long curved saber-like fangs hanging from the upper jaw, short sandy-brown fur, split upper lip, dark eyes, close up of the head and long neck, mouth slightly open showing the fangs, dramatic low golden light on open grassland",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O nome dele é Vampyrocamelus: o camelo vampiro.",
+      "prompt_imagem": "fossil skull of an extinct camel with large curved upper canine fangs, museum specimen on dark background, spotlight, side view",
+      "vazia": true,
+      "animar": false,
+      "acervo": "fossil camel skull"
+    },
+    {
+      "trecho": "Ele viveu há mais de nove milhões de anos, onde hoje ficam o Texas e Oklahoma.",
+      "prompt_imagem": "vast open North American prairie grassland under a wide sky, scattered shrubs, golden hour, no people, no roads, no fences",
+      "vazia": true,
+      "animar": false,
+      "busca_video": "prairie grassland"
+    },
+    {
+      "trecho": "Era alto, de pernas compridas e pescoço de girafa, e comia plantas.",
+      "prompt_imagem": "extinct tall camel Vampyrocamelus, a camelid with no hump, very long thin legs and a very long upright neck, small camel head, short sandy-brown fur, browsing leaves from a tall shrub on open Miocene grassland, full body side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas os machos tinham dois pares de presas curvas na boca.",
+      "prompt_imagem": "close up of the open mouth of an extinct prehistoric camel, two pairs of long hooked curved fangs in the upper jaw, camelid lips and muzzle, short brown fur, sharp detail, dark background",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "As fêmeas não. No lugar das presas, só tinham dentinhos pequenos.",
+      "prompt_imagem": "extinct tall long-necked camel female without fangs, no hump, very long thin legs, short sandy-brown fur, standing calmly on golden grassland at dawn, full body",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os ossos foram coletados entre 1929 e 1960 e passaram décadas guardados num museu em Nova York.",
+      "prompt_imagem": "old fossil bones of extinct mammals in wooden museum drawers and cabinets, soft light, no people, labels not readable",
+      "vazia": true,
+      "animar": false,
+      "acervo": "fossil camel bones"
+    },
+    {
+      "trecho": "Só agora, em 2026, ele ganhou nome científico.",
+      "prompt_imagem": "mounted fossil skeleton of an extinct long-necked camel in a natural history museum hall, dramatic light, no people",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Aepycamelus skeleton"
+    },
+    {
+      "trecho": "Para que serviam as presas? Talvez para brigas entre machos, ou para atrair as fêmeas.",
+      "prompt_imagem": "two extinct tall long-necked camels with long curved fangs facing each other on open grassland, necks raised, dust in the air, low sun, no hump, very long thin legs",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os maiores predadores estão no documentário do canal. E sim: existiu um camelo com presas de vampiro.",
+      "prompt_imagem": "extinct prehistoric camel Vampyrocamelus with long curved saber-like upper fangs, long neck, short sandy-brown fur, head turned toward the camera, silhouetted against a glowing red sunset sky over open grassland",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Vampyrocamelus welshi, o \"camelo vampiro\", foi descrito por pesquisadores do Museu Americano de História Natural (Nova York) a partir de mais de 100 ossos coletados entre 1929 e 1960 nos Panhandles do Texas e de Oklahoma (EUA), que passaram décadas guardados na coleção Frick. Era um camelo alto, de pernas longas e pescoço de girafa, que comia plantas. Os machos tinham caninos e pré-molares superiores enormes e curvos, como presas; as fêmeas tinham só dentinhos pequenos no lugar. Para que serviam as presas ainda não se sabe — brigas entre machos e atrair fêmeas são hipóteses. Os maiores predadores de todos os tempos estão no documentário do canal.\n\nQual animal pré-histórico você queria ver no próximo vídeo? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#paleontologia",
+    "#fósseis",
+    "#camelo",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News, 03/12/2026 — Vampyrocamelus welshi, camelo 'semelhante à girafa' do Mioceno Superior (~13 milhões de anos, Clarendoniano), Clarendon beds dos Panhandles do Texas e Oklahoma; caninos e 1º pré-molar superiores enormes e recurvados nos machos, fêmeas com dentes pequenos em forma de pino; >100 ossos da coleção Frick (c. 1929–1960) no AMNH; capítulo em New Mexico Museum of Natural History and Science Bulletin 104 (Katherine Marriott e colegas): https://www.sci.news/paleontology/vampyrocamelus-welshi-15239.html",
+    "Discover Magazine — 'two pairs of hooked fangs' só nos machos; herbívoro de pernas longas e pescoço de girafa; função das presas não definida no estudo: https://www.discovermagazine.com/this-ancient-vampire-camel-had-four-hooked-fangs-unlike-any-known-camel-49969",
+    "All That's Interesting, 03/12/2026 (citando Science/CBC) — fósseis em rochas de 9 a 12 milhões de anos em Oklahoma e Texas; herbívoro; Marriott: presas talvez para atrair fêmeas; hipótese de disputa entre machos: https://allthatsinteresting.com/vampyrocamelus-welshi-vampire-camel",
+    "Science (news) — 'Extinct vampire camel once stalked North American plains': https://www.science.org/content/article/extinct-vampire-camel-once-stalked-north-american-plains"
+  ]
+}
