@@ -1,0 +1,102 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Quase 100 machados de pedra escondidos no deserto do Kalahari",
+  "gancho_tela": "100 MACHADOS DE PEDRA ESCONDIDOS NO DESERTO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "wild Pleistocene southern Africa (Kalahari, Botswana): savanna, ancient lakes and rivers, acacias, pale and red sand; untouched wilderness, nothing modern, no buildings, no roads, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Quase cem machados de pedra estavam escondidos no deserto do Kalahari.",
+      "prompt_imagem": "large prehistoric Acheulean stone hand axe, teardrop-shaped, flaked on both faces, sharp edges, brown-grey sandstone, lying half buried in red Kalahari sand among dry grass, low golden sun, dramatic side light, close up",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Eles apareceram no vale do Okwa, em Botswana, perto de um lago que sumiu.",
+      "prompt_imagem": "aerial view of the dry Kalahari savanna in Botswana, a dry river valley with thorny bushes and pale sand, no people, no roads",
+      "vazia": true,
+      "animar": false,
+      "busca_video": "kalahari"
+    },
+    {
+      "trecho": "Hoje, ali é mato seco. Mas já houve uma rede de rios e lagos.",
+      "prompt_imagem": "wide green Pleistocene African landscape with a large shallow lake, winding rivers, acacia trees and grassland, herds of antelope in the distance, soft morning mist, untouched wilderness",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os machados são do tipo acheulense: pedra lascada dos dois lados, em forma de gota.",
+      "prompt_imagem": "large prehistoric Acheulean stone hand axe, teardrop-shaped, flaked on both faces, sharp edges, brown-grey sandstone, museum display on dark background, spotlight, macro photo",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Acheulean hand axe"
+    },
+    {
+      "trecho": "Esse jeito de fazer ferramentas surgiu há cerca de 1,7 milhão de anos.",
+      "prompt_imagem": "a stone hand axe resting on a rock at the shore of a vast ancient African lake at sunset, acacia trees, long shadows, untouched wilderness",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Isso é muito antes do Homo sapiens, que surgiu há cerca de 300 mil anos.",
+      "prompt_imagem": "two prehistoric stone hand axes side by side on a flat rock, flaked surfaces, warm light, shallow depth of field",
+      "vazia": true,
+      "animar": false,
+      "acervo": "hand axe"
+    },
+    {
+      "trecho": "Os primeiros a fazer esses machados foram parentes antigos nossos, como o Homo erectus.",
+      "prompt_imagem": "hands of an early hominin seen only from the wrists, striking a stone with a round hammerstone, stone flakes flying, sandy ground, close up of the hands and stones only, no face",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Junto das peças, ficaram as lascas que sobraram da fabricação.",
+      "prompt_imagem": "scatter of sharp prehistoric stone flakes and chips around an unfinished stone hand axe on pale sand, top view, natural light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A idade exata ainda vai ser medida nos sedimentos do antigo lago.",
+      "prompt_imagem": "ancient stone tools from Africa in a museum case, labels not readable, soft light",
+      "vazia": true,
+      "animar": false,
+      "acervo": "stone tools Africa"
+    },
+    {
+      "trecho": "O mundo antes de nós está nos documentários do canal. Quase cem machados, esperando no deserto.",
+      "prompt_imagem": "large prehistoric Acheulean stone hand axe, teardrop-shaped, flaked on both faces, sharp edges, brown-grey sandstone, standing upright in red desert sand at dusk, the vast Kalahari behind it under a glowing sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "No vale do Okwa, no deserto do Kalahari (Botswana), uma equipe liderada pelo arqueólogo Mirosław Masojć, da Universidade de Wrocław (Polônia), encontrou cerca de 100 machados de mão acheulenses, junto com as lascas da fabricação, perto da margem de um antigo lago. A tradição acheulense começou há cerca de 1,7 milhão de anos — muito antes do Homo sapiens, que surgiu há cerca de 300 mil anos. A idade exata destes machados ainda vai ser medida pela equipe nos sedimentos do lago. Mais sobre o mundo antes de nós nos documentários do canal.\n\nVocê conseguiria fazer um machado desses só batendo pedra com pedra? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#arqueologia",
+    "#homoerectus",
+    "#kalahari",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Archaeology Magazine (AIA), 25/11/2026 — cerca de 100 machados acheulenses no vale do Okwa, Kalahari (Botswana), perto de antiga rede de rios e lagos; tradição começou ~1,7 milhão de anos; fonte Science in Poland: https://archaeology.org/news/2026/11/25/acheulean-handaxes-found-in-kalahari-desert/",
+    "La Derecha Diario (25/11/2026) — Mirosław Masojć (Univ. de Wrocław); lascas da fabricação; idade ainda não determinada (OSL, urânio-tório, berílio-10 previstos); peças perto da margem de um lago desaparecido: https://derechadiario.com.ar/us/argentina/Hallan-casi-100-hand-Acheulenses-hashashes-en-valle-okwa-en-Kalahari",
+    "Smithsonian Human Origins — Homo erectus associado às primeiras ferramentas acheulenses; Homo sapiens surgiu há cerca de 300 mil anos: https://humanorigins.si.edu/evidence/human-fossils/species/homo-erectus"
+  ]
+}

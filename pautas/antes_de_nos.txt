@@ -2,7 +2,6 @@
 # Formato: DOC | tema  ou  SHORT | tema
 # Gerente de crescimento 29/11: "sangue de dinossauro no Brasil" foi o Short que mais converteu (1.297 views, +9 inscritos); doc de dinossauros fez 314 views no 1º dia (outros docs: 15–58).
 # Radar 29/11 — pesquisa de nicho: dinossauros (longos 1,15 mi), pré-história e animais pré-históricos com mais canais pequenos
-SHORT | Machados de pedra acheulenses achados no deserto do Kalahari: ferramentas feitas antes do Homo sapiens existir (notícia 25/11, Archaeology Magazine; conferir idade)
 DOC | A vida antes dos dinossauros: os monstros do Permiano e do Triássico e a Grande Extinção que abriu caminho para eles (só fósseis com fonte)
 DOC | Como os dinossauros realmente eram: o que os fósseis mostram e os filmes erraram (penas, cores, postura, tamanho; só com fonte)
 DOC | Como o Homo sapiens saiu da África e chegou a todos os continentes (pré-história; datas e sítios com fonte)
