@@ -1,0 +1,97 @@
+{
+  "titulo": "Oravam pelo milagre. Ele bateu e ninguém abriu",
+  "gancho_tela": "Oravam pelo milagre. Ninguém abriu",
+  "referencia": "Atos 12:16",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "Jerusalem in the first century AD under King Herod Agrippa, limestone courtyard houses with flat roofs, narrow stone-paved streets, massive Herodian walls and towers, clay oil lamps and torches, stone, clay, wood, iron and wool only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "A igreja orava por um milagre. Quando ele bateu, ninguém abriu.",
+      "prompt_imagem": "a heavy wooden courtyard door of an ancient stone house at night, warm lamplight glowing through the crack beneath it, a moonlit narrow stone street in front",
+      "prompt_movimento": "the lamplight under the door flickers, dust floats in the moonlight, very slow camera push in toward the door",
+      "vazia": true
+    },
+    {
+      "trecho": "Jerusalém, por volta do ano 44. Herodes matou Tiago à espada e prendeu Pedro.",
+      "prompt_imagem": "ancient Jerusalem at dusk seen from high above, massive Herodian palace towers and stone walls, torches burning on the ramparts, smoke rising over flat roofs",
+      "prompt_movimento": "torch flames flicker, smoke drifts slowly, slow aerial camera descending over the city",
+      "vazia": true
+    },
+    {
+      "trecho": "Dezesseis soldados o vigiavam. Herodes queria julgá-lo em público depois da Páscoa.",
+      "prompt_imagem": "a dark stone prison corridor lit by wall torches, a massive iron-bound wooden door, four iron spears and four bronze helmets resting against the wall",
+      "prompt_movimento": "torch flames flicker and throw moving shadows, smoke curls along the ceiling, slow camera glide along the corridor",
+      "vazia": true
+    },
+    {
+      "trecho": "Na noite antes do julgamento, Pedro dormia entre dois soldados, preso com duas correntes.",
+      "prompt_imagem": "two heavy iron chains lying across straw on the stone floor of a dark ancient prison cell, a thin cold beam of moonlight from a small high window",
+      "prompt_movimento": "the moonbeam shifts softly, dust drifts in the beam, very slow camera push in toward the chains",
+      "vazia": true
+    },
+    {
+      "trecho": "Enquanto isso, a igreja orava intensamente por ele, na casa de Maria.",
+      "prompt_imagem": "ancient Jerusalem at night seen from high above, one courtyard house among dark flat roofs glowing warmly with many clay oil lamps, moonlit clouds above",
+      "prompt_movimento": "the lamp glow pulses softly, clouds drift across the moon, slow aerial camera descending toward the glowing house",
+      "vazia": true
+    },
+    {
+      "trecho": "Uma luz encheu a cela. O anjo disse: depressa, levante-se! As correntes caíram.",
+      "prompt_imagem": "a brilliant beam of white heavenly light flooding an ancient stone prison cell from above, open iron shackles and loose chains on the floor, dust glowing in the light",
+      "prompt_movimento": "the light beam grows brighter and wider, glowing dust swirls slowly, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Passaram dois postos de guarda. O portão de ferro abriu sozinho.",
+      "prompt_imagem": "a massive ancient iron gate standing wide open in a thick Herodian stone wall at night, an empty stone-paved street beyond, moonlight and a soft glow of light",
+      "prompt_movimento": "moonlight shimmers on the iron, dust blows gently through the open gate, slow camera glide forward through the gateway",
+      "vazia": true
+    },
+    {
+      "trecho": "Livre, Pedro foi até a casa de Maria e bateu à porta.",
+      "prompt_imagem": "a narrow moonlit stone street of ancient Jerusalem seen from above, a tiny distant cloaked figure standing before a wooden courtyard door lit by a lamp",
+      "prompt_movimento": "the lamp flame flickers, a soft breeze moves the cloak edges, slow aerial camera descending",
+      "vazia": false
+    },
+    {
+      "trecho": "A serva Rode reconheceu a voz. De alegria, correu e não abriu.",
+      "prompt_imagem": "the inside of an ancient stone courtyard at night, the closed wooden gate in lamplight, a clay oil lamp left burning on the paving stones beside it",
+      "prompt_movimento": "the lamp flame flickers strongly, shadows dance on the closed gate, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Disseram: você está louca! Depois insistiram: deve ser o anjo dele.",
+      "prompt_imagem": "an upper room of an ancient stone house at night, many clay oil lamps glowing on a low wooden table and along the walls, wool cloaks on the floor, warm smoky light",
+      "prompt_movimento": "lamp flames flicker, smoke curls slowly toward the wooden beams, slow camera glide across the room",
+      "vazia": true
+    },
+    {
+      "trecho": "Pedro continuou batendo. Abriram e ficaram atônitos. Atos, capítulo doze.",
+      "prompt_imagem": "a heavy wooden courtyard door standing half open at night, golden lamplight pouring out onto a moonlit stone street",
+      "prompt_movimento": "the golden light spills out and widens on the stones, dust floats in the light, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Oravam pelo milagre, e o milagre esperava do lado de fora. Você já olhou sua porta?",
+      "prompt_imagem": "ancient Jerusalem at sunrise seen from high above, golden god rays breaking through clouds over limestone houses and Herodian walls",
+      "prompt_movimento": "god rays widen slowly, clouds drift, slow aerial camera rising",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, que eu reconheça a tua resposta quando ela bater à minha porta 🙏\nAtos 12:1-17\nComente Amém e envie para quem está orando por um milagre 🙏",
+  "hashtags": [
+    "#Pedro",
+    "#Atos",
+    "#oração",
+    "#milagre",
+    "#Bíblia"
+  ],
+  "fontes": [
+    "Atos 12:1-17 — NVI (biblestudytools.com/nvip/atos/12.html; bibleserver.com/NVIP/Atos12): Herodes mata Tiago à espada; prende Pedro na festa dos pães sem fermento; quatro escoltas de quatro soldados; julgamento público depois da Páscoa; a igreja orava intensamente; Pedro dormia entre dois soldados, preso com duas correntes; luz na cela; 'Depressa, levante-se!'; correntes caem; passam a primeira e a segunda guarda; o portão de ferro abre por si mesmo; casa de Maria, mãe de João Marcos; a serva Rode reconhece a voz e, de alegria, não abre; 'Você está fora de si' / 'É o anjo dele'; Pedro continuou batendo; ficaram atônitos",
+    "Contexto: o Herodes de Atos 12 é Herodes Agripa I, que morreu em 44 d.C. (Atos 12:20-23; Flávio Josefo, Antiguidades 19.8.2)"
+  ]
+}
