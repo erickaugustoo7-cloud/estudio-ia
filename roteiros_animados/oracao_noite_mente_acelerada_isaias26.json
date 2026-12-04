@@ -1,0 +1,448 @@
+{
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+  "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+  "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+  "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+  "fonte_imagem": "cloudflare",
+  "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+  "tipo": "oracao",
+  "fundo_video": "pixabay",
+  "selo_capa": "Oração da noite",
+  "titulo": "Oração para dormir: paz perfeita para a mente que não para (Isaías 26:3)",
+  "titulo_youtube": "Se Sua Mente Não Para à Noite, Durma Ouvindo Isto | Isaías 26:3",
+  "gancho_tela": "Sua mente não para?",
+  "referencia": "Isaías 26:3",
+  "cena_capa": 45,
+  "texto_capa": [
+    "A MENTE",
+    "*ACELERADA?",
+    "DEUS TE AQUIETA"
+  ],
+  "capa_prompt": "a tired Brazilian woman in her forties lying awake in bed at night, hand on her forehead, eyes closed, soft moonlight through a window, the tension in her face starting to melt into peace, cinematic photo",
+  "legenda": "\"Tu conservarás em paz aquele cuja mente está firme em ti; porque ele confia em ti\" (Isaías 26:3). Esta oração para dormir é para quem deita e a mente não para. Primeiro, a história do rei Acaz, cujo coração se moveu \"como se movem as árvores do bosque com o vento\" (Isaías 7:2), e do rei Ezequias, que estendeu diante de Deus a carta de ameaça (Isaías 37). Depois oramos juntos pela mente acelerada, pela família, pelas contas, pela saúde e pela culpa — e você descobre o que o hebraico de Isaías 26:3 guarda: a palavra paz escrita duas vezes. Escreva nos comentários \"minha mente descansa em Deus\" e o seu pedido de oração. 🙏",
+  "hashtags": [
+    "#Isaias26",
+    "#OraçãoParaDormir",
+    "#Ansiedade",
+    "#PazDeDeus",
+    "#OraçãoDaNoite"
+  ],
+  "fontes": [
+    "Isaías 26:1, 3, 4, 9, 12, 20 e Isaías 7:1–4, 9 — Almeida Revista e Corrigida (conferido em bibliaonline.com.br/arc+wmb/is/26 e bibliaonline.com.br/arc+dour/is/7)",
+    "Hebraico de Isaías 26:3: shalom shalom (Strong 7965, repetido), yetser 'mente' (3336), samak 'firme/apoiado' (5564), natsar 'conservar/guardar' (5341), batach 'confiar' (982) — biblehub.com/strongs/isaiah/26-3.htm",
+    "Ezequias e a carta de Senaqueribe: Isaías 36–37 (37:14, 37:36–37) e 2 Reis 19:35 (\"naquela mesma noite\"); Acaz e a Assíria: 2 Reis 16:7",
+    "Salmo 4:8 — Almeida Revista e Corrigida; 1 Pedro 5:7 e Filipenses 4:7 (paráfrase)"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "A mente que não para"
+    },
+    {
+      "cena": 3,
+      "titulo": "O rei com o coração ao vento"
+    },
+    {
+      "cena": 10,
+      "titulo": "Ezequias e a carta"
+    },
+    {
+      "cena": 15,
+      "titulo": "A sua carta de ameaça"
+    },
+    {
+      "cena": 17,
+      "titulo": "Oração pela mente acelerada"
+    },
+    {
+      "cena": 22,
+      "titulo": "Pela família, contas e saúde"
+    },
+    {
+      "cena": 26,
+      "titulo": "Pela culpa da noite"
+    },
+    {
+      "cena": 31,
+      "titulo": "Paz, paz: o hebraico"
+    },
+    {
+      "cena": 38,
+      "titulo": "Promessas para dormir"
+    },
+    {
+      "cena": 45,
+      "titulo": "Bênção final"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 1,
+    "entrega_cena": 32,
+    "o_que": "no hebraico de Isaías 26:3 a palavra paz aparece duas vezes — 'shalom shalom', paz completa ('perfeita paz') — e 'firme' (samak) significa apoiar-se, encostar: a paz dobrada é para a mente encostada em Deus, guardada por ele como um vigia (natsar)"
+  },
+  "short_isca": {
+    "cenas": [
+      45
+    ],
+    "texto_topo": "MENTE CANSADA?",
+    "titulo": "Se sua mente não para quando você deita, ouça isto 🙏",
+    "hashtags": [
+      "oracao",
+      "ansiedade",
+      "consolo"
+    ]
+  },
+  "cenas": [
+    {
+      "trecho": "Sua mente não para quando você deita? Os pensamentos correm, o coração aperta, e o sono não vem. Existe uma promessa na Bíblia escrita exatamente para esta noite.",
+      "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Fica comigo até o fim. Primeiro eu vou te contar a história de um rei com a mente em pânico. Depois vamos orar juntos. E no final eu vou te mostrar o que Isaías 26:3 diz no hebraico original… uma palavra que aparece duas vezes, e quase ninguém percebe.",
+      "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Ajeite o travesseiro. Apague o que der para apagar. Solte os ombros. Você não precisa resolver nada agora. Só precisa ouvir, do jeito que está.",
+      "prompt_imagem": "lavender fields under a pink evening sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "A promessa está no livro de Isaías: \"Tu conservarás em paz aquele cuja mente está firme em ti; porque ele confia em ti.\" Mas para entender essa frase, a gente precisa voltar a Jerusalém, no tempo do rei Acaz.",
+      "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "A Bíblia conta que Rezim, rei da Síria, e Peca, rei de Israel, se uniram para subir contra Jerusalém. Dois reinos contra um. E a notícia chegou ao palácio: a Síria fez aliança com Efraim.",
+      "prompt_imagem": "moonlight reflecting on a calm sea at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E o texto descreve o que aconteceu dentro do rei: \"se moveu o seu coração, e o coração do seu povo, como se movem as árvores do bosque com o vento.\"",
+      "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Árvores sacudidas pelo vento. Talvez seja assim que você se sente ao deitar. Por fora, a casa em silêncio. Por dentro, um bosque inteiro balançando, sem parar.",
+      "prompt_imagem": "northern lights dancing over snowy mountains at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Então Deus mandou Isaías ao encontro de Acaz, junto ao canal do viveiro superior, no caminho do campo do lavandeiro. E a mensagem foi curta: \"Acautela-te e aquieta-te; não temas.\"",
+      "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Deus chamou aqueles dois reis de \"dois pedaços de tições fumegantes\". Pareciam fogo. Eram só fumaça. Muito do que te assusta à noite também é assim: faz muita fumaça, mas não tem o poder que parece ter.",
+      "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E Isaías completou: \"se o não crerdes, certamente não ficareis firmes.\" Firmeza não vinha de ter um plano perfeito. Vinha de confiar. Mas Acaz preferiu buscar ajuda no rei da Assíria, e não em Deus.",
+      "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Anos depois, o filho de Acaz, o rei Ezequias, enfrentou uma ameaça ainda maior. Senaqueribe, rei da Assíria, cercou as cidades de Judá e mandou uma carta cheia de ameaças contra Jerusalém.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E Ezequias fez algo diferente do pai. Ele leu a carta, subiu à Casa do Senhor, e estendeu a carta diante de Deus. Abriu o papel do medo ali, na presença dele, e orou.",
+      "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Naquela mesma noite, conta a Bíblia, o anjo do Senhor feriu o acampamento da Assíria, e Senaqueribe voltou para a sua terra. A cidade que o medo dizia que ia cair continuou de pé.",
+      "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Se esta história já está falando com você, inscreva-se no canal. Toda noite tem uma oração nova aqui, para você não deitar sozinho com os seus pensamentos.",
+      "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "É no mesmo livro de Isaías que aparece um cântico para a terra de Judá: \"Uma forte cidade temos.\" E no meio desse cântico está a promessa desta noite: Deus conserva em paz quem tem a mente firme nele.",
+      "prompt_imagem": "lavender fields under a pink evening sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Talvez a sua carta de ameaça tenha outro nome. Um exame que você está esperando. Uma conta que não fecha. Um filho que não responde. Um casamento em silêncio. Uma conversa que você repete na cabeça a noite inteira.",
+      "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Então hoje a gente vai fazer o que Ezequias fez. Vamos estender tudo isso diante de Deus. E no fim, não esquece, eu vou te mostrar aquela palavra que aparece duas vezes.",
+      "prompt_imagem": "moonlight reflecting on a calm sea at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Feche os olhos. Coloque a mão no peito. Respire fundo… e solte devagar. Agora repita comigo, no seu coração.",
+      "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor… eu não vou fingir que estou bem. A minha mente não para. Eu deito, e os pensamentos levantam. Eu fecho os olhos, e as preocupações abrem os delas.",
+      "prompt_imagem": "northern lights dancing over snowy mountains at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Eu fico ensaiando conversas que ainda não aconteceram. Imaginando problemas que talvez nunca cheguem. Fazendo contas no escuro. Pai, eu estou cansado de carregar o amanhã antes dele chegar.",
+      "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Então eu faço como Ezequias. Eu estendo diante de ti a minha carta. Cada medo. Cada nome. Cada pergunta sem resposta. Está tudo aqui, aberto na tua presença. Lê comigo, Senhor.",
+      "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Respire. Ainda tem mais. Daqui a pouco eu vou te mostrar o que o hebraico guarda nesse versículo. Mas primeiro, vamos orar pelo que mais aperta o coração à noite.",
+      "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, eu te entrego a minha casa. Os meus filhos. Tu sabes onde cada um está agora, e o que cada um está sentindo. Onde eu não alcanço, a tua mão alcança. Guarda a vida deles esta noite.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Pelas mães que ainda estão acordadas esperando um filho chegar. Pelos pais que não sabem mais o que dizer. Senhor, aquieta esses corações. Como disseste a Acaz: aquieta-te, não temas.",
+      "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E pelo trabalho, Pai. Pelas contas que tiram o meu sono. Pelo emprego que eu tenho medo de perder, ou pelo que eu ainda não encontrei. Tu conheces cada número que me assusta. Eu te entrego o mês inteiro.",
+      "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E pela minha saúde. Pelo resultado que eu ainda não sei. Pela dor que eu não conto para ninguém. Eu não preciso saber tudo esta noite. Eu só preciso saber que tu estás comigo.",
+      "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Fique aqui. A parte mais bonita desta noite ainda vai chegar. Agora vamos orar pela culpa, aquela que volta toda vez que a luz se apaga.",
+      "prompt_imagem": "lavender fields under a pink evening sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, às vezes o que não me deixa dormir não é o futuro. É o passado. Uma palavra que eu disse. Uma escolha que eu fiz. Eu te peço perdão. E me ajuda a perdoar quem me feriu, e a perdoar a mim mesmo.",
+      "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Isaías escreveu: \"Com minha alma te desejei de noite.\" De noite. Então eu não preciso esperar o dia clarear para te buscar. É agora, deitado, no escuro, que eu te procuro.",
+      "prompt_imagem": "moonlight reflecting on a calm sea at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se você tem um pedido, escreva nos comentários. Escreva \"minha mente descansa em Deus\" e o nome de quem você quer entregar a ele esta noite. Eu vou orar pelo seu pedido.",
+      "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, olha também por quem está deitado agora com a mente em guerra, e nem sabe que alguém está orando por ele. Manda a tua paz até esse quarto. Até essa cama. Até esse travesseiro molhado.",
+      "prompt_imagem": "northern lights dancing over snowy mountains at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Respire fundo mais uma vez. Solte o ar devagar. Agora sim… vamos voltar ao versículo. Tu conservarás em paz aquele cuja mente está firme em ti.",
+      "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Na nossa Bíblia está escrito \"em paz\". Uma vez. Mas no hebraico original, Isaías não escreveu a palavra paz uma vez só. Ele escreveu duas: shalom, shalom. Paz, paz.",
+      "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "No hebraico, repetir uma palavra é o jeito de dizer que ela é completa, inteira, sem rachadura. Por isso algumas traduções dizem \"perfeita paz\". Não é uma paz pela metade. É paz sobre paz.",
+      "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Acaz tinha o coração balançando como árvores ao vento. Para quem confia, Deus não promete só um pouco de calma. Promete paz dobrada. Paz para o que já aconteceu e paz para o que ainda vai acontecer.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E tem mais. A palavra traduzida como \"firme\" vem de um verbo que quer dizer apoiar-se, encostar. Uma mente firme em Deus não é uma mente forte. É uma mente encostada nele.",
+      "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E \"conservarás\" é o verbo de quem monta guarda. É o vigia na muralha. Enquanto você dorme, é Deus quem fica acordado, guardando a sua paz.",
+      "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Então ouça: você não precisa ter a mente perfeita para ter a paz perfeita. Só precisa encostar a cabeça cansada nele. Paz, paz. Essa promessa é para você esta noite.",
+      "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E logo depois Isaías diz: \"Confiai no Senhor perpetuamente; porque o Senhor Deus é uma rocha eterna.\" Uma rocha não balança com o vento. Você pode se encostar nela.",
+      "prompt_imagem": "lavender fields under a pink evening sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Agora deixe estas promessas caírem devagar sobre você. \"Senhor, tu nos darás a paz.\" Não é você que precisa fabricar a paz. É ele que dá.",
+      "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "O apóstolo Pedro escreveu: lançai sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós. Toda. Inclusive a que voltou agora, enquanto você ouvia.",
+      "prompt_imagem": "moonlight reflecting on a calm sea at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "E Davi escreveu: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Ele guarda o seu sono.",
+      "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Isaías também disse: \"entra nos teus quartos e fecha as tuas portas sobre ti; esconde-te só por um momento.\" Então feche a porta do dia de hoje. Esconda-se em Deus.",
+      "prompt_imagem": "northern lights dancing over snowy mountains at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Inspire… Senhor, eu me encosto em ti. Expire… eu solto o amanhã. Inspire… paz. Expire… paz. Inspire… tu me guardas. Expire… eu descanso.",
+      "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Obrigado, Pai, porque enquanto a minha mente corre, tu continuas firme. Obrigado pela paz dobrada. Obrigado porque amanhã ainda vai ter misericórdia nova para mim.",
+      "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se a sua mente não para quando você deita, ouça isto: você não precisa segurar tudo esta noite. Pode encostar em Deus. Ele promete guardar em paz quem confia nele.",
+      "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "Que a paz de Deus, que excede todo o entendimento, guarde o seu coração e a sua mente esta noite. Que os pensamentos se aquietem, um por um, como o vento que para no bosque.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "Se esta oração te ajudou, inscreva-se no canal e escreva \"minha mente descansa em Deus\" nos comentários. Amanhã tem uma nova oração esperando por você.",
+      "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    },
+    {
+      "trecho": "Durma em paz. Paz, paz. Deus está acordado por você. Em nome de Jesus… amém.",
+      "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz e bênção, voz suave de despedida"
+    }
+  ]
+}
