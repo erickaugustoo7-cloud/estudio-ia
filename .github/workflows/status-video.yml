@@ -1,0 +1,18 @@
+name: Situação de vídeos no YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      videos: {required: true}
+      token: {default: YT_REFRESH_TOKEN}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: python ferramentas/status_video.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets[inputs.token] }}
+          VIDEOS: ${{ inputs.videos }}
