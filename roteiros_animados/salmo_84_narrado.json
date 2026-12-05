@@ -1,0 +1,73 @@
+{
+  "titulo": "Por que o autor do Salmo 84 teve inveja de um pardal?",
+  "gancho_tela": "ELE INVEJOU UM PARDAL",
+  "referencia": "Salmos 84:1-12",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 84 🙏 Porque vale mais um dia nos teus átrios do que, em outra parte, mil.\nSalmos 84:1-12 (Almeida)\nEscreva \"Amém\" se você também tem saudade da presença de Deus.",
+  "hashtags": [
+    "#Salmo84",
+    "#Salmos",
+    "#PresençaDeDeus",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 84:1-12 — Almeida Revista e Corrigida (tradução de domínio público)"
+  ],
+  "cenas": [
+    {
+      "trecho": "Ele teve inveja de um pardal. Os filhos de Corá, cantores do templo, escreveram este salmo com saudade da casa de Deus, onde até os passarinhos faziam ninho. Salmo oitenta e quatro. Ouça com calma.",
+      "prompt_imagem": "close-up of a small sparrow perched on a weathered rough stone altar at sunrise, a tiny straw nest beside it, warm golden rays and drifting smoke, ancient carved stone",
+      "vazia": true,
+      "animar": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Quão amáveis são os teus tabernáculos, Senhor dos Exércitos! A minha alma está anelante e desfalece pelos átrios do Senhor; o meu coração e a minha carne clamam pelo Deus vivo. Até o pardal encontrou casa, e a andorinha, ninho para si e para a sua prole, junto dos teus altares, Senhor dos Exércitos, Rei meu e Deus meu.",
+      "prompt_imagem": "a swallow's nest of mud and straw tucked into an ancient stone wall glowing in warm morning light, swallows flying in a golden sky",
+      "vazia": true,
+      "animar": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Bem-aventurados os que habitam em tua casa; louvar-te-ão continuamente. Bem-aventurado o homem cuja força está em ti, em cujo coração estão os caminhos aplanados, o qual, passando pelo vale de Baca, faz dele uma fonte; a chuva também enche os tanques. Vão indo de força em força; cada um deles em Sião aparece perante Deus.",
+      "prompt_imagem": "a dry rocky desert valley at dawn with a small spring of water bubbling among stones, fresh rain clouds above, a winding dirt path climbing toward distant hills, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Baca era um vale seco no caminho dos peregrinos, e o nome lembra choro. Quem confia em Deus atravessa o vale das lágrimas e encontra fonte.",
+      "prompt_imagem": "a barren dry valley under heavy grey clouds, the first rain falling and filling small rock pools with clear water, a ray of sunlight breaking through, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Senhor, Deus dos Exércitos, escuta a minha oração; inclina os ouvidos, ó Deus de Jacó! Olha, ó Deus, escudo nosso, e contempla o rosto do teu ungido. Porque vale mais um dia nos teus átrios do que, em outra parte, mil. Preferiria estar à porta da Casa do meu Deus, a habitar nas tendas da impiedade.",
+      "prompt_imagem": "a massive ancient wooden door in a rough stone gateway lit by golden morning light, oil lamps of clay burning on the threshold, soft volumetric rays",
+      "vazia": true,
+      "animar": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Porque o Senhor Deus é um sol e escudo; o Senhor dará graça e glória; não negará bem algum aos que andam na retidão. Senhor dos Exércitos, bem-aventurado o homem que em ti põe a sua confiança.",
+      "prompt_imagem": "a radiant sun rising over golden hills and a calm valley, long beams of light spreading across the land, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Se até um pardal achou lugar perto de Deus, há lugar para você também. Se você sente saudade da presença dele, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light, a small sparrow flying nearby",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
