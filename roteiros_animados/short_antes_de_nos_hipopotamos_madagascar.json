@@ -1,0 +1,101 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Hipopótamos atravessaram o mar até Madagascar",
+  "gancho_tela": "HIPOPÓTAMOS ATRAVESSARAM MAIS DE 400 KM DE MAR",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "wild prehistoric Madagascar and the open Indian Ocean, untouched nature: tropical coast, rivers, dry forest, misty highland grassland; the animals alone in wilderness, nothing modern, no boats, no buildings, no roads, no people, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Hipopótamos atravessaram mais de quatrocentos quilômetros de mar.",
+      "prompt_imagem": "small hippopotamus swimming in the open ocean far from land, only its broad head, round ears and wet grey-pink back above deep blue waves, dramatic low sunrise light, spray of water",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E olha que hipopótamo nem sabe nadar direito.",
+      "prompt_imagem": "hippopotamus underwater walking on a sandy riverbed, heavy barrel-shaped grey body, short thick legs touching the bottom, sunbeams through clear green water, bubbles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Isso aconteceu em Madagascar, a ilha gigante ao lado da África.",
+      "prompt_imagem": "tall baobab trees on dry red earth at sunset, wild Madagascar landscape, golden sky",
+      "vazia": true,
+      "animar": false,
+      "busca_video": "baobab trees sunset"
+    },
+    {
+      "trecho": "Lá viviam hipopótamos anões: menos de um metro de altura e uns quatrocentos quilos.",
+      "prompt_imagem": "extinct Malagasy dwarf hippopotamus, Hippopotamus lemerlei, small compact hippo with a barrel-shaped body, short legs, smooth grey-pink skin, broad muzzle, small round ears, standing at the edge of a muddy river in dry tropical forest, full body side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os últimos desapareceram há cerca de mil anos.",
+      "prompt_imagem": "lone small dwarf hippopotamus with smooth grey-pink skin walking away through misty highland grassland at dusk, soft fog, melancholic light, full body",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Agora, cientistas leram o DNA de dezesseis ossos desses bichos.",
+      "prompt_imagem": "fossil skull of a small dwarf hippopotamus with tusks, museum specimen on dark background, spotlight, side view",
+      "vazia": true,
+      "animar": false,
+      "acervo": "dwarf hippopotamus skull"
+    },
+    {
+      "trecho": "E descobriram que todos vinham de uma única chegada pelo mar.",
+      "prompt_imagem": "small hippopotamus emerging from ocean waves onto a wild tropical sandy beach, water streaming off its grey-pink back, untouched coast with palms and forest, morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Foi entre quatro milhões e um milhão de anos atrás.",
+      "prompt_imagem": "wild untouched tropical coastline seen from above, turquoise ocean, white sand, dense green forest, no people, no boats",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Como eles conseguiram cruzar? Os cientistas ainda discutem.",
+      "prompt_imagem": "head of a hippopotamus just above dark ocean waves under a moonlit night sky, eyes and nostrils above the water, silver moonlight reflections",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O mundo antes dos dinossauros está no canal. E sim: hipopótamos atravessaram o mar.",
+      "prompt_imagem": "two small hippopotamuses swimming side by side in the open ocean toward a distant green island on the horizon, heads and backs above golden waves, glowing sunset sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Madagascar teve hipopótamos anões: menos de 1 metro de altura no ombro e cerca de 400 kg. Os últimos desapareceram há cerca de mil anos. Um estudo publicado na revista iScience (Patrick Arnold, Universidade de Potsdam, e colegas) leu o DNA mitocondrial de 16 ossos e concluiu que todos descendem de uma única colonização da ilha, entre 4,2 milhões e 1 milhão de anos atrás, cruzando o mar — o Canal de Moçambique tem mais de 400 km no ponto mais estreito. Como eles atravessaram ainda é debatido. O mundo antes dos dinossauros está no documentário completo do canal.\n\nQual animal pré-histórico você queria ver no próximo vídeo? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#paleontologia",
+    "#madagascar",
+    "#hipopótamo",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News, 01/12/2026 — 'Ancient DNA Reveals Madagascar's Dwarf Hippos Descend from Single Voyage across the Sea': Arnold et al. 2026, iScience 29(12):118394, doi 10.1016/j.isci.2026.118394; mitogenomas de 16 ossos subfósseis; colonização única entre 4,2 e 1 milhão de anos atrás, por mar; ~400 kg, menos de 1 m no ombro; extintos há cerca de 1.000 anos; hipopótamos considerados maus nadadores, travessia debatida: https://www.sci.news/paleontology/malagasy-dwarf-hippopotamuses-15230.html",
+    "Canal de Moçambique: cerca de 400–420 km de largura no ponto mais estreito (Encyclopaedia Britannica, 'Mozambique Channel')"
+  ]
+}
