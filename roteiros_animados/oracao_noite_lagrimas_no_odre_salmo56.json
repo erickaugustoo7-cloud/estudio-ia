@@ -1,0 +1,469 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: no dia em que eu temer, confiarei em ti (Salmo 56)",
+ "titulo_youtube": "Se o Medo Vem à Noite, Ore Comigo Antes de Dormir | Salmo 56",
+ "gancho_tela": "Medo à noite?",
+ "referencia": "Salmo 56:3",
+ "cena_capa": 39,
+ "texto_capa": [
+  "DEUS VIU",
+  "*CADA",
+  "LÁGRIMA SUA"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties sitting on her bed at night holding a pillow, a tear on her cheek, eyes closed in prayer, soft warm lamp light, the fear in her face turning into peace, cinematic photo",
+ "legenda": "\"No dia em que eu temer, hei de confiar em ti\" (Salmo 56:3). Esta oração para dormir é para quem deita com medo e chorou sem ninguém ver. Primeiro, a noite em que Davi, preso pelos filisteus em Gate, \"temeu muito\" (1 Samuel 21). Depois oramos juntos pelo medo, pela família, pela saúde, pelo sustento e pela culpa — e você descobre o que o hebraico do versículo 8 guarda: \"põe as minhas lágrimas no teu odre; não estão elas no teu livro?\". Escreva nos comentários \"no dia em que eu temer, confiarei em ti\" e o seu pedido de oração. 🙏",
+ "hashtags": [
+  "#Salmo56",
+  "#OraçãoParaDormir",
+  "#Medo",
+  "#Fé",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmo 56 (título e vv. 1, 2, 3, 4, 8, 9, 11, 13) — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/arc+dour/sl/56",
+  "1 Samuel 21:10–12 (Davi em Gate; os servos de Aquis o reconhecem; \"temeu muito diante de Aquis\") e 1 Samuel 17:36 (o leão e o urso) — paráfrase",
+  "Hebraico de Salmo 56:8: nodi 'minhas vagueações' (Strong 5112) / nod 'odre' (4997); safarta 'contaste' (5608) / sifratekha 'teu livro' (5612) — biblehub.com/text/psalms/56-8.htm; NET Bible, nota a 56:8 (odre = recipiente de couro para vinho ou leite) e ao título ('pomba silenciosa, distantes', provável nome de melodia)",
+  "Salmo 4:8, Isaías 41:10 e João 14:27 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Quando o medo vem com a noite"
+  },
+  {
+   "cena": 3,
+   "titulo": "Davi preso em Gate"
+  },
+  {
+   "cena": 7,
+   "titulo": "A pomba calada e distante"
+  },
+  {
+   "cena": 15,
+   "titulo": "Oração pelo medo"
+  },
+  {
+   "cena": 21,
+   "titulo": "Pela família"
+  },
+  {
+   "cena": 26,
+   "titulo": "Pela saúde e pelo sustento"
+  },
+  {
+   "cena": 30,
+   "titulo": "Pela culpa e pelos pedidos"
+  },
+  {
+   "cena": 33,
+   "titulo": "As lágrimas no odre de Deus"
+  },
+  {
+   "cena": 43,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 49,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 36,
+  "o_que": "no Salmo 56:8 Davi pede que Deus guarde suas lágrimas no odre (bolsa de couro de guardar o que é precioso); no hebraico 'vagueações' (nodi) e 'odre' (nod) soam quase iguais, e 'contaste' (safarta) e 'livro' (sifrá) vêm da mesma raiz: Deus contou cada lágrima e a escreveu no seu livro"
+ },
+ "short_isca": {
+  "cenas": [
+   39
+  ],
+  "texto_topo": "CHOROU SOZINHO HOJE?",
+  "titulo": "Se você chorou hoje sem ninguém ver, Deus guardou cada lágrima 🙏",
+  "hashtags": [
+   "salmo56",
+   "oracao",
+   "consolo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Se o medo veio junto com a noite, este salmo é seu. Talvez você esteja deitado agora, com o coração disparado por algo que ainda nem aconteceu.",
+   "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo até o fim. Eu vou te contar a noite em que Davi teve medo de verdade. E no final eu vou te mostrar um versículo deste salmo onde Deus guarda uma coisa sua que você achava que tinha se perdido.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Solte os ombros. Você não precisa ser forte agora. Só precisa ouvir, do jeito que está, com o medo que está.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O Salmo cinquenta e seis tem um título antigo. Diz que Davi o escreveu quando os filisteus o prenderam em Gate. Não depois. No meio do perigo.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi estava fugindo do rei Saul. Sem casa, sem soldados, sem lugar seguro. E foi parar justamente em Gate, a cidade dos filisteus, a terra de Golias.",
+   "prompt_imagem": "lavender fields under a pink evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Os servos do rei Aquis olharam para ele e disseram: não é este o Davi, de quem cantavam nas danças que matou dez milhares? O homem mais procurado estava cercado.",
+   "prompt_imagem": "moonlight reflecting on a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ali ele foi reconhecido. E a Bíblia, em primeiro Samuel, diz uma frase que muita gente pula: Davi considerou aquelas palavras no seu coração, e temeu muito.",
+   "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O mesmo Davi que enfrentou o gigante. O mesmo que matou o leão e o urso. Temeu muito. Então, se hoje você está com medo, não pense que é falta de fé. Até os heróis de Deus tremeram.",
+   "prompt_imagem": "northern lights dancing over snowy mountains at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O título do salmo tem ainda um nome curioso: Jonate-Elém-Recoquim. Os estudiosos acham que era o nome de uma melodia. E quer dizer algo como: a pomba silenciosa, nos lugares distantes.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Uma pomba calada, longe de casa. Talvez você também se sinta assim esta noite. Longe. Sem palavras. Cansado demais até para explicar o que sente.",
+   "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se esta história já está falando com você, inscreva-se no canal. Toda noite tem uma oração nova aqui, para você não deitar sozinho com o seu medo.",
+   "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E o que Davi escreveu naquela noite? Ele começou com a verdade: \"Tem misericórdia de mim, ó Deus, porque o homem procura devorar-me.\" Sem fingir coragem.",
+   "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele disse que os inimigos o espiavam o dia todo. Que eram muitos. Davi não diminuiu o perigo. Ele contou tudo para Deus, do tamanho que era.",
+   "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E então vem a frase do salmo: \"No dia em que eu temer, hei de confiar em ti.\" Repare: Davi não disse se eu temer. Disse no dia em que eu temer. Ele sabia que o medo ia chegar.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A fé de Davi não era ausência de medo. Era saber para onde correr quando o medo chegasse. E é isso que nós vamos fazer agora. E não esquece: no final, aquele versículo onde Deus guarda o que é seu.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Feche os olhos. Coloque a mão no peito. Respire fundo… e solte devagar. Agora repita comigo, no seu coração.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor… eu estou com medo. Eu não vou fingir que não estou. Tem coisa que eu não contei para ninguém, mas tu já sabes. Tu viste o meu dia inteiro.",
+   "prompt_imagem": "lavender fields under a pink evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Medo do que o médico vai dizer. Medo da conta que vence esta semana. Medo de perder quem eu amo. Medo de não dar conta. Eu coloco cada um desses medos aqui, diante de ti.",
+   "prompt_imagem": "moonlight reflecting on a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E à noite, Senhor, tudo parece maior. O silêncio do quarto aumenta cada barulho, cada pensamento. Eu viro de um lado, viro do outro, e o sono não vem. Aquieta o meu coração.",
+   "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Como Davi, eu digo: no dia em que eu temer, hei de confiar em ti. Hoje é esse dia, Senhor. Então hoje eu confio. Mesmo tremendo, eu confio.",
+   "prompt_imagem": "northern lights dancing over snowy mountains at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire. Ainda tem mais. Daqui a pouco eu vou te mostrar o que Deus faz com uma coisa que quase ninguém percebe neste salmo. Mas primeiro, vamos orar pela sua casa.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu te entrego a minha família. Os meus filhos, onde quer que estejam agora. Os que dormem perto e os que estão longe. Tu os vês quando eu não vejo.",
+   "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelas mães que estão acordadas esperando um filho chegar. Pelos pais que não sabem mais o que dizer. Pelo casamento que esfriou. Pai, entra nessa casa com a tua paz.",
+   "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E pelos que eu amo e que estão doentes, Pai. Pelos que estão num hospital esta noite. Pelos que estão longe de ti. Onde a minha mão não alcança, a tua alcança.",
+   "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi escreveu: \"Em Deus pus a minha confiança e não temerei; que me pode fazer a carne?\" Senhor, ninguém pode tirar a minha casa das tuas mãos.",
+   "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Fique aqui. Logo depois desta parte vem a frase mais bonita do salmo. Agora, vamos orar pelo corpo cansado e pelo sustento.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, olha para a minha saúde. Para a dor que eu sinto e não conto. Para o exame que ainda não saiu. Eu não sei o resultado, mas sei que tu estás comigo.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E pelo trabalho, Pai. Pelo emprego que eu tenho medo de perder, ou pelo que eu ainda não encontrei. Pelo mês que não fecha. Tu conheces cada número que me assusta.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi escreveu: \"Quando eu a ti clamar, então, retrocederão os meus inimigos; isto sei eu, porque Deus está comigo.\" Isto sei eu. Não é um talvez. É uma certeza.",
+   "prompt_imagem": "lavender fields under a pink evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Fique só mais um pouco. Agora vamos orar pela culpa e pelas pessoas que nos feriram. E logo depois, eu te mostro o que Deus guarda.",
+   "prompt_imagem": "moonlight reflecting on a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, às vezes o medo vem do passado. De uma palavra que eu disse. De uma escolha que eu fiz. Eu te peço perdão. E me ajuda a perdoar quem me machucou, e a perdoar a mim mesmo.",
+   "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Escreva \"no dia em que eu temer, confiarei em ti\" e o nome de quem você quer entregar a Deus esta noite. Eu vou orar pelo seu pedido.",
+   "prompt_imagem": "northern lights dancing over snowy mountains at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, olha também por quem está deitado agora, sozinho, com medo, e nem sabe que alguém está orando por ele. Chega até esse quarto. Até essa cama. Até esse travesseiro molhado.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo mais uma vez. Solte o ar devagar. Agora sim… vamos chegar àquele versículo. Ele está no meio do salmo, no versículo oito.",
+   "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Davi escreveu assim: \"Tu contaste as minhas vagueações; põe as minhas lágrimas no teu odre; não estão elas no teu livro?\"",
+   "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Odre era a bolsa de couro onde se guardava água, leite ou vinho. Uma coisa preciosa, que não se jogava fora. E Davi pede: Senhor, guarda as minhas lágrimas aí.",
+   "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora repare no hebraico. Vagueações é nodi. Odre é nod. Duas palavras quase iguais. É como se Davi dissesse: Senhor, tu contaste o meu vaguear… então guarda as lágrimas do meu vaguear.",
+   "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E tem mais. Contaste e livro vêm da mesma raiz, a raiz de contar e escrever. Deus não só viu as suas lágrimas. Ele contou cada uma e escreveu no livro dele.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Pense nisso. O fugitivo em Gate, com medo, longe de casa, a pomba calada nos lugares distantes. E ele tem certeza: nenhuma lágrima minha caiu no chão sem que Deus visse.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você chorou hoje sem ninguém ver, no banheiro, no carro, no travesseiro, ouça isto: nenhuma dessas lágrimas se perdeu. Deus contou cada uma. Ele guardou todas.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Lágrima que ninguém viu, Deus viu. Choro que você engoliu para não preocupar ninguém, ele guardou. Você não é invisível para ele. Nem um pouco.",
+   "prompt_imagem": "lavender fields under a pink evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E o salmo termina assim: \"pois tu livraste a minha alma da morte, como também os meus pés de tropeçarem, para que eu ande diante de Deus na luz dos viventes.\"",
+   "prompt_imagem": "moonlight reflecting on a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Davi saiu vivo de Gate. O medo não teve a última palavra. E as lágrimas daquela noite viraram um salmo que consola gente até hoje. Até você, esta noite.",
+   "prompt_imagem": "a quiet river flowing through autumn trees in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora deixe estas promessas caírem devagar sobre você. \"Em Deus tenho posto a minha confiança; não temerei o que me possa fazer o homem.\"",
+   "prompt_imagem": "northern lights dancing over snowy mountains at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Davi também escreveu: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Você pode deitar. Ele vigia.",
+   "prompt_imagem": "a field of wildflowers swaying in a gentle breeze at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E o profeta Isaías ouviu Deus dizer: \"Não temas, porque eu sou contigo.\" Não é uma ordem para você deixar de sentir. É um convite para lembrar quem está do seu lado.",
+   "prompt_imagem": "a gentle stream over smooth stones in a mossy forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Jesus disse: \"Deixo-vos a paz, a minha paz vos dou.\" Não a paz de quando tudo está resolvido. A paz dele, no meio do que ainda não se resolveu.",
+   "prompt_imagem": "soft white clouds drifting over green hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire… no dia em que eu temer… Expire… hei de confiar em ti. Inspire… tu contaste as minhas lágrimas. Expire… eu não estou sozinho.",
+   "prompt_imagem": "snow covered pine trees in a silent winter forest at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Pai, porque nenhuma lágrima minha se perdeu. Obrigado porque tu estavas em Gate com Davi, e estás aqui comigo. Obrigado porque amanhã tem misericórdia nova.",
+   "prompt_imagem": "calm turquoise ocean waves rolling onto a white sand beach at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Que o Senhor guarde o seu sono. Que o medo vá diminuindo, devagar, como a noite que vai passando. E que você acorde sabendo que é visto e amado.",
+   "prompt_imagem": "a misty pine forest at dawn with soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e escreva \"Deus guardou as minhas lágrimas\" nos comentários. Amanhã tem uma nova oração esperando por você.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  },
+  {
+   "trecho": "Durma em paz. No dia em que você temer, confie nele. Ele guardou cada lágrima sua. Em nome de Jesus… amém.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz e bênção, voz suave de despedida"
+  }
+ ]
+}

@@ -14,3 +14,4 @@ Jesus olhou para ele e o amou. Ele foi embora | Marcos 10:17-22 — Short "Jesus
 Até a cidade dele o rejeitou. Se te rejeitaram, ouça isto | Lucas 4:16-30 — Short "Até a cidade dele o rejeitou. Se te rejeitaram, ouça isto" (270 views, relatório 30/11)  → roteiros_animados/oracao_noite_cidade_rejeitou_lucas4.json (01/12/2026)
 Ele fugiu de Deus. No fundo do mar, Deus ainda ouviu | Jonas 1:1–2:10 — Short "Ele fugiu de Deus. No fundo do mar, Deus ainda ouviu" (roteiros_animados/jonas_grande_peixe.json)  → roteiros_animados/oracao_noite_fugiu_de_deus_jonas2.json (03/12/2026)
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Isaías 26:3 — Paz perfeita para quem confia: mente acelerada  → roteiros_animados/oracao_noite_mente_acelerada_isaias26.json (04/12/2026)
+(sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 56:3 — Em me vindo o temor, confiarei em ti: medo à noite  → roteiros_animados/oracao_noite_lagrimas_no_odre_salmo56.json (05/12/2026)
