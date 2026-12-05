@@ -1,0 +1,102 @@
+{
+  "titulo": "Isaque perguntou pelo cordeiro. A resposta levou séculos",
+  "gancho_tela": "Isaque perguntou: onde está o cordeiro?",
+  "referencia": "Gênesis 22:8",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "Canaan around 2000 BC in the age of the patriarchs, bare rocky limestone hills of Moriah with thorn bushes and wild olive trees, black goat-hair nomad tents, rough unhewn field-stone altars, clay pots, bronze knives, wood, wool and leather only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Isaque fez uma pergunta que levou séculos para ter resposta.",
+      "prompt_imagem": "a bundle of firewood and a bronze knife resting on a rough field-stone altar on top of a rocky mountain at dawn, a clay pot with glowing embers beside it, golden god rays breaking through clouds",
+      "prompt_movimento": "the embers glow and smoke curls upward, dust floats in the god rays, very slow camera push in toward the altar",
+      "vazia": true
+    },
+    {
+      "trecho": "Abraão esperou esse filho até os cem anos. Então veio a prova.",
+      "prompt_imagem": "a camp of black goat-hair nomad tents in the dry Negev desert at night seen from high above, a vast sky full of stars, one tent glowing with a clay oil lamp",
+      "prompt_movimento": "stars twinkle, the lamp glow pulses softly, slow aerial camera descending toward the tents",
+      "vazia": true
+    },
+    {
+      "trecho": "Deus disse: tome seu filho, seu único filho, a quem você ama.",
+      "prompt_imagem": "the inside of a goat-hair nomad tent at night, a folded wool cloak and a pair of leather sandals on a woven mat beside a clay oil lamp, a beam of pale moonlight falling from the tent opening",
+      "prompt_movimento": "the lamp flame flickers, the tent fabric moves softly in the wind, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Suba a Moriá e ofereça-o em holocausto. No terceiro dia, Abraão viu o lugar.",
+      "prompt_imagem": "bare rocky limestone mountains of Moriah seen from far away at sunrise, a lonely dirt trail winding toward the highest peak, morning haze in the valleys, god rays",
+      "prompt_movimento": "morning haze drifts through the valleys, light spreads over the peaks, slow aerial camera glide forward",
+      "vazia": true
+    },
+    {
+      "trecho": "Isaque levou a lenha nos ombros. Abraão, as brasas e a faca.",
+      "prompt_imagem": "close-up of a bundle of firewood tied with a leather cord, a small clay fire pot with glowing embers and a bronze knife lying on a rock beside a mountain trail, warm morning light",
+      "prompt_movimento": "the embers glow and a thin smoke rises, dust drifts in the light, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Isaque perguntou: as brasas e a lenha estão aqui. Onde está o cordeiro?",
+      "prompt_imagem": "a steep rocky mountain trail seen from high above, two tiny distant travelers climbing far away in the distance, long shadows, a thin line of smoke from their fire pot",
+      "prompt_movimento": "the thin smoke trails in the wind, shadows stretch slowly, slow aerial camera drifting sideways",
+      "vazia": false
+    },
+    {
+      "trecho": "Abraão respondeu: Deus mesmo há de prover o cordeiro, meu filho.",
+      "prompt_imagem": "the summit of a rocky mountain under dramatic clouds, a single shaft of golden light falling from the sky onto the bare stones, thorn bushes moving in the wind",
+      "prompt_movimento": "the light shaft shimmers, clouds drift slowly, thorn bushes sway, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "No alto, sobre o altar, o anjo do Senhor chamou: não toque no rapaz!",
+      "prompt_imagem": "a rough field-stone altar with firewood stacked on top on a mountain summit, a brilliant beam of white heavenly light pouring down from the clouds onto it, glowing dust",
+      "prompt_movimento": "the heavenly light grows brighter, glowing dust swirls, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Um carneiro estava preso pelos chifres num arbusto. Gênesis, capítulo vinte e dois.",
+      "prompt_imagem": "a wild ram with large curled horns caught in a dense thorn bush on a rocky mountain slope, golden evening light, dust in the air",
+      "prompt_movimento": "the thorn branches sway, the ram's wool moves in the wind, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Naquele monte, Salomão construiu o templo. Ali, cordeiros foram sacrificados por séculos.",
+      "prompt_imagem": "Solomon's temple of white limestone and cedar on the hilltop of ancient Jerusalem seen from high above, two great bronze pillars at its entrance, smoke rising from the bronze altar in the courtyard, golden sunset light",
+      "prompt_movimento": "the altar smoke rises slowly, god rays shift, slow aerial camera descending toward the temple",
+      "epoca_imagem": "Jerusalem around 950 BC under King Solomon, limestone city walls, a Phoenician-style temple with cedar beams and bronze pillars, stone, cedar, bronze and gold only, nothing modern",
+      "vazia": true
+    },
+    {
+      "trecho": "Até que João Batista viu Jesus e disse: eis o Cordeiro de Deus.",
+      "prompt_imagem": "the Jordan River winding through a desert valley with reeds on its banks, seen from high above, a brilliant beam of golden light from the clouds falling on the water",
+      "prompt_movimento": "the river water glitters, reeds sway in the wind, the light beam widens, slow aerial camera descending",
+      "epoca_imagem": "the Jordan valley in first century Judea, wild reeds, tamarisk trees, desert hills, untouched nature",
+      "vazia": true
+    },
+    {
+      "trecho": "A pergunta de Isaque teve resposta: Deus mesmo proveu o Cordeiro, por você.",
+      "prompt_imagem": "the rocky summit of Mount Moriah at sunrise seen from high above, an empty field-stone altar bathed in golden god rays, clouds parting over the hills",
+      "prompt_movimento": "god rays widen slowly, clouds drift apart, slow aerial camera rising",
+      "vazia": true
+    }
+  ],
+  "legenda": "Obrigado, Senhor, porque tu mesmo proveste o Cordeiro 🙏\nGênesis 22:1-14 · João 1:29\nComente Amém e envie para alguém que precisa ouvir isso 🙏",
+  "hashtags": [
+    "#Abraão",
+    "#Isaque",
+    "#CordeiroDeDeus",
+    "#Bíblia",
+    "#fé"
+  ],
+  "fontes": [
+    "Gênesis 22:1-14 — NVI (biblestudytools.com/nvip/genesis/22.html): Deus põe Abraão à prova; 'Tome seu filho, seu único filho, Isaque, a quem você ama'; região de Moriá; holocausto; no terceiro dia viu o lugar ao longe; a lenha nos ombros de Isaque, as brasas e a faca com Abraão; 'As brasas e a lenha estão aqui, mas onde está o cordeiro para o holocausto?'; 'Deus mesmo há de prover o cordeiro para o holocausto, meu filho'; o Anjo do SENHOR chama do céu; 'Não toque no rapaz'; carneiro preso pelos chifres num arbusto; 'O SENHOR Proverá'",
+    "Gênesis 21:5 — Abraão tinha cem anos quando Isaque nasceu",
+    "2 Crônicas 3:1 — Salomão começou a construir o templo do SENHOR em Jerusalém, no monte Moriá",
+    "Números 28:3-4 — dois cordeiros oferecidos diariamente como holocausto contínuo",
+    "João 1:29 — João viu Jesus aproximando-se e disse: 'Vejam! É o Cordeiro de Deus, que tira o pecado do mundo!'"
+  ]
+}
