@@ -1,0 +1,634 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Mundo Antes dos Dinossauros",
+ "titulo_youtube": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "ANTES DOS",
+  "*DINOSSAUROS"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of Inostrancevia, a Permian gorgonopsid predator with a long skull and huge saber-like canine teeth, roaring on the right side of the frame in front of a glowing volcanic eruption under a red sky, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Permian and Triassic Earth, the supercontinent Pangaea; prehistoric synapsids, early reptiles, marine reptiles and early dinosaurs in ancient forests, swamps, deserts and seas; untouched wilderness, ancient natural world only, no text, no watermark",
+ "epoca_curta": "Permian and Triassic Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O que existia antes dos dinossauros? Neste documentário, voltamos ao Permiano e ao Triássico: a Pangeia; o Dimetrodon, que não era dinossauro e é mais aparentado conosco do que com eles (Harvard); o Inostrancevia, caçador de dentes de sabre; o Scutosaurus, herbívoro de armadura da Rússia; as erupções das Armadilhas Siberianas e a Grande Morte, há cerca de 252 milhões de anos (mais de 96% das espécies marinhas e 70% da vida em terra, segundo o MIT); o mar a cerca de 40 °C nos trópicos (Universidade de Leeds); o Lystrosaurus, sobrevivente que chegou à Antártida; a toca do Thrinaxodon no Karoo; o Prestosuchus do Rio Grande do Sul; o Ichthyotitan, ictiossauro de mais de 25 m achado por uma menina de 11 anos; o Episódio Pluvial do Carniano; a extinção do fim do Triássico; e o Brasilodon, candidato a mamífero mais antigo do mundo. E, no fim, o sobrevivente dessa catástrofe que tem tudo a ver com você.\n\nDe todos os animais deste documentário, qual você mais gostaria de ver vivo? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#préhistória",
+  "#extinção",
+  "#documentário",
+  "#paleontologia",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "MIT News (10/02/2014) — Burgess & Bowring, PNAS: extinção do fim do Permiano em ~60.000 ± 48.000 anos, >96% das espécies marinhas e 70% da vida em terra, pulso de CO2, acidificação e +10 °C; Armadilhas Siberianas: https://news.mit.edu/2014/an-extinction-in-the-blink-of-an-eye-0210",
+  "MIT News (16/09/2015) — Burgess & Bowring, Science Advances: magma das Armadilhas Siberianas cobriria região do tamanho dos EUA com 1 km; erupções explosivas ~300.000 anos antes da extinção: https://news.mit.edu/2015/siberian-traps-end-permian-extinction-0916",
+  "Britannica — Permian extinction (Permiano 299–252 Ma; ~90% das espécies): https://www.britannica.com/science/Permian-extinction",
+  "Harvard Museum of Natural History, What's in a Name — Dimetrodon ('duas medidas de dentes'), Cope, Red Beds do Texas, espécies >4,5 m, vela de espinhos, mais aparentado com humanos do que com dinossauros: https://whatsinaname.hmnh.harvard.edu/dimetrodon",
+  "Smithsonian Magazine — The Dimetrodon in Your Family Tree (sinapsídeo, não dinossauro nem réptil): https://www.smithsonianmag.com/science-nature/the-dimetrodon-in-your-family-tree-54302176/",
+  "Kammerer et al. (2023), Current Biology — Inostrancevia na África do Sul ocupando o nicho dos rubidgeíneos: https://doi.org/10.1016/j.cub.2023.04.007",
+  "Wikipedia — Scutosaurus (2,5–3 m, até ~1.160 kg, osteodermos, Rússia perto dos Urais, 259–252 Ma): https://en.wikipedia.org/wiki/Scutosaurus",
+  "Universidade de Leeds (2012) — Sun, Wignall et al., Science: mar a ~40 °C e terra a 50–60 °C nos trópicos, sem peixes/répteis marinhos, zona morta de ~5 milhões de anos: https://www.leeds.ac.uk/news/article/3312/tropical-collapse-caused-by-lethal-heat",
+  "ScienceDaily (27/05/2012) — Chen & Benton, Nature Geoscience: recuperação de ~10 milhões de anos: https://www.sciencedaily.com/releases/2012/05/120527153810.htm",
+  "Britannica — Lystrosaurus (~1 m, bico córneo, duas presas, África, Índia e Antártida em 1969): https://www.britannica.com/animal/Lystrosaurus",
+  "Antarctic Sun (03/05/2018) — Lystrosaurus, vertebrado terrestre mais abundante do Triássico Inferior: https://antarcticsun.usap.gov/science/4356",
+  "ScienceDaily (22/06/2013) — Fernandez et al., PLoS ONE: Thrinaxodon e anfíbio ferido (Broomistega) na mesma toca, Karoo, ~250 Ma, síncrotron ESRF: https://www.sciencedaily.com/releases/2013/06/130622154602.htm",
+  "Live Science (24/06/2013) — Thrinaxodon, cinodonte, ancestral distante dos mamíferos; anfíbio jovem com costelas quebradas, sem marcas de dentes: https://www.livescience.com/37699-odd-couple-discovered-fossilized-burrow.html",
+  "Pesquisa FAPESP (jun/2010) — Prestosuchus de Dona Francisca (RS), ~7 m, até 900 kg, Ulbra, antigo lago: https://revistapesquisa.fapesp.br/predador-soterrado/",
+  "Wikipedia — Prestosuchus chiniquensis (pseudossúquio, linhagem dos crocodilos): https://en.wikipedia.org/wiki/Prestosuchus",
+  "Universidade de Bristol (18/04/2024) — Lomax et al., PLOS ONE: Ichthyotitan severnensis, >25 m, ~202 Ma, Blue Anchor (Somerset), Ruby (11 anos) e Justin Reynolds, maio/2020 a out/2022: https://bristol.ac.uk/news/2024/april/giant-ichthyosaur-discovery.html",
+  "Bernardi et al. (2018), Nature Communications — Episódio Pluvial do Carniano (234–232 Ma) e diversificação dos dinossauros, Dolomitas, de <5% para >90%: https://pmc.ncbi.nlm.nih.gov/articles/PMC5902586",
+  "Pesquisa FAPESP (mai/2019) — Santa Maria (RS), dinossauros de ~233 Ma: https://revistapesquisa.fapesp.br/a-primeira-terra-dos-dinossauros/",
+  "Jornal da USP (11/11/2019) — Gnathovorax cabreirai, ~3 m, ~230 Ma: https://jornal.usp.br/ciencias/ciencias-biologicas/mandibula-voraz-conheca-o-dinossauro-predador-mais-antigo-do-brasil/",
+  "ScienceDaily (23/03/2010) — Whiteside et al., PNAS: CAMP 201 Ma, lava em >9 milhões de km², ~600.000 anos, metade das plantas, crurotársios quase eliminados, 'sorte cega': https://www.sciencedaily.com/releases/2010/03/100322153947.htm",
+  "Smithsonian Magazine — extinção do fim do Triássico: fitossauros desaparecem, ictiossauros gigantes somem: https://www.smithsonianmag.com/science-nature/how-a-mass-extinction-driven-by-ancient-volcanoes-led-to-the-age-of-the-dinosaurs-180985737/",
+  "Natural History Museum (09/2022) — Cabreira, Richter et al., Journal of Anatomy: Brasilodon, ~225 Ma, ~20 cm, duas dentições, mamífero mais antigo conhecido, ~20 Ma antes do Morganucodon: https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html",
+  "UFRGS — Paleontólogos brasileiros e britânicos identificam o mais antigo mamífero da Terra: https://www.ufrgs.br/ufrgs/noticias/paleontologos-brasileiros-e-britanicos-identificam-o-mais-antigo-mamifero-da-terra"
+ ],
+ "short_isca": {
+  "texto_topo": "ANTES DOS DINOSSAUROS",
+  "titulo": "Antes dos dinossauros, a Terra quase perdeu toda a vida",
+  "hashtags": [
+   "dinossauros",
+   "prehistoria",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 70,
+  "o_que": "Os cinodontes (como o Thrinaxodon) sobreviveram à Grande Morte e deram origem aos mamíferos — a nossa linhagem; o Brasilodon (RS, ~225 Ma) é proposto como o mamífero mais antigo conhecido (Cabreira et al., Journal of Anatomy 2022)"
+ },
+ "cenas": [
+  {
+   "trecho": "Antes do primeiro dinossauro, a Terra quase perdeu toda a sua vida. Isso aconteceu há cerca de duzentos e cinquenta e dois milhões de anos. Em pouco tempo, mais de noventa por cento das espécies do mar desapareceram.",
+   "prompt_imagem": "Inostrancevia, large Permian gorgonopsid predator, four-legged with a long skull and two huge saber-like canine teeth, roaring on a dry riverbank under a red volcanic sky, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em terra firme, foram cerca de setenta por cento. Os cientistas chamam esse episódio de Grande Morte. Foi a pior extinção em massa que os fósseis registram.",
+   "prompt_imagem": "massive fissure volcanic eruption with long curtains of lava and towering dark ash clouds over a barren Permian plain at night, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Só que, antes dela, existia um mundo inteiro. Com caçadores de dentes de sabre, répteis cobertos de armadura e animais com uma vela de espinhos nas costas.",
+   "prompt_imagem": "Dimetrodon, sail-backed Permian synapsid with a tall fin of long spines on its back, sprawling legs and a big skull with sharp teeth, walking along a muddy riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Neste documentário, nós vamos visitar esse mundo esquecido, entender o que quase acabou com ele e ver como os dinossauros ganharam a sua chance. E, no final, eu vou te mostrar um sobrevivente dessa catástrofe que tem tudo a ver com você. Mais do que você imagina.",
+   "prompt_imagem": "Scutosaurus, heavy armored Permian pareiasaur reptile with a broad squat body, short thick legs and bony knobs and plates on its skin, grazing in a Permian floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para entender esse mundo, a gente precisa voltar ao período Permiano, que começou há cerca de duzentos e noventa e nove milhões de anos. O mapa da Terra era completamente diferente.",
+   "prompt_imagem": "view of planet Earth from space showing the single supercontinent Pangaea surrounded by one vast ocean, realistic, documentary",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quase toda a terra firme estava unida num único supercontinente, chamado Pangeia. Não existia oceano Atlântico. A África, a América do Sul, a Antártida e a Índia estavam encostadas umas nas outras.",
+   "prompt_imagem": "vast red sand desert dunes in the interior of Pangaea under harsh sun, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Dava para andar de onde hoje é o Brasil até onde hoje é a Antártida sem molhar os pés. No interior desse continente gigante, longe do mar, havia desertos enormes.",
+   "prompt_imagem": "documentary reconstruction, red desert canyon, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "red desert canyon"
+  },
+  {
+   "trecho": "Nas bordas, rios, pântanos e florestas de plantas que já não existem. E nessas paisagens viviam animais que costumam ser confundidos com dinossauros. Mas não eram.",
+   "prompt_imagem": "a Permian river delta with glossopteris trees, seed ferns and horsetails along winding channels, misty morning, untouched wilderness, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "a Permian swamp forest with tall tree ferns and horsetails standing in still water, soft light, untouched wilderness",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O mais famoso deles é o Dimetrodon. Os primeiros fósseis foram descritos nos anos de mil oitocentos e setenta pelo paleontólogo americano Edward Drinker Cope. Vinham de rochas avermelhadas do Texas, nos Estados Unidos.",
+   "prompt_imagem": "Dimetrodon, sail-backed Permian synapsid with a tall sail of long thin spines covered in reddish skin, long tail and sprawling legs, walking through a Permian swamp, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O nome quer dizer duas medidas de dentes, porque ele tinha dentes de tamanhos diferentes na mesma boca. As espécies maiores passavam dos quatro metros e meio de comprimento.",
+   "prompt_imagem": "red sandstone badlands of north Texas with layered rust-colored rock and sparse dry grass under a wide sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E todas tinham a marca registrada: uma vela alta nas costas, feita de espinhos longos que saíam da coluna, provavelmente cobertos por pele cheia de vasos de sangue.",
+   "prompt_imagem": "Dimetrodon close up of its large skull with tall front fangs and smaller back teeth, open mouth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para que servia essa vela? A explicação mais conhecida é o controle da temperatura do corpo. Mas os cientistas ainda discutem. Ela também pode ter servido para exibição.",
+   "prompt_imagem": "documentary reconstruction, Dimetrodon, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Dimetrodon"
+  },
+  {
+   "trecho": "Agora vem a parte que surpreende. O Dimetrodon não era um dinossauro. Ele viveu dezenas de milhões de anos antes do primeiro dinossauro aparecer. E tem mais.",
+   "prompt_imagem": "Dimetrodon sail glowing translucent red with sunrise light behind it, warming in the morning sun, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele pertence a um grupo chamado sinapsídeos. O mesmo grupo dos mamíferos. Segundo o Museu de História Natural de Harvard, o Dimetrodon é mais aparentado com os seres humanos do que com os dinossauros. Guarde essa informação. Ela vai voltar.",
+   "prompt_imagem": "two Dimetrodon sail-backed synapsids facing each other displaying their tall sails on a muddy riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No fim do Permiano, os sinapsídeos dominavam a terra firme. E entre eles estavam os grandes caçadores da época: os gorgonopsídeos. Pense num animal de quatro patas, com um crânio comprido e dois caninos enormes, em forma de sabre, saindo da boca.",
+   "prompt_imagem": "Inostrancevia, Permian gorgonopsid predator, four-legged mammal-like reptile with a long skull and huge saber-like canine teeth, stalking through low ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Milhões de anos antes do famoso tigre-dentes-de-sabre. O maior deles se chamava Inostrancevia. Tinha cerca de três metros e meio de comprimento. Os primeiros fósseis foram achados na Rússia.",
+   "prompt_imagem": "Inostrancevia gorgonopsid close up of its head showing long saber-like upper canine teeth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e três, um estudo publicado na revista Current Biology, liderado pelo paleontólogo Christian Kammerer, anunciou fósseis de Inostrancevia também na África do Sul, muito longe de onde ele era conhecido.",
+   "prompt_imagem": "a fossil skull of a saber-toothed gorgonopsid with long canine teeth embedded in reddish rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A interpretação dos autores é que, no sul do continente, os grandes predadores locais já tinham desaparecido. E o Inostrancevia ocupou o lugar vazio, pouco antes do fim. Era um sinal de que o mundo do Permiano já estava em crise.",
+   "prompt_imagem": "dry Karoo-like Permian landscape in southern Pangaea with low hills, a shallow river and glossopteris trees, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o que esses caçadores comiam? Entre as presas possíveis, havia herbívoros enormes e pesados. Um deles parecia um tanque de guerra. O Scutosaurus viveu na Rússia, perto dos montes Urais, entre cerca de duzentos e cinquenta e nove e duzentos e cinquenta e dois milhões de anos atrás.",
+   "prompt_imagem": "Scutosaurus, heavy armored Permian pareiasaur with a wide barrel body, short thick legs, bony knobs on its cheeks and rough armored skin, walking through a Permian floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tinha entre dois metros e meio e três metros de comprimento, corpo largo, pernas curtas e grossas. E as estimativas indicam que podia passar de uma tonelada.",
+   "prompt_imagem": "Scutosaurus pareiasaur close up of its knobby armored head and broad snout, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O nome quer dizer lagarto escudo. Faz sentido. Ele tinha placas de osso espalhadas pelo corpo, algumas com uma ponta no centro, como uma armadura por baixo da pele.",
+   "prompt_imagem": "documentary reconstruction, pareiasaur, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "pareiasaur"
+  },
+  {
+   "trecho": "O Scutosaurus fazia parte dos pareiassauros, um grupo de répteis herbívoros que viveu em várias partes da Pangeia. Gorgonopsídeos com dentes de sabre. Herbívoros de armadura.",
+   "prompt_imagem": "a small herd of Scutosaurus armored pareiasaurs grazing on low plants near a river, Permian Russia, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Animais com vela nas costas. Esse era o mundo antes dos dinossauros. E tudo isso estava prestes a acabar.",
+   "prompt_imagem": "Inostrancevia gorgonopsid with saber teeth facing a large armored Scutosaurus pareiasaur in a Permian floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O culpado mais provável estava na Sibéria. No fim do Permiano, começou ali uma das maiores sequências de erupções vulcânicas da história do planeta. Os geólogos chamam essas rochas de Armadilhas Siberianas.",
+   "prompt_imagem": "massive fissure eruption in Siberia, long lines of fountaining lava across a dark plain, glowing red at night, Permian, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não era um vulcão como os de hoje. Eram fissuras na crosta, que despejaram lava durante centenas de milhares de anos. Segundo pesquisadores do MIT, o Instituto de Tecnologia de Massachusetts, a quantidade de magma que saiu e se espalhou no subsolo seria suficiente para cobrir uma região do tamanho dos Estados Unidos com um quilômetro de profundidade.",
+   "prompt_imagem": "documentary reconstruction, volcano lava, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "volcano lava"
+  },
+  {
+   "trecho": "As erupções explosivas começaram cerca de trezentos mil anos antes da extinção. Junto com a lava, saíram quantidades gigantescas de gás carbônico. O resultado foi um aquecimento brutal.",
+   "prompt_imagem": "rivers of glowing lava flowing across a flat landscape under thick ash clouds, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os oceanos ficaram mais ácidos e a temperatura da água pode ter subido dez graus ou mais. Em dois mil e catorze, Seth Burgess e Sam Bowring, do MIT, dataram as rochas da China que registram essa crise.",
+   "prompt_imagem": "towering ash and gas plumes rising from volcanic fissures into a dark sky, Permian, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A conclusão, publicada na revista PNAS, assustou muita gente: a fase principal da extinção durou cerca de sessenta mil anos, com uma margem de erro de quarenta e oito mil anos. Em termos geológicos, é um piscar de olhos.",
+   "prompt_imagem": "steep cliffs of dark layered basalt lava rock stacked like stairs above a river valley in Siberia, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Como ficou a Terra depois disso? Em dois mil e doze, uma equipe da Universidade de Leeds, na Inglaterra, liderada por Yadong Sun, analisou a química de pequenos fósseis do sul da China.",
+   "prompt_imagem": "scorching barren Early Triassic landscape with cracked red ground, heat haze and a pale white sun, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O estudo foi publicado na revista Science. O que eles encontraram foi um planeta doente de calor. Na região dos trópicos, a superfície do mar teria chegado a uns quarenta graus.",
+   "prompt_imagem": "tiny cone-shaped conodont microfossils under a microscope, scientific macro photo, dark background",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em terra, os pesquisadores estimaram entre cinquenta e sessenta graus. Nessas faixas perto do equador, quase não aparecem fósseis de peixes nem de répteis marinhos. Só conchas.",
+   "prompt_imagem": "hot shallow tropical sea with empty seafloor covered only in small clam shells, harsh sunlight through the water, underwater reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E praticamente nenhum animal de terra firme. As florestas sumiram e deram lugar a arbustos e samambaias. Segundo os autores, essa zona morta durou cerca de cinco milhões de anos.",
+   "prompt_imagem": "dead tree trunks standing in a dry scrubland of low ferns and shrubs under a hazy hot sky, Early Triassic, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a recuperação foi lenta. Um estudo de Zhong-Qiang Chen e Michael Benton, publicado em dois mil e doze na revista Nature Geoscience, concluiu que a vida levou uns dez milhões de anos para se recuperar por completo.",
+   "prompt_imagem": "documentary reconstruction, dry cracked earth, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dry cracked earth"
+  },
+  {
+   "trecho": "Dez milhões de anos de mundo quebrado. Os gorgonopsídeos desapareceram. Os pareiassauros também. Mas alguns poucos animais conseguiram atravessar o fogo.",
+   "prompt_imagem": "a lone small fern growing out of cracked dry ground in a barren landscape, close up, soft light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O mais bem-sucedido deles foi um bicho que ninguém apostaria como vencedor. O Lystrosaurus tinha cerca de um metro de comprimento, corpo pesado, um bico duro parecido com o de uma tartaruga e duas presas na mandíbula de cima.",
+   "prompt_imagem": "Lystrosaurus, stocky Triassic dicynodont with a short turtle-like horny beak, two tusks in the upper jaw and a barrel body, standing in low ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Comia plantas. E as marcas de desgaste nas presas sugerem que ele cavava. Depois da Grande Morte, ele virou o vertebrado de terra firme mais comum do planeta.",
+   "prompt_imagem": "a herd of Lystrosaurus dicynodonts gathered along a muddy riverbank, Early Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em algumas camadas de rocha do início do período Triássico, ele aparece em quantidade impressionante. E os fósseis dele contam outra história. Eles foram encontrados na África, na Índia e, em mil novecentos e sessenta e nove, nas montanhas Transantárticas, na Antártida.",
+   "prompt_imagem": "documentary reconstruction, Lystrosaurus, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Lystrosaurus"
+  },
+  {
+   "trecho": "Um animal de um metro não atravessa oceanos. Encontrar o mesmo bicho nesses lugares é uma das provas de que os continentes já estiveram unidos na Pangeia.",
+   "prompt_imagem": "Lystrosaurus digging with its strong front legs at the entrance of a burrow in red soil, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas como alguém sobrevive a um mundo tão quente? Uma das pistas está debaixo da terra. Na bacia do Karoo, na África do Sul, cientistas acharam uma toca fossilizada de cerca de duzentos e cinquenta milhões de anos.",
+   "prompt_imagem": "snowy Transantarctic Mountains with exposed dark rock layers under a pale blue sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Dentro dela, um pequeno animal chamado Thrinaxodon, enrolado, como se estivesse dormindo. Em dois mil e treze, a toca foi examinada com raios X de alta energia no laboratório europeu ESRF, na França, sem quebrar a rocha.",
+   "prompt_imagem": "fossil skull of a dicynodont with a beak and two tusks lying in grey rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E apareceu uma surpresa: havia um segundo animal lá dentro. Um anfíbio jovem, com várias costelas quebradas, que tinha entrado na toca. Não havia marcas de dentes.",
+   "prompt_imagem": "map-like view of Pangaea with Africa, India, Antarctica and South America joined together, realistic globe, documentary",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os pesquisadores acreditam que o anfíbio ferido se abrigou ali enquanto o dono da casa estava num estado de dormência. Cavar tocas e desacelerar o corpo podem ter sido o segredo de alguns sobreviventes.",
+   "prompt_imagem": "dry red Karoo landscape in South Africa with flat-topped hills and sparse scrub, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Debaixo da terra, o calor era menor. E esse Thrinaxodon era um cinodonte. Mais um nome para você guardar.",
+   "prompt_imagem": "Thrinaxodon, small Early Triassic cynodont with a slender weasel-like body and long tail, curled up asleep inside an underground burrow chamber, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com o mundo vazio, novos grupos tomaram o lugar dos antigos donos. E agora quem cresceu foram os répteis. No Triássico surgiram e se espalharam os arcossauros, o grande grupo que inclui os crocodilos, os pterossauros e os dinossauros.",
+   "prompt_imagem": "Prestosuchus, large Triassic archosaur predator related to crocodiles, long deep skull with sharp teeth, upright legs under its body and armored back, walking along a lake shore, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No começo, os mais poderosos não eram os dinossauros. Eram os parentes dos crocodilos. O Brasil tem um dos mais impressionantes. No município de Dona Francisca, no Rio Grande do Sul, pesquisadores da Universidade Luterana do Brasil escavaram um esqueleto quase completo de Prestosuchus.",
+   "prompt_imagem": "Triassic lake shore in southern Brazil with conifers and ferns, calm water and red mud, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo a revista Pesquisa FAPESP, o animal tinha cerca de sete metros de comprimento e podia chegar a novecentos quilos. Andava com as pernas retas embaixo do corpo, e não esparramadas para os lados como um jacaré de hoje.",
+   "prompt_imagem": "Prestosuchus close up of its long deep crocodile-like skull and serrated teeth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O lugar onde ele foi achado era, naquele tempo, a margem de um lago, onde herbívoros iam beber água. E onde predadores como ele esperavam. Nessa mesma época, viviam por ali herbívoros de bico, como os dicinodontes, parentes do Lystrosaurus, e os rincossauros. Os dinossauros, quando aparecessem, seriam bichos pequenos no meio desses gigantes.",
+   "prompt_imagem": "fossil skeleton of a large crocodile-like archosaur partly exposed in reddish sandstone, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Enquanto isso, nos oceanos, a recuperação também produziu monstros. Os ictiossauros, répteis marinhos com corpo parecido com o de um golfinho. Alguns ficaram gigantes. E uma das descobertas mais curiosas sobre eles foi feita por uma menina de onze anos.",
+   "prompt_imagem": "Ichthyosaur, dolphin-shaped Triassic marine reptile with a long toothed snout, big eyes, flippers and a crescent tail fin, swimming in blue sea, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em maio de dois mil e vinte, Ruby Reynolds e o pai, Justin, caminhavam pela praia de Blue Anchor, no sudoeste da Inglaterra, procurando fósseis. Ruby encontrou um pedaço grande de osso.",
+   "prompt_imagem": "grey striped cliffs and a rocky foreshore at low tide on the Somerset coast of England, overcast sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles continuaram voltando à praia. O último pedaço foi recolhido em outubro de dois mil e vinte e dois. Juntos, os fragmentos formavam parte de uma mandíbula enorme.",
+   "prompt_imagem": "a large fossil bone fragment lying on a pebbly beach among grey rocks, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e quatro, o paleontólogo Dean Lomax, da Universidade de Bristol, publicou o estudo na revista PLOS ONE, com a participação de pai e filha.",
+   "prompt_imagem": "documentary reconstruction, ichthyosaur, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "ichthyosaur"
+  },
+  {
+   "trecho": "A espécie ganhou o nome de Ichthyotitan severnensis. O lagarto peixe gigante do rio Severn. A estimativa é que ele passava dos vinte e cinco metros de comprimento.",
+   "prompt_imagem": "Ichthyotitan, colossal Late Triassic ichthyosaur with a very long streamlined body, long jaw and huge flippers, gliding in deep blue ocean, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O tamanho aproximado de uma baleia-azul. Ele viveu há cerca de duzentos e dois milhões de anos, bem no fim do Triássico. É um dos maiores répteis marinhos já identificados.",
+   "prompt_imagem": "giant ichthyosaur swimming beside a school of fish under sunbeams, Late Triassic sea, underwater documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, como o resto do corpo não foi encontrado, esse número é uma estimativa feita a partir da mandíbula.",
+   "prompt_imagem": "a long fossil jawbone of a giant marine reptile laid out in pieces on a dark table, close up, soft light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora vem a pergunta principal. Se os parentes dos crocodilos dominavam, como os dinossauros assumiram o controle? Parte da resposta pode estar numa mudança de clima que aconteceu entre duzentos e trinta e quatro e duzentos e trinta e dois milhões de anos atrás.",
+   "prompt_imagem": "heavy rain pouring over a Triassic conifer forest with rivers overflowing, dark clouds, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os geólogos chamam esse período de Episódio Pluvial do Carniano. O clima da Pangeia, que era seco, ficou úmido, com vários pulsos de chuva, e depois voltou a secar.",
+   "prompt_imagem": "documentary reconstruction, rain forest, Permian and Triassic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "rain forest"
+  },
+  {
+   "trecho": "Isso causou uma crise entre plantas e animais. Em dois mil e dezoito, uma equipe liderada por Massimo Bernardi, com a participação de Michael Benton, da Universidade de Bristol, estudou pegadas fósseis nos Alpes italianos, nas montanhas Dolomitas.",
+   "prompt_imagem": "dramatic pale limestone peaks of the Dolomites mountains under clouds, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado, publicado na revista Nature Communications: as pegadas de dinossauros aparecem justamente nessa época. E a participação dos dinossauros entre as pegadas e fósseis da região salta de menos de cinco por cento para mais de noventa por cento.",
+   "prompt_imagem": "fossil three-toed dinosaur footprints on a sloping rock slab, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os próprios autores dizem que a ligação é plausível, mas que ainda precisa de mais estudos para ser comprovada. E é exatamente dessa época que vêm alguns dos dinossauros mais antigos do mundo.",
+   "prompt_imagem": "small early dinosaur running on two legs through wet Triassic ferns after rain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Na região de Santa Maria, no Rio Grande do Sul, as rochas com os primeiros dinossauros têm cerca de duzentos e trinta e três milhões de anos.",
+   "prompt_imagem": "reddish Triassic sandstone hills of Rio Grande do Sul with green grass, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali viveu, por exemplo, o Gnathovorax, um caçador de uns três metros, de cerca de duzentos e trinta milhões de anos. Se você quer conhecer essa história, nós temos um documentário só sobre os dinossauros do Brasil aqui no canal.",
+   "prompt_imagem": "Gnathovorax, early carnivorous dinosaur walking on two legs with a long tail, slender body and sharp teeth, in a Triassic forest of southern Brazil, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas os dinossauros ainda precisavam de mais uma ajuda. E ela veio, de novo, do fundo da Terra. Há cerca de duzentos e um milhões de anos, a Pangeia começou a se partir.",
+   "prompt_imagem": "a long rift valley splitting the land with lava erupting along the crack and a new sea flooding in, Late Triassic, aerial wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A América do Norte e a África foram se afastando, e no espaço entre elas nasceu o que seria o oceano Atlântico. Nessa ruptura, aconteceram erupções gigantescas.",
+   "prompt_imagem": "massive lava flows covering a wide valley under dark smoke clouds, Late Triassic, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os cientistas chamam essa região de Província Magmática do Atlântico Central. Segundo um estudo publicado em dois mil e dez na revista PNAS, liderado por Jessica Whiteside, a lava cobriu mais de nove milhões de quilômetros quadrados, e as erupções duraram cerca de seiscentos mil anos.",
+   "prompt_imagem": "layered dark basalt lava cliffs above a calm river, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "De novo, gás carbônico. De novo, aquecimento. E de novo, extinção em massa. Metade das espécies de plantas desapareceu. Os fitossauros, répteis parecidos com crocodilos, sumiram por completo.",
+   "prompt_imagem": "Phytosaur, long-snouted crocodile-like Triassic reptile with nostrils near its eyes, lying in a muddy river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A maior parte dos parentes dos crocodilos foi praticamente eliminada. E nos mares, os ictiossauros gigantes como o Ichthyotitan também desapareceram. Os dinossauros, por algum motivo, atravessaram essa crise.",
+   "prompt_imagem": "hazy hot Late Triassic landscape with withered conifers and a smoky orange sky, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Sem os concorrentes, eles se espalharam pelo planeta e dominaram a terra pelos cento e trinta e cinco milhões de anos seguintes. Por que eles? Ainda não há uma resposta fechada.",
+   "prompt_imagem": "early theropod dinosaur Coelophysis, slender two-legged predator with a long narrow head, running across an open plain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Jessica Whiteside resumiu a hipótese da equipe com uma expressão curiosa: sorte cega. Os dinossauros estariam, sem saber, mais preparados para aquela catástrofe.",
+   "prompt_imagem": "a herd of early long-necked dinosaurs walking through an Early Jurassic forest at dawn, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora eu vou cumprir a promessa do começo. Lembra do Dimetrodon, que era mais aparentado com a gente do que com os dinossauros? E do Thrinaxodon, o cinodonte que dormia na toca durante o mundo de fogo?",
+   "prompt_imagem": "Dimetrodon sail-backed synapsid in soft evening light beside a Permian river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os cinodontes sobreviveram à Grande Morte. E foi desse grupo que surgiram os mamíferos. Ou seja, a linhagem que levaria até você já existia antes dos dinossauros, quase foi apagada há duzentos e cinquenta e dois milhões de anos, e escapou, provavelmente, escondida debaixo da terra.",
+   "prompt_imagem": "Thrinaxodon, small furry cynodont with whiskers and a slender body curled asleep in a burrow, warm soft light, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o capítulo seguinte dessa história pode ter acontecido no Brasil. Em dois mil e vinte e dois, uma equipe liderada por Sérgio Cabreira, da Universidade Federal do Rio Grande do Sul, com Martha Richter, do Museu de História Natural de Londres, publicou um estudo na revista Journal of Anatomy sobre um pequeno animal chamado Brasilodon.",
+   "prompt_imagem": "Brasilodon, tiny shrew-like Triassic mammal relative with fur, pointed snout and whiskers, sniffing among ferns at night in southern Brazil, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele tinha uns vinte centímetros de comprimento e lembrava um musaranho. Viveu há cerca de duzentos e vinte e cinco milhões de anos, no Rio Grande do Sul.",
+   "prompt_imagem": "tiny fossil jaw with small pointed teeth on a dark background, macro close up, soft light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os pesquisadores analisaram os dentes dele e viram que o Brasilodon trocava os dentes uma única vez na vida. Como nós, que temos dentes de leite e depois os dentes permanentes.",
+   "prompt_imagem": "Brasilodon small furry animal at the entrance of a burrow under the moonlight, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com base nisso, eles defendem que o Brasilodon é o mamífero mais antigo conhecido. Cerca de vinte milhões de anos mais antigo do que o animal que costumava receber esse título.",
+   "prompt_imagem": "tiny shrew-like early mammal hiding under ferns while the large foot of a dinosaur passes nearby, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É uma interpretação que ainda é debatida pelos especialistas. Mas, se estiver certa, um dos primeiros mamíferos da história andava pelo Rio Grande do Sul enquanto os primeiros dinossauros ainda estavam começando.",
+   "prompt_imagem": "fossil teeth of a small animal under a microscope, scientific macro photo",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, da próxima vez que você olhar para um dinossauro num museu, lembre: a nossa família já estava aqui antes dele. Quase sumiu do planeta, viveu à sombra dos dinossauros por mais de cento e cinquenta milhões de anos, e só voltou a crescer depois que um asteroide acabou com os dinossauros.",
+   "prompt_imagem": "Brasilodon tiny furry animal looking up at a starry night sky from a rock, Triassic, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora junte tudo. Um supercontinente. Um animal com vela nas costas que era nosso parente distante. Caçadores com dentes de sabre. Herbívoros de armadura. Vulcões que quase esterilizaram o planeta.",
+   "prompt_imagem": "Pangaea supercontinent seen from space at sunrise, realistic, documentary",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um bicho de bico que herdou a Terra. Um réptil marinho do tamanho de uma baleia. E duas extinções que abriram caminho para os dinossauros. A história da vida não é uma escada em que os melhores sempre vencem.",
+   "prompt_imagem": "Dimetrodon with its tall sail walking along a misty Permian river at dawn, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Muitas vezes, quem sobreviveu foi quem estava no lugar certo, do tamanho certo, na hora certa. E nós estamos aqui porque um pequeno animal conseguiu se esconder numa toca enquanto o mundo pegava fogo.",
+   "prompt_imagem": "Inostrancevia saber-toothed gorgonopsid on a ridge at sunset, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então eu quero saber: de todos os animais deste documentário, qual você mais gostaria de ver vivo? Escreva nos comentários. E, se você quer continuar descobrindo o mundo antes de nós, inscreva-se no Antes de Nós. Um documentário novo toda semana.",
+   "prompt_imagem": "Lystrosaurus dicynodont standing alone on a barren plain under a red sky, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Quase o fim de tudo"
+  },
+  {
+   "cena": 4,
+   "titulo": "Um continente só"
+  },
+  {
+   "cena": 9,
+   "titulo": "A vela nas costas"
+  },
+  {
+   "cena": 15,
+   "titulo": "Os dentes de sabre"
+  },
+  {
+   "cena": 19,
+   "titulo": "O tanque de guerra"
+  },
+  {
+   "cena": 24,
+   "titulo": "O fogo da Sibéria"
+  },
+  {
+   "cena": 29,
+   "titulo": "O mundo de fogo"
+  },
+  {
+   "cena": 35,
+   "titulo": "O sobrevivente improvável"
+  },
+  {
+   "cena": 44,
+   "titulo": "A vez dos répteis"
+  },
+  {
+   "cena": 48,
+   "titulo": "Gigantes no mar"
+  },
+  {
+   "cena": 55,
+   "titulo": "A chuva que mudou tudo"
+  },
+  {
+   "cena": 62,
+   "titulo": "A segunda extinção"
+  },
+  {
+   "cena": 69,
+   "titulo": "O sobrevivente que é você"
+  },
+  {
+   "cena": 77,
+   "titulo": "O mundo antes de nós"
+  }
+ ]
+}

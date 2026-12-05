@@ -1,0 +1,80 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Mundo Antes dos Dinossauros",
+ "titulo_youtube": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "ANTES DOS",
+  "*DINOSSAUROS"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of Inostrancevia, a Permian gorgonopsid predator with a long skull and huge saber-like canine teeth, roaring on the right side of the frame in front of a glowing volcanic eruption under a red sky, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Permian and Triassic Earth, the supercontinent Pangaea; prehistoric synapsids, early reptiles, marine reptiles and early dinosaurs in ancient forests, swamps, deserts and seas; untouched wilderness, ancient natural world only, no text, no watermark",
+ "epoca_curta": "Permian and Triassic Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O que existia antes dos dinossauros? Neste documentário, voltamos ao Permiano e ao Triássico: a Pangeia; o Dimetrodon, que não era dinossauro e é mais aparentado conosco do que com eles (Harvard); o Inostrancevia, caçador de dentes de sabre; o Scutosaurus, herbívoro de armadura da Rússia; as erupções das Armadilhas Siberianas e a Grande Morte, há cerca de 252 milhões de anos (mais de 96% das espécies marinhas e 70% da vida em terra, segundo o MIT); o mar a cerca de 40 °C nos trópicos (Universidade de Leeds); o Lystrosaurus, sobrevivente que chegou à Antártida; a toca do Thrinaxodon no Karoo; o Prestosuchus do Rio Grande do Sul; o Ichthyotitan, ictiossauro de mais de 25 m achado por uma menina de 11 anos; o Episódio Pluvial do Carniano; a extinção do fim do Triássico; e o Brasilodon, candidato a mamífero mais antigo do mundo. E, no fim, o sobrevivente dessa catástrofe que tem tudo a ver com você.\n\nDe todos os animais deste documentário, qual você mais gostaria de ver vivo? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#préhistória",
+  "#extinção",
+  "#documentário",
+  "#paleontologia",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "MIT News (10/02/2014) — Burgess & Bowring, PNAS: extinção do fim do Permiano em ~60.000 ± 48.000 anos, >96% das espécies marinhas e 70% da vida em terra, pulso de CO2, acidificação e +10 °C; Armadilhas Siberianas: https://news.mit.edu/2014/an-extinction-in-the-blink-of-an-eye-0210",
+  "MIT News (16/09/2015) — Burgess & Bowring, Science Advances: magma das Armadilhas Siberianas cobriria região do tamanho dos EUA com 1 km; erupções explosivas ~300.000 anos antes da extinção: https://news.mit.edu/2015/siberian-traps-end-permian-extinction-0916",
+  "Britannica — Permian extinction (Permiano 299–252 Ma; ~90% das espécies): https://www.britannica.com/science/Permian-extinction",
+  "Harvard Museum of Natural History, What's in a Name — Dimetrodon ('duas medidas de dentes'), Cope, Red Beds do Texas, espécies >4,5 m, vela de espinhos, mais aparentado com humanos do que com dinossauros: https://whatsinaname.hmnh.harvard.edu/dimetrodon",
+  "Smithsonian Magazine — The Dimetrodon in Your Family Tree (sinapsídeo, não dinossauro nem réptil): https://www.smithsonianmag.com/science-nature/the-dimetrodon-in-your-family-tree-54302176/",
+  "Kammerer et al. (2023), Current Biology — Inostrancevia na África do Sul ocupando o nicho dos rubidgeíneos: https://doi.org/10.1016/j.cub.2023.04.007",
+  "Wikipedia — Scutosaurus (2,5–3 m, até ~1.160 kg, osteodermos, Rússia perto dos Urais, 259–252 Ma): https://en.wikipedia.org/wiki/Scutosaurus",
+  "Universidade de Leeds (2012) — Sun, Wignall et al., Science: mar a ~40 °C e terra a 50–60 °C nos trópicos, sem peixes/répteis marinhos, zona morta de ~5 milhões de anos: https://www.leeds.ac.uk/news/article/3312/tropical-collapse-caused-by-lethal-heat",
+  "ScienceDaily (27/05/2012) — Chen & Benton, Nature Geoscience: recuperação de ~10 milhões de anos: https://www.sciencedaily.com/releases/2012/05/120527153810.htm",
+  "Britannica — Lystrosaurus (~1 m, bico córneo, duas presas, África, Índia e Antártida em 1969): https://www.britannica.com/animal/Lystrosaurus",
+  "Antarctic Sun (03/05/2018) — Lystrosaurus, vertebrado terrestre mais abundante do Triássico Inferior: https://antarcticsun.usap.gov/science/4356",
+  "ScienceDaily (22/06/2013) — Fernandez et al., PLoS ONE: Thrinaxodon e anfíbio ferido (Broomistega) na mesma toca, Karoo, ~250 Ma, síncrotron ESRF: https://www.sciencedaily.com/releases/2013/06/130622154602.htm",
+  "Live Science (24/06/2013) — Thrinaxodon, cinodonte, ancestral distante dos mamíferos; anfíbio jovem com costelas quebradas, sem marcas de dentes: https://www.livescience.com/37699-odd-couple-discovered-fossilized-burrow.html",
+  "Pesquisa FAPESP (jun/2010) — Prestosuchus de Dona Francisca (RS), ~7 m, até 900 kg, Ulbra, antigo lago: https://revistapesquisa.fapesp.br/predador-soterrado/",
+  "Wikipedia — Prestosuchus chiniquensis (pseudossúquio, linhagem dos crocodilos): https://en.wikipedia.org/wiki/Prestosuchus",
+  "Universidade de Bristol (18/04/2024) — Lomax et al., PLOS ONE: Ichthyotitan severnensis, >25 m, ~202 Ma, Blue Anchor (Somerset), Ruby (11 anos) e Justin Reynolds, maio/2020 a out/2022: https://bristol.ac.uk/news/2024/april/giant-ichthyosaur-discovery.html",
+  "Bernardi et al. (2018), Nature Communications — Episódio Pluvial do Carniano (234–232 Ma) e diversificação dos dinossauros, Dolomitas, de <5% para >90%: https://pmc.ncbi.nlm.nih.gov/articles/PMC5902586",
+  "Pesquisa FAPESP (mai/2019) — Santa Maria (RS), dinossauros de ~233 Ma: https://revistapesquisa.fapesp.br/a-primeira-terra-dos-dinossauros/",
+  "Jornal da USP (11/11/2019) — Gnathovorax cabreirai, ~3 m, ~230 Ma: https://jornal.usp.br/ciencias/ciencias-biologicas/mandibula-voraz-conheca-o-dinossauro-predador-mais-antigo-do-brasil/",
+  "ScienceDaily (23/03/2010) — Whiteside et al., PNAS: CAMP 201 Ma, lava em >9 milhões de km², ~600.000 anos, metade das plantas, crurotársios quase eliminados, 'sorte cega': https://www.sciencedaily.com/releases/2010/03/100322153947.htm",
+  "Smithsonian Magazine — extinção do fim do Triássico: fitossauros desaparecem, ictiossauros gigantes somem: https://www.smithsonianmag.com/science-nature/how-a-mass-extinction-driven-by-ancient-volcanoes-led-to-the-age-of-the-dinosaurs-180985737/",
+  "Natural History Museum (09/2022) — Cabreira, Richter et al., Journal of Anatomy: Brasilodon, ~225 Ma, ~20 cm, duas dentições, mamífero mais antigo conhecido, ~20 Ma antes do Morganucodon: https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html",
+  "UFRGS — Paleontólogos brasileiros e britânicos identificam o mais antigo mamífero da Terra: https://www.ufrgs.br/ufrgs/noticias/paleontologos-brasileiros-e-britanicos-identificam-o-mais-antigo-mamifero-da-terra"
+ ],
+ "short_isca": {
+  "texto_topo": "ANTES DOS DINOSSAUROS",
+  "titulo": "Antes dos dinossauros, a Terra quase perdeu toda a vida",
+  "hashtags": [
+   "dinossauros",
+   "prehistoria",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 70,
+  "o_que": "Os cinodontes (como o Thrinaxodon) sobreviveram à Grande Morte e deram origem aos mamíferos — a nossa linhagem; o Brasilodon (RS, ~225 Ma) é proposto como o mamífero mais antigo conhecido (Cabreira et al., Journal of Anatomy 2022)"
+ }
+}
