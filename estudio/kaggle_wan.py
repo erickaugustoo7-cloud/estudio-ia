@@ -409,9 +409,14 @@ _SEM_GENTE = re.compile(r",?\s*\b(no people|no humans?|no hands?|nobody[^,.]*|no
                         r"(?:tiny |small )?(?:distant )?(?:dark )?silhouettes? of [^,.]*|seen from behind|no modern objects|no glass)\b", re.I)
 
 
+_MACHADO_MAO = re.compile(r"\b(?:stone |acheulean |prehistoric )*hand[- ]?axes?\b", re.I)
+
+
 def _prompt_imagem(base: str, estilo: str, vazia: bool = True,
                    epoca: str = "Strictly first century objects of clay, stone, wood and cloth", moderno: bool = False,
                    animal: bool = False) -> str:
+    # 04/12 (melhoria contínua): "hand axe" virava machadinha de cabo em T (Short dos machados do Kalahari)
+    base = _MACHADO_MAO.sub("almond-shaped palm-sized flaked stone biface tool with no handle", base)
     if moderno:  # novela: a descrição já traz os personagens; só junta lugar/época e estilo
         return f"{base.strip(' ,.')}. {epoca}. {estilo}"
     """O Z-Image não tem prompt negativo: escrever "no people" faz ele DESENHAR gente. Tira essas menções e descreve
@@ -430,6 +435,14 @@ def _prompt_imagem(base: str, estilo: str, vazia: bool = True,
     else:  # cena aberta com figuras minúsculas ao longe (plano alto, estilo cinematográfico)
         extra = "very wide high-angle establishing shot, every figure tiny and far away"
     return f"{limpo}. {extra}. {epoca}. {estilo}"
+
+
+# 04/12 (melhoria contínua): cena que descreve lugar/objeto feito pelo homem (porta, cela, rua, casa, correntes…) não
+# tem vídeo equivalente no banco de paisagens — o Pixabay devolvia lua, nuvem ou céu qualquer. Vai para imagem gerada.
+_LUGAR_CONSTRUIDO = re.compile(
+    r"\b(doors?|doorway|gates?|gateway|prison|cells?|dungeon|corridor|chains?|shackles?|streets?|alley|houses?|"
+    r"courtyard|rooms?|upper room|walls?|palace|towers?|ramparts?|city|town|village|temple|synagogue|tomb|roofs?|"
+    r"market|tables?|altar|stairs?|window|tent|inn|stable|throne|jerusalem|ruins?)\b", re.I)
 
 
 def _quadros(seg: float) -> int:
@@ -658,7 +671,8 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
         # Documentário: só a cena com "busca_video" (paisagem pura, mesma regra do vídeo longo).
         c_i = r["cenas"][i]
         sem_banco = (r.get("fundo_video") == "imagens" or canal.get("desenho") or c_i.get("reconstituicao")
-                     or c_i.get("sem_banco") or c_i.get("acervo") or (r.get("tipo") == "documentario" and not c_i.get("busca_video")))
+                     or c_i.get("sem_banco") or c_i.get("acervo") or (r.get("tipo") == "documentario" and not c_i.get("busca_video"))
+                     or (not c_i.get("busca_video") and _LUGAR_CONSTRUIDO.search(c_i["prompt_imagem"])))
         clipe = None if sem_banco else (
             _pexels_video(c_i["prompt_imagem"], seg, out / f"pexels_{i}.mp4", usados_px)
             or _pixabay_video(c_i["prompt_imagem"], seg, out / f"pixabay_{i}.mp4", usados_px,
@@ -900,6 +914,9 @@ def _capa_tentativas(r, canal_c, cena, pasta, chave):
     return reserva
 
 
+MUSEU_EPOCA = ("today, inside a quiet natural history museum: the real fossil or ancient artifact is the only subject, "
+               "on a plain dark display base, soft gallery spotlight, dim background; a museum setting is expected here")
+
 GRAVE_CAPA = ("deform", "distor", "borrad", "texto", "letra", "escrit", "letreiro", "logo", "dedo", "membro",
               "moderno", "moderna", "celular", "rosto de jesus", "duplic", "extra", "nud", "assustador", "sangue")
 
@@ -1081,6 +1098,11 @@ def main():
                 continue
             if c.get("reconstituicao") or c.get("sem_banco"):  # Short: o animal extinto / lugar construído vem da imagem IA
                 continue
+            if not c.get("busca_video") and _LUGAR_CONSTRUIDO.search(c["prompt_imagem"]):
+                # 04/12 (melhoria contínua): Short de Pedro na prisão — porta, cela, correntes, rua, cenáculo viraram
+                # lua/nuvens/céu do Pixabay em 9 de 12 cenas (a regra nº 24 pedia "sem_banco", o roteiro não marcou)
+                log("wan", f"cena {i + 1}: lugar/objeto feito pelo homem sem busca_video → imagem gerada (sem banco)")
+                continue
             v = _pixabay_video(c["prompt_imagem"], min(tempos[i], 10), pasta / f"stock_{i}.mp4", usados_st, horizontal=horiz,
                                busca=c.get("busca_video"))
             if v:
@@ -1134,6 +1156,12 @@ def main():
                 acervo_img[i] = acervo.compor(bruto, pasta / f"acervo_{i}.jpg", W, H)
                 creditos.append(f"{cred['titulo'][:80]} — {cred['fonte']}")
         log("wan", f"imagens de museu: {len(acervo_img)}/{sum(bool(c.get('acervo')) for c in r['cenas'])} cenas pedidas")
+        # 04/12 (melhoria contínua): cena de museu sem peça no acervo ia para a IA com a época "natureza selvagem, nada
+        # moderno": o gerador punha o esqueleto no capim e o revisor reprovava o museu → imagem repetida (camelo vampiro).
+        for i, c in enumerate(r["cenas"]):
+            if c.get("acervo") and i not in acervo_img and i not in stock:
+                cenas_img[i]["epoca_imagem"] = MUSEU_EPOCA
+                cenas_img[i]["museu"] = True
         if creditos:
             r["fontes"] = list(r.get("fontes", [])) + ["Imagens de acervo: " + "; ".join(dict.fromkeys(creditos))]
     if fonte in ("kaggle", "modal", "modelscope"):
@@ -1155,7 +1183,7 @@ def main():
                                                     cenas_img[i].get("epoca_imagem") or
                                                     r.get("epoca_imagem", "Strictly first century objects of clay, stone, wood and cloth"),
                                                     moderno=bool(r.get("moderno")) or r.get("tipo") == "documentario",
-                                                    animal=r.get("canal") == "antes_de_nos" or bool(cenas_img[i].get("reconstituicao")))}
+                                                    animal=(r.get("canal") == "antes_de_nos" and not cenas_img[i].get("museu")) or bool(cenas_img[i].get("reconstituicao")))}
                           for k in range(opcoes if rodada == 1 else max(opcoes, 2))]
             saida_img, rel_img = {"modal": _rodar_modal, "modelscope": _rodar_modelscope}.get(fonte, _rodar_kaggle)(
                 itens, pasta, f"imagens{rodada}")
@@ -1247,7 +1275,7 @@ def main():
                  "prompt_imagem": _prompt_imagem(cenas_img[i]["prompt_imagem"], "", cenas_img[i].get("vazia", True),
                                                  cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),
                                                  moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")),
-                                                 animal=r.get("canal") == "antes_de_nos" or bool(cenas_img[i].get("reconstituicao")))}
+                                                 animal=(r.get("canal") == "antes_de_nos" and not cenas_img[i].get("museu")) or bool(cenas_img[i].get("reconstituicao")))}
             motivo = ""
             for tent in range(3):
                 bruta = pasta / f"cena_{i}_t{tent}.png"
@@ -1267,7 +1295,7 @@ def main():
                     c["prompt_imagem"] = _prompt_imagem(f"{prefixo_img} {res['novo_prompt']}", "", c.get("vazia", True),
                                                         cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),
                                                         moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")),
-                                                        animal=r.get("canal") == "antes_de_nos" or bool(cenas_img[i].get("reconstituicao")))
+                                                        animal=(r.get("canal") == "antes_de_nos" and not cenas_img[i].get("museu")) or bool(cenas_img[i].get("reconstituicao")))
             return i, None, motivo
 
         with ThreadPoolExecutor(max_workers=3) as ex:

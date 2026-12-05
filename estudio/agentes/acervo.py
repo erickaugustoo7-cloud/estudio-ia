@@ -103,8 +103,11 @@ def buscar(q: str, n: int = 12) -> list[dict]:
             res += achou
         except Exception as e:  # noqa: BLE001
             print(f"acervo: {f.__name__} falhou para '{q}': {e}")
+    # 04/12 (melhoria contínua): "skull" estava em _EVITAR e barrava o próprio pedido "fossil camel skull" (Antes de
+    # Nós): palavra que está NA BUSCA não é motivo para descartar.
+    evitar = [e for e in _EVITAR if e not in q.lower()]
     res = [x for x in res if x["url"] not in _USADOS
-           and not any(e in f"{x['titulo']} {x['cultura']}".lower() for e in _EVITAR)]
+           and not any(e in f"{x['titulo']} {x['cultura']}".lower() for e in evitar)]
     for x in res:
         x["rel"] = _relevancia(x, q)
     return sorted(res, key=lambda x: -x["rel"])

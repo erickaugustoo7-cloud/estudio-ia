@@ -51,3 +51,14 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Short da sogra de Pedro (#395) foi ao ar em 01/12 (youtu.be/8qFVEhLfPPc) com o defeito apontado em 30/11 | Mensageiro | o registro dizia "Eric deve reprovar", mas a fila não conhecia o label `vetado` | fila_publicacao e publicar.yml pulam `vetado`; REGRAS_FIXAS nº 25 | corrigido (causa) / apagar o Short = decisão do Eric |
 | Instagram 2207076 em todos os reenvios (4º dia) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
 | Estudo Ep.4 (youtu.be/I8Pvnrddipg) com 3 views em 36 h (está público) | Mensageiro | capa/título fracos (Ep.3 teve 42) | Designer está desligado; trocar capa/título quando voltar | proposta |
+
+## 2026-12-04
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Short "Pedro na prisão / Rode" (youtu.be/Yrnm13navqU): 9 de 12 cenas com lua, nuvem e céu do Pixabay no lugar de porta, cela, correntes, rua e cenáculo; castelo medieval em 2 cenas | Mensageiro | **voltou** (nº 24 de 30/11 dependia do roteirista marcar `sem_banco`, e não marcou); o Pixabay casava "moonlit" com lua | kaggle_wan: `_LUGAR_CONSTRUIDO` detecta lugar/objeto feito pelo homem sem `busca_video` → imagem gerada (vídeo longo e Short isca); REGRAS_FIXAS nº 26 | corrigido (causa) |
+| Short "machados do Kalahari" (youtu.be/Pt86uFTBG20, já no ar): machados de pedra em forma de machadinha de cabo em T, um gigante em pé; cena de acervo = gravura de martelos de ferro | Antes de Nós | "hand axe" no prompt; busca de acervo genérica ("stone tools Africa") | `_prompt_imagem` troca "hand axe" por biface sem cabo; REGRAS_FIXAS nº 27 | corrigido (causa) / apagar o Short = decisão do Eric |
+| Short "camelo vampiro" (#424, aguardando): cenas 7 e 8 com imagem repetida; camelos com corcova e sem presas | Antes de Nós | cena de museu sem peça no acervo ia à IA com época "natureza selvagem" (reprovada sempre); "skull" em `_EVITAR` barrava a busca "fossil camel skull" | MUSEU_EPOCA + sem modo "bicho sozinho" nessas cenas; acervo não descarta palavra da própria busca; REGRAS_FIXAS nº 28; #424 recebeu `vetado` | corrigido (causa) / refazer o Short |
+| The Met responde HTTP 410 em toda busca de acervo | Antes de Nós | API de busca do Met fora do ar/mudou | AIC, Cleveland e Wikimedia continuam; observar | observação |
+| Cota diária da Cloudflare esgotada já às 08h UTC (oração da noite caiu para Pollinations, também sem saldo) | os dois | gasto de neurônios antes da oração | observar; se repetir, mover a capa/cenas da oração para ModelScope | observação |
+| Instagram 2207076 em todos os reenvios (6º dia; 10 Issues em `fila-erro`) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |

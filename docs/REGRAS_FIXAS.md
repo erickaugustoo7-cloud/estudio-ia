@@ -76,6 +76,17 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     sozinhos na fila; a fila e o publicar.yml pulam Issues com `vetado` (antes não pulavam: o Short da sogra de Pedro,
     #395, foi ao ar em 01/12 com as pernas de calça jeans que a revisão de 30/11 tinha apontado). Quem achar o defeito
     (revisão de prévias, melhoria contínua, produtor) põe `vetado` — não basta escrever "Eric deve reprovar".
+26. **Cena de lugar ou objeto feito pelo homem sem `busca_video` agora vai SEMPRE para imagem gerada (04/12).** O Short
+    de Pedro na prisão (#422) saiu com lua, nuvem e céu do Pixabay em 9 de 12 cenas (porta, cela, correntes, rua,
+    cenáculo) — a nº 24 pedia `sem_banco` e o roteiro não marcou. O código agora detecta sozinho (porta, cela, rua,
+    casa, sala, muro, mesa, templo, Jerusalém…). Paisagem pura (mar, monte, campo, céu) continua no banco.
+27. **Antes de Nós — ferramenta de pedra (04/12):** nunca escreva "hand axe"/"axe" no prompt: o gerador desenha
+    machadinha de cabo em T (Short do Kalahari, youtu.be/Pt86uFTBG20, saiu assim). Escreva "almond-shaped palm-sized
+    flaked stone biface, no handle" (o código já troca, mas escreva certo). `acervo` com 2–3 palavras ESPECÍFICAS
+    ("Acheulean handaxe", "fossil camel skull"); busca genérica ("stone tools Africa") trouxe gravura de martelos de ferro.
+28. **Cena de museu (`acervo`) que não achar peça vira imagem gerada DE MUSEU (04/12).** Antes ia com a época
+    "natureza selvagem" e era reprovada em todas as rodadas → imagem repetida (camelo vampiro, cenas 7 e 8). Mesmo
+    assim, no máximo 2 cenas de museu por Short; o resto mostra o animal vivo ou o fóssil na rocha onde foi achado.
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:
