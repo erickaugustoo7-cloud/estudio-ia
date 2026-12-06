@@ -35,7 +35,7 @@ for k in range(0, len(ids), 50):
         preto = (zona.max(axis=2) < 40)
         amarelo = (zona[..., 0] > 200) & (zona[..., 1] > 160) & (zona[..., 2] < 110)
         cols = np.where(preto.mean(axis=0) > 0.55)[0]
-        tem = len(cols) > 120 and amarelo.sum() > 250
+        tem = 160 < len(cols) < 280 and amarelo.sum() > 250  # largura do "FILME COMPLETO" (outros selos ficam)
         print(("SELO " if tem else "ok   ") + v["id"], v["snippet"]["title"][:70], f"(preto {len(cols)}, amarelo {amarelo.sum()})")
         if not tem:
             continue
