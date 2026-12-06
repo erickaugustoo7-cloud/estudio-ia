@@ -1,0 +1,506 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: lançando sobre ele toda a vossa ansiedade (1 Pedro 5:7)",
+ "titulo_youtube": "Se a Ansiedade Pesa à Noite, Lance Tudo Sobre Deus | 1 Pedro 5:7",
+ "gancho_tela": "Ansiedade à noite?",
+ "referencia": "1 Pedro 5:7",
+ "cena_capa": 40,
+ "texto_capa": [
+  "SOLTE",
+  "*TUDO",
+  "NAS MÃOS DELE"
+ ],
+ "capa_prompt": "a tired Brazilian mother in her forties sitting on her bed at night, hands open on her lap as if letting something go, eyes closed in prayer, soft warm lamp light, relief and peace on her face, cinematic photo",
+ "legenda": "\"Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós\" (1 Pedro 5:7). Esta oração para dormir é para quem deita com a cabeça cheia. Primeiro, a noite em que Pedro dormiu na prisão, entre dois soldados, na véspera do julgamento (Atos 12). Depois oramos juntos pela mente, pela família, pela saúde, pelo sustento e pelo coração ferido — e você descobre onde aparece a outra única vez, no Novo Testamento, a palavra grega que Pedro usou para \"lançar\". Escreva nos comentários \"eu lanço sobre ele toda a minha ansiedade\" e o seu pedido de oração. 🙏",
+ "hashtags": [
+  "#1Pedro5",
+  "#OraçãoParaDormir",
+  "#Ansiedade",
+  "#Fé",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "1 Pedro 5:7 e 5:10 — Almeida Revista e Corrigida, conferido em bible.com (ARC)",
+  "Atos 12:1-11 (Herodes mata Tiago; Pedro preso na Páscoa sob quatro quaternos de soldados, dormindo entre dois soldados com duas cadeias; o anjo o toca e as cadeias caem; a porta de ferro se abre por si) — ARC em bibliaonline.com.br/arc/atos/12, paráfrase",
+  "Mateus 14:28-31 (Pedro afunda: 'Senhor, salva-me!') — paráfrase; João 21 / Lucas 22 (as três negações e a restauração) — paráfrase",
+  "Salmo 55:12-14 e 55:22 — ARC conferido em bibliaonline.com.br/arc/sl/55/22",
+  "Grego ἐπιρίπτω (epiriptó, Strong G1977): 2 ocorrências no NT, Lucas 19:35 (capas lançadas sobre o jumentinho) e 1 Pedro 5:7 — biblehub.com/greek/1977.htm",
+  "Salmo 4:8 e Mateus 6:34 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Quando a ansiedade pesa à noite"
+  },
+  {
+   "cena": 4,
+   "titulo": "Pedro dormindo na prisão"
+  },
+  {
+   "cena": 14,
+   "titulo": "Lancem TODA a ansiedade"
+  },
+  {
+   "cena": 19,
+   "titulo": "Oração pela mente"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pela casa e pelos filhos"
+  },
+  {
+   "cena": 30,
+   "titulo": "Pela saúde e pelo sustento"
+  },
+  {
+   "cena": 36,
+   "titulo": "Pelo coração ferido"
+  },
+  {
+   "cena": 41,
+   "titulo": "A palavra que só aparece duas vezes"
+  },
+  {
+   "cena": 49,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 53,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 42,
+  "o_que": "o verbo 'lançar' de 1 Pedro 5:7 (ἐπιρίπτω, epiriptó) só aparece duas vezes no Novo Testamento: aqui e em Lucas 19:35, quando os discípulos lançaram as capas sobre o jumentinho e Jesus foi levado em cima delas — o que lançamos sobre Deus, ele assume e carrega"
+ },
+ "short_isca": {
+  "cenas": [
+   40
+  ],
+  "texto_topo": "PESO DEMAIS HOJE?",
+  "titulo": "Se você acha que precisa dar conta de tudo sozinho, ouça isto 🙏",
+  "hashtags": [
+   "1pedro5",
+   "oracao",
+   "ansiedade"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Se a ansiedade pesa mais à noite, esta oração é para você. Talvez você esteja deitado agora, com o corpo parado e a cabeça correndo, fazendo contas, imaginando o pior.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Existe uma palavra no versículo desta noite que só aparece duas vezes em todo o Novo Testamento. No final desta oração, eu vou te mostrar onde está a outra… e por que ela muda o jeito de você dormir.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Então ajeite o travesseiro. Respire devagar. Se puder, deixe o celular de lado e só escute. Você não precisa resolver nada agora. Só precisa ficar aqui comigo, na presença de Deus.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O versículo é este, da primeira carta de Pedro, capítulo cinco: \"Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.\"",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Quem escreveu essa frase não era um homem que nunca teve medo. Era Pedro. O pescador que andou sobre as águas… e começou a afundar quando olhou para o vento.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele gritou: \"Senhor, salva-me!\" E Jesus estendeu a mão e o segurou. Pedro sabia, por experiência, o que é afundar. E sabia de quem é a mão que segura.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Anos depois, Pedro viveu a noite mais perigosa da vida dele. O rei Herodes tinha mandado matar Tiago, irmão de João, à espada. Um dos amigos mais próximos de Pedro.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E, vendo que isso agradou aos judeus, Herodes mandou prender Pedro também. Era a semana da Páscoa. O plano era apresentá-lo ao povo assim que a festa terminasse.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Pedro foi entregue a quatro grupos de soldados. Na última noite antes daquele dia, ele estava preso com duas correntes, entre dois soldados, e havia guardas vigiando a porta.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Pense nisso. Um amigo já tinha sido morto. No dia seguinte, poderia ser ele. Se existia uma noite para não conseguir dormir, era aquela.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E sabe o que a Bíblia diz que Pedro estava fazendo? Dormindo. Tão profundamente que, quando o anjo do Senhor chegou e uma luz encheu a prisão, o anjo precisou tocar no lado dele para acordá-lo.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "As correntes caíram das mãos dele. O portão de ferro se abriu sozinho. E, enquanto isso, a igreja estava orando por ele sem parar.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Pedro não dormiu porque o perigo era pequeno. Ele dormiu porque já tinha entregado a própria vida nas mãos de alguém maior do que Herodes.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Se esta oração está falando com você hoje, inscreva-se no canal. Assim você não passa as próximas noites sozinho; todo dia tem uma oração nova aqui.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Por isso, quando Pedro escreveu \"lançando sobre ele toda a vossa ansiedade\", não era teoria bonita. Era o que ele tinha aprendido numa prisão, entre dois soldados, na véspera do pior dia.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "E repare na palavra toda. Não é lançar só a ansiedade grande. É toda. A conta, o exame, o filho, o casamento, aquela mensagem que você não sabe como responder.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "E o motivo vem logo em seguida: porque ele tem cuidado de vós. Você não está entregando o seu peso para alguém distraído. Está entregando para quem cuida de você.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Talvez a sua prisão desta noite não tenha correntes de ferro. Talvez ela se chame dívida. Diagnóstico. Solidão. Um medo do amanhã que você não contou para ninguém.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "E ainda falta aquela palavra que só aparece duas vezes. Fique comigo, nós vamos chegar nela. Primeiro, vamos orar juntos.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Feche os olhos, se puder. Coloque a mão no peito. Respire fundo… e solte o ar bem devagar. Eu vou orar, e você repete comigo, no seu coração.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu venho do jeito que eu estou. Cansado. Com a cabeça cheia. Eu não vou fingir que estou bem. Tu já sabes de tudo.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tem pensamentos que não param. Conversas que eu repito. Cenas que eu imagino e que talvez nunca aconteçam. Senhor, aquieta a minha mente esta noite.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "A tua Palavra diz: lançando sobre ele toda a vossa ansiedade. Então eu lanço, Senhor. Não guardo nada no bolso. Eu solto tudo agora nas tuas mãos.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu te entrego o medo do que pode acontecer amanhã. O medo de faltar. O medo de perder. O medo de não dar conta. Tu já estás no amanhã antes de mim.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pedro dormiu entre dois soldados porque sabia quem estava acordado por ele. E daqui a pouco você vai entender por que aquela palavra, lançar, faz tanta diferença.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, agora eu coloco diante de ti a minha casa. Os que dormem perto de mim e os que estão longe. Os que te conhecem e os que ainda não te conhecem.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Eu te entrego a preocupação com os meus filhos. Os caminhos que eles escolhem, as amizades, as noites em que eu não sei onde estão. Guarda cada um deles, Pai.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Se existe briga na minha casa, traz paz. Se existe silêncio pesado, traz conversa. Se o amor esfriou, aquece de novo. Eu não consigo consertar todo mundo. Mas tu consegues.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Como a igreja orou por Pedro sem parar, eu oro agora pelos meus. E creio que tu podes abrir portas de ferro que eu nunca conseguiria abrir.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Guarde esta imagem no coração: um peso sendo jogado em cima de alguém. Ela vai voltar no final desta oração, e aí tudo vai fazer sentido.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Senhor, eu te entrego o meu corpo. Tu conheces cada dor, cada exame que eu espero, cada remédio, cada noite mal dormida. Toca em mim e em quem eu amo.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Dá sabedoria aos médicos. Dá força a quem cuida de alguém doente. E, se a resposta demorar, não me deixes perder a esperança.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Eu também te entrego as contas em cima da mesa. O trabalho que eu tenho, ou o que eu ainda procuro. As dívidas que tiram o meu sono.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Tu nunca deixaste faltar o pão de cada dia. Então eu descanso esta noite. Amanhã também vai ter o suficiente, porque tu tens cuidado de mim.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Eu vou ler e orar por ele. Às vezes, escrever já é o primeiro jeito de lançar o peso em Deus.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Agora falta pouco. Antes de eu te mostrar a outra vez em que essa palavra aparece, vamos orar pelo coração que ainda dói.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Pedro não inventou essa frase sozinho. Ela ecoa um salmo de Davi, o Salmo cinquenta e cinco. Davi o escreveu ferido por um amigo íntimo, alguém com quem ele andava na casa de Deus.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E foi dessa dor que saiu: \"Lança o teu cuidado sobre o Senhor, e ele te susterá; nunca permitirá que o justo seja abalado.\"",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, se alguém me feriu, eu te entrego essa ferida. Eu não quero levar mágoa para dentro do meu sono. Tu és o meu defensor.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se quem me decepcionou fui eu mesmo, eu te entrego também a culpa. Pedro te negou três vezes, e tu o chamaste de volta. Chama a mim também.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você está deitado agora com o peito apertado, achando que precisa dar conta de tudo sozinho, escute: você não precisa. Deus tem cuidado de você. Ele aguenta o peso que você não aguenta.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu vou te mostrar aquela palavra que eu prometi no começo. É a palavra lançar.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "No grego, a língua em que Pedro escreveu, essa palavra é epirípto. Quer dizer jogar uma coisa em cima de outra. E ela só aparece duas vezes em todo o Novo Testamento.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Uma é aqui, na carta de Pedro. A outra está no Evangelho de Lucas, capítulo dezenove. No dia em que Jesus ia entrar em Jerusalém.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Os discípulos trouxeram um jumentinho. E lançaram as suas capas em cima dele. É a mesma palavra. E então colocaram Jesus em cima, e Jesus foi levado sobre aquelas capas.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Pedro estava entre os discípulos naquele dia. E, anos depois, a mesma palavra aparece na carta dele, agora para falar da sua ansiedade.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Pense nisso. As capas lançadas não ficaram largadas no chão. Jesus se sentou em cima delas. Aquilo que foi lançado passou a carregar Jesus para dentro da cidade.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Quando você lança a sua ansiedade sobre Deus, ela não fica esquecida num canto. Ele toma conta. Ele assume o peso. E o caminho segue com ele no controle.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então, esta noite, faça como os discípulos fizeram com as capas. Jogue. Não dobre, não guarde, não fique segurando pela ponta. Lance tudo sobre ele.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora respire fundo comigo. Puxe o ar… e solte devagar. A cada vez que o ar sair, solte também um peso. Um nome. Uma conta. Uma preocupação.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça esta promessa para a noite: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\"",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Jesus disse: \"Não vos inquieteis, pois, pelo dia de amanhã, porque o dia de amanhã cuidará de si mesmo.\" O amanhã já tem dono.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Pedro, o homem que dormiu na prisão, promete no fim da carta que, depois de um pouco de sofrimento, Deus mesmo vos aperfeiçoará, confirmará, fortificará e fortalecerá.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, obrigado por cuidar de mim. Obrigado por estar acordado enquanto eu durmo. Eu lancei tudo sobre ti. Agora eu descanso.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. Aquele que abriu a prisão de Pedro está cuidando da sua casa, do seu corpo e do seu amanhã.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Escreva nos comentários: eu lanço sobre ele toda a minha ansiedade. E, se esta oração te ajudou, inscreva-se no canal para orarmos juntos toda noite.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que o Senhor te guarde esta noite e te dê descanso. Em nome de Jesus… amém.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}

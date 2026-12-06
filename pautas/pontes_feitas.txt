@@ -15,3 +15,4 @@ Até a cidade dele o rejeitou. Se te rejeitaram, ouça isto | Lucas 4:16-30 — 
 Ele fugiu de Deus. No fundo do mar, Deus ainda ouviu | Jonas 1:1–2:10 — Short "Ele fugiu de Deus. No fundo do mar, Deus ainda ouviu" (roteiros_animados/jonas_grande_peixe.json)  → roteiros_animados/oracao_noite_fugiu_de_deus_jonas2.json (03/12/2026)
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Isaías 26:3 — Paz perfeita para quem confia: mente acelerada  → roteiros_animados/oracao_noite_mente_acelerada_isaias26.json (04/12/2026)
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 56:3 — Em me vindo o temor, confiarei em ti: medo à noite  → roteiros_animados/oracao_noite_lagrimas_no_odre_salmo56.json (05/12/2026)
+(sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) 1 Pedro 5:7 — Lancem sobre Ele toda a ansiedade  → roteiros_animados/oracao_noite_lance_a_ansiedade_1pedro5.json (06/12/2026)
