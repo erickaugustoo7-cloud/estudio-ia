@@ -1,6 +1,5 @@
 # Série "As Cartas de Paulo" — ordem aprovada pelo Eric em 26/11 (consolo primeiro). Use a 1ª linha não comentada e remova-a.
-# Feitos: ep01 Filipenses (estudo_cartas_paulo_01_filipenses), ep02 Romanos 8 (estudo_cartas_paulo_02_romanos8), ep03 2 Coríntios 12 (estudo_cartas_paulo_03_graca_te_basta), ep04 2 Timóteo 4 (estudo_cartas_paulo_04_todos_me_desampararam) — ep03 e ep04 produzidos em 29/11 (validador do estudo corrigido para 10–13 min)
-05 | Efésios 6 — a armadura de Deus (Ef 6:10-18; Ef 3:20)
+# Feitos: ep01 Filipenses (estudo_cartas_paulo_01_filipenses), ep02 Romanos 8 (estudo_cartas_paulo_02_romanos8), ep03 2 Coríntios 12 (estudo_cartas_paulo_03_graca_te_basta), ep04 2 Timóteo 4 (estudo_cartas_paulo_04_todos_me_desampararam), ep05 Efésios 6 (estudo_cartas_paulo_05_armadura_acorrentado) — ep03 e ep04 produzidos em 29/11 (validador do estudo corrigido para 10–13 min)
 06 | Filemom — o escravo que fugiu e a carta que pediu perdão e segunda chance (Filemom 1-25)
 07 | 1 Coríntios 13 — o amor (1Co 13:1-13)
 08 | Romanos 12 — "transformai-vos pela renovação do vosso entendimento" (Rm 12:1-21)

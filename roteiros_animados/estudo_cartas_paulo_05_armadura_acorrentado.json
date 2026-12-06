@@ -1,0 +1,539 @@
+{
+  "titulo": "As Cartas de Paulo — Ep. 5: Efésios 6, a armadura de Deus escrita por um homem acorrentado",
+  "serie": "As Cartas de Paulo",
+  "parte": 5,
+  "titulo_youtube": "A Armadura de Deus Foi Escrita Por Um Homem Acorrentado | As Cartas de Paulo, Ep. 5",
+  "gancho_tela": "Escrita por um homem acorrentado",
+  "referencia": "Efésios 6:10-20; Efésios 3:20",
+  "tipo": "estudo",
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "cena_capa": 36,
+  "texto_capa": [
+    "A ARMADURA",
+    "DE UM",
+    "*ACORRENTADO"
+  ],
+  "selo_capa": "As Cartas de Paulo",
+  "capa_prompt": "cinematic photo of an ancient bronze legionary helmet, a large curved wooden shield and a short iron sword resting on a stone floor of a dim prison cell, a heavy iron chain lying beside them, one strong beam of golden light from a small high window on the right, the left half dark and empty for text, no people, shallow depth of field, 16:9, no signs, no writing, no logos",
+  "estilo_imagem": "cinematic real photography, warm natural light, ultra detailed, horizontal 16:9, no people, no text",
+  "prefixo_imagem": "cinematic photo:",
+  "prefixo_video": "Slow gentle cinematic motion.",
+  "epoca_imagem": "real objects and natural landscapes; no people, no modern things, no text",
+  "fonte_imagem": "cloudflare",
+  "fundo_video": "pixabay",
+  "estilo_voz": "maduro, acolhedor, firme e contemplativo, como um professor que ama a Bíblia e fala com carinho a quem está sofrendo; ritmo calmo, com pausas",
+  "legenda": "Paulo escreveu sobre a armadura de Deus preso, \"embaixador em cadeias\" (Efésios 6:20). Neste quinto episódio da série As Cartas de Paulo, estudamos Efésios 6:10-20: a carta escrita da prisão (pela tradição, em Roma, por volta de 60–62 d.C.) a uma igreja que tinha queimado seus livros de magia em Éfeso. Peça por peça — o cinto da verdade, a couraça da justiça, as sandálias da paz, o escudo da fé, o capacete da salvação, a espada do Espírito e a oração — e o que cada uma significa para quem está cansado de lutar. E, no final, de quem é, de verdade, essa armadura (Isaías 59:16-17).\n\n\"Fortalecei-vos no Senhor e na força do seu poder.\" — Efésios 6:10 (Almeida Revista e Corrigida)\n\nSe você está numa batalha, escreva \"estou de pé\" e o seu pedido nos comentários: vamos orar por você. Inscreva-se e ative o sininho para acompanhar toda a série.",
+  "hashtags": [
+    "#Efesios6",
+    "#ArmaduraDeDeus",
+    "#EstudoBiblico",
+    "#CartasDePaulo",
+    "#ApostoloPaulo"
+  ],
+  "fontes": [
+    "Efésios 6:10-21; 3:1, 3:16, 3:20 — Almeida Revista e Corrigida (conferido em bibliaonline.com.br/arc+kjv/ef/6 e /arc+isv/ef/3)",
+    "Isaías 59:14, 16-17 — Almeida Revista e Corrigida (bibliaonline.com.br/arc+kjv/is/59); Isaías 11:5 e 52:7 — cinto e pés (citados por paráfrase)",
+    "Efésios 3:1; 4:1; 6:20 — Paulo se apresenta como prisioneiro",
+    "Atos 19:19 — livros de magia queimados, 50 mil peças de prata; Atos 19:23-34 — tumulto de Demétrio e dos ourives no teatro, cerca de duas horas; Atos 20:31 — três anos em Éfeso",
+    "Atos 28:16, 20, 30 — em Roma, Paulo mora por conta própria com o soldado que o guarda, em casa alugada, preso com uma corrente (parafraseado)",
+    "Sêneca, Cartas a Lucílio 5.7 — 'a mesma corrente prende o preso e o soldado que o guarda'; Atos 12:6 — Pedro preso com cadeias entre dois soldados",
+    "Heródoto, Histórias 8.52 — flechas com estopa em chamas no cerco da Acrópole de Atenas",
+    "Grego de Efésios 6: thyreós (escudo grande, de thýra, porta); máchaira (espada curta); rhêma (palavra falada); histēmi/anthistēmi em 6:11, 13 (2x) e 14",
+    "Caligae — sandálias militares romanas com cravos de ferro na sola (Josefo, Guerra dos Judeus 6.1.8)",
+    "Mateus 4:1-11 — Jesus responde às tentações com 'Está escrito'",
+    "Templo de Ártemis em Éfeso — uma das sete maravilhas do mundo antigo",
+    "Data e local: tradição de que Efésios foi escrita na primeira prisão em Roma (c. 60–62 d.C.), levada por Tíquico (Ef 6:21-22). Parte dos estudiosos modernos discute a autoria e alguns manuscritos antigos (P46, Sinaítico, Vaticano) não trazem 'em Éfeso' em 1:1 — talvez carta circular"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "Escrita por um homem acorrentado"
+    },
+    {
+      "cena": 5,
+      "titulo": "Éfeso: magia, Ártemis e tumulto"
+    },
+    {
+      "cena": 8,
+      "titulo": "Paulo preso em Roma, ao lado de um soldado"
+    },
+    {
+      "cena": 12,
+      "titulo": "Fortalecei-vos no Senhor (Ef 6:10; 3:20)"
+    },
+    {
+      "cena": 17,
+      "titulo": "Não é contra carne e sangue (Ef 6:11-13)"
+    },
+    {
+      "cena": 22,
+      "titulo": "Cinto, couraça e sandálias (Ef 6:14-15)"
+    },
+    {
+      "cena": 27,
+      "titulo": "Escudo, capacete e espada (Ef 6:16-17)"
+    },
+    {
+      "cena": 34,
+      "titulo": "Orai em todo tempo… e por mim (Ef 6:18-20)"
+    },
+    {
+      "cena": 37,
+      "titulo": "De quem é, de verdade, essa armadura"
+    },
+    {
+      "cena": 45,
+      "titulo": "Três coisas para guardar"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 2,
+    "entrega_cena": 41,
+    "o_que": "as peças da armadura vêm de Isaías 59:16-17 (e 11:5; 52:7): é a armadura que o próprio Deus vestiu quando 'ninguém havia' para interceder — Ele lutou primeiro e agora a coloca em quem não tem forças; e Paulo repete quatro vezes a ideia de 'ficar firmes': o pedido não é vencer tudo, é ficar de pé"
+  },
+  "short_isca": {
+    "cenas": [
+      43
+    ],
+    "texto_topo": "SE AS FORÇAS ACABARAM",
+    "titulo": "Se você não tem mais forças para lutar, ouça isto 🙏",
+    "hashtags": [
+      "efesios6",
+      "armaduradedeus",
+      "estudobiblico"
+    ]
+  },
+  "cenas": [
+    {
+      "trecho": "A armadura de Deus foi escrita por um homem acorrentado. Paulo termina a carta aos Efésios dizendo: \"sou embaixador em cadeias\". E foi dali, preso, que ele mandou a igreja se vestir para a batalha.",
+      "busca_video": "iron chain",
+      "prompt_imagem": "a heavy iron chain lying on a cold stone floor lit by a single beam of golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Talvez você também esteja numa batalha que não escolheu. Um diagnóstico. Um filho longe de Deus. Uma casa onde ninguém conversa mais. Uma conta que não fecha no fim do mês. E as forças estão acabando.",
+      "busca_video": "rain stones",
+      "prompt_imagem": "heavy rain falling on dark stones at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Muita gente lê Efésios 6 como uma lista de armas para quem é forte. Mas no final deste estudo eu vou te mostrar de quem é, de verdade, essa armadura… e por que ela foi feita para quem já não aguenta lutar.",
+      "busca_video": "candle flame dark",
+      "prompt_imagem": "a single oil lamp flame glowing in a dark stone room",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Fica comigo até o fim. Porque o texto não diz o que muitos pensam, e o que ele diz de verdade é um consolo enorme para quem está cansado.",
+      "busca_video": "forest fog",
+      "prompt_imagem": "a misty forest at dawn with soft light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Este é o quinto episódio da série As Cartas de Paulo. Hoje vamos caminhar por Efésios 6, do versículo 10 ao 20, com o contexto da época, peça por peça, e o que isso significa para quem está sofrendo hoje.",
+      "busca_video": "old paper",
+      "prompt_imagem": "an old parchment letter and a reed pen on a rough wooden table in warm light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Primeiro, a cidade. Éfeso ficava na costa da atual Turquia. Era um dos maiores portos do mundo romano e tinha o templo de Ártemis, uma das sete maravilhas do mundo antigo.",
+      "busca_video": "ancient ruins",
+      "prompt_imagem": "ancient marble columns and ruins of a great temple at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Paulo viveu lá cerca de três anos. E o livro de Atos conta uma cena forte: muitos que praticavam magia trouxeram seus livros e os queimaram na frente de todos. O valor somou cinquenta mil peças de prata.",
+      "busca_video": "fire flames",
+      "prompt_imagem": "a pile of old scrolls burning in a bright fire at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Também houve um tumulto. Os artesãos que faziam pequenos templos de prata da deusa encheram o teatro da cidade gritando por horas. Os cristãos de Éfeso sabiam muito bem o que era viver no meio de uma luta espiritual.",
+      "busca_video": "ancient theater",
+      "prompt_imagem": "a vast ancient stone amphitheater on a hillside under a dramatic sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Anos depois, Paulo escreve a eles. Mas agora ele está preso. Três vezes na carta ele lembra disso: \"eu, Paulo, sou o prisioneiro de Jesus Cristo\". A tradição diz que foi em Roma, por volta do ano 60 a 62.",
+      "busca_video": "stone wall",
+      "prompt_imagem": "rough ancient stone wall with a small high window letting in light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "O livro de Atos conta como era essa prisão em Roma. Paulo podia morar por conta própria, numa casa alugada, mas sempre vigiado por um soldado. E ele mesmo diz aos líderes judeus que foram vê-lo que estava ali preso com uma corrente.",
+      "busca_video": "iron chain",
+      "prompt_imagem": "an iron chain fastened to a ring in an ancient stone wall",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "O filósofo romano Sêneca, que viveu nessa mesma época, descreve o costume: a mesma corrente prendia o preso e o soldado que o guardava. Se este estudo está te ajudando, inscreva-se no canal e ative o sininho para acompanhar a série.",
+      "busca_video": "old paper",
+      "prompt_imagem": "an old scroll unrolled beside a clay oil lamp on a wooden table",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Imagine a cena. Dia após dia, Paulo olha para o cinto, a couraça, o escudo e a espada de um soldado romano a poucos passos dele. Muitos estudiosos acham que essa imagem estava diante dos seus olhos quando ele escreveu.",
+      "busca_video": "candle flame",
+      "prompt_imagem": "an ancient bronze legionary helmet and a short iron sword resting on a stone ledge in warm lamplight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Mas espere. Antes do capítulo 6, Paulo passou três capítulos dizendo quem você é em Cristo. Escolhido, perdoado, amado. Só depois ele fala de luta. Primeiro a identidade, depois a batalha.",
+      "busca_video": "sunrise mountains",
+      "prompt_imagem": "golden sunrise over quiet mountains",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas"
+    },
+    {
+      "trecho": "E então vem o versículo 10: \"No demais, irmãos meus, fortalecei-vos no Senhor e na força do seu poder\". Repare: Paulo não diz \"sejam fortes\". Ele diz: busquem força no Senhor. A força vem de fora de você.",
+      "busca_video": "sunlight clouds",
+      "prompt_imagem": "sun rays breaking through heavy clouds over a valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas"
+    },
+    {
+      "trecho": "No capítulo 3, ele já tinha orado por isso, pedindo que fossem \"corroborados com poder pelo seu Espírito no homem interior\". Corroborados quer dizer fortalecidos por dentro, lá onde ninguém vê.",
+      "busca_video": "river light",
+      "prompt_imagem": "a calm river reflecting soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas"
+    },
+    {
+      "trecho": "E fechou essa oração com uma das frases mais bonitas da carta: \"àquele que é poderoso para fazer tudo muito mais abundantemente além daquilo que pedimos ou pensamos, segundo o poder que em nós opera\".",
+      "busca_video": "waterfall",
+      "prompt_imagem": "a powerful waterfall in a green canyon with mist and light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Se você está fraco hoje, guarde isso. O poder não depende do tamanho da sua fé nesta manhã. Depende de quem opera em você.",
+      "busca_video": "sunrise sea",
+      "prompt_imagem": "sunrise over a calm sea with golden light on the water",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Versículo 11: \"Revesti-vos de toda a armadura de Deus, para que possais estar firmes contra as astutas ciladas do diabo\". Cilada é emboscada. O ataque raramente vem de frente; vem no cansaço, na madrugada, na solidão.",
+      "busca_video": "dark forest",
+      "prompt_imagem": "a dark forest path at night with faint moonlight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Versículo 12: \"não temos que lutar contra carne e sangue, mas, sim, contra os principados, contra as potestades\". Para os efésios, que tinham queimado seus livros de magia, isso não era teoria.",
+      "busca_video": "storm clouds",
+      "prompt_imagem": "dark storm clouds rolling over a wild sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E aqui há um consolo escondido. A pessoa que te feriu não é o seu inimigo final. O marido frio, o chefe injusto, o parente que falou mal de você… a batalha é maior do que eles. E Deus está nela com você.",
+      "busca_video": "rain leaves",
+      "prompt_imagem": "gentle rain falling on green leaves",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Versículo 13: \"para que possais resistir no dia mau e, havendo feito tudo, ficar firmes\". Paulo não promete que o dia mau não vem. Ele diz: quando vier, você vai continuar de pé.",
+      "busca_video": "stormy sea rocks",
+      "prompt_imagem": "waves crashing against a solid rock on the coast",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas"
+    },
+    {
+      "trecho": "E guarde esta palavra: firmes. Ela vai voltar. Paulo vai repetir essa ideia de propósito… e ela faz parte do que eu vou te mostrar no final.",
+      "busca_video": "candle flame dark",
+      "prompt_imagem": "a single oil lamp flame glowing in a dark stone room",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Agora, as peças. Versículo 14: \"Estai, pois, firmes, tendo cingidos os vossos lombos com a verdade\". O soldado usava um cinto largo de couro. Era nele que se prendia a roupa e se pendurava a espada.",
+      "busca_video": "leather texture",
+      "prompt_imagem": "a wide ancient leather military belt with bronze fittings on a wooden bench",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Sem o cinto, todo o resto ficava solto. A verdade é isso: a primeira coisa que segura a sua vida. Não fingir que está tudo bem. Dizer a Deus a verdade sobre o que você sente.",
+      "busca_video": "leather texture",
+      "prompt_imagem": "an old leather belt and a folded linen cloth on a stone table",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Depois, \"vestida a couraça da justiça\". A couraça protegia o peito, onde estão o coração e os pulmões. A justiça aqui não é a sua perfeição. É a justiça que Deus te dá em Cristo, para a culpa não te atingir no coração.",
+      "busca_video": "metal armor",
+      "prompt_imagem": "an ancient bronze breastplate resting on a wooden stand in warm light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Versículo 15: \"calçados os pés na preparação do evangelho da paz\". O soldado romano usava sandálias com cravos de ferro na sola. Elas firmavam o pé no chão para ele não escorregar.",
+      "busca_video": "stone path",
+      "prompt_imagem": "worn ancient hobnailed leather sandals on a stone pavement",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E Paulo ecoa o profeta Isaías: os pés do que anuncia as boas-novas, que faz ouvir a paz. A paz de Deus é o chão firme debaixo dos seus pés quando tudo ao redor treme.",
+      "busca_video": "mountain path",
+      "prompt_imagem": "a path over green mountains at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Versículo 16: \"tomando sobretudo o escudo da fé, com o qual podereis apagar todos os dardos inflamados do maligno\". A palavra grega para escudo vem de \"porta\". Era o escudo grande, que cobria quase o corpo inteiro.",
+      "busca_video": "wooden door",
+      "prompt_imagem": "a large curved wooden shield covered in leather leaning against an ancient stone wall",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E os dardos inflamados eram reais. O historiador grego Heródoto conta que soldados atiravam flechas com estopa em chamas. Elas acertavam o alvo e o fogo se espalhava.",
+      "busca_video": "fire flames",
+      "prompt_imagem": "small flames burning on a dark stone ground at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Você conhece esses dardos. O pensamento que chega às três da manhã: \"Deus te esqueceu\". \"Você não tem jeito\". \"Seu filho não volta\". A fé é o escudo que apaga essas flechas antes que o fogo se espalhe.",
+      "busca_video": "night stars",
+      "prompt_imagem": "a quiet starry night sky over dark hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Versículo 17: \"Tomai também o capacete da salvação\". O capacete protegia a cabeça, a mente. Quando a ansiedade não deixa você pensar direito, a certeza de que você é salvo guarda os seus pensamentos.",
+      "busca_video": "bronze helmet",
+      "prompt_imagem": "an ancient bronze helmet on a stone ledge lit by a beam of light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "\"E a espada do Espírito, que é a palavra de Deus\". Era a espada curta do soldado, para o combate de perto. E a palavra grega aqui fala da palavra dita, falada em voz alta.",
+      "busca_video": "sword",
+      "prompt_imagem": "a short ancient iron sword lying on an old wooden table",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Foi assim que Jesus venceu no deserto. A cada tentação, ele respondeu: \"Está escrito\". Você não precisa decorar a Bíblia inteira. Precisa de um versículo verdadeiro, dito na hora certa.",
+      "busca_video": "desert dunes",
+      "prompt_imagem": "a vast desert with sand dunes at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Repare numa coisa: quase todas as peças são de proteção. Só uma é de ataque. A armadura de Deus foi feita para te manter de pé.",
+      "busca_video": "stone wall",
+      "prompt_imagem": "an ancient bronze shield, helmet and sword resting together against a stone wall in golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E então Paulo acrescenta algo que nenhum soldado vestia. Versículo 18: \"orando em todo tempo com toda oração e súplica no Espírito\". A oração é o que liga todas as peças.",
+      "busca_video": "candle flame",
+      "prompt_imagem": "a small clay oil lamp burning at night beside an open scroll",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que ama a Bíblia: calmo, firme e acolhedor, com pausas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E ele termina pedindo: \"e por mim\". O apóstolo, preso, pede oração. Ele não se faz de forte. Pedir oração não é fraqueza; é parte da armadura.",
+      "busca_video": "iron chain",
+      "prompt_imagem": "an iron chain and a rolled scroll on a wooden bench in a dim room",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Versículo 20: \"pelo qual sou embaixador em cadeias\". Embaixador é quem fala em nome de um rei. E Paulo fala em nome do Rei dos reis… com uma corrente presa a ele.",
+      "busca_video": "iron chain",
+      "prompt_imagem": "an iron chain lying on a stone floor beside a parchment letter in a beam of light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "A carta foi levada por \"Tíquico, irmão amado e fiel ministro do Senhor\". E agora, como prometido, vamos à pergunta do começo: de quem é, de verdade, essa armadura?",
+      "busca_video": "ancient road",
+      "prompt_imagem": "an ancient stone road between olive trees at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Paulo não tirou essas peças só do soldado ao seu lado. O cinto da verdade, a couraça da justiça, o capacete da salvação e os pés da paz vêm do profeta Isaías. No capítulo 59, ele descreve um tempo em que \"a verdade anda tropeçando pelas ruas\".",
+      "busca_video": "old paper",
+      "prompt_imagem": "an ancient scroll open on a stone table in soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E diz: \"E viu que ninguém havia e maravilhou-se de que não houvesse um intercessor\". Ninguém para socorrer. Ninguém para intervir. Talvez seja assim que você se sente hoje.",
+      "busca_video": "lonely hill",
+      "prompt_imagem": "a lonely hill under a grey sky at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E o que Deus faz? \"Se revestiu de justiça, como de uma couraça, e pôs o elmo da salvação na sua cabeça\". Quem veste a couraça e o capacete em Isaías é o próprio Senhor.",
+      "busca_video": "sunrise light",
+      "prompt_imagem": "brilliant golden sunrise light bursting over mountains",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Entendeu? A armadura de Deus não é chamada assim só porque Deus a dá. É a armadura que o próprio Deus vestiu quando ninguém mais podia lutar. Ele lutou primeiro. E agora Ele coloca essa armadura em você.",
+      "busca_video": "sun rays",
+      "prompt_imagem": "sun rays through clouds over a calm sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E lembra da palavra firmes? No grego, Paulo usa a mesma palavra quatro vezes nesses versículos: estar firmes, resistir, ficar firmes, estai firmes. Ele não pede que você vença tudo hoje. Pede que você fique de pé.",
+      "busca_video": "rock sea",
+      "prompt_imagem": "a solid rock standing in the sea as waves break around it",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Se você não tem mais forças para lutar, ouça: Deus não te pediu para vencer tudo hoje. Ele te pediu para ficar de pé. E a armadura que você veste é a dele.",
+      "busca_video": "sunrise field",
+      "prompt_imagem": "a field of flowers glowing in the first light of sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Paulo sabia disso por experiência. Ele não estava num palácio. Estava acorrentado. E dali escreveu que somos fortes na força do poder de Deus, não na nossa.",
+      "busca_video": "iron chain",
+      "prompt_imagem": "a broken iron chain on a stone floor in warm morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Então, para hoje, guarde três coisas. Primeira: a sua força vem do Senhor, e Ele pode fazer muito mais do que você pede ou pensa.",
+      "busca_video": "river",
+      "prompt_imagem": "a gentle river flowing through a green valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Segunda: a pessoa que te feriu não é o seu inimigo final. Vista a verdade, a justiça de Cristo, a paz, a fé, a salvação e a palavra, e ore em todo tempo.",
+      "busca_video": "lake mountains",
+      "prompt_imagem": "a calm lake reflecting mountains at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Terceira: no dia mau, o seu trabalho é ficar de pé. A luta maior o Senhor já lutou, vestido com a mesma armadura que agora está em você.",
+      "busca_video": "sunset sea",
+      "prompt_imagem": "a peaceful sea at sunset with golden reflections",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Se você está numa batalha agora, escreva nos comentários \"estou de pé\" e o seu pedido. Vamos orar por você. E se este estudo te fortaleceu, inscreva-se no canal para acompanhar a série As Cartas de Paulo.",
+      "busca_video": "candle flame",
+      "prompt_imagem": "a single oil lamp glowing beside an open scroll at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave",
+      "sem_banco": true
+    },
+    {
+      "trecho": "No próximo episódio, uma carta curtinha sobre um escravo que fugiu e um pedido de perdão. Que o Senhor te fortaleça na força do seu poder. Fique firme. Você não está lutando sozinho. Amém.",
+      "busca_video": "sunrise clouds",
+      "prompt_imagem": "golden sunrise above soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    }
+  ]
+}
