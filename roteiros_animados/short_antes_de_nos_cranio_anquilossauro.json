@@ -1,0 +1,110 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Só existem 4 crânios deste dinossauro no mundo",
+  "gancho_tela": "SÓ EXISTEM 4 CRÂNIOS DESTE DINOSSAURO NO MUNDO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous wilderness 67 million years ago: warm river floodplain, ferns, magnolias, tall conifers, misty swamps; the dinosaurs alone in untouched nature, nothing modern, no buildings, no roads, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Só existem quatro crânios deste dinossauro no mundo.",
+      "prompt_imagem": "Ankylosaurus, huge low and wide four-legged armored dinosaur, broad flat triangular head with short horns at the back corners, back covered in rows of oval bony plates and short spikes, heavy round bony club at the tip of the tail, swinging the tail club, dust flying, dramatic low angle, misty fern forest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E um dos mais completos acaba de chegar ao Museu Smithsonian, nos Estados Unidos.",
+      "prompt_imagem": "fossil skull of an armored dinosaur, broad flat triangular skull covered in bony armor with short horns at the back corners, museum specimen on dark background, dramatic spotlight",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Ankylosaurus skull"
+    },
+    {
+      "trecho": "É o Anquilossauro: mais de seis metros, mais de cinco toneladas, coberto de placas de osso.",
+      "prompt_imagem": "Ankylosaurus, huge low and wide four-legged armored dinosaur, broad flat head with short horns at the back corners, back covered in rows of oval bony plates and short spikes, heavy bony club at the tip of the tail, full body side view, walking through ferns along a river, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E na ponta da cauda, uma clava de osso maciço contra predadores.",
+      "prompt_imagem": "close-up of the tail of an Ankylosaurus armored dinosaur, thick tail lined with bony plates ending in a heavy round two-lobed bony club, raised in the air, dust, dramatic side light, fern forest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele viveu há sessenta e sete milhões de anos, ao lado do Tiranossauro.",
+      "prompt_imagem": "Ankylosaurus, huge low wide armored dinosaur with bony plates and a tail club, facing a Tyrannosaurus rex, large bipedal theropod dinosaur with a massive head and tiny two-fingered arms, standoff on a misty Cretaceous floodplain, wide shot, dramatic light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Em 2024, um caçador de fósseis achou o crânio saindo de um paredão em Montana.",
+      "prompt_imagem": "eroded layered grey and tan badlands rock walls and buttes under a big blue sky in Montana, dry grass, warm afternoon light, no buildings, no roads",
+      "busca_video": "badlands",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "De cabeça para baixo, com a armadura ainda inteira.",
+      "prompt_imagem": "large fossil skull of an armored dinosaur lying upside down partly embedded in grey sandstone, bony armor plates on top of the head still intact, macro photo, dramatic side light",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Ankylosaurus fossil"
+    },
+    {
+      "trecho": "E ele guarda um mistério: as narinas apontavam para baixo, em canais tortuosos.",
+      "prompt_imagem": "extreme close-up of the broad flat armored head of an Ankylosaurus dinosaur, bulbous snout with nostrils facing downward, rough bony armor tiles on the head, small eye, cool morning mist, side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Alguns cientistas acham que eles umedeciam o ar respirado, algo raro nos répteis.",
+      "prompt_imagem": "Ankylosaurus, low wide armored dinosaur with bony plates and a tail club, breathing visible warm vapor from its snout in a cold misty swamp at dawn, soft light, ferns",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O mundo antes dos dinossauros está no canal.",
+      "prompt_imagem": "Ankylosaurus, huge low and wide four-legged armored dinosaur, back covered in bony plates and short spikes, heavy bony tail club, walking along a river at sunset among ferns and tall conifers, full body side view, glowing sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E lembre: só existem quatro crânios deste dinossauro no mundo.",
+      "prompt_imagem": "Ankylosaurus, huge low and wide four-legged armored dinosaur, broad flat triangular head with short horns at the back corners, bony armor plates, head-on view, low angle, dramatic storm light, misty forest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Só quatro crânios de Anquilossauro foram encontrados desde que a espécie foi descrita, em 1906 — e um dos mais completos acaba de entrar para o acervo do Museu Nacional de História Natural do Smithsonian, em Washington. O crânio foi achado em 2024 pelo caçador de fósseis Clayton Phipps e sua equipe na Formação Hell Creek, em Montana: saía de um paredão de cabeça para baixo, com a armadura da cabeça intacta. O Anquilossauro viveu há cerca de 67 milhões de anos, ao lado do Tiranossauro, passava de 6 metros e 5 toneladas e tinha uma clava de osso na cauda. As narinas dele apontavam para baixo e levavam a canais tortuosos — alguns cientistas acham que serviam para umedecer o ar respirado. O fóssil fica exposto no FossiLab do museu de 18 de dezembro de 2026 a 3 de janeiro de 2027. O mundo antes dos dinossauros está no documentário completo do canal.\n\nQual dinossauro você queria ver no próximo vídeo? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#préhistória",
+    "#anquilossauro",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Popular Science, 02/12/2026 (corrigido em 03/12) — 'Spiky, intact Ankylosaurus skull headed to the Smithsonian' (Andrew Paul): quatro crânios de Ankylosaurus desde 1906; localizado em 2024 por Clayton Phipps, Hell Creek, Montana; USNM PAL 805000; adultos com mais de 20 pés e mais de 5 toneladas; viveu há mais de 67 milhões de anos; narinas voltadas para baixo e canais nasais tortuosos que podem ter umedecido o ar; citações de Matthew Carrano: https://www.popsci.com/science/ankylosaurus-skull-smithsonian/",
+    "LiveNOW FOX, 04/12/2026 — 'Smithsonian to display rare armored dinosaur skull found in Montana': 'um de apenas quatro já descobertos', achado em 2024 saindo de cabeça para baixo de um paredão de pedreira com a armadura intacta; doação de Eric e Wendy Schmidt; FossiLab de 18/12/2026 a 03/01/2027: https://www.livenowfox.com/news/smithsonian-rare-ankylosaurus-skull-montana-display",
+    "Nature World News, 03/12/2026 — anúncio do Smithsonian de 02/12/2026: https://www.natureworldnews.com/articles/74222/20261203/smithsonian-acquires-rare-nearly-complete-ankylosaurus-skull-montanas-hell-creek-formation.htm",
+    "Smithsonian Newsdesk: https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived"
+  ]
+}
