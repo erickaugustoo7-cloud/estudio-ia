@@ -1,159 +1,151 @@
-# Radar — 29/11/2026
+# Radar — 06/12/2026
 
-Fonte principal: YouTube Shorts mais vistos dos últimos 7 dias (API oficial, região BR) — 195 vídeos no
-nicho de fé e 120 em curiosidades/espaço. Analisados só os em português e dentro do nicho; vídeos
-estrangeiros citados apenas como referência de formato. É um espelho do que viraliza no TikTok no mesmo
-nicho — não são dados do TikTok.
-Complemento: busca na web (Advento começou hoje 29/11; Natal; Geminídeas 13–14/12; Webb, Artemis III, fósseis e
-arqueologia da semana), pesquisa de nicho do Antes de Nós (workflow pesquisa-nicho, 90 dias) e `dados/metricas/`
-(sem prints novos do Eric).
+Fonte principal: YouTube Shorts mais vistos dos últimos 7 dias (API oficial, região BR) — 120 vídeos no nicho de fé
+(75 em português) e 120 em curiosidades/espaço (36 em português, a maioria "como funciona" fora do nicho). Analisados só
+os em português e dentro do nicho; vídeos estrangeiros citados apenas como referência de formato. É um espelho do que
+viraliza no TikTok no mesmo nicho — não são dados do TikTok.
+Complemento: busca na web (Advento/Natal; Geminídeas 14/12; superlua 23/12; ISS, Starship; fósseis e arqueologia da
+semana), pesquisa de nicho do Antes de Nós (workflow `pesquisa-nicho`, 90 dias) e `dados/metricas/` (sem prints novos do Eric).
 
-**Canal (YouTube, 29/11):** 114 inscritos (eram 92 em 22/11), 15,7 mil views totais.
+**Métricas (`dados/metricas/ultimo_resumo.txt`, 06/12):** 194 inscritos, 24,1 mil views, 116 vídeos (26 longos, 90 Shorts);
++14 inscritos e +2.457 views no último dia. Top 3: "O diabo citou o Salmo 91 para Jesus" (1.396), "O pão dos pobres nas
+mãos de Jesus" (1.213), "Eles veem você orar" (1.206). Novo: "Se você se afastou de Deus e acha que é tarde demais" (740 em 1 dia).
 
 ---
 
 ## Mensageiro de Fé
 
 ### Em alta
-1. **"Mensagem de fé" com pedido de Amém e muitíssimos comentários** — o maior volume de comentários da semana, mas quase tudo voltado a mulheres e com "clique no link" (funil).
-   - "Mensagem de Fé e Esperança 🙏" (Palavra e Fé) — **2,0 mi**, **17,3 mil coment.**, 172 s — https://www.youtube.com/shorts/dubKbzZHk0A ("Uma mulher que caminha com Deus… ofereça um Amém")
-   - A Graça de Deus (só hashtags) — 1,06 mi, 8,8 mil coment., 92 s — https://www.youtube.com/shorts/YfezkCeFmAk
-   - Adaptar ao homem: "Um homem que anda com Deus pode cair, mas não fica no chão. Se você é esse homem, escreva Amém."
-2. **Curiosidade bíblica com mapa/rota** voltou a subir.
-   - "Por que Moisés e seu povo levaram 40 anos no deserto?" — **554 mil**, 163 s — https://www.youtube.com/shorts/UPGMyAMJ_k0 (rota do Êxodo no mapa)
-   - "Jezabel se arrumou para morrer" — 125 mil, 120 s — https://www.youtube.com/shorts/7rmQTfdL4e4
-3. **Perguntas de doutrina simples ("quem é Deus, quem é Jesus")** com criança/famoso.
-   - "Filha de Kaká pergunta qual a diferença entre Deus e Jesus" — 399 mil, 56 s — https://www.youtube.com/shorts/lBPM1HvGTao
-   - "Quem criou Deus? Uma criança respondeu assim" — 285 mil, 843 coment., 90 s — https://www.youtube.com/shorts/0rLpSjOMeAg
-4. **Recado curtíssimo (12–16 s)** segue forte.
-   - "Deus tem um recado para você! 🙏" — 579 mil, 2,9 mil coment., 16 s — https://www.youtube.com/shorts/d3RXk1cS56A
-   - "SIGA EM FRENTE, TENHA FÉ EM DEUS!" — 399 mil, 12 s — https://www.youtube.com/shorts/950htm2QNhg
-5. **Momento de Jesus explicado ("por que Jesus fez/demorou…")**.
-   - "Por que Jesus demorou com a filha de Jairo? | Marcos 5" — 116 mil, 802 coment., 175 s — https://www.youtube.com/shorts/RaXiqbLLN8k (já temos `talita_cumi`)
-   - Ficção/alegoria: "Nesse mundo, todo versículo que você sabe de cor aparece no seu braço" — 186 mil, 164 s — https://www.youtube.com/shorts/0HgsWPu_t64
-6. **Época:** Advento começou hoje (29/11) e o Natal entra na busca nas próximas semanas — hora de cenas do nascimento de Jesus contadas pelo lado dos homens (José, pastores, Simeão).
+1. **Mártires: "preferiram morrer a negar Jesus"** — o maior vídeo em português da semana, voltado a homens (coragem, firmeza).
+   - "Eles preferiram morrer a negar Jesus 🙏" (Investiga, Pinhel!) — **4,2 mi**, **3,3 mil coment.**, 80 s — https://www.youtube.com/shorts/ZcUb1ko9qDE
+2. **The Chosen: Crucificação** — o trailer dublado chegou a **4,05 mi** (Sony Pictures Brasil, 139 s) — https://www.youtube.com/shorts/lhFw8tqeEeE. A cruz e a Paixão estão na cabeça do público (não usar cenas do filme; contar a cena pelos Evangelhos).
+3. **Oração longa (130–160 s) com pedido nos comentários** — continua campeã de comentários.
+   - "Poderosa oração do Salmo 91 para quebrar todas as amarras" (Bispo Bruno Leonardo) — 5 reposts entre **178 mil e 354 mil**, ~2 mil coment. cada, 134 s — https://www.youtube.com/shorts/lqXtbf6fcvM
+   - "🙏 Uma oração que você precisa fazer hoje" — 301 mil, **4,6 mil coment.**, 158 s — https://www.youtube.com/shorts/ZnDvd7BUqUk
+4. **Recado curtíssimo (6–18 s)** segue firme.
+   - "A oração dela vai quebrar seu coração 💔" — 531 mil, 16 s — https://www.youtube.com/shorts/k9f4nlBHpnw
+   - "Coisas que você nunca deve dizer na oração 😳" — 124 mil, 1 mil coment., 18 s — https://www.youtube.com/shorts/cIIF1mVlu_8
+5. **Curiosidade "por que Jesus…"** (o nosso formato), em volume menor.
+   - "Por que Jesus jantava deitado?" — 60 mil, 160 s — https://www.youtube.com/shorts/Ipcj_sJBNXQ
+   - "Por que Jesus não foi à casa do oficial do rei? | João 4" — 56 mil, 877 coment., 170 s — https://www.youtube.com/shorts/vjuJu98GdVU (já temos `oficial_filho_vive`)
+6. **Natal entrando:** "Mother Mary and Baby Jesus Under the Stars" — **6,0 mi** (inglês, 11 s) — https://www.youtube.com/shorts/WMUWl9fDLYI. Nada equivalente forte em português ainda.
 
 ### Ganchos que estão funcionando (adaptados ao canal)
-- "Um homem que anda com Deus pode cair. Mas não fica no chão. Escreva Amém se esse homem é você."
-- "Israel levou 40 anos no deserto. Jesus passou 40 dias — e venceu com três frases."
-- "Os primeiros a saber do nascimento de Jesus estavam trabalhando no turno da noite."
-- "Ele esperou a vida inteira por um único momento: segurar Jesus no colo."
-- "Qual a diferença entre Deus e Jesus? Jesus mesmo respondeu numa frase." (curto)
+- "Ele podia salvar a própria vida com uma frase: 'eu não conheço Jesus'. Não disse."
+- "Pedro negou Jesus três vezes. Anos depois, morreu sem negar nenhuma. Jesus tinha avisado."
+- "Eles viajaram meses atrás de uma estrela — para se ajoelhar diante de um bebê."
+- "O Rei do universo nasceu onde ninguém quis dar lugar."
+- "Se você é homem e ainda não falou com Deus hoje, fique 15 segundos." (curto)
 
 ### Duração e formato
-- Entre os 30 mais vistos em português, 15 têm ≤ 20 s (muitos são spam indiano "jesus oraçãoforte #gaming" de 16 s — ignorados) e 12 têm ≥ 60 s; os que mais geram comentários têm **90–175 s**.
-- Recomendação: longos de **90–120 s** (cena de Jesus + recado para o homem + pedido de "Amém" nos comentários) e curtos de **10–15 s** (frase de Jesus + pergunta direta).
+- Entre os 30 mais vistos em português: mediana **~94 s**; 17 têm ≥ 60 s, só 4 ≤ 20 s. Os que mais geram comentários têm **130–160 s**.
+- Recomendação: longos de **80–120 s** (cena de Jesus + coragem/firmeza + "escreva Amém") e curtos de **10–15 s**.
 
 ### Evitar
-- "Clique no link da minha página / me chame no privado" (funis de golpe ou venda) — não imitar o CTA.
-- Notícias de visões/profecias (g1: "Papa Francisco relata visões de Jesus e do diabo", 594 mil), "Palavra profética [data]", "A besta é o 666".
-- Spam "jesus oraçãoforte #gaming #usa" (16 s, Índia) e "POWER OF JESUS" — dominam o topo bruto, não são nicho.
-- Debate "música gospel ou Palavra?" (1,2 mi) — polêmico, fora da linha do canal.
+- "Palavra profética [data]" (Vinicius Iracet, 70–85 mil cada), "Homem fica endemoniado durante oração", visões/profecias.
+- "Clique no link da minha página" (Palavra e Fé, "Procurando quem espera o retorno do Senhor" com 29 mil coment.) — funil, não imitar.
+- Spam "POWER OF JESUS #gaming" e "jesus oraçãoforte" (Índia) — dominam o topo bruto, fora do nicho.
+- Cenas/trechos de The Chosen (direitos autorais).
 
-### O que perdeu força desde 22/11
-- Salmo 91 falado por pastor saiu do topo; "irmão mais velho / religioso por fora" não reapareceu.
-- História narrada de bondade ("novela", 2,4 mi em 22/11) não apareceu nesta coleta.
-- Oração para a casa/filhos caiu; subiu o "recado + Amém".
+### O que perdeu força desde 29/11
+- "Mensagem de fé + Amém" caiu de 2,0 mi para ~118 mil; curiosidade com mapa (Moisés 40 anos) saiu do topo; perguntas de criança sobre Deus sumiram.
+- Subiram mártires/coragem, oração longa do Salmo 91 e o tema da crucificação (The Chosen).
 
 ### 5 pautas sugeridas (adicionadas à fila)
-1. Os pastores de Belém: os primeiros a saber do nascimento de Jesus eram homens simples no turno da noite (Lucas 2:8-20) — Advento/Natal
-2. Simeão esperou a vida inteira e, já velho, segurou o menino Jesus no colo: "agora posso partir em paz" (Lucas 2:25-35) — Advento/Natal
-3. José acordou e obedeceu: o carpinteiro que aceitou criar o Filho de Deus e fugiu à noite para o Egito para protegê-lo (Mateus 1:18-25; 2:13-15) — o pai que protege
-4. 40 anos no deserto × 40 dias no deserto: Israel caiu, Jesus venceu respondendo com Deuteronômio (Mateus 4:1-11; Deut 8:2-3) — curiosidade com mapa, sem repetir o roteiro do Salmo 91
-5. Curto 10–15 s: "Quem me vê, vê o Pai" — Filipe pediu para ver Deus, e Jesus respondeu (João 14:8-9). Você já olhou para Jesus hoje?
+1. Estêvão, o primeiro a morrer por Jesus: no fim, viu os céus abertos e Jesus de pé, e perdoou quem o apedrejava (Atos 7:54-60) — mártires em alta
+2. Pedro negou três vezes, mas morreu sem negar: Jesus avisou na praia "outro te levará para onde não queres" (João 21:18-19) — coragem do homem que caiu e se levantou
+3. Os magos viajaram meses seguindo uma estrela para se ajoelhar diante de um menino — e voltaram por outro caminho (Mateus 2:1-12) — Natal
+4. Não havia lugar na hospedaria: o Rei nasceu onde ninguém deu lugar — e hoje bate à sua porta (Lucas 2:7; Apocalipse 3:20) — Natal
+5. Curto 10–15 s: "Emanuel — Deus conosco" (Mateus 1:23). Se este fim de ano está pesado, você não está sozinho.
 
 ---
 
 ## Curioso
 
 ### Em alta
-1. **Ranking de planetas extremos** — "4 PLANETAS MAIS MORTAIS DO UNIVERSO" — **879 mil**, **7,2 mil coment.**, 60 s — https://www.youtube.com/shorts/9P6J9DCCKco (pergunta "você teria coragem?" puxa comentários)
-2. **Asteroide Apófis / ameaça do céu** — "Apofis: o asteroide da sexta-feira 13" — **689 mil**, 67 s — https://www.youtube.com/shorts/nzFBak_TKr0 ; "Os asteroides que podem acabar com a vida na Terra" (Sacani) — 105 mil. Apófis passa a ~32 mil km da Terra em **13/04/2029 (sexta-feira)**, mais perto que satélites geoestacionários.
-3. **Tempestade solar** — "uma tempestade solar vai atingir a terra" — 439 mil, 70 s — https://www.youtube.com/shorts/NlJVhsBwctM
-4. **Luz e tempo ("olhar o céu é olhar o passado")** — "Por que a luz NUNCA vai dar a volta no universo?" — 368 mil, 81 s — https://www.youtube.com/shorts/obd8TeWw4Ck ; "Você está olhando para o PASSADO" (Clóvis de Barros) — 101 mil — https://www.youtube.com/shorts/56kl9Kq3WcE
-5. **Série "Como ir até…" (Lua, Júpiter, buraco negro)** — "Como ir até a Lua?" — 487 mil, 51 s — https://www.youtube.com/shorts/3s5LjgxFBlY ; mesma série 89–90 mil.
-6. **Lacuna em português:** "The Nail That Climbed Back Out of Mars" (a "toupeira" da sonda InSight) — **3,9 mi** em inglês, 84 s — https://www.youtube.com/shorts/FITavGtKB0s — nada equivalente em português.
-   Notícias: Webb achou uma galáxia quase "pura" de ~13 bilhões de anos (ScienceDaily 26/11); astronautas do Artemis III conheceram a nave (27/11); Cygnus XL lançada à ISS. Próximo: **Geminídeas 13–14/12** (já temos `geminideas_asteroide` — publicar na semana do pico).
+1. **O fim do Sol / do universo** — "O Sol vai MORRER? 🥲☀️" (Seu Universo) — **1,09 mi**, 42 s — https://www.youtube.com/shorts/ljz4MlGR5mw (formato meme, mas o tema puxa).
+2. **História humana no espaço** — "Esse cosmonauta PERDEU O PAÍS" (Krikalev, URSS acabou enquanto ele estava em órbita) — **612 mil**, 75 s — https://www.youtube.com/shorts/ERcDWSKzZrU ; inglês: "The Last Goodbye of NASA's Mars Rover Opportunity" — 535 mil — https://www.youtube.com/shorts/mK3_nS0wYwc
+3. **Comparação de planetas** — "Merging planets from the lightest to the densest" — **3,0 mi** (inglês, 47 s) — https://www.youtube.com/shorts/Oz46ie9eI7A ; "How Old Are You On Each Planet?" (Cleo Abram) — 802 mil — https://www.youtube.com/shorts/d2jE022Zg6M
+4. **Defesa da Terra / asteroides** — "NASA Just Proved We Can Defend Earth" (DART) — **1,26 mi**, 125 s — https://www.youtube.com/shorts/GNroFCDkspY (combina com Apófis, já feito)
+5. **Mergulho em Júpiter / buracos negros** — "A one-way trip into Jupiter" — 1,75 mi (hindi/inglês), 107 s — https://www.youtube.com/shorts/B8SZj0bLdqc ; "O buraco negro mais perto da Terra" — 251 mil, 84 s — https://www.youtube.com/shorts/WK7haBsEvrA
+6. **Céu de dezembro** — "Eventos astronómicos de diciembre 2026: Gemínidas, superluna y planetas" — **1,14 mi** (espanhol) — https://www.youtube.com/shorts/TQKT1YWw0iM ; "Superluna de Navidad 2026: la más grande en 9 años" — 362 mil — https://www.youtube.com/shorts/LNH_RRMTAeM. Fatos: Geminídeas pico 14/12 (até ~150/h, Lua fina favorece); **superlua 23/12 às 22h28 (Brasília)**, a maior de 2026 e a mais próxima desde 2018 (~356.740 km). Notícias: Cygnus XL capturada pela ISS em 1º/12; Starship voo 16 previsto para meados de dezembro.
 
 ### Ganchos que estão funcionando
-- "Em qual desses planetas você morreria mais rápido?"
-- "Em 13 de abril de 2029, uma sexta-feira, um asteroide do tamanho de 3 campos de futebol vai passar mais perto que os satélites de TV."
-- "A NASA mandou um 'prego' martelar Marte. Ele saiu de volta."
-- "Se o Sol mandasse hoje a tempestade de 1859, o que acontecia com seu celular?"
-- "A estrela que você está vendo agora pode nem existir mais."
+- "Ele subiu ao espaço pela União Soviética. Quando voltou, a União Soviética não existia mais."
+- "Na véspera de Natal, a Lua vai estar mais perto do que em qualquer noite desde 2018."
+- "A NASA jogou uma nave contra um asteroide de propósito. E funcionou."
+- "Se você pulasse dentro de Júpiter, quanto tempo duraria?"
+- "Você tem 30 anos na Terra. Em Mercúrio, teria quantos?"
 
 ### Duração e formato
-- Mediana dos 30 mais vistos em português/espanhol no nicho: **~58 s** (era ~75 s); 15 de 30 ≥ 60 s, só 3 ≤ 20 s.
-- Manter **55–75 s**; ranking/lista curta (3–4 itens) e pergunta ao espectador no início para puxar comentários.
+- Mediana dos 30 mais vistos em português: **~68 s** (20 de 30 ≥ 60 s). Manter **55–75 s**, com pergunta ao espectador no início.
 
 ### Evitar
-- "Como funciona" fora do nicho (gôndola de fachada, poste, aeroporto, zíper, VAR) — domina a busca, não é espaço.
-- Tom de pânico sem dado ("vai atingir a Terra", "vai acabar com a vida") — usar o fato com data e número.
-- Memes "Seu Universo" (a Terra quer ser igual ao Sol, Haaland e buraco negro) — formato infantil.
+- "Como funciona" fora do nicho (boliche, encanamento, TV de tubo, lavagem de dinheiro) — domina a busca.
+- "Descobriram vida inteligente fora da Terra!" (753 mil) e "Massive celestial object approaching Earth" (VFX falso) — clickbait sem fato.
+- Anime/memes (Goku x buraco negro, Jujutsu, "Jupiter edits", countryballs).
 
-### O que perdeu força desde 22/11
-- Voyager 1 a 1 dia-luz e "sons dos planetas" saíram do topo (já temos os dois roteiros).
-- Anomalia do Atlântico Sul não reapareceu; céu de Marte idem.
-- Subiram ameaças do céu (asteroide, tempestade solar) e rankings.
+### O que perdeu força desde 29/11
+- Rankings de "planetas mais mortais", Apófis e tempestade solar saíram do topo (já estão na fila/feitos); "Como ir até…" caiu para 78 mil.
+- Subiram histórias humanas de astronautas/sondas, fim do Sol e o céu de dezembro.
 
 ### 5 pautas sugeridas (adicionadas à fila)
-1. Apófis, o "deus do caos": em 13/04/2029 (uma sexta-feira 13) ele passa mais perto da Terra que os satélites de TV — e dá para ver a olho nu (conferir distância e tamanho na NASA; deixar claro que não há risco de impacto)
-2. Os 4 planetas mais mortais que conhecemos: em qual você duraria menos? (Vênus, WASP-76b, HD 189733b, Júpiter — conferir dados)
-3. A tempestade solar de 1859 (Evento Carrington): auroras no Caribe e telégrafos pegando fogo — e o que aconteceria hoje (conferir NOAA/NASA)
-4. A NASA mandou uma "toupeira" martelar 5 metros dentro de Marte — ela travou a uns 30 cm e chegou a pular para fora (sonda InSight, 2019–2021; conferir números)
-5. O Webb encontrou uma galáxia quase "pura", de ~13 bilhões de anos, feita quase só de hidrogênio e hélio — como eram as primeiras estrelas (conferir notícia de 26/11)
+1. Sergei Krikalev, o cosmonauta que subiu pela União Soviética e voltou para outro país (Mir, 1991–1992; conferir dias em órbita)
+2. Superlua de Natal: 23/12 às 22h28 (Brasília), a maior Lua cheia de 2026 e a mais próxima desde 2018 (~356.740 km) — publicar 22–23/12
+3. A NASA jogou uma nave contra um asteroide de propósito — e mudou a órbita dele (missão DART, 2022; conferir minutos de mudança na NASA)
+4. Uma viagem só de ida para dentro de Júpiter: o que aconteceria camada por camada (conferir dados da Juno/NASA)
+5. Qual seria a sua idade em cada planeta? (Mercúrio, Marte, Júpiter, Netuno — pergunta para os comentários; conferir períodos orbitais)
 
 ---
 
 ## Antes de Nós
 
 Decisão do Eric (24/11): o canal segue com história da humanidade, pré-história, primeiras civilizações e animais
-pré-históricos, guiado pelas tendências. Contexto do gerente de crescimento (29/11): "sangue de dinossauro no Brasil"
-foi o Short que mais converteu (1.297 views, +9 inscritos); doc de dinossauros fez 314 views no 1º dia.
+pré-históricos, guiado pelas tendências.
 
 ### Pesquisa de nicho (YouTube, últimos 90 dias — `pesquisa-nicho.yml`, `dados/nichos_antes_de_nos.txt`)
 
 | Busca | Shorts: mediana | Shorts: % pequenos / novos | Longos: mediana | Longos: % pequenos / novos |
 |---|---:|---|---:|---|
-| documentário dinossauros | 99.817 | 64% / 40% | **1.152.558** | 56% / 56% |
-| documentário animais pré-históricos | 33.295 | 68% / 44% | 367.711 | 64% / 52% |
-| documentário história antiga | 66.567 | 100% / 64% | 507.714 | 20% / 28% |
-| documentário egito antigo | 10.158 | 84% / 36% | 781.586 | 44% / 8% |
-| documentário pré-história | 81.321 | 72% / 68% | 451.049 | 48% / 52% |
-| civilizações perdidas | 14.580 | 48% / 28% | 116.668 | 60% / 44% |
-| sistema solar planetas | 856.725 | 40% / 36% | 301.147 | 28% / 12% |
-| curiosidades do espaço | 405.526 | 52% / 28% | 13.588 | 72% / 36% |
+| documentário dinossauros | 226.044 | 56% / 40% | **1.117.458** | **72% / 60%** |
+| documentário animais pré-históricos | 33.497 | 72% / 48% | 327.202 | 72% / 48% |
+| documentário história antiga | 15.363 | 100% / 72% | 391.987 | 48% / 44% |
+| documentário egito antigo | 4.720 | 80% / 48% | 727.887 | 40% / 8% |
+| documentário pré-história | 118.172 | 72% / 72% | 462.825 | 48% / 44% |
+| civilizações perdidas | 14.977 | 36% / 28% | 195.795 | 68% / 44% |
+| sistema solar planetas | 1.120.177 | 40% / 36% | 294.360 | 32% / 16% |
+| curiosidades do espaço | 611.772 | 68% / 44% | 5.243 | 72% / 44% |
 
-Leitura: **dinossauros** é o subtema mais forte nos dois formatos e ainda aberto a canais pequenos/novos (longos 1,15 mi,
-56% novos). **Pré-história** e **animais pré-históricos** vêm em seguida com muitos canais pequenos (64–72%).
-Egito e história antiga têm longos fortes, mas dominados por canais grandes/antigos (8% e 28% novos) — mais difícil
-de entrar. Civilizações perdidas está fraco. (Espaço está na lista só como referência; é do Curioso.)
+Leitura: **dinossauros** ficou ainda mais forte e mais aberto (longos 1,12 mi com **72% de canais pequenos e 60% novos**;
+Shorts subiram de 100 mil para 226 mil). **Pré-história** subiu nos Shorts (118 mil, 72% novos). Destaque: o canal
+"Reino Perdido" (134 dias, 27,9 mil inscritos) tem 3 docs com 2,6–3,1 mi — "ANTES DOS DINOSSAUROS | Carbonífero, o Reino
+Perdido dos insetos GIGANTES", "O REINO DOS DINOSSAUROS | Cretáceo" e "MADAGASCAR PRÉ-HISTÓRICA | dinossauros CANIBAIS"
+(47–62 min). Shorts de Titanoboa (3,5 mi) puxam "pré-história". Egito e história antiga seguem difíceis (8% novos nos longos
+do Egito; Shorts de história antiga caíram para 15 mil). Espaço é referência do Curioso.
 
 ### Notícias da semana no universo do canal
-- Vértebra de **37 cm com mais de 220 milhões de anos** achada em Loulé (Algarve, Portugal) pode ser o dinossauro mais antigo da Península Ibérica (Público 27/11; Sci.News).
-- **"Superanfíbio" de ~6 m e mais de uma tonelada**, de 240 milhões de anos, descrito na Polônia (Universidade de Varsóvia; escavação com mais de 2 mil voluntários) — viveu antes dos dinossauros (Revista Oeste 28/11; Correio Braziliense).
-- Anfíbio de 280 milhões de anos descrito a partir de nove mandíbulas com característica incomum (Revista Oeste 28/11).
-- Serpente fóssil de 75 milhões de anos com mais de 100 vértebras no Brasil (Revista Oeste 28/11) — **já feito** (`short_antes_de_nos_cobra_presidente_prudente`).
-- Arqueologia (Archaeology Magazine 24–25/11): machados acheulenses no deserto do Kalahari; túneis sob a Santa Sofia; fundação ptolomaica em Alexandria; sítio de salto de bisontes no Texas.
+- **Linhagem humana "fantasma" na China:** dentes de mais de 100 mil anos de cavernas de Guangxi, analisados por proteínas do esmalte, não batem com espécies conhecidas (Nature, 25/11; equipe de Qiaomei Fu — O Tempo/Folhapress 04/12).
+- **Tumba de Alexandre, o Grande?** Arqueóloga grega acha mausoléu de 41 × 37 m do séc. III a.C. em Alexandria que pode ser parte do Sema — hipótese não confirmada (Protothema 03/12; Paris Match 04/12).
+- **Dinossauro "esquecido" 25 anos num museu:** pesquisadores da USP identificaram *Paludohadros proudlovii*, iguanodontídeo de ~125 Ma, ~5 m e 1,5 t, do sul da Inglaterra (Journal of Systematic Palaeontology; Diario de Pernambuco 01/12).
+- Já feitos: *Nyana* 400 kg (África do Sul), *Tromerosaurus* ("dragão de O Hobbit"), glóbulos vermelhos do *Aratasaurus* (Ceará). Austroposeidon (25 m, SP) voltou às notícias, mas é de 2016 e está no doc ep06.
 
 ### Pautas escolhidas (adicionadas ao fim de `pautas/antes_de_nos.txt`)
-Já na fila: 2 DOCs de dinossauros (Brasil; maiores predadores). Por isso as novas variam para pré-história e animais pré-históricos:
-1. SHORT | Vértebra de 37 cm em Loulé (Portugal) — dinossauro mais antigo da Península Ibérica? (notícia 27/11)
-2. SHORT | O "superanfíbio" de 6 m da Polônia, 240 milhões de anos, antes dos dinossauros (notícia 28/11)
-3. SHORT | Machados de pedra no deserto do Kalahari — ferramentas de antes do Homo sapiens (notícia 25/11)
-4. DOC | A vida antes dos dinossauros: os monstros do Permiano e do Triássico e a Grande Extinção (animais pré-históricos — 64% canais pequenos)
-5. DOC | Como o Homo sapiens chegou a todos os continentes (pré-história — 72% Shorts / 48% longos de canais pequenos, 52–68% novos)
+Já na fila: DOC como os dinossauros realmente eram; DOC Homo sapiens pelo mundo.
+1. SHORT | Linhagem humana "fantasma" na China: dentes de mais de 100 mil anos não batem com nenhuma espécie conhecida (Nature 25/11)
+2. SHORT | Dinossauro esquecido 25 anos numa gaveta do museu de Londres foi identificado por brasileiros da USP (Paludohadros, 125 Ma)
+3. SHORT | A tumba de Alexandre, o Grande, foi achada? O mausoléu de 41 m em Alexandria (hipótese, 03/12)
+4. DOC | Carbonífero: o mundo dos insetos gigantes antes dos dinossauros (oxigênio alto, libélulas de 70 cm, florestas de carvão)
+5. DOC | Madagascar pré-histórica: o Majungasaurus canibal, o sapo-diabo e os gigantes da ilha
 
-Não repetidos: roupas, pirâmides, gigantes com os primeiros humanos, primeira cidade, dia dos dinossauros e os 11 Shorts já feitos.
+Não repetidos: os 8 docs e 18 Shorts já feitos (Titanoboa já está no ep07; Permiano/Triássico no ep08).
 
 ---
 
-Fontes da web: [Sci.News — vértebra ibérica](https://sci.news/paleontology/oldest-known-iberian-dinosaur-15140.html) ·
-[O Povo — vértebra de 37 cm](https://www.opovo.com.br/trends/vertebra-de-37-centimetros-com-mais-de-220-milhoes-de-anos-pode-ser-o-dinossauro-mais-antigo-ja-encontrado-na-peninsula-iberica/) ·
-[Correio Braziliense — anfíbio gigante na Polônia](https://www.correiobraziliense.com.br/cbradar/fossil-de-anfibio-gigante-encontrado-na-polonia-revela-predador-de-quase-seis-metros-que-viveu-ha-240-milhoes-de-anos/) ·
-[Revista Oeste — anfíbio 280 Ma](https://revistaoeste.com/oestegeral/2026/11/28/nove-mandibulas-de-280-milhoes-de-anos-revelam-um-anfibio-fossil-com-uma-caracteristica-incomum/) ·
-[Archaeology Magazine — notícias](https://archaeology.org/news/) ·
-[ScienceDaily — galáxia quase pura do Webb](https://www.sciencedaily.com/releases/2026/11/261126063322.htm) ·
-[Space.com — Artemis III](https://space.com/space-exploration/artemis/artemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026) ·
-[Star Walk — Apófis](https://starwalk.space/pt/news/apophis-asteroid) ·
-[Star Walk — Geminídeas 2026](https://starwalk.space/pt/news/geminid-meteor-shower)
+Fontes da web: [O Tempo — humano fantasma](https://www.otempo.com.br/ciencia/2026/12/4/humano-ancestral-fantasma-pode-ter-vivido-ao-lado-dos-primeiros-homo-sapiens-no-extremo-oriente) ·
+[Protothema — tumba de Alexandre](https://en.protothema.gr/2026/12/03/alexander-the-greats-tomb-greek-archaeologist-believes-she-has-found-part-of-alexandrias-royal-burial-complex/) ·
+[Diario de Pernambuco — Paludohadros](https://www.diariodepernambuco.com.br/mix/2026/12/11730372-pesquisadores-brasileiros-identificam-nova-especie-de-dinossauro-que-estava-esquecido.html) ·
+[Brasil em Folhas — Nyana](https://brasilemfolhas.com.br/2026/12/fossil-na-africa-do-sul-revela-origem-do-gigantismo-em-dinossauros/) ·
+[Metrópoles — Tromerosaurus](https://www.metropoles.com/ciencia/dragao-de-o-hobbit-inspira-nome-de-novo-dinossauro-da-familia-do-t-rex) ·
+[Star Walk — Lua cheia de dezembro](https://starwalk.space/pt/news/full-moon-december) ·
+[Star Walk — chuvas de meteoros de dezembro](https://starwalk.space/pt/news/december-meteor-showers) ·
+[Starlust — resumo 28/11–04/12](https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed)
