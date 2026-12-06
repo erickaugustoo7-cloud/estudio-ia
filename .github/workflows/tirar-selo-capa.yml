@@ -1,0 +1,20 @@
+name: Tirar selo "Filme completo" das capas
+on:
+  workflow_dispatch:
+    inputs:
+      token: {default: YT_REFRESH_TOKEN}
+      seco: {default: "1", description: "1 = só lista"}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests pillow numpy opencv-python-headless
+      - run: python ferramentas/tirar_selo_capa.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets[inputs.token] }}
+          SECO: ${{ inputs.seco }}
+      - uses: actions/upload-artifact@v4
+        with: {name: capas-sem-selo, path: "sem_selo_*.jpg", if-no-files-found: ignore}
