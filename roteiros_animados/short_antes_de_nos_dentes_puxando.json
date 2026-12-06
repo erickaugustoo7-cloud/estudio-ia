@@ -1,0 +1,108 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Dinossauros carnívoros não mordiam como você imagina",
+  "gancho_tela": "DINOSSAUROS CARNÍVOROS NÃO MORDIAM COMO VOCÊ IMAGINA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Jurassic wilderness 150 million years ago: open floodplain, conifer forests, ferns, rivers; the dinosaurs alone in untouched nature, nothing modern, no buildings, no roads, no people, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Dinossauros carnívoros não mordiam como você imagina.",
+      "prompt_imagem": "Allosaurus, large bipedal theropod dinosaur with a long narrow skull, small bony crests above the eyes, jaws wide open showing rows of curved serrated blade-like teeth, roaring, close-up of the head, dramatic side light, misty conifer forest behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A gente pensa num Alossauro cravando os dentes direto para baixo.",
+      "prompt_imagem": "Allosaurus, bipedal theropod dinosaur with a long narrow skull and bony crests above the eyes, lunging downward with open jaws, muscular hind legs, short three-fingered arms, full body, dusty Jurassic floodplain, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas os dentes dele contam outra história.",
+      "prompt_imagem": "fossil theropod dinosaur tooth, curved blade with fine serrations on both edges, museum specimen on dark background, spotlight, macro",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Allosaurus tooth"
+    },
+    {
+      "trecho": "Cientistas das universidades de Reading e de Illinois testaram isso com uma máquina.",
+      "prompt_imagem": "Allosaurus skull fossil mounted in a natural history museum, long skull with curved teeth, dark background, dramatic spotlight",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Allosaurus skull"
+    },
+    {
+      "trecho": "Ela enfiava a réplica de um dente de sete centímetros, achado em Portugal, num bloco de gelatina.",
+      "prompt_imagem": "single large curved fossil carnivorous dinosaur tooth with serrated edges lying on rock, extreme macro, side light, dark background",
+      "vazia": true,
+      "animar": false,
+      "acervo": "theropod tooth fossil"
+    },
+    {
+      "trecho": "Primeiro, direto para baixo. Depois, na diagonal, puxando para trás.",
+      "prompt_imagem": "Allosaurus, bipedal theropod dinosaur with a long narrow skull and bony crests above the eyes, pulling its head backward with strong neck muscles, jaws gripping, low angle, dust in the air, Jurassic floodplain",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Puxando, o dente precisou de um terço a menos de força.",
+      "prompt_imagem": "close-up of the head and thick muscular neck of an Allosaurus, long narrow skull, rough scaly skin, curved serrated teeth visible, head turned back, intense eye, warm evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E as serrinhas dos dois lados do dente entraram em ação.",
+      "prompt_imagem": "extreme macro of the serrated edge of a fossil dinosaur tooth, tiny saw-like denticles, museum specimen, dark background, sharp side light",
+      "vazia": true,
+      "animar": false,
+      "acervo": "dinosaur tooth serrations"
+    },
+    {
+      "trecho": "Eles cravavam e puxavam com o pescoço, como uma águia rasgando a presa.",
+      "prompt_imagem": "golden eagle perched on a rock in wild mountains, wings half open, hooked beak, intense gaze, natural light",
+      "vazia": true,
+      "animar": false,
+      "busca_video": "eagle feeding"
+    },
+    {
+      "trecho": "O mundo antes dos dinossauros está no canal.",
+      "prompt_imagem": "Allosaurus, bipedal theropod dinosaur with a long narrow skull and bony crests above the eyes, walking along a river at sunset among ferns and tall conifers, full body side view, glowing sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E não: dinossauros carnívoros não mordiam como você imagina.",
+      "prompt_imagem": "Allosaurus, large bipedal theropod dinosaur with a long narrow skull and bony crests above the eyes, jaws open showing curved serrated teeth, head-on view, dramatic storm light, misty forest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Dinossauros carnívoros como o Alossauro provavelmente não mordiam só cravando os dentes para baixo. Manabu Sakamoto (Universidade de Reading) e Philip Anderson (Universidade de Illinois) montaram uma máquina que enfiava a réplica de um dente de 69 mm, achado em Portugal e provavelmente de um alossauroide, em um bloco de gelatina: direto para baixo ou na diagonal, puxando para trás. Na diagonal, o pico de força ficou em 14 newtons, contra 21,4 newtons na estocada vertical — cerca de um terço a menos — e as serrilhas das duas bordas do dente trabalharam juntas. Para os autores, esses dinossauros cravavam os dentes e puxavam com o pescoço, como uma águia rasgando uma carcaça (revista Palaeontology, novembro de 2026). O mundo antes dos dinossauros está no documentário completo do canal.\n\nQual dinossauro você queria ver no próximo vídeo? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#préhistória",
+    "#alossauro",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News, 30/11/2026 — 'Dinosaur Teeth Cut Better When Pulled Than When Pressed, New Experiments Show': Sakamoto (University of Reading) & Anderson (University of Illinois Urbana-Champaign), Palaeontology 69(6): e70096, doi 10.1111/pala.70096; sistema 'DinoSAW', réplica de dente de 69 mm de Portugal, provavelmente alossauroide, 40 mm em gelatina 10%; pico de força 14 N (diagonal) x 21,4 N (vertical); puxada usa serrilhas das duas bordas; comparação com águias e dragões-de-komodo: https://www.sci.news/paleontology/theropod-dinosaur-teeth-15226.html",
+    "Artigo original: https://onlinelibrary.wiley.com/doi/10.1111/pala.70096"
+  ]
+}
