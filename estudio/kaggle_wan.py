@@ -1563,7 +1563,7 @@ def main():
         k = int(r.get("cena_capa", 0))
         publicador.capa_youtube(imgs[min(k, len(imgs) - 1)], r.get("texto_capa") or [r["titulo"]], pasta / "thumb.jpg",
                                 selo=r.get("selo_capa") or ("Oração para dormir" if cauda else "Filme bíblico"),
-                                rodape=r.get("rodape_capa") or (f"+{cauda / 60:.0f} min de música" if cauda else "Filme completo"))
+                                rodape=r.get("rodape_capa") or (f"+{cauda / 60:.0f} min de música" if cauda else ""))
     roteiro = {"titulo": r["titulo"], "narracao": " ".join(c.get("trecho", "") for c in r["cenas"]),
                "legenda": r.get("legenda", r["titulo"]), "hashtags": r.get("hashtags", []), "fontes": r.get("fontes", []),
                "titulo_youtube": r.get("titulo_youtube"),
