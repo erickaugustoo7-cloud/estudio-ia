@@ -1,0 +1,100 @@
+{
+  "titulo": "Deus disse a Gideão: você tem gente demais",
+  "gancho_tela": "Deus disse: gente demais",
+  "referencia": "Juízes 7:2",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "ancient Israel around 1100 BC in the time of the Judges, the Jezreel valley and the slopes of Mount Gilboa, wheat fields, oak and olive trees, black goat-hair tents, clay jars, ram's horn trumpets, bronze, wood, wool and leather only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Deus disse a Gideão: você tem gente demais.",
+      "prompt_imagem": "a vast army camp of countless small campfires spread over a hillside beside a spring at dawn, seen from high above, smoke rising, golden god rays breaking through dark clouds",
+      "prompt_movimento": "campfire smoke drifts upward, god rays shift slowly, slow aerial camera descending toward the camp",
+      "vazia": true
+    },
+    {
+      "trecho": "Havia sete anos que Midiã invadia Israel e destruía as colheitas.",
+      "prompt_imagem": "a trampled and burning wheat field at dusk in a wide valley, smoke over the broken stalks, a ruined stone threshing floor, red sky",
+      "prompt_movimento": "smoke and embers drift in the wind, the broken wheat stalks sway, slow camera glide forward",
+      "vazia": true
+    },
+    {
+      "trecho": "Eram como nuvens de gafanhotos. Nem os camelos se podiam contar.",
+      "prompt_imagem": "an endless camp of black goat-hair tents and countless camels filling a wide valley, seen from a high hill at sunset, dust hanging in the golden air",
+      "prompt_movimento": "dust drifts across the valley, tent fabric moves in the wind, slow aerial camera pan across the camp",
+      "vazia": true
+    },
+    {
+      "trecho": "Gideão juntou trinta e dois mil homens junto à fonte de Harode.",
+      "prompt_imagem": "a spring of clear water flowing out of a rocky cave at the foot of Mount Gilboa, a stream running through reeds, hundreds of tiny distant tents on the slope above, morning mist",
+      "prompt_movimento": "the spring water flows and glitters, mist drifts over the reeds, slow camera push in toward the spring",
+      "vazia": false
+    },
+    {
+      "trecho": "Deus explicou: senão Israel diria que foi a própria força que o libertou.",
+      "prompt_imagem": "a stack of bronze swords, spears and round leather shields resting against a rock on a hillside, dramatic storm clouds above with a single shaft of light",
+      "prompt_movimento": "clouds roll slowly, the shaft of light moves across the weapons, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Quem tremia de medo podia ir embora. Vinte e dois mil foram.",
+      "prompt_imagem": "a long empty dirt road winding away from a hillside camp into the hills at dawn, covered with countless sandal footprints, dust hanging in the low sunlight",
+      "prompt_movimento": "dust drifts slowly over the road, morning light spreads, slow aerial camera rising and pulling back",
+      "vazia": true
+    },
+    {
+      "trecho": "Ainda era demais. Na fonte, só trezentos lamberam a água nas mãos.",
+      "prompt_imagem": "close-up of two cupped hands scooping clear water from a rocky spring, drops falling back into the stream, reeds around, soft morning light",
+      "prompt_movimento": "water drips and ripples in the stream, light sparkles on the surface, very slow camera push in",
+      "vazia": false
+    },
+    {
+      "trecho": "Contra um exército sem número: trezentos homens com trombetas, jarros vazios e tochas.",
+      "prompt_imagem": "ram's horn trumpets, empty clay jars and unlit wooden torches lined up on a flat rock at twilight, a dark valley below with countless distant campfires",
+      "prompt_movimento": "the distant campfires flicker, a cold wind moves the dry grass, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Pouco depois da meia-noite, quebraram os jarros e gritaram: à espada, pelo Senhor e por Gideão!",
+      "prompt_imagem": "shards of a broken clay jar on the ground at night with a blazing wooden torch rising out of them, sparks flying, a ram's horn trumpet lying beside it",
+      "prompt_movimento": "the torch flame roars and sparks fly upward, smoke swirls, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "No acampamento inimigo, viraram as espadas uns contra os outros e fugiram.",
+      "prompt_imagem": "a dark valley camp of black tents at night seen from high above, encircled by a ring of hundreds of blazing torch lights on the surrounding hills, smoke and dust rising from the camp",
+      "prompt_movimento": "the torches flicker around the ring, smoke and dust rise from the camp, slow aerial camera descending",
+      "vazia": true
+    },
+    {
+      "trecho": "Juízes seis e sete. E onde Deus achou Gideão? Malhando trigo escondido num lagar.",
+      "prompt_imagem": "an ancient rock-cut winepress carved into bedrock beside a great oak tree, threshed wheat grains and chaff on the stone floor, a wooden flail resting on the edge, a shaft of light through the branches",
+      "prompt_movimento": "chaff floats in the shaft of light, oak leaves sway softly, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "O anjo o chamou de poderoso guerreiro. Para Deus, você nunca é pouco demais.",
+      "prompt_imagem": "a great oak tree on a hill above a rock-cut winepress at sunrise, seen from high above, golden god rays pouring through the branches onto the stone, wheat fields beyond",
+      "prompt_movimento": "god rays widen slowly, leaves move in the breeze, slow aerial camera rising",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, faz em mim o que fizeste com Gideão 🙏\nJuízes 6:11-12 · Juízes 7:1-22\nComente Amém e envie para alguém que se sente pequeno demais 🙏",
+  "hashtags": [
+    "#Gideão",
+    "#Bíblia",
+    "#AntigoTestamento",
+    "#fé",
+    "#Jesus"
+  ],
+  "fontes": [
+    "Juízes 6:1-6 — sete anos de domínio midianita; invasores destruíam as colheitas",
+    "Juízes 6:11-12 — NVI (biblestudytools.com/nvip/juizes/6.html): Gideão malhava o trigo num tanque de prensar uvas (lagar) para escondê-lo dos midianitas; o Anjo do SENHOR sentou-se sob a grande árvore de Ofra: 'O SENHOR está com você, poderoso guerreiro'",
+    "Juízes 7:1-8 — NVI: acampamento junto à fonte de Harode; 'Você tem gente demais, para eu entregar Midiã nas suas mãos' (para Israel não se orgulhar de que a própria força o libertou); quem tremia de medo foi embora: saíram 22.000, ficaram 10.000 (total de 32.000); 'Ainda há gente demais'; 300 lamberam a água levando-a com as mãos; os demais se ajoelharam",
+    "Juízes 7:12 — numerosos como nuvens de gafanhotos; não se podiam contar os seus camelos",
+    "Juízes 7:16-22 — trombetas, jarros vazios com tochas dentro; pouco depois da meia-noite quebraram os jarros; 'À espada, pelo SENHOR e por Gideão!'; o SENHOR fez os homens do acampamento se voltarem uns contra os outros com as espadas, e fugiram"
+  ]
+}
