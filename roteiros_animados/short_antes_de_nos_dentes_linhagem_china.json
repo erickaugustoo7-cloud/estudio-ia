@@ -1,0 +1,110 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Dentes de 100 mil anos que não batem com nenhuma espécie humana conhecida",
+  "gancho_tela": "ESTES DENTES NÃO SÃO DE NENHUMA ESPÉCIE HUMANA CONHECIDA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "wild Pleistocene southern China (Guangxi) 100,000 years ago: steep green limestone karst towers, subtropical forest, rivers, dark cave mouths; untouched wilderness, nothing modern, no buildings, no roads, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Estes dentes não se encaixam em nenhuma espécie humana conhecida.",
+      "prompt_imagem": "two ancient fossil human premolar teeth with long complex brown roots, worn yellowish enamel crowns, resting on dark cave limestone, dramatic spotlight from the side, dust particles in the light, macro photo",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Eles saíram de duas cavernas em Guangxi, no sul da China.",
+      "prompt_imagem": "steep green limestone karst mountains rising from a misty river valley in southern China at dawn, subtropical forest, untouched wilderness",
+      "busca_video": "karst mountains",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E alguns passam de cem mil anos.",
+      "prompt_imagem": "interior of a deep limestone cave with stalactites and stalagmites, soft light falling from an opening above, damp rock",
+      "busca_video": "cave stalactites",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Dois são de denisovanos, primos misteriosos dos neandertais.",
+      "prompt_imagem": "fossil human molar tooth with roots, museum specimen on a dark background, dramatic spotlight, macro photo",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Denisovan molar"
+    },
+    {
+      "trecho": "A pista veio de proteínas que ficaram presas no esmalte.",
+      "prompt_imagem": "extreme macro photo of the glossy enamel surface of an ancient fossil tooth, fine cracks and ridges, warm side light, black background",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas os outros dois, da caverna de Chuanshandong, são diferentes.",
+      "prompt_imagem": "dark mouth of a large cave at the foot of a green limestone karst cliff, hanging vines, subtropical forest, mist, late afternoon light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A raiz lembra a do Homo erectus. A coroa lembra a nossa.",
+      "prompt_imagem": "fossil human premolar tooth standing upright, long branching complex roots clearly visible, smooth symmetric crown, on dark rock, dramatic spotlight, macro photo",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E as proteínas os colocam fora do ramo de neandertais, denisovanos e Homo sapiens.",
+      "prompt_imagem": "ancient fossil human teeth scattered on reddish cave sediment with small animal bones, half buried, torch-like warm light, macro photo",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Pode ser uma linhagem humana que ninguém conhecia.",
+      "prompt_imagem": "glowing campfire inside the entrance of a limestone cave at night, overlooking misty karst towers under a starry sky, primeval wilderness",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "São só quatro dentes, e os cientistas ainda procuram DNA para confirmar.",
+      "prompt_imagem": "four small ancient fossil human teeth lined up on black velvet, museum specimens, soft spotlight, macro photo",
+      "vazia": true,
+      "animar": false,
+      "acervo": "fossil hominin teeth"
+    },
+    {
+      "trecho": "O documentário novo está no canal. E lembre: estes dentes não se encaixam em nenhuma espécie conhecida.",
+      "prompt_imagem": "two ancient fossil human premolar teeth with long complex brown roots resting on limestone at the mouth of a cave, misty green karst towers behind them at sunset, glowing sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Quatro dentes achados em duas cavernas de Guangxi, no sul da China, revelam pelo menos duas linhagens humanas antigas vivendo na região. Os dois dentes da caverna de Longchuandong (entre cerca de 104.500 e 42.600 anos) têm proteínas e formato de denisovanos — a primeira vez que esse grupo aparece na China subtropical. Já os dois pré-molares da caverna de Chuanshandong, com pelo menos 100.800 anos, não se encaixam em nenhum membro conhecido do gênero Homo do Leste da Ásia: as raízes complexas lembram o Homo erectus, a coroa simétrica lembra o Homo sapiens, e as proteínas do esmalte os colocam fora do ramo de neandertais, denisovanos e humanos modernos. A equipe de Song Xing e Qiaomei Fu (Academia Chinesa de Ciências) chama o grupo de 'Homo não resolvido' e publicou o estudo na Nature em 25/11/2026. Ainda é cedo: são só quatro dentes e cerca de 15% das proteínas — os autores querem DNA antigo e mais fósseis para confirmar.\n\nVocê acha que ainda existem espécies humanas que a gente nem conhece? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#evoluçãohumana",
+    "#denisovanos",
+    "#arqueologia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Nature (25/11/2026) — Xing, Rao, Xie, Bai, Ge, Bennett … Fu, 'Middle–Late Pleistocene Denisovans and unresolved Homo in southern China', doi:10.1038/s41586-026-11341-6: https://www.nature.com/articles/s41586-026-11341-6",
+    "Archaeology Magazine (11/2026) — quatro dentes, Longchuandong (Luzhai) 42.600 e 104.500 anos, AMBN 273V denisovano; Chuanshandong (Long'an) ≥100.800 anos, AMELY 179M e AMBN 253G, raízes de erectus e coroa de sapiens; ~15% das proteínas; resultados preliminares: https://archaeologymag.com/2026/11/teeth-denisovans-and-human-lineage-china/",
+    "Live Science (25/11/2026) — 'did not align well with any established East Asian Homo member'; grupo-irmão do ancestral comum de neandertais, denisovanos e H. sapiens: https://www.livescience.com/archaeology/human-evolution/scientists-may-have-discovered-new-branch-on-the-human-family-tree-100-000-year-old-tooth-in-china-suggests",
+    "ScienceAlert — 'consistent with at least two distinct lineages'; ressalvas: https://www.sciencealert.com/ancient-fossils-reveal-a-mysterious-human-lineage-in-southern-china"
+  ]
+}
