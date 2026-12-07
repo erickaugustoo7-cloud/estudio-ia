@@ -1,0 +1,103 @@
+{
+  "titulo": "Jesus se comparou a uma serpente de bronze. Por quê?",
+  "gancho_tela": "Jesus se comparou a uma serpente",
+  "referencia": "João 3:14",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "the Sinai and Arabah desert around 1400 BC during the Exodus wanderings, red sandstone mountains, dry wadis, acacia trees, black goat-hair nomad tents, clay jars, bronze, wood, wool and leather only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Jesus se comparou a uma serpente de bronze. Por quê?",
+      "prompt_imagem": "a coiled bronze serpent fixed on top of a tall wooden pole on a rocky desert hill at dawn, seen from below, dramatic golden god rays bursting through dark clouds behind it, dust in the air",
+      "prompt_movimento": "god rays shift slowly behind the pole, dust drifts in the light, clouds roll, slow camera push in toward the bronze serpent",
+      "vazia": true
+    },
+    {
+      "trecho": "Israel contornava Edom pelo deserto. E o povo perdeu a paciência.",
+      "prompt_imagem": "a vast red sandstone desert valley seen from high above, a long winding line of tiny distant black goat-hair tents and pack animals far away in the distance, heat haze, harsh afternoon light",
+      "prompt_movimento": "heat haze shimmers, dust blows across the valley floor, slow aerial camera glide forward",
+      "vazia": false
+    },
+    {
+      "trecho": "Falaram contra Deus e contra Moisés: não há pão, não há água!",
+      "prompt_imagem": "empty cracked clay water jars lying on dry cracked desert ground beside a black goat-hair tent, harsh sun overhead, sand blowing",
+      "prompt_movimento": "sand blows across the cracked ground, the tent fabric flaps in the hot wind, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "O Senhor enviou serpentes venenosas. Morderam o povo, e muitos morreram.",
+      "prompt_imagem": "several desert vipers slithering across the sand between black goat-hair tents at dusk, long shadows, a blood-red sky, dust in the air",
+      "prompt_movimento": "the vipers glide slowly over the sand, dust drifts in the red light, slow low camera tracking sideways",
+      "vazia": true
+    },
+    {
+      "trecho": "Pecamos, disseram a Moisés. Ore para que o Senhor tire as serpentes.",
+      "prompt_imagem": "a tiny distant kneeling man on a high rock above a desert camp of black tents at twilight, seen from far away in the distance, storm clouds parting with a single shaft of light",
+      "prompt_movimento": "the clouds part slowly, the shaft of light widens, slow aerial camera descending",
+      "vazia": false
+    },
+    {
+      "trecho": "Deus respondeu de um jeito estranho: faça uma serpente e coloque-a num poste.",
+      "prompt_imagem": "a rugged desert mountain summit under swirling dark clouds, a brilliant beam of white heavenly light pouring down onto the bare rock, glowing dust",
+      "prompt_movimento": "the heavenly light pulses softly, glowing dust swirls, clouds drift slowly, slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Moisés fez uma serpente de bronze e a colocou no alto de um poste.",
+      "prompt_imagem": "close-up of glowing molten bronze being poured from a clay crucible into a serpent-shaped clay mould beside a charcoal fire, sparks flying, smoke, night",
+      "prompt_movimento": "the molten bronze glows and flows slowly, sparks rise, smoke curls upward, very slow camera push in",
+      "vazia": true
+    },
+    {
+      "trecho": "Quem era mordido e olhava para a serpente vivia. Números vinte e um.",
+      "prompt_imagem": "a bronze serpent on a tall wooden pole standing in the middle of a desert camp of black goat-hair tents, seen from high above at sunrise, golden light reflecting on the bronze, long shadows",
+      "prompt_movimento": "sunlight glints on the bronze serpent, tent fabric moves in the breeze, slow aerial camera circling",
+      "vazia": true
+    },
+    {
+      "trecho": "Séculos depois, de noite, Jesus falou disso ao fariseu Nicodemos.",
+      "prompt_imagem": "a flat rooftop of a first century Jerusalem stone house at night, a single clay oil lamp burning on a low stone ledge, the city's limestone houses and the temple below under a full moon",
+      "prompt_movimento": "the lamp flame flickers in the night wind, moonlit clouds drift, slow camera push in toward the lamp",
+      "epoca_imagem": "Jerusalem in first century Judea, limestone houses with flat roofs, Herod's temple, olive trees, clay oil lamps, stone, wood, wool and linen only, nothing modern",
+      "vazia": true
+    },
+    {
+      "trecho": "Como Moisés levantou a serpente, o Filho do homem precisa ser levantado. João três.",
+      "prompt_imagem": "a lone rough wooden cross on a rocky hill outside the stone walls of ancient Jerusalem at dusk, seen from far away, dark storm clouds with a single beam of golden light falling on it",
+      "prompt_movimento": "storm clouds roll slowly, the beam of light shimmers on the cross, slow aerial camera descending",
+      "epoca_imagem": "Jerusalem in first century Judea, limestone city walls, rocky hills, olive trees, stone and wood only, nothing modern",
+      "vazia": true
+    },
+    {
+      "trecho": "A cura tinha a forma do próprio mal, erguida no alto. Assim foi a cruz.",
+      "prompt_imagem": "the bronze serpent on its wooden pole in the desert at sunset on one side and, far behind it on a distant hill, a rough wooden cross against the same golden sky, god rays",
+      "prompt_movimento": "god rays shift across the sky, dust floats in the light, slow camera pull back revealing both",
+      "vazia": true
+    },
+    {
+      "trecho": "Nicodemos ouviu isso de noite. Viu acontecer na cruz e levou mirra para sepultá-lo.",
+      "prompt_imagem": "the entrance of a rock-cut tomb in a garden at dusk, folded white linen cloths and clay jars of myrrh and aloes resting on the stone ledge, a round rolling stone beside the opening, soft golden light",
+      "prompt_movimento": "the golden light fades slowly, olive leaves sway in the breeze, a thin spice smoke drifts, very slow camera push in",
+      "epoca_imagem": "a garden outside Jerusalem in first century Judea, rock-cut tombs, olive trees, linen, clay jars and stone only, nothing modern",
+      "vazia": true
+    }
+  ],
+  "legenda": "Senhor, eu olho para a cruz e vivo 🙏\nNúmeros 21:4-9 · João 3:14-15 · João 19:39\nComente Amém e envie para quem precisa olhar para Jesus 🙏",
+  "hashtags": [
+    "#Jesus",
+    "#Bíblia",
+    "#SerpenteDeBronze",
+    "#Moisés",
+    "#fé"
+  ],
+  "fontes": [
+    "Números 21:4-5 — NVI (bibleserver.com/NVIP/Números21): partiram do monte Hor para contornar a terra de Edom; o povo ficou impaciente e falou contra Deus e contra Moisés: 'Não há pão! Não há água!'",
+    "Números 21:6-7 — NVI: o SENHOR enviou serpentes venenosas, que morderam o povo, e muitos morreram; 'Pecamos... Ore pedindo ao SENHOR que tire as serpentes do meio de nós'",
+    "Números 21:8-9 — NVI: 'Faça uma serpente e coloque-a no alto de um poste; quem for mordido e olhar para ela viverá'; Moisés fez uma serpente de bronze; quem olhava para ela permanecia vivo",
+    "João 3:1-2, 14-15 — NVI (biblestudytools.com/nvip/joao/3.html): Nicodemos, fariseu, veio a Jesus à noite; 'Da mesma forma como Moisés levantou a serpente no deserto, assim também é necessário que o Filho do homem seja levantado'",
+    "João 19:39 — Nicodemos, 'aquele que antes tinha visitado Jesus à noite', levou mirra e aloés para o sepultamento"
+  ]
+}
