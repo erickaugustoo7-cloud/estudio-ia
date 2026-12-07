@@ -2,7 +2,7 @@ name: Situação de vídeos no YouTube
 on:
   workflow_dispatch:
     inputs:
-      videos: {required: true}
+      videos: {default: "ultimos"}
       token: {default: YT_REFRESH_TOKEN}
 jobs:
   s:

@@ -6,8 +6,15 @@ tok = requests.post("https://oauth2.googleapis.com/token", data={
     "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
     "refresh_token": os.environ["YT_TOKEN"], "grant_type": "refresh_token"}).json()
 H = {"Authorization": f"Bearer {tok['access_token']}"}
+ids = os.getenv("VIDEOS", "").strip()
+if not ids or ids == "ultimos":  # sem ids: os 25 últimos envios do canal
+    ch = requests.get("https://www.googleapis.com/youtube/v3/channels", headers=H, params={"part": "contentDetails", "mine": "true"}).json()
+    pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    j = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", headers=H,
+                     params={"part": "contentDetails", "playlistId": pl, "maxResults": 25}).json()
+    ids = ",".join(i["contentDetails"]["videoId"] for i in j.get("items", []))
 r = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=H, timeout=30, params={
-    "part": "snippet,status,processingDetails,statistics,contentDetails", "id": os.environ["VIDEOS"]})
+    "part": "snippet,status,processingDetails,statistics,contentDetails", "id": ids})
 print("status http", r.status_code)
 for v in r.json().get("items", []):
     print("VIDEO", v["id"], "|", v["snippet"]["title"][:70])
