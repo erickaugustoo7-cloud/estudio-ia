@@ -17,24 +17,24 @@
   "cenas": [
     {
       "trecho": "Estes dentes não se encaixam em nenhuma espécie humana conhecida.",
-      "prompt_imagem": "two ancient fossil human premolar teeth with long complex brown roots, worn yellowish enamel crowns, resting on dark cave limestone, dramatic spotlight from the side, dust particles in the light, macro photo",
+      "prompt_imagem": "a single old yellowed human tooth, one rounded white enamel crown with small cusps on top and two short brown roots below, real human premolar anatomy, lying on dark cave limestone, dramatic spotlight from the side, dust in the light, macro photo",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Eles saíram de duas cavernas em Guangxi, no sul da China.",
-      "prompt_imagem": "steep green limestone karst mountains rising from a misty river valley in southern China at dawn, subtropical forest, untouched wilderness",
-      "busca_video": "karst mountains",
-      "vazia": true,
-      "animar": false
+      "prompt_imagem": "steep green limestone karst towers rising from a misty river valley in southern China at dawn, dense subtropical forest, untouched wilderness, aerial view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
     },
     {
       "trecho": "E alguns passam de cem mil anos.",
-      "prompt_imagem": "interior of a deep limestone cave with stalactites and stalagmites, soft light falling from an opening above, damp rock",
-      "busca_video": "cave stalactites",
-      "vazia": true,
-      "animar": false
+      "prompt_imagem": "interior of a deep limestone cave with stalactites, reddish sediment floor, soft light falling from an opening in the green karst above",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
     },
     {
       "trecho": "Dois são de denisovanos, primos misteriosos dos neandertais.",
@@ -45,7 +45,7 @@
     },
     {
       "trecho": "A pista veio de proteínas que ficaram presas no esmalte.",
-      "prompt_imagem": "extreme macro photo of the glossy enamel surface of an ancient fossil tooth, fine cracks and ridges, warm side light, black background",
+      "prompt_imagem": "extreme macro photo of the glossy white enamel crown of a single old human tooth, small cusps and fine cracks, warm side light, black background",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -59,14 +59,14 @@
     },
     {
       "trecho": "A raiz lembra a do Homo erectus. A coroa lembra a nossa.",
-      "prompt_imagem": "fossil human premolar tooth standing upright, long branching complex roots clearly visible, smooth symmetric crown, on dark rock, dramatic spotlight, macro photo",
+      "prompt_imagem": "a single old yellowed human tooth, one rounded white enamel crown with small cusps on top and two short brown roots below, real human premolar anatomy, standing upright on dark rock, the two roots clearly visible, dramatic spotlight, macro photo",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "E as proteínas os colocam fora do ramo de neandertais, denisovanos e Homo sapiens.",
-      "prompt_imagem": "ancient fossil human teeth scattered on reddish cave sediment with small animal bones, half buried, torch-like warm light, macro photo",
+      "prompt_imagem": "two small old yellowed human teeth half buried in reddish cave sediment beside small animal bones, warm light, macro photo",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -80,14 +80,14 @@
     },
     {
       "trecho": "São só quatro dentes, e os cientistas ainda procuram DNA para confirmar.",
-      "prompt_imagem": "four small ancient fossil human teeth lined up on black velvet, museum specimens, soft spotlight, macro photo",
-      "vazia": true,
+      "prompt_imagem": "four small old yellowed human teeth with white enamel crowns lying in a row on dark limestone, soft spotlight, macro photo",
+      "vazia": false,
       "animar": false,
-      "acervo": "fossil hominin teeth"
+      "reconstituicao": true
     },
     {
       "trecho": "O documentário novo está no canal. E lembre: estes dentes não se encaixam em nenhuma espécie conhecida.",
-      "prompt_imagem": "two ancient fossil human premolar teeth with long complex brown roots resting on limestone at the mouth of a cave, misty green karst towers behind them at sunset, glowing sky",
+      "prompt_imagem": "a single old yellowed human tooth, one rounded white enamel crown with small cusps on top and two short brown roots below, real human premolar anatomy, resting on limestone at the mouth of a cave, misty green karst towers behind at sunset, glowing sky",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
