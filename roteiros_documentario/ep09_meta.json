@@ -1,0 +1,71 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Como os Dinossauros Realmente Eram",
+ "titulo_youtube": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "OS FILMES",
+  "*ERRARAM"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a Velociraptor, small feathered dromaeosaur dinosaur with brown and cream feathers, feathered wing-like arms spread and a long stiff tail, standing on the right side of the frame on a red desert dune at golden sunset, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Mesozoic Earth, Triassic, Jurassic and Cretaceous; feathered and scaly dinosaurs reconstructed from fossil evidence in ancient forests, deserts, lakes and plains; fossils in rock and museum skeletons; untouched wilderness, ancient natural world only, no text, no watermark",
+ "epoca_curta": "Mesozoic Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Como os dinossauros realmente eram? Neste documentário, separamos o cinema da ciência: o Iguanodon com o polegar colocado no nariz (Mantell, 1822) e as esculturas do Palácio de Cristal; John Ostrom, o Deinonychus e o renascimento dos dinossauros (1969); o Velociraptor de verdade, do tamanho de um peru e com penas nos braços (Science, 2007); o Sinosauropteryx e a biota de Jehol; o Yutyrannus, tiranossauroide de 9 m coberto de penas (Nature, 2012); a pele com escamas do Tiranossauro (Biology Letters, 2017); os lábios que escondiam os dentes (Science, 2023); o Dilofossauro real, sem leque e sem veneno (Journal of Paleontology, 2020); os sons de boca fechada (Evolution, 2016); o Oviraptor, o 'ladrão de ovos' que chocava os próprios ovos; e a primeira cor de dinossauro lida dentro de um fóssil. E, no fim, onde ver um dinossauro vivo hoje.\n\nDe todas as descobertas deste documentário, qual mais mudou a imagem que você tinha dos dinossauros? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#préhistória",
+  "#paleontologia",
+  "#documentário",
+  "#velociraptor",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "NHM London — The discovery of Iguanodon (Mary Ann e Gideon Mantell, Sussex, 1822; espinho do polegar posto no nariz; Owen cria 'dinossauro' em 1842; Bernissart, 1878, 322 m, ~30 esqueletos): https://www.nhm.ac.uk/discover/the-discovery-of-iguanodon.html",
+  "Crystal Palace Dinosaurs (Waterhouse Hawkins e Owen, concluídos em 1853): https://en.wikipedia.org/wiki/Crystal_Palace_Dinosaurs",
+  "Yale News (03/06/2019) — John Ostrom descreve o Deinonychus em fevereiro de 1969; dinossauros ativos, origem das aves; raptores do filme inspirados no Deinonychus; Velociraptor do tamanho de um peru: https://news.yale.edu/2019/06/03/yale-scientists-research-changed-our-understanding-dinosaurs",
+  "AMNH (2007) — Turner, Norell & Makovicky, Science: pontos de fixação de penas no antebraço de Velociraptor achado na Mongólia em 1998; ~90 cm de altura, ~1,5 m, ~30 lb (~14 kg): https://www.amnh.org/research/science-news/2007/velociraptor-had-feathers",
+  "Universidade de Bristol (27/01/2010) — Zhang, Benton et al., Nature: melanossomos fósseis; cauda do Sinosauropteryx com anéis laranja e brancos; biota de Jehol: https://www.bristol.ac.uk/news/2010/6806.html",
+  "Nature (2010) — Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds: https://www.nature.com/articles/nature08740",
+  "National Geographic (04/04/2012) — Yutyrannus huali, Nature: ~9 m, ~1.400 kg, penas de 15–20 cm, Liaoning, 125 milhões de anos, 3 esqueletos: https://www.nationalgeographic.com/animals/article/120404-yutyrannus-feathers-dinosaur-science-nature-biggest",
+  "Bell et al. (2017), Biology Letters — pele do Tiranossauro 'Wyrex' (Baker, Montana) com escamas ≤1 mm; Albertosaurus, Gorgosaurus, Daspletosaurus, Tarbosaurus com escamas: https://pmc.ncbi.nlm.nih.gov/articles/PMC5493735",
+  "Universidade de Portsmouth (30/03/2023) — Cullen, Witton et al., Science: terópodes com lábios escamosos como lagartos-monitores: https://port.ac.uk/news-events-and-blogs/news/predatory-dinosaurs-such-as-t-rex-sported-lizard-like-lips",
+  "UT Austin Jackson School (07/07/2020) — Marsh & Rowe, Journal of Paleontology: Dilophosaurus até ~6 m (20 pés), 183 milhões de anos, Formação Kayenta (Nação Navajo), cristas com bolsas de ar, sem leque e sem veneno: https://www.jsg.utexas.edu/news/2020/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird/",
+  "UT News (11/07/2016) — Riede, Eliason, Clarke et al., Evolution: vocalização de boca fechada em 52 de 208 aves, surgiu ao menos 16 vezes nos arcossauros: https://news.utexas.edu/2016/07/11/dinosaurs-may-have-cooed-like-doves",
+  "ASU Embryo Project — Oviraptor philoceratops: Gobi 1923 (Olsen, expedição de Roy Chapman Andrews), Osborn 1924, embrião achado em 1993 por Norell (Ukhaa Tolgod), postura de choco: https://embryo.asu.edu/pages/oviraptor-philoceratops-dinosaurs",
+  "Universidade de Bristol (15/09/2016) — Vinther et al., Current Biology: Psittacosaurus com contrassombreamento, habitat de floresta, 120 milhões de anos, Senckenberg: https://bristol.ac.uk/news/2016/september/dinosaur-colour-patterns.html",
+  "National Geographic (03/08/2017) — Borealopelta, Brown et al., Current Biology: achado em 21/03/2011 por Shawn Funk, mina da Suncor, Alberta; ~110 milhões de anos; ~5,5 m e ~1.300 kg; pigmento castanho-avermelhado nas costas; contestação de outros especialistas: https://www.nationalgeographic.com/science/article/nodosaur-dinosaur-fossil-study-borealopelta-coloration-science"
+ ],
+ "short_isca": {
+  "texto_topo": "OS FILMES ERRARAM",
+  "titulo": "O Velociraptor de verdade tinha o tamanho de um peru",
+  "hashtags": [
+   "dinossauros",
+   "velociraptor",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 74,
+  "o_que": "A cor real de um dinossauro lida no fóssil: cauda do Sinosauropteryx com anéis laranja e brancos (Zhang et al., Nature 2010); e as aves são dinossauros vivos"
+ }
+}

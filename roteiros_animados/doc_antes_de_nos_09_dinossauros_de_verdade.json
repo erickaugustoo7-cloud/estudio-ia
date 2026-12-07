@@ -1,0 +1,653 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Como os Dinossauros Realmente Eram",
+ "titulo_youtube": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "OS FILMES",
+  "*ERRARAM"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of a Velociraptor, small feathered dromaeosaur dinosaur with brown and cream feathers, feathered wing-like arms spread and a long stiff tail, standing on the right side of the frame on a red desert dune at golden sunset, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Mesozoic Earth, Triassic, Jurassic and Cretaceous; feathered and scaly dinosaurs reconstructed from fossil evidence in ancient forests, deserts, lakes and plains; fossils in rock and museum skeletons; untouched wilderness, ancient natural world only, no text, no watermark",
+ "epoca_curta": "Mesozoic Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Como os dinossauros realmente eram? Neste documentário, separamos o cinema da ciência: o Iguanodon com o polegar colocado no nariz (Mantell, 1822) e as esculturas do Palácio de Cristal; John Ostrom, o Deinonychus e o renascimento dos dinossauros (1969); o Velociraptor de verdade, do tamanho de um peru e com penas nos braços (Science, 2007); o Sinosauropteryx e a biota de Jehol; o Yutyrannus, tiranossauroide de 9 m coberto de penas (Nature, 2012); a pele com escamas do Tiranossauro (Biology Letters, 2017); os lábios que escondiam os dentes (Science, 2023); o Dilofossauro real, sem leque e sem veneno (Journal of Paleontology, 2020); os sons de boca fechada (Evolution, 2016); o Oviraptor, o 'ladrão de ovos' que chocava os próprios ovos; e a primeira cor de dinossauro lida dentro de um fóssil. E, no fim, onde ver um dinossauro vivo hoje.\n\nDe todas as descobertas deste documentário, qual mais mudou a imagem que você tinha dos dinossauros? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#préhistória",
+  "#paleontologia",
+  "#documentário",
+  "#velociraptor",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "NHM London — The discovery of Iguanodon (Mary Ann e Gideon Mantell, Sussex, 1822; espinho do polegar posto no nariz; Owen cria 'dinossauro' em 1842; Bernissart, 1878, 322 m, ~30 esqueletos): https://www.nhm.ac.uk/discover/the-discovery-of-iguanodon.html",
+  "Crystal Palace Dinosaurs (Waterhouse Hawkins e Owen, concluídos em 1853): https://en.wikipedia.org/wiki/Crystal_Palace_Dinosaurs",
+  "Yale News (03/06/2019) — John Ostrom descreve o Deinonychus em fevereiro de 1969; dinossauros ativos, origem das aves; raptores do filme inspirados no Deinonychus; Velociraptor do tamanho de um peru: https://news.yale.edu/2019/06/03/yale-scientists-research-changed-our-understanding-dinosaurs",
+  "AMNH (2007) — Turner, Norell & Makovicky, Science: pontos de fixação de penas no antebraço de Velociraptor achado na Mongólia em 1998; ~90 cm de altura, ~1,5 m, ~30 lb (~14 kg): https://www.amnh.org/research/science-news/2007/velociraptor-had-feathers",
+  "Universidade de Bristol (27/01/2010) — Zhang, Benton et al., Nature: melanossomos fósseis; cauda do Sinosauropteryx com anéis laranja e brancos; biota de Jehol: https://www.bristol.ac.uk/news/2010/6806.html",
+  "Nature (2010) — Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds: https://www.nature.com/articles/nature08740",
+  "National Geographic (04/04/2012) — Yutyrannus huali, Nature: ~9 m, ~1.400 kg, penas de 15–20 cm, Liaoning, 125 milhões de anos, 3 esqueletos: https://www.nationalgeographic.com/animals/article/120404-yutyrannus-feathers-dinosaur-science-nature-biggest",
+  "Bell et al. (2017), Biology Letters — pele do Tiranossauro 'Wyrex' (Baker, Montana) com escamas ≤1 mm; Albertosaurus, Gorgosaurus, Daspletosaurus, Tarbosaurus com escamas: https://pmc.ncbi.nlm.nih.gov/articles/PMC5493735",
+  "Universidade de Portsmouth (30/03/2023) — Cullen, Witton et al., Science: terópodes com lábios escamosos como lagartos-monitores: https://port.ac.uk/news-events-and-blogs/news/predatory-dinosaurs-such-as-t-rex-sported-lizard-like-lips",
+  "UT Austin Jackson School (07/07/2020) — Marsh & Rowe, Journal of Paleontology: Dilophosaurus até ~6 m (20 pés), 183 milhões de anos, Formação Kayenta (Nação Navajo), cristas com bolsas de ar, sem leque e sem veneno: https://www.jsg.utexas.edu/news/2020/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird/",
+  "UT News (11/07/2016) — Riede, Eliason, Clarke et al., Evolution: vocalização de boca fechada em 52 de 208 aves, surgiu ao menos 16 vezes nos arcossauros: https://news.utexas.edu/2016/07/11/dinosaurs-may-have-cooed-like-doves",
+  "ASU Embryo Project — Oviraptor philoceratops: Gobi 1923 (Olsen, expedição de Roy Chapman Andrews), Osborn 1924, embrião achado em 1993 por Norell (Ukhaa Tolgod), postura de choco: https://embryo.asu.edu/pages/oviraptor-philoceratops-dinosaurs",
+  "Universidade de Bristol (15/09/2016) — Vinther et al., Current Biology: Psittacosaurus com contrassombreamento, habitat de floresta, 120 milhões de anos, Senckenberg: https://bristol.ac.uk/news/2016/september/dinosaur-colour-patterns.html",
+  "National Geographic (03/08/2017) — Borealopelta, Brown et al., Current Biology: achado em 21/03/2011 por Shawn Funk, mina da Suncor, Alberta; ~110 milhões de anos; ~5,5 m e ~1.300 kg; pigmento castanho-avermelhado nas costas; contestação de outros especialistas: https://www.nationalgeographic.com/science/article/nodosaur-dinosaur-fossil-study-borealopelta-coloration-science"
+ ],
+ "short_isca": {
+  "texto_topo": "OS FILMES ERRARAM",
+  "titulo": "O Velociraptor de verdade tinha o tamanho de um peru",
+  "hashtags": [
+   "dinossauros",
+   "velociraptor",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 74,
+  "o_que": "A cor real de um dinossauro lida no fóssil: cauda do Sinosauropteryx com anéis laranja e brancos (Zhang et al., Nature 2010); e as aves são dinossauros vivos"
+ },
+ "cenas": [
+  {
+   "trecho": "Muito do que os filmes mostram sobre dinossauros está errado. O Velociraptor gigante e esperto, do tamanho de um homem. O Tiranossauro rugindo com todos os dentes de fora.",
+   "prompt_imagem": "Velociraptor, small feathered dromaeosaur dinosaur with brown and grey feathers, long feathered arms like small wings, a stiff long tail and a curved sickle claw on each foot, standing alert on a rock in a desert at dawn, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O dinossauro que cospe veneno e abre um leque em volta do pescoço. Muita gente cresceu vendo essas cenas e acreditando que era assim. Só que, nos últimos cinquenta anos, os fósseis contaram outra história.",
+   "prompt_imagem": "Tyrannosaurus rex, huge two-legged predator with a massive head, scaly skin and small arms, mouth closed with scaly lips covering its teeth, walking through a misty Cretaceous forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Penas, cores, posturas, sons, ninhos. Quase tudo o que a gente imaginava foi sendo corrigido, uma descoberta de cada vez. Neste documentário, nós vamos separar o que é cinema do que é ciência.",
+   "prompt_imagem": "Dilophosaurus, slender two-legged Early Jurassic predator with two thin bony crests on top of its head, long neck and long tail, walking along a river in Arizona red rock country, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Vamos ver como os primeiros cientistas imaginaram esses animais, onde eles erraram, e o que as rochas mostram hoje. E, no final, eu vou te mostrar a cor de verdade de um dinossauro.",
+   "prompt_imagem": "Sinosauropteryx, small two-legged dinosaur covered in fine fuzzy rust-orange down with a long tail ringed in orange and white stripes, standing on a fallen log by a lake, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não uma cor inventada por um artista, mas uma cor descoberta dentro do próprio fóssil. E vou te contar onde você pode ver um dinossauro vivo, talvez ainda hoje.",
+   "prompt_imagem": "dinosaur skeleton mounted in a dim museum hall with warm spotlights, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para entender os erros, a gente precisa voltar ao começo de tudo. Em mil oitocentos e vinte e dois, no condado de Sussex, na Inglaterra, Mary Ann Mantell encontrou alguns dentes estranhos numa rocha.",
+   "prompt_imagem": "large fossil teeth of an Iguanodon with serrated edges lying on a pale sandstone rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O marido dela, o médico Gideon Mantell, passou anos estudando aqueles dentes. Eles lembravam os dentes de uma iguana, só que muito maiores. Por isso o animal recebeu o nome de Iguanodon, que quer dizer dente de iguana.",
+   "prompt_imagem": "rolling green hills and chalky fields of Sussex countryside in England under a soft overcast sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os ossos eram poucos e estavam espalhados. Entre eles, havia uma peça pontuda, em forma de cone. Mantell achou que fosse um chifre, e o colocou no focinho do animal, como num rinoceronte.",
+   "prompt_imagem": "documentary reconstruction, Iguanodon, Mesozoic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Iguanodon"
+  },
+  {
+   "trecho": "Durante décadas, o Iguanodon foi desenhado assim: um lagarto enorme, de quatro patas, com um chifre no nariz. Em mil oitocentos e quarenta e dois, o anatomista Richard Owen usou o Iguanodon e outros fósseis para criar uma palavra nova: dinossauro.",
+   "prompt_imagem": "old nineteenth century scientific engraving style drawing of a large quadrupedal reptile with a horn on its nose, sepia paper, vintage illustration",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Lagarto terrível. O problema é que aquele chifre não era um chifre. Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "a single cone-shaped fossil thumb spike bone lying on a dark wooden table, close up, soft light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Na década de mil oitocentos e cinquenta, Londres ganhou algo que ninguém tinha visto antes: esculturas de dinossauros em tamanho real. Elas foram feitas pelo escultor Benjamin Waterhouse Hawkins, com a consultoria de Richard Owen, e ficaram prontas em mil oitocentos e cinquenta e três, no parque do Palácio de Cristal, no sul de Londres.",
+   "prompt_imagem": "Victorian stone sculpture of a heavy four-legged scaly reptile with a horn on its nose standing on an island in a green park lake, overcast English sky, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Iguanodon de lá parece um rinoceronte com escamas, pesado, de quatro patas, com o famoso chifre no nariz. Era a melhor ciência da época. E as esculturas estão lá até hoje.",
+   "prompt_imagem": "weathered nineteenth century dinosaur sculptures among trees and reeds by a lake, misty morning, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, em mil oitocentos e setenta e oito, mineiros de carvão encontraram uma surpresa em Bernissart, na Bélgica, a mais de trezentos metros de profundidade: dezenas de esqueletos de Iguanodon, muitos quase completos.",
+   "prompt_imagem": "Victorian sculpture of a giant reptile with a horn on its snout, close up of its stone head covered in moss, soft light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com esqueletos inteiros, os cientistas puderam ver onde ficava cada osso. E aquele cone pontudo estava na mão. Era um polegar em forma de espinho. Foi o primeiro grande erro corrigido.",
+   "prompt_imagem": "dark underground coal mine tunnel with old wooden beams and large fossil bones embedded in the black rock wall, warm lantern light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E ensinou uma lição que vale até hoje: um fóssil incompleto deixa espaço para a imaginação. E a imaginação nem sempre acerta.",
+   "prompt_imagem": "complete fossil skeleton of Iguanodon lying in dark rock, many large bones in place, wide shot, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por quase cem anos depois disso, os dinossauros continuaram sendo imaginados como lagartos gigantes e lentos. Muitos eram desenhados arrastando a cauda no chão, com o corpo em pé, como um canguru cansado.",
+   "prompt_imagem": "old fashioned museum painting style of a dinosaur standing upright like a kangaroo with its tail dragging on the ground, vintage illustration",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Essa imagem começou a mudar em fevereiro de mil novecentos e sessenta e nove. Foi quando John Ostrom, paleontólogo da Universidade Yale, nos Estados Unidos, publicou a descrição de um predador chamado Deinonychus.",
+   "prompt_imagem": "Deinonychus, agile two-legged feathered predatory dinosaur with a large curved sickle claw on the second toe, body held horizontal and long stiff tail, leaping across a riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O nome quer dizer garra terrível, por causa de uma garra enorme, curvada, no segundo dedo de cada pé. Ostrom olhou para aquele esqueleto e viu um animal leve, ágil, feito para correr e saltar.",
+   "prompt_imagem": "close up of a large curved sickle-shaped fossil toe claw on a dark background, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não um lagarto preguiçoso. Ele defendeu que alguns dinossauros eram muito mais ativos do que se pensava, talvez até de sangue quente. E foi além: propôs que as aves descendem diretamente dos dinossauros.",
+   "prompt_imagem": "dry badlands of Montana with layered grey and tan rock hills under a big sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Essa ideia provocou uma revolução que ficou conhecida como o renascimento dos dinossauros. A cauda saiu do chão. O corpo ficou na horizontal, equilibrado sobre as patas traseiras.",
+   "prompt_imagem": "a pack of Deinonychus feathered predatory dinosaurs running through an Early Cretaceous floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os dinossauros passaram a ser desenhados como animais rápidos e vivos. E tem uma curiosidade aqui. Os Velociraptors de um filme muito famoso dos anos noventa foram inspirados justamente no Deinonychus.",
+   "prompt_imagem": "fossil skeleton of Deinonychus with a sickle toe claw mounted in a running pose in a museum hall, warm spotlights",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E isso nos leva ao maior erro do cinema. O Velociraptor de verdade viveu no que hoje é a Mongólia, há mais de setenta milhões de anos.",
+   "prompt_imagem": "Velociraptor mongoliensis, small feathered dromaeosaur dinosaur with a narrow snout, brown and cream feathers, feathered wing-like arms, long stiff tail and a sickle claw on each foot, standing on red sand dunes of the Gobi desert, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E ele não tinha o tamanho de uma pessoa. Segundo o Museu Americano de História Natural, ele tinha cerca de um metro e meio de comprimento, contando a cauda, uns noventa centímetros de altura e pesava por volta de catorze quilos.",
+   "prompt_imagem": "red sandstone cliffs and dunes of the Gobi desert in Mongolia at sunset, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mais ou menos o tamanho de um peru. E tem outra coisa. Em mil novecentos e noventa e oito, foi desenterrado na Mongólia um osso do antebraço de um Velociraptor.",
+   "prompt_imagem": "documentary reconstruction, Velociraptor, Mesozoic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Velociraptor"
+  },
+  {
+   "trecho": "Anos depois, em dois mil e sete, Alan Turner, Mark Norell e Peter Makovicky publicaram na revista Science o que encontraram nele. Ao longo do osso, havia uma fileira de pequenas saliências.",
+   "prompt_imagem": "fossil forearm bone of a small dinosaur with a row of tiny bumps along its surface, close up on dark background, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os cientistas chamam isso de pontos de fixação de penas. São os lugares onde as penas grandes das asas se prendem ao osso. Elas aparecem em muitas aves de hoje, principalmente nas que voam bem.",
+   "prompt_imagem": "close up of the wing of a bird of prey showing long flight feathers attached to the arm, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A conclusão foi direta: o Velociraptor tinha penas nos braços. Ele não voava. Mesmo assim, tinha penas nos braços, como as aves de hoje. Ou seja, o Velociraptor de verdade se parecia muito mais com uma ave de rapina de corpo comprido do que com um lagarto pelado.",
+   "prompt_imagem": "Velociraptor feathered dinosaur spreading its feathered arms like small wings on a dune, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas como os cientistas chegaram a pensar em penas nos dinossauros? A resposta está numa região do nordeste da China, a província de Liaoning. Ali, há cerca de cento e vinte e cinco milhões de anos, existiam lagos cercados por florestas e vulcões.",
+   "prompt_imagem": "Early Cretaceous lake in Liaoning China surrounded by conifer forests with a distant smoking volcano, misty morning, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "De tempos em tempos, as erupções cobriam a região de cinzas finas. Os animais que morriam no fundo dos lagos eram enterrados num lodo tão fino que preservou detalhes que quase nunca se fossilizam.",
+   "prompt_imagem": "fine volcanic ash falling over a calm forest lake, grey sky, Early Cretaceous, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os paleontólogos chamam esses depósitos de biota de Jehol. Em mil novecentos e noventa e seis, foi descrito ali um pequeno dinossauro carnívoro chamado Sinosauropteryx. O esqueleto era de um dinossauro comum.",
+   "prompt_imagem": "fossil of a small two-legged dinosaur on a slab of fine grey shale with a dark halo of fuzzy filaments along its back and tail, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, ao longo das costas e da cauda, havia uma faixa escura de filamentos finos. Não eram penas de voo, como as de um pombo. Eram mais parecidas com uma penugem, como a de um pintinho.",
+   "prompt_imagem": "Sinosauropteryx, small two-legged dinosaur covered in fine fuzzy down with a very long tail, hunting a lizard among ferns by a lake, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi a primeira vez que um dinossauro que claramente não era ave apareceu com algo parecido com penas. Depois disso, a China revelou dezenas de dinossauros com penas.",
+   "prompt_imagem": "fluffy yellow chick down feathers close up, soft light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Alguns com penas simples, outros com penas complexas, iguais às das aves. Hoje, os cientistas entendem que as penas surgiram nos dinossauros muito antes do primeiro voo.",
+   "prompt_imagem": "layered fine grey shale rock split open showing fossil leaves and small fish, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E não eram só os pequenos. Em dois mil e doze, uma equipe liderada pelo paleontólogo chinês Xu Xing publicou na revista Nature a descrição de três esqueletos encontrados numa mesma pedreira de Liaoning.",
+   "prompt_imagem": "Yutyrannus, large two-legged tyrannosauroid predator covered in long shaggy filament feathers, big head with sharp teeth, walking through a snowy Early Cretaceous conifer forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um adulto e dois jovens. O animal recebeu o nome de Yutyrannus huali. Algo como belo tirano de penas. Ele era da mesma grande família do Tiranossauro, os tiranossauroides, e viveu há cerca de cento e vinte e cinco milhões de anos.",
+   "prompt_imagem": "Yutyrannus close up of its feathered head with long downy filaments and a small crest on the snout, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O adulto media uns nove metros de comprimento e devia pesar cerca de mil e quatrocentos quilos. Na época, era o maior animal com penas já conhecido.",
+   "prompt_imagem": "an adult Yutyrannus and two young feathered tyrannosauroids walking together in a cold misty forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Cerca de quarenta vezes mais pesado do que o recordista anterior. E as penas estavam lá, preservadas na rocha. Eram filamentos simples, de quinze a vinte centímetros de comprimento, parecidos com a penugem de um filhote de ave.",
+   "prompt_imagem": "rock quarry with layered grey stone in the hills of Liaoning, northeastern China, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Isso mostrou que até predadores de grande porte podiam ser cobertos de penas. Talvez para se aquecer. Os pesquisadores lembraram que, naquela época, o clima da região era relativamente frio.",
+   "prompt_imagem": "fossil skeleton of a large tyrannosauroid dinosaur lying on a stone slab, wide shot, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E aí veio a pergunta que todo mundo queria fazer: então o Tiranossauro também tinha penas?",
+   "prompt_imagem": "frosty conifer forest at dawn with light snow on the ground, Early Cretaceous, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A resposta é mais complicada do que parece. Em dois mil e dezessete, o paleontólogo Phil Bell e outros pesquisadores publicaram, na revista Biology Letters, um estudo sobre pedaços de pele fossilizada de um Tiranossauro apelidado de Wyrex, encontrado perto de Baker, no estado de Montana, nos Estados Unidos.",
+   "prompt_imagem": "Tyrannosaurus rex, enormous two-legged predator with a massive deep skull, tiny two-fingered arms, thick tail and fine pebbly scaly skin, walking across a Late Cretaceous river plain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Havia marcas de pele no pescoço, na bacia e na cauda. E o que elas mostravam eram escamas. Escamas pequenas, de no máximo um milímetro. Os autores também reuniram marcas de pele de outros tiranossauros grandes, como o Albertossauro, o Gorgossauro e o Tarbossauro.",
+   "prompt_imagem": "badlands of the Hell Creek Formation in Montana with striped grey and brown hills, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em todos eles, escamas. A conclusão do estudo foi que os grandes tiranossauros tinham uma pele de réptil, com escamas. Se houve penas, elas teriam ficado restritas a uma parte das costas.",
+   "prompt_imagem": "fossil skin impression with tiny pebble-like scales on a piece of rock, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então o Tiranossauro era um gigante pelado? Talvez não totalmente. Mas a imagem de um Tiranossauro adulto coberto de penas, como uma galinha gigante, também não tem apoio nos fósseis.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus, Mesozoic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus"
+  },
+  {
+   "trecho": "Uma hipótese discutida pelos pesquisadores é que, num animal de várias toneladas, uma cobertura de penas deixaria o corpo quente demais. Como acontece com os elefantes de hoje, que quase não têm pelos.",
+   "prompt_imagem": "Albertosaurus, slender tyrannosaur predator with scaly skin walking through a Cretaceous forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A ciência nem sempre caminha numa direção só. Às vezes, ela corrige o filme. E às vezes corrige a correção.",
+   "prompt_imagem": "Tyrannosaurus rex close up of its scaly neck and head in warm sunlight, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, se a pele do Tiranossauro era parecida com a do cinema, a boca talvez não fosse. Pense na cena clássica: a boca fechada, e mesmo assim todos os dentes de fora, como num crocodilo.",
+   "prompt_imagem": "Tyrannosaurus rex head close up with its mouth closed and scaly lips covering its teeth like a monitor lizard, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e três, um estudo publicado na revista Science colocou essa imagem em dúvida. A pesquisa foi liderada por Thomas Cullen, da Universidade Auburn, nos Estados Unidos, com participação do paleontólogo Mark Witton, da Universidade de Portsmouth, na Inglaterra.",
+   "prompt_imagem": "Nile crocodile resting on a riverbank with its mouth closed and teeth visible along the jaws, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A equipe comparou dentes e crânios de dinossauros carnívoros com os de animais de hoje. E encontrou várias pistas. Os dentes dos crocodilos ficam expostos e sofrem desgaste e ressecamento.",
+   "prompt_imagem": "Komodo dragon close up of its head with scaly lips covering its teeth, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os dentes dos dinossauros carnívoros não mostram esse tipo de desgaste. Eles também não são maiores, em proporção ao crânio, do que os dentes dos lagartos.",
+   "prompt_imagem": "Tyrannosaurus rex skull with large serrated teeth mounted in a dim museum, close up, warm spotlight",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os pequenos furos ao longo da mandíbula, por onde passavam nervos e vasos de sangue, lembram muito mais os de um lagarto do que os de um crocodilo.",
+   "prompt_imagem": "close up of a single large serrated fossil dinosaur tooth with a smooth surface, dark background, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A conclusão dos autores é que o Tiranossauro provavelmente tinha lábios cobertos de escamas, parecidos com os dos lagartos-monitores, como o dragão-de-komodo. Com a boca fechada, os dentes ficariam escondidos.",
+   "prompt_imagem": "fossil jaw of a carnivorous dinosaur showing a row of small holes along the bone, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nem todos os paleontólogos concordam. Mas, se eles estiverem certos, o sorriso mais famoso da pré-história não aparecia.",
+   "prompt_imagem": "Tyrannosaurus rex opening its mouth to reveal teeth behind scaly lips, misty forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora, um caso em que o cinema não errou um detalhe. Inventou quase tudo. Lembra daquele dinossauro pequeno, que abre um leque colorido em volta do pescoço e cospe veneno?",
+   "prompt_imagem": "Dilophosaurus, large two-legged Early Jurassic predatory dinosaur with two thin rounded bony crests on top of its long head, strong jaws, long tail and scaly skin, walking along a riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele se chama Dilofossauro. E ele existiu de verdade. Em dois mil e vinte, Adam Marsh e Timothy Rowe, da Universidade do Texas, publicaram no Journal of Paleontology o estudo mais completo já feito sobre ele.",
+   "prompt_imagem": "red and orange rock mesas and layered cliffs of northern Arizona under a blue sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Analisaram os cinco esqueletos mais completos, encontrados na Formação Kayenta, no norte do Arizona, em terras que pertencem à Nação Navajo. O Dilofossauro viveu há cerca de cento e oitenta e três milhões de anos, no início do período Jurássico.",
+   "prompt_imagem": "documentary reconstruction, arizona desert, Mesozoic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "arizona desert"
+  },
+  {
+   "trecho": "E não era pequeno: chegava a uns seis metros de comprimento. Era o maior animal terrestre do seu tempo. Ele tinha mesmo duas cristas finas no alto da cabeça.",
+   "prompt_imagem": "Dilophosaurus close up of its head showing two thin crests, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os pesquisadores descobriram que os ossos eram cheios de bolsas de ar, como acontece nas aves. E o leque em volta do pescoço? Não existe nenhuma evidência dele nos fósseis.",
+   "prompt_imagem": "fossil skull of a dinosaur with two thin bony crests on top, lying in red rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O veneno cuspido também não. As duas coisas foram criadas para o cinema. E a mandíbula, que muitos achavam frágil, era forte, preparada para músculos poderosos. Segundo os autores, o Dilofossauro de verdade era um predador de respeito.",
+   "prompt_imagem": "Dilophosaurus wading in a shallow Jurassic river catching a fish, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E tem uma coisa que nenhum fóssil guarda diretamente: o som. Nos filmes, todo dinossauro grande ruge como um leão. Mas os sons do cinema são montados com gravações de animais de hoje.",
+   "prompt_imagem": "Tyrannosaurus rex standing in morning mist with its throat inflated and mouth closed, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não têm base nos fósseis. Em dois mil e dezesseis, um estudo publicado na revista Evolution, liderado por Tobias Riede, com a participação de Julia Clarke, da Universidade do Texas, olhou para os parentes vivos mais próximos dos dinossauros: as aves e os crocodilos.",
+   "prompt_imagem": "dove close up with puffed throat cooing on a branch, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles estudaram um tipo de som chamado vocalização de boca fechada. É aquele som grave que a pomba faz, um arrulho, com o pescoço inflado e o bico fechado.",
+   "prompt_imagem": "emu standing in tall grass, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Das duzentas e oito espécies de aves analisadas, cinquenta e duas usam esse tipo de som. E os pesquisadores concluíram que ele surgiu pelo menos dezesseis vezes entre os arcossauros, o grupo que reúne aves, crocodilos e dinossauros.",
+   "prompt_imagem": "Nile crocodile in shallow water with vibrations on the water surface around its body, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por isso, Julia Clarke sugeriu que alguns dinossauros podem ter tido o pescoço inflado e feito sons graves, retumbantes, de boca fechada. Os próprios autores lembram que não existe prova direta nos fósseis.",
+   "prompt_imagem": "cassowary walking through a tropical rainforest, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas é uma hipótese baseada nos parentes vivos. E ela sugere que alguns dinossauros talvez soassem menos como leões e mais como sons graves e profundos, de boca fechada.",
+   "prompt_imagem": "a large long-necked dinosaur herd at a lake at dusk in a quiet misty landscape, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Às vezes, o erro não está no corpo do dinossauro. Está no nome. Em mil novecentos e vinte e três, uma expedição do Museu Americano de História Natural, organizada por Roy Chapman Andrews, explorava o deserto de Gobi, na Mongólia.",
+   "prompt_imagem": "Oviraptorid dinosaur, two-legged feathered dinosaur with a short toothless parrot-like beak and a tall crest on its head, sitting on a circular nest of elongated eggs with its feathered arms spread over them, Gobi desert, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali, o coletor George Olsen encontrou o esqueleto de um dinossauro sem dentes, com bico, em cima de um ninho de ovos. Na época, os cientistas acharam que os ovos eram de outro dinossauro, o Protoceratops.",
+   "prompt_imagem": "red sandstone cliffs of the Flaming Cliffs in the Gobi desert of Mongolia, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A conclusão parecia óbvia: o animal tinha morrido roubando ovos. No ano seguinte, o paleontólogo Henry Fairfield Osborn deu a ele o nome de Oviraptor. Ladrão de ovos.",
+   "prompt_imagem": "fossil skeleton of a small beaked dinosaur lying on top of a circle of fossil eggs in red sandstone, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Setenta anos depois, em mil novecentos e noventa e três, uma equipe do mesmo museu, liderada por Mark Norell, encontrou no Gobi um ovo igual, com um embrião dentro.",
+   "prompt_imagem": "Protoceratops, small frilled beaked dinosaur walking on four legs across desert sand, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o embrião era de um oviraptorídeo. Não de Protoceratops. Depois, apareceram esqueletos desses animais sentados sobre os ninhos, com os braços abertos sobre os ovos, na mesma posição que as aves usam para chocar.",
+   "prompt_imagem": "documentary reconstruction, Oviraptor, Mesozoic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Oviraptor"
+  },
+  {
+   "trecho": "O suposto ladrão estava, na verdade, protegendo os próprios ovos. Pelas regras da ciência, o nome não pode ser trocado. O Oviraptor continua se chamando ladrão de ovos.",
+   "prompt_imagem": "elongated fossil dinosaur egg broken open showing tiny embryo bones inside, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mesmo depois de provado que ele era um pai, ou uma mãe, cuidando do ninho.",
+   "prompt_imagem": "fossil of a beaked dinosaur sitting on a nest with its arms spread over the eggs, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora eu vou cumprir a promessa do começo. Durante muito tempo, os livros diziam que nunca saberíamos a cor de um dinossauro. A cor seria sempre um palpite dos artistas.",
+   "prompt_imagem": "Sinosauropteryx, small two-legged dinosaur with fine fuzzy rust-orange down on its back and a very long tail ringed in alternating orange and white stripes, light belly, standing among ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Isso mudou em dois mil e dez. Uma equipe de pesquisadores da China e da Universidade de Bristol, na Inglaterra, liderada por Fucheng Zhang e com participação de Michael Benton, examinou a penugem fossilizada do Sinosauropteryx num microscópio eletrônico muito potente.",
+   "prompt_imagem": "scanning electron microscope image of tiny oval and rod-shaped melanosome structures, grayscale, scientific image",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali dentro, eles encontraram estruturas minúsculas chamadas melanossomos. São as pequenas bolsas que guardam o pigmento nas penas e nos pelos dos animais de hoje. E o formato delas indica a cor.",
+   "prompt_imagem": "fossil of a small feathered dinosaur on grey stone with dark bands visible on its tail, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O estudo foi publicado na revista Nature. E o resultado foi este: o Sinosauropteryx tinha a cauda com anéis alternados laranja-avermelhados e brancos. Um dinossauro listrado, cor de ferrugem.",
+   "prompt_imagem": "Sinosauropteryx curling its striped orange and white tail as it walks by a lake shore, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi a primeira vez que alguém pôde dizer a cor de um dinossauro com base no próprio fóssil. Depois vieram outras. Em dois mil e dezesseis, Jakob Vinther e colegas, publicando na revista Current Biology, mostraram que o Psittacosaurus, um pequeno dinossauro de bico, era mais escuro nas costas e mais claro na barriga.",
+   "prompt_imagem": "Psittacosaurus, small two-legged beaked dinosaur with a parrot-like beak, a fringe of long bristles on its tail, dark brown back and pale belly, standing in a dim forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É uma camuflagem que funciona bem em florestas, com luz difusa. E, em dois mil e onze, um operador de máquinas chamado Shawn Funk encontrou numa mina no norte de Alberta, no Canadá, um dinossauro de armadura tão bem preservado que parece uma estátua.",
+   "prompt_imagem": "dim Early Cretaceous forest with diffuse light through the canopy, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele recebeu o nome de Borealopelta e viveu há cerca de cento e dez milhões de anos. Em dois mil e dezessete, a equipe de Caleb Brown, do Museu Royal Tyrrell, encontrou na pele dele sinais químicos de um pigmento castanho-avermelhado nas costas, e não na barriga.",
+   "prompt_imagem": "documentary reconstruction, Psittacosaurus, Mesozoic Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Psittacosaurus"
+  },
+  {
+   "trecho": "A interpretação dos autores é que até aquele tanque de mais de uma tonelada precisava se camuflar dos predadores. Outros especialistas acham que as evidências ainda não bastam.",
+   "prompt_imagem": "fossil of an armored nodosaur dinosaur preserved like a statue, with rows of bony plates and spikes on its back, lying face down in grey rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, a cor de um dinossauro não é mais um palpite. Laranja e branco, em listras, na cauda de um pequeno caçador da China.",
+   "prompt_imagem": "Borealopelta, heavy four-legged armored nodosaur dinosaur with rows of bony plates and long shoulder spikes, reddish-brown back and lighter belly, walking through a coastal forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E agora, a última promessa. Onde ver um dinossauro vivo? Lembra de John Ostrom, que em mil novecentos e sessenta e nove disse que as aves descendem dos dinossauros?",
+   "prompt_imagem": "Velociraptor feathered dinosaur and a red-tailed hawk side by side in a desert at sunset, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Hoje, essa ideia é aceita pela grande maioria dos paleontólogos. Os pontos de penas no braço do Velociraptor. A penugem do Sinosauropteryx. O Oviraptor chocando os ovos como uma galinha.",
+   "prompt_imagem": "house sparrow perched on a wooden window sill, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os ossos cheios de ar do Dilofossauro. Os sons graves de boca fechada. Tudo isso aponta na mesma direção. As aves não são apenas parentes dos dinossauros.",
+   "prompt_imagem": "hen walking in a farmyard with straw, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para a ciência, elas são dinossauros. A única linhagem que sobreviveu ao asteroide há sessenta e seis milhões de anos. Então, o pardal na sua janela, a galinha no quintal e o pombo na praça são dinossauros vivos.",
+   "prompt_imagem": "pigeon standing on old stones, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Talvez você já tenha visto um hoje. Os filmes erraram muita coisa. Mas a verdade que os fósseis revelaram é ainda mais impressionante: os dinossauros nunca desapareceram completamente.",
+   "prompt_imagem": "Archaeopteryx, early feathered bird-like dinosaur with small teeth in its jaws, clawed wings and a long bony feathered tail, perched on a branch, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então eu quero saber: de todas as descobertas deste documentário, qual mais mudou a imagem que você tinha dos dinossauros? Escreva nos comentários. E, se você quer continuar descobrindo o mundo antes de nós, inscreva-se no Antes de Nós. Um documentário novo toda semana.",
+   "prompt_imagem": "flock of birds flying over a lake at sunrise, wide shot",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O que os filmes não mostram"
+  },
+  {
+   "cena": 5,
+   "titulo": "O monstro com chifre no nariz"
+  },
+  {
+   "cena": 10,
+   "titulo": "Os lagartos de Londres"
+  },
+  {
+   "cena": 15,
+   "titulo": "O dinossauro que mudou tudo"
+  },
+  {
+   "cena": 21,
+   "titulo": "O Velociraptor de verdade"
+  },
+  {
+   "cena": 27,
+   "titulo": "A primeira pena"
+  },
+  {
+   "cena": 33,
+   "titulo": "Um tirano de penas"
+  },
+  {
+   "cena": 39,
+   "titulo": "E o Tiranossauro?"
+  },
+  {
+   "cena": 45,
+   "titulo": "Lábios escondendo os dentes"
+  },
+  {
+   "cena": 52,
+   "titulo": "O dinossauro que o cinema inventou"
+  },
+  {
+   "cena": 58,
+   "titulo": "O rugido que talvez nunca existiu"
+  },
+  {
+   "cena": 64,
+   "titulo": "O ladrão que era mãe"
+  },
+  {
+   "cena": 71,
+   "titulo": "A cor de um dinossauro"
+  },
+  {
+   "cena": 80,
+   "titulo": "O dinossauro que você viu hoje"
+  }
+ ]
+}
