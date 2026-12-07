@@ -4,9 +4,14 @@ on:
     inputs:
       token: {default: YT_REFRESH_TOKEN}
       seco: {default: "1", description: "1 = só lista"}
+  schedule:
+    - cron: "17 13 * * *"   # todo dia 10h17: pega vídeo produzido antes da correção e publicado depois
 jobs:
   t:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        tok: ${{ github.event_name == 'schedule' && fromJSON('["YT_REFRESH_TOKEN","YT_REFRESH_TOKEN_CURIOSO"]') || fromJSON(format('["{0}"]', inputs.token)) }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q requests pillow numpy opencv-python-headless
@@ -14,7 +19,5 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_TOKEN: ${{ secrets[inputs.token] }}
-          SECO: ${{ inputs.seco }}
-      - uses: actions/upload-artifact@v4
-        with: {name: capas-sem-selo, path: "sem_selo_*.jpg", if-no-files-found: ignore}
+          YT_TOKEN: ${{ secrets[matrix.tok] }}
+          SECO: ${{ github.event_name == 'schedule' && '0' || inputs.seco }}
