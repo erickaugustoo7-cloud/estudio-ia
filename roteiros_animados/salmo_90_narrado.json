@@ -1,0 +1,64 @@
+{
+  "titulo": "O único salmo com o nome de Moisés fala do tempo que você tem (Salmo 90)",
+  "gancho_tela": "O ÚNICO SALMO DE MOISÉS",
+  "referencia": "Salmos 90:1-6, 10-12",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 90 🙏 Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio.\nSalmos 90:1-6, 10-12 (Almeida)\nEscreva \"Amém\" e conte nos comentários o que você quer fazer com o dia de hoje.",
+  "hashtags": [
+    "#Salmo90",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#Fé",
+    "#Oração"
+  ],
+  "fontes": [
+    "Salmos 90:1-6, 10-12 — Almeida Revista e Corrigida (tradução de domínio público)"
+  ],
+  "cenas": [
+    {
+      "trecho": "Este é o único salmo com o nome de Moisés. O homem que guiou o povo quarenta anos pelo deserto ora sobre o tempo que nós temos. Salmo noventa. Ouça com calma.",
+      "prompt_imagem": "a blazing sunrise bursting over a towering granite desert mountain, powerful golden rays of light cutting through drifting clouds, vast rocky wilderness below, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Senhor, tu tens sido o nosso refúgio, de geração em geração. Antes que os montes nascessem, ou que tu formasses a terra e o mundo, sim, de eternidade a eternidade, tu és Deus.",
+      "prompt_imagem": "ancient layered mountain ranges at dawn wrapped in soft mist, first golden light touching the highest peaks, wide high aerial view, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tu reduzes o homem à destruição; e dizes: Tornai-vos, filhos dos homens. Porque mil anos são aos teus olhos como o dia de ontem que passou, e como a vigília da noite.",
+      "prompt_imagem": "a deep starry night sky over a silent desert valley, the stars slowly fading as the first glow of dawn rises on the horizon, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tu os levas como corrente de água; são como um sono; de manhã são como a erva que cresce. De madrugada floresce e cresce; à tarde corta-se e seca.",
+      "prompt_imagem": "a field of fresh green grass and small wildflowers covered in morning dew beside a fast flowing stream, soft early sunlight, gentle wind in the grass, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "A duração da nossa vida é de setenta anos, e se alguns, pela sua robustez, chegam a oitenta anos, o melhor deles é canseira e enfado, pois passa rapidamente, e nós voamos. Quem conhece o poder da tua ira? E a tua cólera, segundo o temor que te é devido? Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio.",
+      "prompt_imagem": "a flock of birds flying across a wide golden evening sky above quiet hills, the sun low on the horizon, long soft shadows, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Moisés não pediu mais anos: pediu sabedoria para contar os dias que tinha. Hoje é um desses dias. Se você quer vivê-lo com Deus, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
