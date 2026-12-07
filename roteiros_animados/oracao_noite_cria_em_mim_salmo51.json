@@ -1,0 +1,485 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: cria em mim, ó Deus, um coração puro (Salmo 51)",
+ "titulo_youtube": "Se Você Errou e Acha Que Deus Desistiu de Você, Ouça Isto | Salmo 51",
+ "gancho_tela": "Deus desistiu de você?",
+ "referencia": "Salmos 51:10",
+ "cena_capa": 43,
+ "texto_capa": [
+  "DEUS",
+  "*AINDA",
+  "TE QUER"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties kneeling beside her bed at night, hands clasped against her chest, tears on her cheeks but a look of relief, soft golden lamp light, forgiveness and peace, cinematic photo",
+ "legenda": "\"Cria em mim, ó Deus, um coração puro e renova em mim um espírito reto\" (Salmo 51:10). Esta oração para dormir é a versão completa do salmo narrado \"A oração de Davi depois que o profeta disse: Tu és este homem (Salmo 51)\". Primeiro, a história: o terraço do palácio, a carta que Urias levou sem saber, a cordeirinha da parábola de Natã e as quatro palavras que desmascararam o rei (2 Samuel 11–12). Depois oramos juntos pela culpa que não deixa dormir, pelas pessoas que ferimos, pelo corpo cansado, pelas contas e pelo medo de ser deixado por Deus — e você descobre por que a palavra \"cria\" que Davi usou só tem um sujeito em toda a Bíblia hebraica. Escreva nos comentários \"cria em mim, ó Deus, um coração puro\" e o seu pedido de oração. 🙏",
+ "hashtags": [
+  "#Salmo51",
+  "#OraçãoParaDormir",
+  "#Perdão",
+  "#Fé",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmos 51:1, 3, 7, 8, 10, 11, 12, 17 e título (Natã veio a Davi depois de Bate-Seba) — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/arc/sl/51",
+  "2 Samuel 11:1-27 (o terraço, Bate-Seba, a carta a Joabe levada por Urias, a morte de Urias) — paráfrase",
+  "2 Samuel 12:1-13 (parábola da cordeirinha que comia do pão, bebia do copo e dormia no colo do pobre; 'quatro vezes'; 'Tu és este homem'; 'Pequei contra o Senhor'; 'Também o Senhor traspassou o teu pecado; não morrerás') — Almeida, conferido em bibliaonline.com.br/arc/2sm/12",
+  "Êxodo 12:22 (hissopo e o sangue nas portas na Páscoa) — paráfrase",
+  "Hebraico ברא (bará, Strong H1254): no grau Qal sempre com Deus como sujeito; Gênesis 1:1 e Salmo 51:10 (51:12 no hebraico) — blueletterbible.org/lexicon/h1254 (BDB: 'always of divine activity')",
+  "Atos 13:22 (homem segundo o meu coração) — paráfrase; Salmo 103:12, 1 João 1:9 e Salmo 4:8 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Quando a culpa não deixa dormir"
+  },
+  {
+   "cena": 3,
+   "titulo": "Davi no terraço do palácio"
+  },
+  {
+   "cena": 8,
+   "titulo": "A cordeirinha e as quatro palavras"
+  },
+  {
+   "cena": 18,
+   "titulo": "Tem misericórdia de mim"
+  },
+  {
+   "cena": 23,
+   "titulo": "Lava-me: pelas pessoas que eu feri"
+  },
+  {
+   "cena": 29,
+   "titulo": "Pela voz que acusa, o corpo e as contas"
+  },
+  {
+   "cena": 35,
+   "titulo": "Não me lances fora"
+  },
+  {
+   "cena": 39,
+   "titulo": "A palavra que só Deus pode fazer"
+  },
+  {
+   "cena": 46,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 50,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 39,
+  "o_que": "o verbo 'cria' de Salmo 51:10 é bará (ברא), o mesmo de Gênesis 1:1; no sentido de criar, a Bíblia hebraica só o usa com Deus como sujeito — Davi não pediu um coração consertado, pediu um coração criado do novo, algo que só Deus faz"
+ },
+ "short_isca": {
+  "cenas": [
+   38
+  ],
+  "texto_topo": "PARA QUEM ERROU",
+  "titulo": "Se você acha que errou demais para Deus te querer de volta, ouça isto 🙏",
+  "hashtags": [
+   "salmo51",
+   "oracao",
+   "perdao"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Se você errou feio e acha que Deus desistiu, ouça isto. Talvez você esteja deitado agora repassando o que fez, ouvindo uma voz por dentro que diz: dessa vez não tem volta.",
+   "prompt_imagem": "a calm lake at dusk with soft mist over still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Nesta noite nós vamos orar o Salmo cinquenta e um. Nele, Davi usou uma palavra que, na Bíblia hebraica, só Deus pode fazer. No final desta oração, eu vou te mostrar qual é… e por que ela muda tudo para quem caiu.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Então respire devagar. Deixe o celular de lado, se puder, e só escute. Você não precisa se explicar agora. Deus já sabe. E mesmo sabendo, Ele está aqui.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Esta oração começou no pior capítulo da vida de um rei. Davi não estava fugindo de inimigos. Estava no auge. Rei de Israel, morando em Jerusalém, com tudo o que um homem poderia querer.",
+   "prompt_imagem": "snowy mountain peaks glowing at golden hour above a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Numa tarde, o exército estava na guerra e o rei tinha ficado em casa. Davi se levantou da cama, andou pelo terraço do palácio… e viu uma mulher. Era Bate-Seba, esposa de Urias, um dos soldados dele.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi mandou buscá-la. Pouco tempo depois, ela mandou um recado curto: estou grávida. E, em vez de confessar, Davi tentou esconder.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Quando o plano de esconder falhou, ele escreveu uma carta ao comandante Joabe: ponham Urias na frente da batalha mais dura, e se afastem dele. E sabe quem levou essa carta? O próprio Urias.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Urias morreu. Davi trouxe Bate-Seba para o palácio e o filho nasceu. Meses se passaram. Por fora, a vida seguia. Por dentro, Davi carregava um peso que não contava para ninguém.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Até que Deus mandou o profeta Natã. E Natã não chegou acusando. Contou uma história. Havia dois homens numa cidade. Um rico, com muitíssimas ovelhas e vacas. Outro pobre, que não tinha nada…",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "…a não ser uma pequena cordeirinha que tinha comprado. Ela cresceu com os filhos dele. Comia do seu pão, bebia do seu copo e dormia no seu colo. Era como uma filha.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Um dia chegou uma visita à casa do rico. E ele, para não mexer nas próprias ovelhas, tomou a cordeirinha do pobre e a preparou para o visitante.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi ficou furioso. Disse que aquele homem merecia morrer e que teria de pagar a cordeirinha quatro vezes. E então Natã olhou para o rei e disse quatro palavras: \"Tu és este homem.\"",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Imagine o silêncio daquela sala. O segredo que ele guardou por meses estava ali, dito em voz alta. Davi podia mandar prender o profeta. Podia negar. Podia culpar alguém.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Mas ele disse só isto: \"Pequei contra o Senhor.\" E Natã respondeu na hora: \"Também o Senhor traspassou o teu pecado; não morrerás.\"",
+   "prompt_imagem": "fresh white snow covering a quiet forest at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "As consequências vieram, e a Bíblia não esconde nenhuma delas. Mas o perdão veio primeiro. E foi depois daquele dia que Davi escreveu esta oração, o Salmo cinquenta e um.",
+   "prompt_imagem": "a calm lake at dusk with soft mist over still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Assim você não passa as próximas noites sozinho com a culpa; todo dia tem uma oração nova aqui.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Talvez a sua história não tenha um palácio nem uma carta. Mas tem aquela palavra que você disse e não volta. Aquela escolha. Aquele segredo que pesa quando a casa fica em silêncio.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "E ainda falta aquela palavra que só Deus pode fazer. Fique comigo, nós vamos chegar nela. Primeiro, vamos orar juntos, com as palavras do próprio Davi.",
+   "prompt_imagem": "snowy mountain peaks glowing at golden hour above a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Feche os olhos, se puder. Coloque a mão no peito. Respire fundo… e solte o ar bem devagar. Eu vou orar, e você repete comigo, no seu coração.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "\"Tem misericórdia de mim, ó Deus, segundo a tua benignidade.\" Senhor, eu não venho com desculpas. Venho com a verdade. Eu errei. E Tu já sabes de tudo.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi disse: o meu pecado está sempre diante de mim. Eu sei como é isso, Senhor. Fecho os olhos e a cena volta. Deito, e a culpa deita junto comigo.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não vou mais esconder nada de Ti. Nem o que ninguém sabe. Nem o que eu mesmo finjo que esqueci. Eu coloco tudo aqui, diante de Ti, nesta noite.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi não começou a oração falando do tamanho do pecado. Começou falando do tamanho da misericórdia. E daqui a pouco você vai ver o que ele pediu que só Deus pode fazer.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi pediu: \"Purifica-me com hissopo, e ficarei puro.\" O hissopo era um ramo pequeno. Foi com ele que, no Egito, as famílias passaram o sangue do cordeiro nas portas na noite da Páscoa.",
+   "prompt_imagem": "a quiet desert valley at golden hour with a gentle stream and green shrubs",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Naquela noite, a morte passou e não entrou nas casas marcadas. Davi estava pedindo: Senhor, marca a minha vida como marcaste aquelas portas. Que o juízo passe… e a misericórdia fique.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Senhor, lava-me. Lava a vergonha que eu sinto quando lembro. Lava as palavras duras que eu disse em casa. Lava o que eu fiz com quem confiava em mim.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Eu te entrego as pessoas que eu feri. O marido, a esposa, o filho, a mãe, o amigo. Cura o que eu quebrei neles. Onde eu não consigo consertar, Tu consegues.",
+   "prompt_imagem": "calm turquoise ocean waves on a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "E se os meus filhos viram o meu erro, que eles vejam também o meu arrependimento. Que eles aprendam comigo que existe caminho de volta para Deus.",
+   "prompt_imagem": "fresh white snow covering a quiet forest at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Guarde esta frase no coração: Davi não pediu um coração consertado. Ele pediu outra coisa. Ela vai voltar no final desta oração, e aí tudo vai fazer sentido.",
+   "prompt_imagem": "a calm lake at dusk with soft mist over still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa e emocionada"
+  },
+  {
+   "trecho": "Senhor, tem gente que ainda me cobra pelo que eu fiz. E tem uma voz dentro de mim que cobra ainda mais alto. Eu te entrego essa voz esta noite.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Davi disse: \"Faze-me ouvir júbilo e alegria, para que gozem os ossos que tu quebraste.\" Ele sentia a culpa no corpo. Talvez você também sinta. No peito apertado. No sono que não vem.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Então eu te entrego o meu corpo cansado, Senhor. As dores, os exames, as noites mal dormidas. Cuida de mim e de quem eu amo que está doente.",
+   "prompt_imagem": "snowy mountain peaks glowing at golden hour above a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "E te entrego também as contas e o trabalho. Algumas dívidas nasceram dos meus próprios erros. Mesmo assim, eu te peço: abre portas. Dá sabedoria. Não me deixes desistir.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Eu vou ler e orar por ele. Às vezes, escrever o que pesa já é o primeiro passo para soltar.",
+   "prompt_imagem": "gentle rain falling on a peaceful forest lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Agora falta pouco. Antes de eu te mostrar aquela palavra, vamos orar pelo medo mais fundo de quem caiu: o medo de ser deixado de lado por Deus.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração cansada que vira esperança"
+  },
+  {
+   "trecho": "Davi pediu: \"Não me lances fora da tua presença.\" Esse era o medo dele. Não era perder o trono. Era perder a Deus.",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu tenho esse medo também. De que Tu tenhas cansado de mim. De que eu tenha errado vezes demais. Mas eu me agarro à tua Palavra, que diz que Tu não desprezas um coração quebrantado e contrito.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "\"Torna a dar-me a alegria da tua salvação.\" Eu não perdi a salvação, Senhor. Perdi a alegria. Devolve. Devolve a paz de orar sem vergonha. Devolve o sono tranquilo.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você está deitado agora achando que errou demais para Deus te querer de volta, escute: Ele não despreza um coração quebrantado. Ele não desistiu de você.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu vou te mostrar aquela palavra que eu prometi no começo. Está no versículo mais conhecido deste salmo: \"Cria em mim, ó Deus, um coração puro.\" A palavra é cria.",
+   "prompt_imagem": "sun rays breaking through clouds over a wide ocean at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "No hebraico, a língua em que Davi escreveu, essa palavra é bará. E ela aparece pela primeira vez na primeira frase da Bíblia: \"No princípio, criou Deus os céus e a terra.\"",
+   "prompt_imagem": "the first light of dawn rising over a dark calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E aqui está o detalhe: quando a Bíblia hebraica usa bará para criar, quem cria é sempre Deus. Nunca um homem. O homem constrói, conserta, molda. Criar do nada, só Deus cria.",
+   "prompt_imagem": "fresh white snow covering a quiet forest at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Davi podia ter pedido: Senhor, conserta o meu coração. Me ajuda a melhorar. Mas ele sabia que não tinha conserto. Então pediu o que só Deus pode fazer: começa de novo. Cria.",
+   "prompt_imagem": "a calm lake at dusk with soft mist over still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O mesmo Deus que olhou para a escuridão no primeiro dia e disse: haja luz… é o Deus que olha para o seu coração esta noite. E Ele não precisa de material bom para criar.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Por isso, de um homem que tinha mentido e mandado matar, Deus fez alguém que a Bíblia, séculos depois, chamou de homem segundo o seu coração. Não porque Davi era perfeito. Porque Deus recriou.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então, esta noite, não peça só para ser um pouco melhor amanhã. Peça o que Davi pediu. Senhor, cria em mim um coração puro. E renova em mim um espírito reto.",
+   "prompt_imagem": "snowy mountain peaks glowing at golden hour above a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora respire fundo comigo. Puxe o ar… e solte devagar. A cada vez que o ar sair, solte uma lembrança que acusa você. Uma cena. Um nome. Uma vergonha.",
+   "prompt_imagem": "rolling green hills under a soft pink sunrise sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça estas promessas para a noite: \"Quanto está longe o oriente do ocidente, assim afasta de nós as nossas transgressões.\" Do oriente ao ocidente não tem fim. É lá que Ele colocou o seu pecado.",
+   "prompt_imagem": "a wide golden sunset over an endless plain stretching to the horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça.\" Fiel. Ele não muda de ideia de manhã.",
+   "prompt_imagem": "a full moon rising over a calm sea with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Davi, que conheceu a culpa e o perdão, escreveu também: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\"",
+   "prompt_imagem": "a gentle river flowing through a quiet valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, obrigado por não desistir de mim. Obrigado porque o perdão veio antes de eu merecer. Eu confessei. Tu perdoaste. Agora eu descanso.",
+   "prompt_imagem": "a tall waterfall in a lush green rainforest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. O Deus que criou a luz no primeiro dia está criando algo novo em você, enquanto você dorme.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Escreva nos comentários: cria em mim, ó Deus, um coração puro. E, se esta oração te ajudou, inscreva-se no canal para orarmos juntos toda noite.",
+   "prompt_imagem": "northern lights glowing green over a silent snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que o Senhor te guarde esta noite e apague tudo o que te acusa. Em nome de Jesus… amém.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
