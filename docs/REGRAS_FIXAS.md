@@ -96,3 +96,9 @@ O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar q
 4. A promessa feita no começo é cumprida no fim?
 5. Título e capa vendem a curiosidade (não um resumo nem uma aula), e a imagem da capa mostra o tema do título.
 Se algum item falhar, corrija antes de produzir. É melhor 1 vídeo bom do que 2 fracos.
+
+## DEZEMBRO = NATAL no Mensageiro (decisão do Eric, 07/12)
+- As pautas (pautas/animacoes.txt e pautas/oracoes_longas.txt) começam com o bloco de Natal: use em ordem.
+- Linha com "data: DD/12" só pode ser usada NESSE dia. Se hoje for o dia de uma delas, use-a antes de qualquer outra; se ainda não for, pule-a (deixe no arquivo) e use a próxima sem data.
+- Visual de Natal bíblico: estábulo de pedra/caverna, manjedoura de madeira, lamparinas, céu estrelado do Oriente Médio, pastores ao longe. Nada de Papai Noel, neve, pinheiro, presentes embrulhados ou luzes modernas. Jesus (bebê ou adulto), Maria e José sem rosto visível.
+- Capas de Natal: luz quente dourada + céu azul-noite; título fala com quem assiste ("Se Você Vai Passar o Natal Sozinho…").
