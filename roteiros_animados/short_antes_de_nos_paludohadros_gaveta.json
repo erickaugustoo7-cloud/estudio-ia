@@ -1,0 +1,110 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro esperou 25 anos num museu para ganhar um nome",
+  "gancho_tela": "ESTE DINOSSAURO ESPEROU 25 ANOS NUM MUSEU POR UM NOME",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous wilderness 125 million years ago in southern England: vast muddy swamps and wetlands, horsetails, ferns, cycads, conifers, slow brown rivers, mist; the dinosaurs alone in untouched nature, nothing modern, no buildings, no roads, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro esperou vinte e cinco anos num museu para ganhar um nome.",
+      "prompt_imagem": "young iguanodontian dinosaur, bulky plant-eating dinosaur with a long horse-like head ending in a toothless beak, conical spike on each thumb, thick legs, long stiff tail, olive-brown scaly skin, raising its head and calling, close dramatic low angle, wading through a misty swamp at dawn",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os ossos saíram de uma olaria em Surrey, na Inglaterra, em 2001.",
+      "prompt_imagem": "large dark brown fossil dinosaur bones partly exposed in layers of grey clay at the bottom of a clay pit, wet clay, overcast light, close view",
+      "vazia": true,
+      "animar": false,
+      "acervo": "iguanodontian fossil bones"
+    },
+    {
+      "trecho": "Foram doados ao Museu de História Natural de Londres. E ali ficaram.",
+      "prompt_imagem": "dark brown fossil dinosaur bones of a juvenile iguanodontian resting in an old wooden museum drawer with paper labels, dim light, dust",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Iguanodon fossil"
+    },
+    {
+      "trecho": "Até que um doutorando ligado à Universidade de São Paulo resolveu olhar de novo.",
+      "prompt_imagem": "fossil jaw bone of a plant-eating dinosaur with a row of small leaf-shaped teeth, lying on dark grey clay rock, dramatic spotlight, macro photo",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ricardo Sacamoto percebeu que era uma espécie que ninguém tinha descrito.",
+      "prompt_imagem": "young iguanodontian dinosaur, bulky plant-eating dinosaur with a long horse-like head and beak, conical thumb spike, long stiff tail, olive-brown scaly skin, full body side view, walking on four legs through horsetails at the edge of a swamp, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele o batizou de Paludohadros, de palus, pântano em latim.",
+      "prompt_imagem": "vast misty Early Cretaceous swamp at sunrise, still brown water, horsetails, ferns and tall conifers, a herd of bulky beaked plant-eating iguanodontian dinosaurs wading in the distance, wide aerial view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele viveu há cento e vinte e cinco milhões de anos, comendo plantas nos brejos.",
+      "prompt_imagem": "iguanodontian dinosaur, bulky plant-eating dinosaur with a long horse-like head and toothless beak, standing on its hind legs to bite leaves from a cycad, conical thumb spike, olive-brown scaly skin, swamp forest, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Era um jovem de cinco metros e quase duas toneladas. Adulto, podia ter o dobro.",
+      "prompt_imagem": "young iguanodontian dinosaur walking beside a much larger adult iguanodontian dinosaur, both bulky plant-eaters with horse-like beaked heads, thumb spikes and long stiff tails, muddy riverbank, ferns, full body side view, warm light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E a cem metros dali tinham achado o Barionix, um caçador de focinho de crocodilo.",
+      "prompt_imagem": "Baryonyx, large two-legged spinosaurid dinosaur with a long narrow crocodile-like snout full of conical teeth, huge hooked claw on each thumb, low ridge along the back, standing in shallow swamp water catching a big fish, splashing, dramatic light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E a última refeição do Barionix incluía um filhote da mesma família deste.",
+      "prompt_imagem": "Baryonyx, two-legged spinosaurid dinosaur with a long narrow crocodile-like snout and hooked thumb claws, stalking through tall horsetails toward a small young beaked plant-eating iguanodontian dinosaur at the edge of a misty swamp, tense wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário dos dinossauros está no canal. E este esperou vinte e cinco anos por um nome.",
+      "prompt_imagem": "young iguanodontian dinosaur, bulky plant-eating dinosaur with a long horse-like head and beak, conical thumb spike, olive-brown scaly skin, standing alone in a misty swamp at sunset, looking toward the camera, glowing orange sky, reflections in the water",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Em 2001, ossos de dinossauro saíram de um poço de argila da olaria de Ewhurst (Smokejacks), em Surrey, no sul da Inglaterra, e foram doados ao Museu de História Natural de Londres. Mais de 25 anos depois, o doutorando Ricardo Sacamoto (Museu de História Natural de Londres e Universidade de São Paulo), com a paleontóloga Susannah Maidment, mostrou que eram de uma espécie nova: Paludohadros proudlovii, um iguanodonte de cerca de 125 milhões de anos. 'Palus' é pântano em latim — ele vivia nos brejos do que hoje é Surrey. O exemplar era jovem: cerca de 5 metros e 1,5 a 2 toneladas, e o adulto podia ter o dobro do tamanho. O nome da espécie homenageia Will Proudlove, ex-gerente da olaria. A uns 100 metros dali foi achado, em 1983, o Baryonyx — e a última refeição dele incluía um filhote de iguanodonte. Estudo publicado no Journal of Systematic Palaeontology em 27/10/2026.\n\nQuantos dinossauros novos você acha que estão esquecidos em gavetas de museu? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#préhistória",
+    "#iguanodonte",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News (27/10/2026) — Sacamoto et al., 'A new iguanodontian dinosaur from the Weald Clay Formation (Lower Cretaceous) of Smokejacks Brickworks, southern England', Journal of Systematic Palaeontology 24(2), doi:10.1080/14772019.2026.2726221; ~125 Ma, 5 m, 1,5–2 t, jovem que podia dobrar de tamanho; Sacamoto (NHM e USP), Maidment; Baryonyx: https://www.sci.news/paleontology/paludohadros-proudlovii-15156.html",
+    "Discover Wildlife (27/10/2026) — escavado em 2001 na Ewhurst Works (Surrey), doado ao NHM; 'palus' = pântano; Baryonyx a ~100 m, achado em 1983: https://discoverwildlife.com/dinosaurs/paludohadros-proudlovii-discovery",
+    "ITV Meridian (27/10/2026) — homenagem a Will Proudlove; herbívoro de 1,5 a 2 toneladas: https://www.itv.com/news/meridian/2026-10-27/new-species-of-dinosaur-named-in-honour-of-surrey-man",
+    "A-Z Animals (04/11/2026) — 25 anos no museu identificado como Iguanodon: https://a-z-animals.com/blog/a-new-dinosaur-sat-in-a-london-museum-for-25-years-mislabeled-as-iguanodon/"
+  ]
+}
