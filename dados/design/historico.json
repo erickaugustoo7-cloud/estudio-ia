@@ -111,5 +111,19 @@
   "feito": {
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-08T00:54+00:00",
+  "canal": "biblico",
+  "video": "2aEt0hYNWFU",
+  "antes": {
+   "titulo": "A Armadura de Deus Foi Escrita Por Um Homem Acorrentado | As Cartas de Paulo, Ep. 5",
+   "views": 1
+  },
+  "novo_titulo": "",
+  "capa_texto": "*A ARMADURA|DE UM|ACORRENTADO",
+  "feito": {
+   "capa": true
+  }
  }
 ]
