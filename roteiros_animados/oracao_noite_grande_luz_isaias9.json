@@ -1,0 +1,474 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: o povo que andava em trevas viu uma grande luz (Isaías 9)",
+ "titulo_youtube": "Se Você Está Esperando um Milagre Neste Fim de Ano, Ouça Isto | Isaías 9",
+ "gancho_tela": "Esperando um milagre?",
+ "referencia": "Isaías 9:2",
+ "cena_capa": 42,
+ "texto_capa": [
+  "UMA LUZ",
+  "*VEM",
+  "ATÉ VOCÊ"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties sitting by a window at night with an oil lamp glowing warm gold, hands clasped in prayer, deep blue night sky with one bright star outside, hope and quiet waiting, cinematic photo",
+ "legenda": "\"O povo que andava em trevas viu uma grande luz\" (Isaías 9:2). Uma oração para dormir neste Advento, para quem chegou ao fim do ano esperando um milagre. Primeiro, a história: a Galileia de Zebulom e Naftali, a primeira terra tomada pela Assíria (2 Reis 15:29), e a promessa de Isaías para aquele povo — um menino chamado Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz (Isaías 9:6). Depois oramos juntos pela espera, pela família, pela saúde, pelas contas e pelo escuro que ninguém vê — e você descobre onde essa luz acendeu primeiro (Mateus 4:12-16).\n\nEscreva seu pedido de oração nos comentários: eu vou orar por ele. Comente \"Amém\" se você recebe esta luz, e inscreva-se para orarmos juntos toda noite.",
+ "hashtags": [
+  "#Isaías9",
+  "#OraçãoParaDormir",
+  "#Advento",
+  "#Natal",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Isaías 9:1, 2, 6, 7 — Almeida Revista e Corrigida, conferido em bible.com/bible-verses/212/ISA.9.ARC",
+  "Isaías 8:21-22 (angústia, escuridão e ansiedade) — paráfrase",
+  "2 Reis 15:29 (Tiglate-Pileser tomou a Galileia e toda a terra de Naftali e levou o povo à Assíria) — conferido em biblestudytools.com/aa/2-reis/15-29.html",
+  "Mateus 4:12-22 (Jesus deixa Nazaré, mora em Cafarnaum na região de Zebulom e Naftali para cumprir Isaías; começa a pregar e chama os primeiros discípulos à beira do mar da Galileia) — conferido em bibliaon.com/versiculo/mateus_4_12-16",
+  "João 8:12; João 1:5; Salmos 139:12; Salmos 30:5; Salmos 4:8 — Almeida Revista e Corrigida (domínio público)"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Esperando um milagre"
+  },
+  {
+   "cena": 3,
+   "titulo": "A terra que caiu primeiro"
+  },
+  {
+   "cena": 9,
+   "titulo": "O povo viu uma grande luz"
+  },
+  {
+   "cena": 12,
+   "titulo": "Séculos de espera"
+  },
+  {
+   "cena": 16,
+   "titulo": "Do jeito que eu estou"
+  },
+  {
+   "cena": 22,
+   "titulo": "Pela casa, os filhos e a saudade"
+  },
+  {
+   "cena": 28,
+   "titulo": "Conselheiro, Deus Forte, Pai"
+  },
+  {
+   "cena": 33,
+   "titulo": "O escuro que ninguém vê"
+  },
+  {
+   "cena": 37,
+   "titulo": "Onde a luz acendeu primeiro"
+  },
+  {
+   "cena": 43,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 49,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 37,
+  "o_que": "a luz de Isaías 9 acendeu primeiro na Galileia de Zebulom e Naftali — a primeira terra tomada pela Assíria (2 Reis 15:29); uns 700 anos depois, Jesus foi morar em Cafarnaum, nessa mesma região, e começou ali a pregar para cumprir Isaías (Mateus 4:12-17): Deus acende a luz exatamente onde a escuridão começou"
+ },
+ "short_isca": {
+  "cenas": [
+   36
+  ],
+  "texto_topo": "SE TUDO ESTÁ ESCURO",
+  "titulo": "Se você está chegando ao fim do ano no escuro, ouça isto 🙏",
+  "hashtags": [
+   "isaias9",
+   "oracao",
+   "natal"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Esperando um milagre neste fim de ano? Deus prometeu uma luz para você. Talvez você tenha chegado a dezembro cansado, com uma oração que ainda não foi respondida… e a casa mais escura do que queria.",
+   "prompt_imagem": "a calm lake at blue hour with the first star shining above the mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Nesta noite nós vamos orar Isaías, capítulo nove: o povo que andava em trevas viu uma grande luz. E no final desta oração, eu vou te mostrar onde essa luz acendeu primeiro… e por que Deus escolheu aquele lugar.",
+   "prompt_imagem": "a night sky full of stars over a silent desert with one very bright star",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Então respire devagar. Você não precisa estar forte agora. Só precisa ficar aqui comigo. Deus conhece o escuro em que você está… e não tem medo dele.",
+   "prompt_imagem": "gentle ocean waves rolling onto a moonlit beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Esta promessa nasceu num dos tempos mais escuros de Israel. O profeta Isaías vivia em Jerusalém, uns setecentos anos antes de Jesus nascer, e via o seu povo com medo de um império.",
+   "prompt_imagem": "dark storm clouds gathering over rocky hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Esse império era a Assíria. E, logo antes desta profecia, Isaías descreve a terra cheia de angústia, de escuridão e de ansiedade. O povo olhava para cima, olhava para a terra… e só via trevas.",
+   "prompt_imagem": "heavy fog rolling over a dark valley at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E havia uma região que sofreu primeiro. No norte do país, em volta de um grande lago, ficavam as terras das tribos de Zebulom e de Naftali. A Galileia.",
+   "prompt_imagem": "a wide freshwater lake surrounded by green hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Quando o rei da Assíria, Tiglate-Pileser, invadiu, a Galileia caiu. A Bíblia conta que ele tomou a Galileia, toda a terra de Naftali, e levou o povo cativo para a Assíria.",
+   "prompt_imagem": "a dry riverbed in a barren valley under a gray sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Imagine aquela terra depois da invasão. Campos sem ninguém para colher. Barcos parados na beira da água. Para o resto de Israel, a Galileia virou a terra humilhada, a que perdeu primeiro.",
+   "prompt_imagem": "an empty wheat field swaying in the wind under cloudy skies",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E é exatamente para essa terra que Deus manda a promessa. Isaías escreve que a terra que foi angustiada não será entenebrecida. E cita Zebulom e Naftali pelo nome.",
+   "prompt_imagem": "sunbeams breaking through clouds over green rolling hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E então vem a frase que atravessou os séculos: \"O povo que andava em trevas viu uma grande luz.\" Repare: o povo não saiu das trevas sozinho. A luz é que chegou até ele.",
+   "prompt_imagem": "golden sunrise light spreading across a misty lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E como essa luz ia chegar? Não com um exército. Isaías continua: \"Porque um menino nos nasceu, um filho se nos deu.\" Deus respondeu à escuridão de um império… com um bebê.",
+   "prompt_imagem": "a starry night sky over quiet pastures and low hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E esse menino teria quatro nomes: Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz. Para um povo sem rumo, um Conselheiro. Para um povo com medo, um Deus Forte. Para um povo em guerra, a Paz.",
+   "prompt_imagem": "a majestic waterfall in a green forest with soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Mas o povo esperou. Uma geração. Depois outra. Séculos passaram, e o menino não aparecia. Muita gente deve ter ido dormir pensando: será que Deus esqueceu?",
+   "prompt_imagem": "a lone tree on a hill under a slowly moving night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Talvez você conheça esse sentimento. Você pediu, e o ano está acabando. O milagre não veio. Dezembro chegou com as luzes da rua acesas… e o coração apagado.",
+   "prompt_imagem": "snowy mountain peaks under a deep blue evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Assim, neste fim de ano, você não passa as noites sozinho com a espera: todo dia tem uma oração nova aqui.",
+   "prompt_imagem": "a calm river winding through a valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "E ainda falta te mostrar onde essa luz acendeu primeiro. Fique comigo, nós vamos chegar lá. Antes, vamos orar juntos, trazendo o escuro de cada um para perto de Deus.",
+   "prompt_imagem": "fireflies glowing in a dark forest clearing at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "narrativo, com ternura"
+  },
+  {
+   "trecho": "Feche os olhos, se puder. Coloque a mão no peito. Respire fundo… e solte o ar bem devagar. Eu vou orar, e você repete comigo, no seu coração.",
+   "prompt_imagem": "still water reflecting a pink and orange sunset sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu chego a esta noite do jeito que eu estou. Não vou fingir que estou bem. Este ano pesou. Tem coisas que eu te pedi e ainda não vi acontecer.",
+   "prompt_imagem": "rain falling softly on a quiet lake with mountains in the mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu conheces o meu escuro. A preocupação que deita comigo. O pensamento que volta de madrugada. Eu não consigo acender essa luz sozinho.",
+   "prompt_imagem": "a moonlit pine forest with soft fog between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu te peço o que o teu povo esperou por séculos: vem até mim. Não espera eu sair das trevas para me encontrar. Entra no meu escuro, Senhor.",
+   "prompt_imagem": "the first light of dawn rising behind dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu te entrego o milagre que eu estou esperando. Tu sabes qual é. Eu não sei quando ele vem, nem como. Mas eu escolho confiar que Tu não te esqueceste de mim.",
+   "prompt_imagem": "a field of wildflowers glowing in the early morning sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O povo de Isaías também esperou sem ver nada. E quando a luz finalmente veio, ela acendeu num lugar que ninguém esperava. Já vamos chegar nele.",
+   "prompt_imagem": "clouds drifting slowly over a wide green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora, Senhor, eu te entrego a minha casa. Tem lugares nela que estão escuros. Conversas que acabam em briga. Silêncios que doem mais que as palavras.",
+   "prompt_imagem": "ocean waves crashing gently on rocks at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu és o Príncipe da Paz. Então eu te peço paz dentro destas paredes. No meu casamento. Entre irmãos. Na mesa deste Natal, se a família for se reunir.",
+   "prompt_imagem": "a peaceful lake with water lilies at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu te entrego os meus filhos. Os que estão perto e os que estão longe. Os que oram comigo e os que se afastaram de Ti. Ilumina o caminho deles quando eu não puder estar lá.",
+   "prompt_imagem": "a winding forest path lit by warm sunbeams",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu te entrego quem não vai estar à mesa este ano. A cadeira vazia. A saudade que aperta em dezembro. Consola, Senhor, o coração de quem está de luto.",
+   "prompt_imagem": "soft snow falling in a quiet forest at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Pode ser só um nome. Eu vou ler e orar por ele. Às vezes, escrever o que pesa já é o primeiro passo para soltar.",
+   "prompt_imagem": "a gentle stream flowing over smooth stones in a forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Guarde esta palavra: Galileia. Ela vai voltar no final desta oração. E quando voltar, você vai entender por que Deus começou justamente por ali.",
+   "prompt_imagem": "a calm lake surrounded by hills under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, Tu és o Maravilhoso Conselheiro. Eu não sei o que fazer com algumas decisões. Me dá direção. Me mostra o próximo passo… só o próximo.",
+   "prompt_imagem": "a mountain trail above the clouds at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu te entrego as contas que chegaram neste fim de ano. As dívidas. O trabalho que falta, ou o que cansa demais. Abre portas que eu não vejo. Dá o pão de cada dia.",
+   "prompt_imagem": "golden wheat fields under a soft evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu és o Deus Forte. Eu te entrego o meu corpo cansado. Os exames, as dores, o diagnóstico que me assusta. Cuida de mim e de quem eu amo que está doente.",
+   "prompt_imagem": "a powerful waterfall pouring into a turquoise pool",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E Tu és o Pai da Eternidade. Quando eu me sentir sozinho, lembra-me de que eu tenho um Pai. Que não vai embora. Que não se cansa de mim.",
+   "prompt_imagem": "a warm sunset over a calm sea with gentle clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Falta pouco. Antes de eu te mostrar onde a luz acendeu primeiro, vamos orar pelo escuro mais difícil de todos: o que fica dentro da gente.",
+   "prompt_imagem": "a misty lake at dawn with soft light on the water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, tem uma escuridão que ninguém vê. A tristeza que eu escondo. O medo do futuro. A sensação de que eu fiquei para trás enquanto todo mundo seguiu.",
+   "prompt_imagem": "dark clouds over the sea with a thin line of light on the horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Isaías disse que a luz resplandeceu sobre os que habitavam na região da sombra de morte. Não sobre quem já estava bem. Sobre quem estava no fundo.",
+   "prompt_imagem": "sunlight piercing through a deep canyon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu trago o meu fundo para Ti. E trago também a mágoa que guardei este ano. Eu perdoo quem me feriu, mesmo que doa. E recebo o teu perdão para mim.",
+   "prompt_imagem": "a quiet river at dawn with mist rising from the water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você está chegando ao fim do ano no escuro, ouça isto: Deus não espera você sair das trevas para vir. A luz é que vem até você. E ela já está a caminho.",
+   "prompt_imagem": "a bright sunrise breaking over a dark ocean horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu vou te mostrar aquilo que eu prometi no começo. Lembra da Galileia? A terra de Zebulom e Naftali. A primeira a ser invadida. A terra que todos davam por perdida.",
+   "prompt_imagem": "a wide lake surrounded by hills in early morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Uns setecentos anos depois de Isaías, um homem saiu de Nazaré e foi morar numa cidade à beira daquele lago, chamada Cafarnaum. Na região de Zebulom e Naftali.",
+   "prompt_imagem": "gentle waves on a lake shore at sunrise with hills behind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Era Jesus. E o evangelho de Mateus diz que ele foi para lá para que se cumprisse o que foi dito pelo profeta Isaías: o povo que estava em trevas viu uma grande luz.",
+   "prompt_imagem": "golden sunbeams falling across calm lake water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Foi dali que Jesus começou a pregar. Foi na beira daquele lago que ele chamou os primeiros discípulos. A luz do mundo não começou pelo palácio. Começou pela terra que tinha sido apagada primeiro.",
+   "prompt_imagem": "morning light over a peaceful lake with mountains in the distance",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Você entende o que isso significa? Deus acende a luz exatamente onde a escuridão começou. O lugar mais ferido da sua vida não é o lugar que Deus abandonou. É por onde Ele gosta de começar.",
+   "prompt_imagem": "a radiant sunrise lighting up a valley full of fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então, se o seu ano foi escuro, ele não é o fim da história. Pode ser o lugar onde Deus vai começar. O Natal é isto: Deus vindo até o escuro, como um menino, para ficar.",
+   "prompt_imagem": "a brilliant star shining over quiet hills at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora, respire devagar comigo. Puxe o ar… e solte. Deixe estas promessas descerem sobre você, uma por uma, enquanto o corpo descansa.",
+   "prompt_imagem": "northern lights glowing softly over a snowy landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Jesus disse: \"Eu sou a luz do mundo; quem me segue não andará em trevas.\" E João escreveu: \"A luz resplandece nas trevas, e as trevas não a compreenderam.\"",
+   "prompt_imagem": "the milky way over a calm mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Davi orou: \"Nem ainda as trevas me escondem de ti; mas a noite resplandece como o dia.\" Esta noite, o seu escuro não esconde você de Deus.",
+   "prompt_imagem": "a full moon rising over a quiet sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"O choro pode durar uma noite, mas a alegria vem pela manhã.\" E: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\"",
+   "prompt_imagem": "a soft sunrise over a meadow covered in morning dew",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"O povo que andava em trevas viu uma grande luz… Porque um menino nos nasceu, um filho se nos deu… e o seu nome será Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.\"",
+   "prompt_imagem": "stars slowly turning over a silent desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Senhor, porque a luz já veio. Obrigado porque Tu vieste até nós como menino. Obrigado porque a minha noite não te assusta. Eu descanso agora.",
+   "prompt_imagem": "a calm forest lake at twilight with soft reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. A mesma luz que acendeu na Galileia está acesa sobre a sua casa esta noite.",
+   "prompt_imagem": "gentle waves on a lake under a starry night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Escreva nos comentários: o povo que andava em trevas viu uma grande luz. E, se esta oração te ajudou, inscreva-se no canal para orarmos juntos toda noite.",
+   "prompt_imagem": "soft clouds drifting over a mountain ridge at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que o Príncipe da Paz guarde o seu coração, a sua casa e o seu sono. Em nome de Jesus… amém.",
+   "prompt_imagem": "a peaceful night sky with one bright star above calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
