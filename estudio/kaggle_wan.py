@@ -917,6 +917,49 @@ def _capa_tentativas(r, canal_c, cena, pasta, chave):
 MUSEU_EPOCA = ("today, inside a quiet natural history museum: the real fossil or ancient artifact is the only subject, "
                "on a plain dark display base, soft gallery spotlight, dim background; a museum setting is expected here")
 
+# 07/12 (melhoria contínua): doc. ep.9 dos dinossauros saiu com 9 cenas repetidas. Cena de fóssil/museu/gravura SEM a
+# marca `acervo` (e bicho de hoje: dragão-de-komodo, pombo, aves) recebia a época "Terra Mesozoica, natureza intocada"
+# e o modo "bicho sozinho na natureza": o gerador punha esqueleto de museu no mato e o revisor reprovava tudo.
+_CENA_FOSSIL = re.compile(r"\b(museum|fossil(?:ized|s)?|skeletons?|skulls?|specimens?|display|exhibit|sculpture|statue|"
+                          r"engraving|vintage illustration|drawing)\b", re.I)
+_BICHO_DE_HOJE = re.compile(r"\b(komodo|lizards?|iguanas?|crocodiles?|alligators?|birds?|doves?|pigeons?|hawks?|"
+                            r"sparrows?|chickens?|ostrich(?:es)?|emus?|parrots?|eagles?|owls?)\b", re.I)
+_BICHO_EXTINTO = re.compile(r"saur|raptor|archaeopteryx|dinosaur|mesozoic|cretaceous|jurassic|triassic|mammoth", re.I)
+FOSSIL_EPOCA = ("today: the real fossil, skeleton, skull or old scientific illustration is the only subject, in rock at a "
+                "dig site, on a plain table or on a dark museum display base; a museum or lab setting is expected here")
+HOJE_EPOCA = "today, a living modern animal in its natural habitat, untouched nature, no buildings"
+
+
+def _epoca_sem_museu(epoca: str) -> str:
+    """Tira da época geral os trechos de museu/esqueleto (o gerador os desenhava no meio da natureza)."""
+    partes = re.split(r"([;,])", epoca or "")
+    fica = [p for p in partes[0::2] if not re.search(r"museum|skeleton", p, re.I)]
+    return ", ".join(x.strip() for x in fica if x.strip())
+
+
+def _separar_epocas(cenas_img: list, r: dict) -> int:
+    """Antes de Nós: dá a cada cena de fóssil/museu ou de bicho atual a época certa. Devolve quantas mudou."""
+    if r.get("canal") != "antes_de_nos":
+        return 0
+    n = 0
+    for c in cenas_img:
+        if c.get("museu") or c.get("epoca_imagem"):
+            continue
+        p = c.get("prompt_imagem", "")
+        if _CENA_FOSSIL.search(p):
+            c["epoca_imagem"], c["museu"] = FOSSIL_EPOCA, True
+            c["vazia"] = True  # sem isso o plano aberto pedia "figuras minúsculas ao longe" (gente no museu)
+        elif _BICHO_DE_HOJE.search(p) and not _BICHO_EXTINTO.search(p):
+            c["epoca_imagem"] = HOJE_EPOCA
+        elif re.search(r"museum|skeleton", r.get("epoca_imagem", ""), re.I):
+            c["epoca_imagem"] = _epoca_sem_museu(r["epoca_imagem"])
+            continue
+        else:
+            continue
+        n += 1
+    return n
+
+
 GRAVE_CAPA = ("deform", "distor", "borrad", "texto", "letra", "escrit", "letreiro", "logo", "dedo", "membro",
               "moderno", "moderna", "celular", "rosto de jesus", "duplic", "extra", "nud", "assustador", "sangue")
 
@@ -1164,6 +1207,9 @@ def main():
                 cenas_img[i]["museu"] = True
         if creditos:
             r["fontes"] = list(r.get("fontes", [])) + ["Imagens de acervo: " + "; ".join(dict.fromkeys(creditos))]
+    n_ep = _separar_epocas(cenas_img, r)
+    if n_ep:
+        log("wan", f"época própria (fóssil/museu ou bicho de hoje): {n_ep} cenas")
     if fonte in ("kaggle", "modal", "modelscope"):
         from estudio.agentes.revisor_visual import _avaliar
         chave = os.getenv("GEMINI_API_KEY")

@@ -87,6 +87,13 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
 28. **Cena de museu (`acervo`) que não achar peça vira imagem gerada DE MUSEU (04/12).** Antes ia com a época
     "natureza selvagem" e era reprovada em todas as rodadas → imagem repetida (camelo vampiro, cenas 7 e 8). Mesmo
     assim, no máximo 2 cenas de museu por Short; o resto mostra o animal vivo ou o fóssil na rocha onde foi achado.
+29. **`epoca_imagem` do roteiro fala SÓ do mundo vivo; fóssil, museu, gravura e bicho de hoje são cenas à parte (07/12).**
+    O doc. ep.9 dos dinossauros (youtu.be/VExLg7onZdE) saiu com 9 cenas repetidas: a época dizia "Mesozoic Earth…
+    fossils in rock and museum skeletons; untouched wilderness" → o gerador espalhou esqueletos de museu no mato e o
+    revisor reprovou o museu em toda cena. Nunca ponha "museum/skeleton/fossil" na `epoca_imagem`. O código agora dá
+    época própria a cena de fóssil/museu/gravura e a bicho atual (dragão-de-komodo, pombo, ave). E não peça detalhe que
+    o gerador ignora ("mouth closed", "lips covering teeth", "beside a hawk"): 3 cenas caíram só por isso. Mostre o
+    bicho inteiro em ação simples; o detalhe fica na narração.
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:
