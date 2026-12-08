@@ -62,3 +62,13 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | The Met responde HTTP 410 em toda busca de acervo | Antes de Nós | API de busca do Met fora do ar/mudou | AIC, Cleveland e Wikimedia continuam; observar | observação |
 | Cota diária da Cloudflare esgotada já às 08h UTC (oração da noite caiu para Pollinations, também sem saldo) | os dois | gasto de neurônios antes da oração | observar; se repetir, mover a capa/cenas da oração para ModelScope | observação |
 | Instagram 2207076 em todos os reenvios (6º dia; 10 Issues em `fila-erro`) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
+
+## 2026-12-07
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Doc. ep.9 "Como os Dinossauros Realmente Eram" (youtu.be/VExLg7onZdE, já no ar) com 9 cenas repetidas (reprovadas em todas as rodadas) | Antes de Nós | **voltou de outra forma** (nº 28 de 04/12 só cobria cenas com `acervo`): cenas de fóssil/museu/gravura SEM `acervo` e de bicho de hoje (komodo, pombo, aves) recebiam a época "Terra Mesozoica… museum skeletons; untouched wilderness" → esqueleto de museu no mato, reprovado sempre; + 3 cenas pediam "mouth closed", que o gerador ignora | kaggle_wan `_separar_epocas`: época própria para fóssil/museu/gravura e bicho atual; tira "museum/skeleton" da época das cenas vivas; REGRAS_FIXAS nº 29 (e90c816) | corrigido (causa) / refazer o doc = decisão do Eric |
+| Estudo Cartas de Paulo Ep.5 (youtu.be/2aEt0hYNWFU) com 1 view em 13 h; capa = chão com corrente e pergaminho, sem pessoa | Mensageiro | capa fraca (mesmo padrão do Ep.4) | capa nova com prévia: prisioneiro escrevendo na cela com armadura ao lado (seed 21) | corrigido |
+| Prévia de capa saiu com "*ARMADURA*" escrito com asteriscos | os dois | `capa_emocional`/`capa_youtube` só aceitavam * no começo da linha | * em qualquer ponto marca a linha e nunca é escrito (476834f) | corrigido |
+| 2 disparos com `startup_failure` às 19h18–19h20 (Wan e Revisar prévias) e 1 "Revisar prévias" parado na fila há 5 h | os dois | falha do GitHub naquele horário (a produção do Short saiu pelo disparo seguinte) | observar | observação |
+| Instagram 2207076 em todos os envios (9º dia; #436, #439, #442 novos em `fila-erro`) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
