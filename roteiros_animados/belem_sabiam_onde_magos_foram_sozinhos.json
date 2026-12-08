@@ -1,0 +1,103 @@
+{
+ "titulo": "Eles sabiam onde o Messias nasceria. E não foram",
+ "gancho_tela": "Eles sabiam a cidade exata",
+ "referencia": "Miquéias 5:2; Mateus 2:4-6",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "Judea around 5 BC under King Herod, terraced limestone hills with olive trees and sheep pastures, small first century stone villages with flat roofs, Herod's Jerusalem with massive limestone walls and the white and gold temple, clay oil lamps, parchment scrolls, wood, wool and stone only, nothing modern",
+ "cenas": [
+  {
+   "trecho": "Eles sabiam a cidade exata onde o Messias nasceria.",
+   "prompt_imagem": "a small first century stone village on a terraced hill at night seen from high above, one brilliant star in the deep blue night sky sending a beam of golden light down over the flat roofs",
+   "prompt_movimento": "the star twinkles and its beam of light shimmers, faint mist drifts over the hills, slow aerial camera descending toward the village",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Setecentos anos antes, o profeta Miquéias tinha escrito o nome dela.",
+   "prompt_imagem": "an old parchment scroll unrolled on a rough wooden table beside a burning clay oil lamp in a dark stone room, a single beam of pale light falling from a small window onto the scroll",
+   "prompt_movimento": "the lamp flame flickers, dust floats in the beam of light, very slow camera push in toward the scroll",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Não era Jerusalém, a cidade do rei e do templo.",
+   "prompt_imagem": "Herod's Jerusalem seen from high above at sunset, massive limestone city walls and the huge white and gold temple on its platform, golden god rays through clouds",
+   "prompt_movimento": "god rays shift slowly over the temple, thin smoke rises from the altar, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Era uma vila nas colinas: Mas tu, Belém-Efrata, embora pequena entre os clãs de Judá,",
+   "prompt_imagem": "a tiny first century village of stone houses on a hilltop surrounded by terraced olive groves seen from very far away at dawn, morning haze in the valleys, soft golden light",
+   "prompt_movimento": "morning haze drifts through the valleys, olive leaves shimmer, slow aerial camera drifting sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "de ti virá aquele que será o governante sobre Israel.",
+   "prompt_imagem": "a brilliant shaft of golden heavenly light breaking through dark clouds and falling on a small stone village on a hilltop, olive trees around, dust glowing in the air",
+   "prompt_movimento": "the shaft of light slowly widens, clouds roll apart, glowing dust drifts, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Belém era a terra de Davi, o filho mais novo, que cuidava das ovelhas.",
+   "prompt_imagem": "a flock of sheep grazing on a rocky green hillside below a small stone village at golden hour, a wooden shepherd's staff leaning against a low field-stone wall in the foreground",
+   "prompt_movimento": "the grass moves in the wind, the sheep graze slowly, warm light shifts, slow camera push in",
+   "vazia": true
+  },
+  {
+   "trecho": "Séculos depois, magos vindos do oriente chegaram a Jerusalém, seguindo uma estrela.",
+   "prompt_imagem": "a caravan of three tiny distant camels with riders approaching the massive limestone walls of ancient Jerusalem across the desert at dusk, seen from high above, a bright star rising in the sky",
+   "prompt_movimento": "dust trails behind the caravan, the star glows brighter, slow aerial camera drifting forward",
+   "vazia": false
+  },
+  {
+   "trecho": "Perguntaram: onde está o recém-nascido rei dos judeus? Herodes ficou perturbado.",
+   "prompt_imagem": "the dark marble hall of Herod's palace at night, a large empty throne carved in stone between tall columns, bronze torches burning on the walls, deep shadows",
+   "prompt_movimento": "the torch flames flicker and cast moving shadows on the columns, smoke curls, very slow camera push in toward the throne",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os mestres da lei abriram os rolos e responderam na hora: em Belém da Judeia.",
+   "prompt_imagem": "several parchment scrolls unrolled on a long stone table in a dim hall lit by clay oil lamps, a beam of golden light falling across the open scrolls",
+   "prompt_movimento": "the lamp flames flicker, dust floats in the beam of light, slow camera gliding along the table",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Belém ficava a uns nove quilômetros. Mas os magos seguiram viagem sozinhos.",
+   "prompt_imagem": "a lonely dirt road winding south through moonlit terraced hills from the walls of Jerusalem toward a distant small village, three tiny distant camels on the road, a bright star ahead",
+   "prompt_movimento": "the star glows, a light night wind moves the olive trees, slow aerial camera following the road",
+   "vazia": false
+  },
+  {
+   "trecho": "A estrela parou sobre o lugar onde estava o menino. Miquéias cinco, Mateus dois.",
+   "prompt_imagem": "a humble first century stone house with a wooden door at night, warm golden light glowing from inside, a brilliant star directly above it pouring a column of soft light onto the roof",
+   "prompt_movimento": "the column of starlight shimmers, the warm glow pulses gently, slow camera push in toward the door",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os sábios sabiam a cidade exata. Mas quem encontrou Jesus foi quem caminhou.",
+   "prompt_imagem": "the small stone village of Bethlehem on its hill at dawn seen from high above, the road from Jerusalem leading to it, golden god rays breaking over the hills",
+   "prompt_movimento": "god rays widen slowly, mist lifts from the valleys, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, que eu não só saiba onde Tu estás, mas vá ao Teu encontro 🙏✨\nMiquéias 5:2 · Mateus 2:1-11\nComente Amém e envie para alguém neste Natal 🙏",
+ "hashtags": ["#Natal", "#Belém", "#Jesus", "#Bíblia", "#fé"],
+ "fontes": [
+  "Miquéias 5:2 — NVI (dailyverses.net/pt/miqueias/5/2/nvi-pt): 'Mas tu, Belém-Efrata, embora pequena entre os clãs de Judá, de ti virá para mim aquele que será o governante sobre Israel.'",
+  "Miquéias 1:1 — Miquéias profetizou nos dias de Jotão, Acaz e Ezequias, reis de Judá (séc. VIII a.C., cerca de 700 anos antes de Jesus)",
+  "1 Samuel 16:11; 17:12,15 — Davi, o mais novo dos filhos de Jessé, efrateu de Belém, cuidava das ovelhas do pai",
+  "Mateus 2:1-11 — NVI (bibleserver.com/NVIP.OL/Mateus2): magos vindos do oriente chegaram a Jerusalém; 'Onde está o recém-nascido rei dos judeus? Vimos a sua estrela no oriente'; Herodes ficou perturbado; reuniu os chefes dos sacerdotes e os mestres da lei; 'Em Belém da Judeia'; Herodes os envia; a estrela foi adiante deles e parou sobre o lugar onde estava o menino",
+  "Distância Jerusalém–Belém: cerca de 9 km"
+ ]
+}
