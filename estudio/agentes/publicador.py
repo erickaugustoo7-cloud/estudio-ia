@@ -275,7 +275,7 @@ def capa_youtube(origem: Path, linhas: list[str], destino: Path, segundo: float 
         # faixa escura à esquerda (some até o meio) + vinheta leve
         grad = Image.linear_gradient("L").rotate(90).resize((1280, 720)).point(lambda v: int(max(0, v - 40) * 1.05))
         img = Image.composite(Image.new("RGB", img.size, (8, 6, 4)), img, grad)
-        linhas = [x.lstrip("*").strip().upper() for x in linhas if x.strip("*").strip()][:3]
+        linhas = [" ".join(x.replace("*", " ").split()).upper() for x in linhas if x.strip("*").strip()][:3]
         larg_max, x0 = 700, 56
         tam = 172 if max(len(x) for x in linhas) <= 8 else 150 if max(len(x) for x in linhas) <= 11 else 118
         fonte = _fonte("Anton-Regular.ttf", tam)
@@ -335,8 +335,9 @@ def capa_emocional(origem: Path, linhas: list[str], destino: Path, subtitulo: st
         grad = grad.point(lambda v: int(max(0, min(255, (v - 70) * 1.6))))
         img = Image.composite(Image.new("RGB", img.size, cor_veu or COR_AZUL), img, grad.point(lambda v: int(v * 0.8)))
         linhas = [x.upper().strip() for x in linhas if x and x.strip()][:3]
-        marcada = [k for k, x in enumerate(linhas) if x.startswith("*")]  # "*PALAVRA" escolhe a linha enorme
-        linhas = [x.lstrip("*").strip() for x in linhas]
+        # 07/12 (melhoria contínua): "A *ARMADURA*" saía com os asteriscos na capa; * em qualquer ponto marca a linha
+        marcada = [k for k, x in enumerate(linhas) if "*" in x]  # "*PALAVRA" escolhe a linha enorme
+        linhas = [" ".join(x.replace("*", " ").split()) for x in linhas]
         grande = marcada[0] if marcada else min(range(len(linhas)), key=lambda k: (len(linhas[k]), abs(k - 1)))
         larg_max, x0 = 690, 58
         def caber(txt, tam, fonte_nome):
