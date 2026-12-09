@@ -1,0 +1,105 @@
+{
+ "titulo": "Deus respondeu a oração dele. E ele ficou mudo",
+ "gancho_tela": "Deus respondeu. Ele ficou mudo",
+ "referencia": "Lucas 1:13-20; 1:63-64",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "Judea around 7 BC under King Herod, Herod's temple in Jerusalem of white limestone and gold, the dim Holy Place with a golden altar of incense, a golden seven-branched lampstand and a heavy embroidered veil, Judean hill country stone villages with flat roofs, olive trees, clay oil lamps, wood, wool, bronze and stone only, nothing modern",
+ "cenas": [
+  {
+   "trecho": "Deus respondeu a oração dele. E ele ficou mudo.",
+   "prompt_imagem": "the dim Holy Place of Herod's temple, a small golden altar of incense with a thick column of fragrant smoke rising, a blinding shaft of white heavenly light standing to the right of the altar, a golden seven-branched lampstand glowing behind",
+   "prompt_movimento": "the incense smoke curls and swirls into the shaft of light, the light pulses brighter, lamp flames flicker, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Zacarias era sacerdote. Ele e Isabel eram justos, mas sem filhos.",
+   "prompt_imagem": "Herod's temple in Jerusalem seen from high above at dawn, white limestone and gold sanctuary on its vast platform, thin smoke rising from the great altar, golden god rays over the Judean hills",
+   "prompt_movimento": "god rays shift slowly over the temple, the altar smoke drifts, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Era uma humilhação diante do povo. E os dois já eram idosos.",
+   "prompt_imagem": "an empty wooden cradle covered in dust in the corner of a dim first century stone house in the Judean hills, a single clay oil lamp burning on a stone ledge, a thin beam of evening light from a small window",
+   "prompt_movimento": "the lamp flame flickers, dust floats slowly in the beam of light, very slow camera push in toward the empty cradle",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Entre milhares de sacerdotes, o sorteio o mandou queimar incenso no templo.",
+   "prompt_imagem": "small smooth stone lots scattered on the limestone pavement of the temple court at dawn, a bronze censer with glowing coals beside them, tall stone colonnades in soft morning haze",
+   "prompt_movimento": "the coals glow and a thin smoke rises from the censer, morning haze drifts between the columns, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Lá fora, o povo orava. Lá dentro, ao lado do altar, um anjo.",
+   "prompt_imagem": "the vast courtyard of Herod's temple seen from high above at the hour of incense, a few tiny distant figures praying on the pavement, a pillar of incense smoke rising from the sanctuary into a golden sky",
+   "prompt_movimento": "the pillar of smoke rises and spreads slowly, golden light shimmers, slow aerial camera descending",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Não tenha medo, Zacarias; sua oração foi ouvida. Isabel lhe dará um filho.",
+   "prompt_imagem": "inside the Holy Place, a dazzling white light filling the space beside the golden altar of incense, the embroidered veil glowing, golden lampstand flames bending toward the light",
+   "prompt_movimento": "the white light pulses gently, the veil ripples softly, incense smoke swirls in the glow, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ele respondeu: como posso ter certeza disso? Sou velho.",
+   "prompt_imagem": "a close view of a bronze censer with fading coals on the stone floor of a dark sanctuary, incense smoke scattering in shadows, faint golden lamp light in the background",
+   "prompt_movimento": "the smoke scatters and wavers, the coals dim and glow, very slow camera pull back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Eu sou Gabriel. Você ficará mudo até o dia em que isso acontecer.",
+   "prompt_imagem": "an overwhelming beam of heavenly light falling from above onto the golden altar of incense in the dark Holy Place, the heavy embroidered veil behind, glowing dust in the air",
+   "prompt_movimento": "the beam of light intensifies, glowing dust swirls, the lamp flames tremble, slow camera tilting upward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ele saiu sem voz. O povo estranhou a demora; ele só fazia sinais.",
+   "prompt_imagem": "the wide stone steps and bronze doors of Herod's temple sanctuary seen from high above, a few tiny distant figures waiting in the courtyard below, late afternoon golden light and long shadows",
+   "prompt_movimento": "long shadows stretch slowly, dust drifts in the golden light, slow aerial camera pulling back",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "João nasceu. No oitavo dia, o pai escreveu numa tabuinha: o nome dele é João.",
+   "prompt_imagem": "close up of an old hand writing with a bronze stylus on a small wooden wax tablet resting on a rough wooden table, a clay oil lamp burning beside it, warm light in a stone house",
+   "prompt_movimento": "the lamp flame flickers, warm light shifts over the wax tablet, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Na hora, sua boca se abriu, e ele louvou a Deus. Lucas, capítulo um.",
+   "prompt_imagem": "a small first century stone village in the Judean hills at sunrise seen from high above, golden god rays bursting over the flat roofs and olive terraces, morning mist in the valleys",
+   "prompt_movimento": "god rays widen and sweep across the roofs, mist lifts from the valleys, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Zacarias significa \"Deus se lembrou\". Ele duvidou. Deus não esqueceu a oração. Nem a sua.",
+   "prompt_imagem": "the golden altar of incense in the dim Holy Place, a single thin column of smoke rising straight up into a soft shaft of golden light from above, golden lampstand glowing",
+   "prompt_movimento": "the column of smoke rises steadily into the light, the shaft of light slowly brightens, slow camera tilting upward",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, Tu te lembras das orações que eu já nem faço mais 🙏✨\nLucas 1:5-25; 1:57-64\nComente Amém e envie para quem está esperando uma resposta 🙏",
+ "hashtags": ["#Natal", "#Zacarias", "#JoãoBatista", "#Bíblia", "#fé"],
+ "fontes": [
+  "Lucas 1:5-25 — NVI (bibleserver.com/NVIP.ESV/Lucas1; bibliaon.com/versiculo/lucas_1_10-25): Zacarias, sacerdote do grupo de Abias, e Isabel, justos, sem filhos e de idade avançada; escolhido por sorteio para queimar incenso; o povo orava do lado de fora; o anjo à direita do altar do incenso; 'Não tenha medo, Zacarias; sua oração foi ouvida. Isabel, sua mulher, lhe dará um filho'; 'Como posso ter certeza disso? Sou velho'; 'Eu sou Gabriel'; ficará mudo até o dia em que isso acontecer; o povo admirado da demora; fazia sinais; v.25 'humilhação perante o povo'",
+  "Lucas 1:57-64 — NVI: no oitavo dia, pediu uma tabuinha e escreveu 'O nome dele é João'; imediatamente sua boca se abriu e começou a falar, louvando a Deus",
+  "Milhares de sacerdotes em 24 turnos (1 Crônicas 24; Josefo estima mais de 20 mil) — biblehub.com/q/Why_was_Zechariah_chosen_by_lot.htm; ucg.org (Gospels Part 074)",
+  "Zacarias (hebr. Zekharyah) = 'o Senhor se lembrou'"
+ ]
+}
