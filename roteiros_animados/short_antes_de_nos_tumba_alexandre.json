@@ -1,0 +1,102 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "A tumba de Alexandre, o Grande, foi encontrada?",
+  "gancho_tela": "A TUMBA DE ALEXANDRE, O GRANDE, FOI ENCONTRADA?",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "pixabay",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "ancient Hellenistic Alexandria in Egypt around 200 BC: white limestone temples and royal buildings with Greek columns, Mediterranean sea, palm trees, desert light; nothing modern, no cars, no roads, no modern buildings, no people in close-up, no text, no watermark",
+  "cenas": [
+    {
+      "trecho": "A tumba de Alexandre, o Grande, pode ter sido encontrada.",
+      "prompt_imagem": "ancient white marble portrait head of Alexander the Great, Hellenistic sculpture with thick wavy hair, dramatic side light, dark museum background, close view of the marble statue",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Alexander the Great marble head"
+    },
+    {
+      "trecho": "Ele morreu na Babilônia, em 323 antes de Cristo. O corpo foi levado para o Egito.",
+      "prompt_imagem": "ancient golden funeral carriage with Greek columns and a golden roof, pulled by a long line of mules across a vast desert at sunset, dust in the air, seen from far away, wide cinematic shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Em Alexandria, ganhou um mausoléu real, que os antigos chamavam de Soma.",
+      "prompt_imagem": "grand ancient Hellenistic royal mausoleum of white limestone with a stepped roof and Greek columns inside a walled garden enclosure, ancient Alexandria, palm trees, Mediterranean sea behind, golden hour, wide aerial view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Júlio César e Augusto visitaram o túmulo. Depois, ele sumiu da história.",
+      "prompt_imagem": "dark ancient stone burial chamber with a golden sarcophagus lit by a single beam of light, dust floating, empty, mysterious atmosphere",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Foram mais de cento e quarenta buscas oficiais. Nenhuma deu certo.",
+      "prompt_imagem": "ancient Greek silver tetradrachm coin showing the head of Alexander the Great, museum photo on black background, macro",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Alexander the Great tetradrachm coin"
+    },
+    {
+      "trecho": "Agora, uma arqueóloga grega que escava há quase vinte anos em Alexandria achou alicerces gigantes.",
+      "prompt_imagem": "deep archaeological excavation pit revealing huge ancient limestone foundation blocks laid in long straight rows, about ten meters below ground, wooden ladders and scaffolding, warm light, wide view from above, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um edifício de quarenta e um por trinta e sete metros, de blocos de calcário.",
+      "prompt_imagem": "close view of massive ancient cut limestone blocks with dovetail-shaped clamp slots carved on top, inside an archaeological trench, dusty, raking light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É da época de Ptolomeu Quarto, o rei que, segundo os textos antigos, construiu o mausoléu.",
+      "prompt_imagem": "ancient gold coin of the Ptolemaic kingdom of Egypt with a royal portrait and an eagle, museum photo, black background, macro",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Ptolemy IV coin"
+    },
+    {
+      "trecho": "Mas não apareceu corpo, nem sarcófago, nem inscrição. O Egito trata como hipótese.",
+      "prompt_imagem": "empty square ancient stone chamber at the bottom of an archaeological excavation, bare limestone walls, nothing inside, soft light from above, mysterious, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O último documentário está no canal. E talvez a tumba de Alexandre, o Grande, tenha sido encontrada.",
+      "prompt_imagem": "ancient Alexandria at sunset seen from the sea, white limestone royal palaces and a great mausoleum with columns on the shore, palm trees, golden sky reflected on calm water, wide cinematic view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Alexandre, o Grande, morreu na Babilônia em 323 a.C. Seu corpo foi levado para o Egito por Ptolomeu e, depois de Mênfis, sepultado em Alexandria, num mausoléu real que o geógrafo Estrabão chamou de Soma. Júlio César e Augusto visitaram o túmulo; com o tempo, ele desapareceu dos registros, e mais de 140 buscas oficiais falharam. Em novembro de 2026, o Ministério do Turismo e Antiguidades do Egito anunciou que a missão da arqueóloga grega Calliope Limneos-Papakosta (Instituto Helênico de Pesquisa da Civilização Alexandrina), que escava nos Jardins de Shallalat desde 2007, achou os alicerces de um grande edifício de cerca de 41 x 37 m, de blocos de calcário, a uns 10 m de profundidade, datado do fim do século III a.C. (época de Ptolomeu IV, a quem textos antigos atribuem o mausoléu). Ela propõe que seja parte do Soma. Atenção: não foram achados restos humanos, sarcófago nem inscrição, e o ministério e outros especialistas tratam a ideia como hipótese preliminar.\n\nVocê acha que a tumba de Alexandre ainda vai ser encontrada? Comente 👇",
+  "hashtags": [
+    "#alexandreogrande",
+    "#arqueologia",
+    "#egito",
+    "#históriaantiga",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Arab News (04/12/2026) — Limneos-Papakosta, 20 anos em Shallalat; estrutura de 41 x 37 m; 'pode ser parte do Sema'; ministério trata com cautela; Ayman Ashmawy: 'hipótese preliminar'; Hussein Bassir cético: https://www.arabnews.com/middle-east/discovery-of-ancient-foundations-revives-debate-over-alexander-the-greats-tomb-3015232",
+    "Egyptian Streets (04/12/2026) — anúncio do ministério em 24/11/2026; escavação desde 2007 (HRIAC); 41,05 x 37,42 m; blocos de calcário com encaixes em cauda de andorinha a ~10 m; fim do séc. III a.C., Ptolomeu IV; sem restos humanos, sarcófago ou inscrição: https://egyptianstreets.com/2026/12/04/has-alexander-the-greats-lost-tomb-been-discovered/",
+    "Wikipedia, Tomb of Alexander the Great — morte em 323 a.C., Mênfis, Alexandria, Soma (Estrabão), visitas de César e Augusto, mais de 140 buscas oficiais: https://en.wikipedia.org/wiki/Tomb_of_Alexander_the_Great"
+  ]
+}
