@@ -1,0 +1,445 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: Deus faz que o solitário viva em família (Salmo 68)",
+ "titulo_youtube": "Se Você Vai Passar o Natal Sozinho, Ouça Isto | Salmo 68",
+ "gancho_tela": "Natal sozinho?",
+ "referencia": "Salmo 68:6",
+ "cena_capa": 38,
+ "texto_capa": [
+  "NATAL",
+  "*SOZINHO?",
+  "DEUS ESTÁ AQUI"
+ ],
+ "capa_prompt": "a Brazilian woman in her fifties sitting alone at a small kitchen table at night with a tiny Christmas light glowing, hands clasped in prayer, eyes closed, a single candle lighting her face, loneliness turning into peace, cinematic photo",
+ "legenda": "\"Deus faz que o solitário viva em família\" (Salmo 68:6). Uma oração para dormir para quem vai passar o Natal sozinho — longe da família, com saudade de quem partiu, depois de uma briga, ou sozinho no meio de gente. Primeiro, a história do primeiro Natal: Maria e José longe de casa, sem lugar na estalagem, e os pastores no campo à noite (Lucas 2). Depois oramos juntos pela saudade, pelo medo (Isaías 41:10), por quem trabalha ou está no hospital no Natal — e você descobre a palavra hebraica que Davi usou para \"solitário\" e onde mais ela aparece na Bíblia.\n\nEscreva nos comentários o nome de quem está longe: eu vou orar por ele. Comente \"Amém\" e inscreva-se para orarmos juntos toda noite.",
+ "hashtags": [
+  "#Salmo68",
+  "#OraçãoParaDormir",
+  "#Natal",
+  "#Solidão",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmos 68:5-6 — Almeida Revista e Corrigida, conferido em bible.com/bible-verses/212/PSA.68.ARC",
+  "Isaías 41:10 — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/arc+kjv/is/41/10",
+  "Salmo 68:6 — hebraico יְחִידִים (yechidim), de יָחִיד (yachid, 'único, solitário'); a mesma palavra em Gênesis 22:2, 12, 16 ('teu único filho'), Jeremias 6:26, Amós 8:10 e Zacarias 12:10 ('filho único') — biblehub.com/hebrew/3173.htm",
+  "Lucas 2:1-14 (recenseamento, viagem de Nazaré a Belém, 'não havia lugar para eles na estalagem', pastores, 'Não temais') — Almeida (domínio público)",
+  "Mateus 5:4; Salmos 27:10; João 3:16; Mateus 28:20; Hebreus 13:5; Mateus 1:23; Salmos 4:8 — Almeida Revista e Corrigida (domínio público)"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Natal sozinho"
+  },
+  {
+   "cena": 3,
+   "titulo": "O primeiro Natal longe de casa"
+  },
+  {
+   "cena": 11,
+   "titulo": "Pai de órfãos (Salmo 68)"
+  },
+  {
+   "cena": 16,
+   "titulo": "Do jeito que eu estou"
+  },
+  {
+   "cena": 23,
+   "titulo": "Pelo medo de ficar só"
+  },
+  {
+   "cena": 28,
+   "titulo": "Por quem está no hospital e longe"
+  },
+  {
+   "cena": 32,
+   "titulo": "A palavra yachid"
+  },
+  {
+   "cena": 39,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 46,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 32,
+  "o_que": "no Salmo 68:6 'solitário' é yachid em hebraico — a mesma palavra de Gênesis 22:2 ('teu único filho, Isaque') e do pranto 'por um filho único' (Zacarias 12:10): para Deus o solitário é como um filho único e amado; e no Natal o Pai deu o seu Filho unigênito (João 3:16)"
+ },
+ "short_isca": {
+  "cenas": [
+   38
+  ],
+  "texto_topo": "NATAL SOZINHO?",
+  "titulo": "Se você vai passar o Natal sozinho, ouça isto 🙏",
+  "hashtags": [
+   "salmo68",
+   "oracao",
+   "natal"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Vai passar este Natal sozinho? Deus tem uma promessa para você. Talvez a casa fique quieta demais neste ano. Talvez a mesa tenha um lugar vazio… ou ninguém para sentar com você.",
+   "prompt_imagem": "a calm lake at blue hour with the first star shining above the mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Esta noite nós vamos orar o Salmo sessenta e oito: Deus faz que o solitário viva em família. E no final desta oração, eu vou te mostrar que palavra Davi usou para dizer solitário… e onde mais ela aparece na Bíblia.",
+   "prompt_imagem": "a night sky full of stars over a quiet snowy forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Então respire devagar. Você não precisa fingir alegria agora. Aqui você pode ser honesto. Deus não se afasta de quem está sozinho… Ele chega mais perto.",
+   "prompt_imagem": "gentle ocean waves rolling onto a moonlit beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Sabe de uma coisa? O primeiro Natal também foi longe de casa. Maria e José moravam em Nazaré, na Galileia. Mas o imperador mandou que todos fossem se alistar, cada um na sua cidade.",
+   "prompt_imagem": "rolling hills at dusk with a winding dirt path and soft purple sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "José era da casa de Davi. Então ele teve que viajar até Belém, na Judeia, levando Maria… grávida, já perto de dar à luz. Dias de estrada, longe da família, longe de tudo que era conhecido.",
+   "prompt_imagem": "a long empty road through dry hills under a golden sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E quando chegaram, a Bíblia diz uma frase que dói: \"não havia lugar para eles na estalagem.\" Nenhuma porta aberta. Nenhum parente esperando com a mesa posta.",
+   "prompt_imagem": "a quiet valley at night with mist and a few distant stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E foi ali, nesse lugar improvisado, que Jesus nasceu. Maria o envolveu em panos e o deitou numa manjedoura. O Filho de Deus chegou ao mundo numa noite em que quase ninguém percebeu.",
+   "prompt_imagem": "a starry winter night over silent pastures and low hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas Deus não deixou aquela noite em silêncio. Nos campos ali perto, uns pastores vigiavam o rebanho durante a noite. Homens simples, acordados no frio, enquanto a cidade dormia.",
+   "prompt_imagem": "open green pastures under a bright full moon at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E um anjo apareceu para eles e disse: \"Não temais, porque eis aqui vos trago novas de grande alegria.\" A primeira notícia do Natal foi para quem estava sozinho no escuro.",
+   "prompt_imagem": "sunbeams breaking through clouds over a misty valley at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare nisso. Deus não mandou o anúncio para o palácio. Mandou para o campo. Para gente que passava a noite de trabalho longe de casa. Gente como você, talvez.",
+   "prompt_imagem": "a wide field of wheat glowing in soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta oração está tocando o seu coração, inscreva-se no canal. Assim a gente ora junto toda noite… e ninguém passa a noite sozinho.",
+   "prompt_imagem": "a calm river reflecting a pink and orange evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mil anos antes daquele Natal, o rei Davi escreveu um cântico. O Salmo sessenta e oito. E no meio de um canto de vitória, ele parou para falar dos esquecidos.",
+   "prompt_imagem": "rocky desert canyon at sunset with warm orange light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele escreveu: \"Pai de órfãos e juiz de viúvas é Deus no seu lugar santo.\" Pense nisso. O Deus que governa o céu se apresenta como pai de quem ficou sem pai.",
+   "prompt_imagem": "a majestic waterfall in a green forest with soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E logo depois vem a frase desta noite: \"Deus faz que o solitário viva em família; liberta aqueles que estão presos em grilhões.\"",
+   "prompt_imagem": "golden sunrise light spreading across a misty lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi não disse que Deus despreza o solitário. Nem que a solidão é castigo. Ele disse que Deus faz alguma coisa com ela. Deus age. Deus junta. Deus abre portas.",
+   "prompt_imagem": "a quiet mountain meadow with wildflowers at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E tem uma palavra nesse versículo que guarda um segredo bonito. Já, já eu te mostro. Antes, vamos orar. Feche os olhos. Coloque a mão no peito… e repita comigo, no seu coração.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor… eu não vou fingir que estou bem. Este Natal vai ser diferente. Vai ser mais vazio. E às vezes o silêncio da casa grita mais alto do que qualquer barulho.",
+   "prompt_imagem": "heavy fog rolling over a dark pine forest at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu conheces cada nome que falta na minha mesa. Cada telefone que não tocou. Cada abraço que eu queria dar e não posso. Eu trago tudo isso para Ti agora, do jeito que eu estou.",
+   "prompt_imagem": "rain drops on a quiet lake at dusk with soft gray light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se eu estou sozinho por causa da distância… Senhor, cuida de quem está longe. Protege os meus filhos, os meus pais, os meus irmãos, onde eles estiverem esta noite.",
+   "prompt_imagem": "a winding river through a forest valley seen at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se eu estou sozinho porque alguém partiu… Pai, Tu sabes o tamanho dessa saudade. Jesus disse: \"Bem-aventurados os que choram, porque eles serão consolados.\" Consola o meu coração esta noite.",
+   "prompt_imagem": "soft morning mist over a still pond with water lilies",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se eu estou sozinho porque a família brigou… Senhor, eu não consigo consertar tudo sozinho. Amolece os corações. Começa pelo meu. Ensina-me a perdoar, mesmo que ainda doa.",
+   "prompt_imagem": "a gentle stream flowing over smooth stones in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se eu estou sozinho mesmo no meio de gente… sorrindo por fora e vazio por dentro… Tu me vês, Senhor. Tu vês o que ninguém percebe.",
+   "prompt_imagem": "ocean waves at twilight under a deep blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi também conheceu isso. Em outro salmo ele escreveu: \"Porque, quando meu pai e minha mãe me desampararem, o Senhor me recolherá.\" Recolhe-me, Senhor. Esta noite, recolhe-me.",
+   "prompt_imagem": "a lone tree on a hill under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo. Solte o ar devagar. Daqui a pouco eu vou te mostrar a palavra escondida no Salmo sessenta e oito. Mas agora, vamos entregar a Deus o medo.",
+   "prompt_imagem": "a calm lake with mountains reflected at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Porque a solidão traz medo junto. Medo de adoecer e não ter ninguém. Medo do futuro. Medo de envelhecer sozinho. Medo de ser esquecido.",
+   "prompt_imagem": "dark storm clouds slowly clearing over rocky hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E para esse medo, Deus falou por Isaías: \"Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus.\"",
+   "prompt_imagem": "sunlight breaking through storm clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E continua: \"eu te esforço, e te ajudo, e te sustento com a destra da minha justiça.\" Três promessas. Eu te esforço. Eu te ajudo. Eu te sustento.",
+   "prompt_imagem": "a mighty waterfall surrounded by green cliffs in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Senhor, eu recebo essa palavra. Quando eu não tiver força, me esforça. Quando eu não souber o que fazer, me ajuda. Quando eu cair, me sustenta. Eu solto o meu medo nas Tuas mãos.",
+   "prompt_imagem": "golden wheat field swaying gently in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu quero orar por quem vai passar o Natal num hospital. Pelo doente que vai ouvir os fogos da cama. Pela enfermeira, pelo médico, pelo vigia, pelo motorista que vai trabalhar nesta noite.",
+   "prompt_imagem": "a quiet snowy landscape under soft blue evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelas mães que vão olhar o celular esperando uma mensagem de um filho. Pelos idosos que ninguém vai visitar. Pelos que estão presos, longe de casa. Senhor, visita cada um deles.",
+   "prompt_imagem": "a peaceful forest path covered with autumn leaves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se você tem um pedido, escreva nos comentários. Escreva o nome de quem está longe, de quem partiu, de quem você quer de volta. Eu vou orar por ele. Você não está orando sozinho.",
+   "prompt_imagem": "calm turquoise sea with gentle waves under a clear sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pai, aquece também os corações que estão longe de Ti. Quem se afastou da fé e sente falta de casa. Que neste Natal eles descubram que a Tua porta continua aberta.",
+   "prompt_imagem": "a warm sunrise over a mountain range with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então ouça. Lembra da palavra que eu prometi te mostrar? Quando Davi escreveu solitário, ele usou em hebraico a palavra yachid. Quer dizer o único. O sozinho. O que não tem outro igual.",
+   "prompt_imagem": "a night sky with the milky way over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E essa mesma palavra aparece no começo da Bíblia. Quando Deus fala com Abraão, Ele diz: toma agora o teu filho, o teu único filho, Isaque. A palavra é a mesma. Yachid.",
+   "prompt_imagem": "ancient olive trees on a hillside at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Os profetas também usaram essa palavra para o choro mais fundo que existe: chorar como quem chora por um filho único. Para Deus, o solitário não é um qualquer. É como um filho único.",
+   "prompt_imagem": "soft rain over a green valley with distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Entende o que isso quer dizer? A palavra que a Bíblia usa para o solitário é a mesma usada para o filho mais amado. Quando Deus olha para você sozinho esta noite, Ele vê alguém precioso.",
+   "prompt_imagem": "sunbeams through tall trees in a misty forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E foi justamente no Natal que Deus deu o que tinha de mais precioso. Jesus disse: \"Deus amou o mundo de tal maneira que deu o seu Filho unigênito.\" O Pai sabe o que é entregar um único filho.",
+   "prompt_imagem": "a bright star shining over silent hills before dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E aquele Menino, nascido longe de casa, sem lugar na estalagem, cresceu para nunca deixar ninguém sem lugar. Ele mesmo prometeu: \"eis que eu estou convosco todos os dias.\"",
+   "prompt_imagem": "golden sunrise over a calm sea with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Por isso, se você vai passar o Natal sozinho, ouça bem: para Deus você é único e amado. Ele faz o solitário viver em família. E esta noite, a família começa com Ele do seu lado.",
+   "prompt_imagem": "a peaceful lakeside at dawn with pink clouds reflected in the water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Vamos receber algumas promessas para dormir. Hebreus diz: \"não te deixarei, nem te desampararei.\" O nome do Menino era Emanuel, que quer dizer: Deus conosco.",
+   "prompt_imagem": "a starry night over a quiet mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Respire fundo… segure um pouco… e solte devagar. Deixe os ombros descerem. Deixe a saudade descansar no colo de Deus. Você não precisa resolver nada agora.",
+   "prompt_imagem": "gentle waves on a sandy beach under the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Mais uma vez. Respire… e solte. A casa pode estar quieta, mas o céu não está. Lá em cima, alguém sabe o seu nome e está acordado por você.",
+   "prompt_imagem": "a field of lavender under a soft twilight sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça devagar, como uma canção de ninar: \"Pai de órfãos e juiz de viúvas é Deus no seu lugar santo. Deus faz que o solitário viva em família.\"",
+   "prompt_imagem": "a calm river winding through a misty valley at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Não temas, porque eu sou contigo… eu te esforço, e te ajudo, e te sustento.\" E Davi ainda diz: \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\"",
+   "prompt_imagem": "a peaceful pine forest under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Senhor, porque o Teu Filho também nasceu longe de casa. Obrigado porque Tu entendes a minha noite. Obrigado porque, para Ti, eu sou único. Eu descanso agora.",
+   "prompt_imagem": "soft clouds glowing pink over a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Obrigado pelas pessoas que ainda estão comigo, mesmo de longe. E prepara, Senhor, as famílias que Tu vais me dar: amigos, irmãos na fé, uma mesa onde eu também tenha lugar.",
+   "prompt_imagem": "a sunrise over green rolling hills with morning dew",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. O mesmo Deus que acordou os pastores no campo está acordado sobre a sua casa esta noite.",
+   "prompt_imagem": "a night sky full of stars over a silent desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Escreva nos comentários: Deus faz o solitário viver em família. E, se esta oração te ajudou, inscreva-se no canal para orarmos juntos toda noite, até o Natal e depois dele.",
+   "prompt_imagem": "a calm sea at blue hour with the first star in the sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que o Deus Emanuel guarde o seu coração, a sua casa e o seu sono. Em nome de Jesus… amém.",
+   "prompt_imagem": "a quiet snowy mountain valley under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
