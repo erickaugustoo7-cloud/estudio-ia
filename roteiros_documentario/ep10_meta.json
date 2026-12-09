@@ -1,0 +1,71 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Mundo dos Insetos Gigantes",
+ "titulo_youtube": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "INSETOS",
+  "*GIGANTES"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of Meganeura, a giant prehistoric griffinfly insect with four long transparent veined wings spread wide and a long slender segmented body, flying on the right side of the frame over a misty Carboniferous swamp forest of tall scale trees at golden hour, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Carboniferous Earth, humid coal swamp forests of tall scale trees Lepidodendron, tree ferns and giant horsetails, still dark water and misty air, giant insects and early amphibians and reptiles, untouched wilderness, ancient natural world only, no text, no watermark",
+ "epoca_curta": "Carboniferous Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Houve um tempo em que insetos voavam com asas de 70 centímetros. Neste documentário, entramos nas florestas do Carbonífero (359 a 299 milhões de anos atrás): as árvores de escamas Lepidodendron, de até 50 m; o ar com até ~35% de oxigênio; a Meganeura de Commentry (França, 1880), o grifo-voador caçador; o Arthropleura, maior artrópode da história, achado num bloco caído na praia de Howick (Northumberland, Journal of the Geological Society, 2021) e cuja cabeça só foi revelada em 2024 (Science Advances); o Hylonomus, um dos amniotas mais antigos, preso num tronco oco em Joggins (Nova Escócia); o colapso das florestas tropicais (Geology, 2010); o mistério do carvão (PNAS, 2016). E, no fim, o que pode ter encolhido os insetos gigantes (Clapham e Karr, PNAS, 2012).\n\nSe você pudesse visitar o Carbonífero por um dia, o que gostaria de ver? Escreva nos comentários.",
+ "hashtags": [
+  "#préhistória",
+  "#insetos",
+  "#carbonífero",
+  "#paleontologia",
+  "#documentário",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "National Geographic — Carboniferous: 359 a 299 milhões de anos; nome vem dos depósitos de carvão; oxigênio com pico de ~35% (21% hoje); Gondwana cada vez mais fria; Pangeia; ovo amniótico e primeiros répteis: https://www.nationalgeographic.com/science/article/carboniferous",
+  "Smithsonian, Forces of Change — oxigênio de ~20% há ~350 milhões de anos até 35% nos 50 milhões de anos seguintes: https://forces.si.edu/atmosphere/02_02_06.html",
+  "University College Cork — Lepidodendron: até 50 m, troncos com mais de 2 m na base, cicatrizes de folhas em losango, 360–300 milhões de anos: https://ucc.ie/en/fossil-heritage/irishfossils/lepidodendron",
+  "Universidade de Waterloo, Earth Sciences Museum — Lepidodendron aparentado com os licopódios atuais: https://uwaterloo.ca/earth-sciences-museum/educational-resources/fossils/paleozoic-fossils-ontario/lepidodendron-fossils",
+  "Meganeura monyi — Commentry (França), 1880; Charles Brongniart; asa de ~32 cm, envergadura ~65–75 cm; grifos-voadores (Meganisoptera), não libélulas verdadeiras: https://en.wikipedia.org/wiki/Meganeura",
+  "NHM London — grifos-voadores de 100–150 g: https://www.nhm.ac.uk/discover/giant-dragonflies.html",
+  "The Conversation (2018) — estudo na Scientific Reports: caçadores aéreos, olhos com ~360°, pernas com espinhos; oxigênio + fatores ecológicos: https://theconversation.com/are-the-paleozoic-eras-giant-dragonflies-still-among-us-102384",
+  "Universidade de Cambridge (21/12/2021) — Arthropleura de Howick Bay, Northumberland: bloco caído em jan/2018, pedaço de ~75 cm, animal de ~2,7 m e ~50 kg, ~326 milhões de anos; Davies et al., Journal of the Geological Society: https://www.cam.ac.uk/stories/giantmillipede",
+  "ESRF (18/10/2024) — Lhéritier et al., Science Advances: cabeça do Arthropleura em filhotes de Montceau-les-Mines (~305 milhões de anos), corpo de piolho-de-cobra e cabeça com traços de lacraia, olhos em hastes, provavelmente comia plantas em decomposição: https://www.esrf.fr/home/news/general/content-news/general/scientists-unveil-the-head-of-a-prehistoric-giant-arthropod.html",
+  "Smithsonian Magazine — rosto do Arthropleura ('corpo de piolho-de-cobra, cabeça de lacraia'): https://www.smithsonianmag.com/smart-news/fossils-reveal-the-face-of-an-extinct-nine-foot-long-millipede-the-largest-arthropod-to-ever-live-180985293/",
+  "Smithsonian Magazine (Hillary Maddin) — Joggins: Lyell em 1842, Dawson, Hylonomus lyelli em troncos ocos, ~310 milhões de anos, UNESCO 2008: https://www.smithsonianmag.com/science-nature/tiny-animals-trapped-fossil-trees-reveal-how-fauna-moved-land-180972668/",
+  "Universidade de Bristol (29/11/2010) — Sahney, Benton & Falcon-Lang, Geology: colapso das florestas tropicais há ~300 milhões de anos, clima mais quente e seco, florestas em 'ilhas', répteis mais diversos e mudança de dieta: https://www.bristol.ac.uk/news/2010/7343.html",
+  "National Geographic (06/04/2016) — Nelsen, DiMichele, Peters & Boyce, PNAS: o atraso dos fungos não explica o carvão; casca dos licopódios até 80% da biomassa; sinais de decomposição por fungos; enterramento em bacias tropicais durante a formação da Pangeia: https://www.nationalgeographic.com/science/article/getting-to-the-root-of-how-earths-massive-coal-seams-formed",
+  "UC Santa Cruz (06/2012) — Clapham & Karr, PNAS: mais de 10.500 asas fósseis; tamanho máximo acompanha o oxigênio; após o surgimento das aves (~150 milhões de anos), insetos menores apesar do oxigênio em alta: https://news.ucsc.edu/2012/06/giant-insects.html"
+ ],
+ "short_isca": {
+  "texto_topo": "INSETOS GIGANTES",
+  "titulo": "Existiu um inseto com asas de 70 centímetros",
+  "hashtags": [
+   "préhistória",
+   "insetos",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 74,
+  "o_que": "O que encolheu os insetos gigantes: o tamanho acompanhou o oxigênio até ~150 milhões de anos atrás, quando surgiram as aves (Clapham & Karr, PNAS 2012)"
+ }
+}

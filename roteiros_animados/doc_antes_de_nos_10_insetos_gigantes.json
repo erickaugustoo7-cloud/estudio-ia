@@ -1,0 +1,635 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Mundo dos Insetos Gigantes",
+ "titulo_youtube": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "INSETOS",
+  "*GIGANTES"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of Meganeura, a giant prehistoric griffinfly insect with four long transparent veined wings spread wide and a long slender segmented body, flying on the right side of the frame over a misty Carboniferous swamp forest of tall scale trees at golden hour, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Carboniferous Earth, humid coal swamp forests of tall scale trees Lepidodendron, tree ferns and giant horsetails, still dark water and misty air, giant insects and early amphibians and reptiles, untouched wilderness, ancient natural world only, no text, no watermark",
+ "epoca_curta": "Carboniferous Earth",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Houve um tempo em que insetos voavam com asas de 70 centímetros. Neste documentário, entramos nas florestas do Carbonífero (359 a 299 milhões de anos atrás): as árvores de escamas Lepidodendron, de até 50 m; o ar com até ~35% de oxigênio; a Meganeura de Commentry (França, 1880), o grifo-voador caçador; o Arthropleura, maior artrópode da história, achado num bloco caído na praia de Howick (Northumberland, Journal of the Geological Society, 2021) e cuja cabeça só foi revelada em 2024 (Science Advances); o Hylonomus, um dos amniotas mais antigos, preso num tronco oco em Joggins (Nova Escócia); o colapso das florestas tropicais (Geology, 2010); o mistério do carvão (PNAS, 2016). E, no fim, o que pode ter encolhido os insetos gigantes (Clapham e Karr, PNAS, 2012).\n\nSe você pudesse visitar o Carbonífero por um dia, o que gostaria de ver? Escreva nos comentários.",
+ "hashtags": [
+  "#préhistória",
+  "#insetos",
+  "#carbonífero",
+  "#paleontologia",
+  "#documentário",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "National Geographic — Carboniferous: 359 a 299 milhões de anos; nome vem dos depósitos de carvão; oxigênio com pico de ~35% (21% hoje); Gondwana cada vez mais fria; Pangeia; ovo amniótico e primeiros répteis: https://www.nationalgeographic.com/science/article/carboniferous",
+  "Smithsonian, Forces of Change — oxigênio de ~20% há ~350 milhões de anos até 35% nos 50 milhões de anos seguintes: https://forces.si.edu/atmosphere/02_02_06.html",
+  "University College Cork — Lepidodendron: até 50 m, troncos com mais de 2 m na base, cicatrizes de folhas em losango, 360–300 milhões de anos: https://ucc.ie/en/fossil-heritage/irishfossils/lepidodendron",
+  "Universidade de Waterloo, Earth Sciences Museum — Lepidodendron aparentado com os licopódios atuais: https://uwaterloo.ca/earth-sciences-museum/educational-resources/fossils/paleozoic-fossils-ontario/lepidodendron-fossils",
+  "Meganeura monyi — Commentry (França), 1880; Charles Brongniart; asa de ~32 cm, envergadura ~65–75 cm; grifos-voadores (Meganisoptera), não libélulas verdadeiras: https://en.wikipedia.org/wiki/Meganeura",
+  "NHM London — grifos-voadores de 100–150 g: https://www.nhm.ac.uk/discover/giant-dragonflies.html",
+  "The Conversation (2018) — estudo na Scientific Reports: caçadores aéreos, olhos com ~360°, pernas com espinhos; oxigênio + fatores ecológicos: https://theconversation.com/are-the-paleozoic-eras-giant-dragonflies-still-among-us-102384",
+  "Universidade de Cambridge (21/12/2021) — Arthropleura de Howick Bay, Northumberland: bloco caído em jan/2018, pedaço de ~75 cm, animal de ~2,7 m e ~50 kg, ~326 milhões de anos; Davies et al., Journal of the Geological Society: https://www.cam.ac.uk/stories/giantmillipede",
+  "ESRF (18/10/2024) — Lhéritier et al., Science Advances: cabeça do Arthropleura em filhotes de Montceau-les-Mines (~305 milhões de anos), corpo de piolho-de-cobra e cabeça com traços de lacraia, olhos em hastes, provavelmente comia plantas em decomposição: https://www.esrf.fr/home/news/general/content-news/general/scientists-unveil-the-head-of-a-prehistoric-giant-arthropod.html",
+  "Smithsonian Magazine — rosto do Arthropleura ('corpo de piolho-de-cobra, cabeça de lacraia'): https://www.smithsonianmag.com/smart-news/fossils-reveal-the-face-of-an-extinct-nine-foot-long-millipede-the-largest-arthropod-to-ever-live-180985293/",
+  "Smithsonian Magazine (Hillary Maddin) — Joggins: Lyell em 1842, Dawson, Hylonomus lyelli em troncos ocos, ~310 milhões de anos, UNESCO 2008: https://www.smithsonianmag.com/science-nature/tiny-animals-trapped-fossil-trees-reveal-how-fauna-moved-land-180972668/",
+  "Universidade de Bristol (29/11/2010) — Sahney, Benton & Falcon-Lang, Geology: colapso das florestas tropicais há ~300 milhões de anos, clima mais quente e seco, florestas em 'ilhas', répteis mais diversos e mudança de dieta: https://www.bristol.ac.uk/news/2010/7343.html",
+  "National Geographic (06/04/2016) — Nelsen, DiMichele, Peters & Boyce, PNAS: o atraso dos fungos não explica o carvão; casca dos licopódios até 80% da biomassa; sinais de decomposição por fungos; enterramento em bacias tropicais durante a formação da Pangeia: https://www.nationalgeographic.com/science/article/getting-to-the-root-of-how-earths-massive-coal-seams-formed",
+  "UC Santa Cruz (06/2012) — Clapham & Karr, PNAS: mais de 10.500 asas fósseis; tamanho máximo acompanha o oxigênio; após o surgimento das aves (~150 milhões de anos), insetos menores apesar do oxigênio em alta: https://news.ucsc.edu/2012/06/giant-insects.html"
+ ],
+ "short_isca": {
+  "texto_topo": "INSETOS GIGANTES",
+  "titulo": "Existiu um inseto com asas de 70 centímetros",
+  "hashtags": [
+   "préhistória",
+   "insetos",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 74,
+  "o_que": "O que encolheu os insetos gigantes: o tamanho acompanhou o oxigênio até ~150 milhões de anos atrás, quando surgiram as aves (Clapham & Karr, PNAS 2012)"
+ },
+ "cenas": [
+  {
+   "trecho": "Houve um tempo em que insetos voavam com asas de setenta centímetros. Imagine uma floresta quente e encharcada, com árvores de cinquenta metros cobertas de escamas.",
+   "prompt_imagem": "Meganeura, giant prehistoric griffinfly insect with four long transparent veined wings spread wide and a long slender segmented body, flying low over a misty Carboniferous coal swamp, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No chão, um bicho de muitas patas, mais comprido do que uma pessoa deitada, abre caminho entre as folhas podres. E, no ar, passa um caçador de quatro asas transparentes, com olhos enormes, procurando a próxima presa.",
+   "prompt_imagem": "Arthropleura, very long flat segmented millipede-like arthropod with dozens of pairs of short legs and broad dark brown armored plates, crawling over rotting leaves on a swamp forest floor, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não é ficção. Esse mundo existiu, muito antes dos dinossauros. Os cientistas o chamam de Carbonífero. Neste documentário, nós vamos entrar nessa floresta. Vamos conhecer o maior inseto voador já encontrado, o maior artrópode que já andou sobre a terra e o pequeno animal que, escondido dentro de um tronco oco, guardava um dos segredos mais importantes da nossa própria história.",
+   "prompt_imagem": "misty Carboniferous swamp forest with tall straight scale trees Lepidodendron with diamond-patterned bark and tufts of long grass-like leaves at the top, tree ferns and still dark water, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, no final, eu vou te contar o que aconteceu com os gigantes. Por que, hoje, nenhum inseto chega nem perto daquele tamanho. A resposta, segundo um estudo com mais de dez mil asas fossilizadas, pode estar voando agora mesmo perto da sua janela.",
+   "prompt_imagem": "Meganeura griffinfly insect perched on a fern frond with its four veined wings spread, close up, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Carbonífero durou cerca de sessenta milhões de anos. Começou há uns trezentos e cinquenta e nove milhões de anos e terminou há uns duzentos e noventa e nove milhões de anos.",
+   "prompt_imagem": "aerial view of an endless Carboniferous coal swamp forest with meandering dark rivers and tall scale trees, humid haze, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O nome vem de carvão. Grande parte das enormes camadas de carvão que existem debaixo da terra, na Europa e na América do Norte, vem justamente dessa época.",
+   "prompt_imagem": "layered black coal seam in a grey rock cliff, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O planeta era outro. Os continentes estavam se aproximando, aos poucos, para formar um único supercontinente, a Pangeia. No sul, ficava um bloco de terra gigantesco chamado Gondwana.",
+   "prompt_imagem": "aerial view of a vast ancient continent coastline with shallow seas and swamp forests, Carboniferous, untouched wilderness",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele foi ficando cada vez mais frio, e grandes camadas de gelo se espalharam por lá. Mas, perto da linha do Equador, o clima era quente e úmido.",
+   "prompt_imagem": "vast ice sheet and glaciers under a cold grey sky, untouched polar landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali cresciam pântanos enormes, que se estendiam por regiões que hoje são a Inglaterra, a França, a Alemanha e o leste dos Estados Unidos. Não existiam dinossauros.",
+   "prompt_imagem": "tropical swamp with still dark water, tall horsetails and tree ferns under a hot hazy sky, Carboniferous, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não existiam mamíferos. Não existia uma única flor. Os donos da terra eram as plantas, os insetos, os anfíbios e os primeiros parentes dos répteis. E essa floresta tinha árvores que não se parecem com nada que existe hoje.",
+   "prompt_imagem": "documentary reconstruction, swamp fog, Carboniferous Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "swamp fog"
+  },
+  {
+   "trecho": "Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "giant amphibian-like early tetrapod with a broad flat head and short sturdy legs resting on a muddy riverbank in a Carboniferous swamp, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A árvore mais famosa dos pântanos do Carbonífero se chama Lepidodendron. O nome quer dizer árvore de escamas. Segundo a Universidade de Cork, na Irlanda, ela podia passar de cinquenta metros de altura, com troncos de mais de dois metros de largura na base.",
+   "prompt_imagem": "Lepidodendron scale trees, very tall straight trunks covered in diamond-shaped leaf scar patterns, crowns of forked branches with long grass-like leaves, growing in a swamp, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A casca era coberta por pequenas marcas em forma de losango, encaixadas umas nas outras. Eram as cicatrizes das folhas que caíam. De longe, o tronco parecia a pele de uma cobra.",
+   "prompt_imagem": "close up of tree bark covered in a regular pattern of diamond-shaped leaf scars like snake skin, Carboniferous scale tree, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O mais surpreendente é o parentesco. O Lepidodendron não era aparentado com os pinheiros nem com as árvores de hoje. Ele era parente dos licopódios, plantinhas rasteiras que ainda crescem em matas úmidas e mal chegam à altura de um palmo.",
+   "prompt_imagem": "small green club moss plants Lycopodium growing on a mossy forest floor, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ao lado dele, cresciam samambaias do tamanho de árvores e cavalinhas gigantes, com caules ocos e divididos em gomos, como bambus. Essas florestas cresciam em terrenos alagados.",
+   "prompt_imagem": "forest of giant horsetails Calamites with tall segmented hollow stems like bamboo standing in shallow water, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando as árvores caíam, muitas afundavam na lama e na água parada. E é aqui que começa uma das histórias mais curiosas da ciência. Porque essas plantas não só formaram o carvão. Elas também podem ter mudado o ar que se respirava no planeta inteiro.",
+   "prompt_imagem": "tall tree ferns with wide crowns of fronds in a humid swamp forest, Carboniferous, untouched wilderness",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Hoje, o oxigênio forma cerca de vinte e um por cento do ar que respiramos. No Carbonífero, segundo estimativas citadas pelo Instituto Smithsonian e pela National Geographic, esse número subiu até cerca de trinta e cinco por cento.",
+   "prompt_imagem": "sunlight shining through bright green fern leaves, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É uma diferença enorme. Era como respirar o ar de outro planeta. De onde veio tanto oxigênio? As plantas fazem fotossíntese: tiram gás carbônico do ar e devolvem oxigênio.",
+   "prompt_imagem": "lush Carboniferous swamp forest seen from above at sunrise with mist rising from the water, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando uma árvore morre e apodrece, esse processo se inverte, e o carbono volta para o ar. Mas, nos pântanos do Carbonífero, uma quantidade imensa de plantas foi enterrada antes de se decompor por completo.",
+   "prompt_imagem": "dark peat bog water with sunken branches and leaves, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O carbono ficou preso debaixo da terra, virando turfa e, depois, carvão. E o oxigênio ficou sobrando no ar. Os cientistas chegam a esses números com modelos baseados nas rochas e nos sedimentos, e eles têm margem de incerteza.",
+   "prompt_imagem": "layers of black coal and grey shale in a rock face, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas quase todos concordam que houve um pico de oxigênio no fim do Carbonífero e no começo do período seguinte. E foi justamente nesse pico que viveram os maiores insetos de todos os tempos.",
+   "prompt_imagem": "dense green swamp forest breathing mist in the morning, tall scale trees, Carboniferous, untouched wilderness",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil oitocentos e oitenta, nas camadas de carvão de Commentry, no centro da França, apareceu uma placa de rocha com algo extraordinário: a impressão de asas enormes.",
+   "prompt_imagem": "fossil impression of a very large insect wing with a dense network of fine veins on a slab of dark grey shale, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O fóssil foi estudado pelo paleontólogo francês Charles Brongniart, que deu ao animal o nome de Meganeura monyi. Meganeura quer dizer nervuras grandes, por causa das linhas que reforçavam as asas.",
+   "prompt_imagem": "documentary reconstruction, Meganeura, Carboniferous Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Meganeura"
+  },
+  {
+   "trecho": "Uma única asa media cerca de trinta e dois centímetros. Com as quatro asas abertas, a envergadura chegava a uns setenta centímetros. Segundo o Museu de História Natural de Londres, esses insetos pesavam provavelmente entre cem e cento e cinquenta gramas.",
+   "prompt_imagem": "rolling green hills and fields of central France under a soft cloudy sky, untouched countryside landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Viveram há cerca de trezentos milhões de anos. À primeira vista, a Meganeura parece uma libélula gigante. E é assim que muita gente a chama até hoje.",
+   "prompt_imagem": "Meganeura, giant griffinfly with four long transparent wings with dense dark veins and a long slender segmented body, resting on a scale tree trunk, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas os cientistas preferem outro nome: grifos-voadores. Eles faziam parte de um grupo extinto, parecido com as libélulas, mas que não é o mesmo grupo das libélulas modernas.",
+   "prompt_imagem": "dragonfly of today perched on a reed with transparent wings spread, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eram primos distantes, e não avós diretos. Ainda assim, quando a gente olha para uma libélula hoje, está olhando para algo muito parecido com o que voava sobre os pântanos do Carbonífero.",
+   "prompt_imagem": "Meganeura griffinfly flying over a Carboniferous lake surrounded by tree ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Como vivia um inseto daquele tamanho? Em dois mil e dezoito, pesquisadores franceses publicaram na revista Scientific Reports um estudo sobre fósseis muito bem preservados desses grifos-voadores.",
+   "prompt_imagem": "Meganeura griffinfly hunting in flight, catching a smaller winged insect with its spiny legs above a swamp, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Comparando com as libélulas atuais, eles concluíram que esses insetos eram caçadores aéreos, como pequenos gaviões. Tinham olhos grandes e encostados um no outro, que davam um campo de visão de quase trezentos e sessenta graus.",
+   "prompt_imagem": "macro close up of the huge compound eyes of a dragonfly, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E pernas fortes, cheias de espinhos, perfeitas para agarrar outras presas em pleno voo. As presas eram outros insetos voadores, que também existiam em grande número naquelas florestas.",
+   "prompt_imagem": "spiny legs of a dragonfly holding onto a twig, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Imagine o som de um animal desses passando perto da sua cabeça. Um zumbido grave, quatro asas batendo, e uma sombra cruzando a luz que atravessa as copas.",
+   "prompt_imagem": "swarm of small primitive winged insects flying over swamp water in hazy sunlight, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não existia nenhuma ave. Nenhum morcego. Por dezenas de milhões de anos, os insetos foram os únicos animais capazes de voar. O céu era só deles.",
+   "prompt_imagem": "Meganeura griffinfly casting a shadow as it flies through beams of light in a dense Carboniferous forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E isso vai ser importante no fim desta história. Mas o grifo-voador não era o único gigante daquele mundo. Lá embaixo, no chão da floresta, vivia algo ainda maior.",
+   "prompt_imagem": "empty hazy sky over a vast swamp forest of scale trees at noon, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em janeiro de dois mil e dezoito, um bloco de arenito caiu de um penhasco na praia de Howick, em Northumberland, no norte da Inglaterra. Um ex-aluno de doutorado da Universidade de Cambridge caminhava por ali e percebeu algo estranho na pedra partida.",
+   "prompt_imagem": "documentary reconstruction, sandstone cliff beach, Carboniferous Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sandstone cliff beach"
+  },
+  {
+   "trecho": "O paleontólogo Neil Davies, de Cambridge, chamou a descoberta de um completo golpe de sorte. Dentro do bloco havia um pedaço de carapaça com cerca de setenta e cinco centímetros de comprimento.",
+   "prompt_imagem": "large broken block of yellow sandstone lying on a rocky beach below a cliff, with a long segmented fossil imprint on its surface, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Era parte do corpo de um Arthropleura, um parente gigante dos piolhos-de-cobra, os bichos de muitas patas que a gente encontra no jardim. O fóssil tem cerca de trezentos e vinte e seis milhões de anos.",
+   "prompt_imagem": "fossil of a broad segmented armored arthropod body plate in sandstone, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A partir do tamanho daquele pedaço, os cientistas estimaram o animal inteiro: perto de dois metros e setenta centímetros de comprimento e uns cinquenta quilos. O estudo foi publicado em dois mil e vinte e um no Jornal da Sociedade Geológica de Londres.",
+   "prompt_imagem": "Arthropleura, extremely long flat segmented millipede-like arthropod with dozens of pairs of short jointed legs and wide dark armored plates, walking across a forest floor of ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O título diz tudo: o maior artrópode da história da Terra. Artrópodes são os animais com esqueleto por fora e patas articuladas: insetos, aranhas, escorpiões, caranguejos, centopeias.",
+   "prompt_imagem": "millipede of today crawling on moss, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E nenhum deles, em toda a história do planeta, foi maior do que o Arthropleura.",
+   "prompt_imagem": "Arthropleura giant millipede-like arthropod crawling along a riverbank between scale tree roots, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante mais de um século, o Arthropleura teve um problema. Ninguém sabia como era a cabeça dele. Os fósseis encontrados eram pedaços do corpo e rastros deixados no chão.",
+   "prompt_imagem": "fossil trackway of two parallel rows of many small footprints in rippled sandstone, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas nunca uma cabeça bem preservada. Isso mudou em dois mil e vinte e quatro. Uma equipe liderada por Mickaël Lhéritier, da Universidade de Lyon, na França, estudou fósseis de filhotes de Arthropleura encontrados em Montceau-les-Mines, também na França.",
+   "prompt_imagem": "small fossil of a juvenile segmented arthropod inside a rounded ironstone nodule split in half, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "São fósseis de cerca de trezentos e cinco milhões de anos, com poucos centímetros. Como a rocha ainda envolvia os fósseis, os cientistas usaram tomografia e a luz de um acelerador de partículas para enxergar lá dentro, sem quebrar nada.",
+   "prompt_imagem": "calm lake surrounded by green hills in Burgundy France, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado foi publicado na revista Science Advances. O corpo era de piolho-de-cobra, com dois pares de patas em cada segmento. Mas a cabeça tinha traços de lacraia.",
+   "prompt_imagem": "Arthropleura head close up, rounded head with slender antennae and two small eyes on short stalks, segmented dark armored body behind, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os olhos ficavam na ponta de pequenas hastes, algo que não existe em nenhum piolho-de-cobra nem em nenhuma lacraia atual. E o que comia esse gigante?",
+   "prompt_imagem": "grey scientific 3D scan rendering of a small fossil arthropod head with antennae and mouthparts, dark background",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os pesquisadores não encontraram garras de caça. A conclusão deles é que o Arthropleura provavelmente se alimentava de plantas em decomposição, como os piolhos-de-cobra de hoje.",
+   "prompt_imagem": "Arthropleura feeding on rotting leaves and decaying wood on a swamp forest floor, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ou seja, o maior artrópode de todos os tempos era, muito provavelmente, um gigante tranquilo que comia folhas podres.",
+   "prompt_imagem": "decaying leaves and rotting wood on a damp forest floor, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por que os insetos e seus parentes ficaram tão grandes justamente nessa época? A explicação mais conhecida é o oxigênio. Os insetos não têm pulmões como os nossos.",
+   "prompt_imagem": "macro close up of the side of an insect body showing the small breathing pores along its segments, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O ar entra por pequenos furos no corpo e caminha por uma rede de tubos finos até chegar a cada parte do organismo. Esse sistema funciona muito bem para animais pequenos.",
+   "prompt_imagem": "fine branching network of thin silvery tubes inside an insect, scientific microscope image",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, quanto maior o corpo, mais longo é o caminho do ar. Com um ar muito mais rico em oxigênio, cada tubo levava mais oxigênio. E isso, segundo essa hipótese, permitia corpos maiores.",
+   "prompt_imagem": "Meganeura griffinfly resting on a fern with wings spread in bright humid air, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas não é a única explicação. Os autores do estudo francês de dois mil e dezoito lembram que fatores ecológicos também contam. Por exemplo: a falta de predadores voadores e a abundância de presas.",
+   "prompt_imagem": "Arthropleura crawling across a mossy log in a humid Carboniferous forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para eles, o mais provável é uma combinação das duas coisas. Muito oxigênio no ar e um céu sem concorrentes. Guarde essa ideia de um céu sem concorrentes.",
+   "prompt_imagem": "swarm of small winged insects over a swamp lit by the low sun, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela vai voltar. Porque, enquanto os insetos dominavam o ar, um outro tipo de animal estava começando, bem devagar, a conquistar o chão. E a primeira pista dele foi encontrada dentro de um tronco de árvore.",
+   "prompt_imagem": "empty hazy sky above the canopy of a Carboniferous swamp forest, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Na Nova Escócia, no Canadá, existe um paredão de rocha à beira da baía de Fundy, onde as marés estão entre as maiores do mundo. O lugar se chama Joggins.",
+   "prompt_imagem": "tall grey and red layered sea cliffs on the Bay of Fundy coast in Nova Scotia at low tide, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ali, as ondas vão desgastando o penhasco e revelando, camada por camada, uma floresta do Carbonífero. Inclusive troncos fossilizados ainda em pé, na posição em que cresceram.",
+   "prompt_imagem": "documentary reconstruction, sea cliff low tide, Carboniferous Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sea cliff low tide"
+  },
+  {
+   "trecho": "Em mil oitocentos e quarenta e dois, o geólogo britânico Charles Lyell visitou o lugar. Dez anos depois, ele voltou e estudou as rochas com o geólogo canadense William Dawson.",
+   "prompt_imagem": "fossilized upright tree trunk standing in layered rock of a sea cliff, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles fizeram uma descoberta surpreendente. Quando aquelas árvores morriam, o miolo mole apodrecia, e só a casca dura ficava em pé, formando um tubo oco. Pequenos animais caíam ali dentro e não conseguiam sair.",
+   "prompt_imagem": "hollow rotted stump of a scale tree with only its hard bark left standing in a swamp forest, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Depois, a lama e a areia enchiam o tronco. E os ossos ficaram protegidos por mais de trezentos milhões de anos. Dentro de um desses troncos, Dawson encontrou os ossos de um animalzinho parecido com um lagarto.",
+   "prompt_imagem": "Hylonomus, small slender early reptile resembling a lizard with a long tail, trapped inside a hollow tree stump, looking up toward the light, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele o batizou de Hylonomus lyelli, em homenagem a Lyell. Em dois mil e oito, os penhascos de Joggins foram declarados Patrimônio Mundial pela UNESCO. E o Hylonomus, com cerca de trezentos e dez milhões de anos, continua sendo um dos amniotas mais antigos já encontrados.",
+   "prompt_imagem": "small fossil skeleton of a lizard-like animal with a long tail preserved in grey rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Amniota é uma palavra estranha, mas ela fala de você. Até o Carbonífero, os vertebrados que viviam em terra eram parentes dos anfíbios. E os anfíbios tinham um limite: precisavam voltar para a água para pôr os ovos.",
+   "prompt_imagem": "clump of transparent frog eggs floating in a shallow pond, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os ovos deles eram moles, como os de um sapo, e secavam fora da água. Os amniotas resolveram esse problema com uma invenção extraordinária: um ovo com membranas que guardam água lá dentro e, em muitos casos, uma casca protetora.",
+   "prompt_imagem": "early amphibian-like tetrapod with a broad head laying in shallow swamp water near the shore, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um pequeno lago particular para o embrião. Com esse ovo, um animal podia se afastar das margens, subir para as terras secas e se reproduzir longe da água.",
+   "prompt_imagem": "small leathery reptile eggs half buried in dry sand and leaf litter, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O pequeno Hylonomus, de Joggins, fazia parte desse grupo. E aqui vem a parte que fala de você. Dos amniotas descendem todos os répteis, todos os dinossauros, todas as aves e todos os mamíferos.",
+   "prompt_imagem": "Hylonomus small early reptile walking away from the water onto dry higher ground with ferns, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Inclusive os seres humanos. O ovo com casca da galinha, a gravidez de uma baleia e a nossa própria gestação têm raízes numa novidade que surgiu nas florestas do Carbonífero. Mas essas florestas não iam durar para sempre.",
+   "prompt_imagem": "Hylonomus small slender early reptile hunting a small insect on a fallen log, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Perto do fim do Carbonífero, há cerca de trezentos milhões de anos, o clima mudou. Ficou mais quente e mais seco em várias regiões. As grandes florestas pantanosas, que antes se estendiam sem fim, começaram a se partir em pedaços.",
+   "prompt_imagem": "drying Carboniferous landscape with patches of swamp forest separated by open dry ground under a hot sky, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O pesquisador Howard Falcon-Lang descreveu essas florestas como ilhas. Manchas verdes, isoladas umas das outras no meio de terras mais secas. Em dois mil e dez, ele, Sarda Sahney e Michael Benton, da Universidade de Bristol, publicaram na revista Geology um estudo sobre o que aconteceu com os animais nesse colapso das florestas tropicais.",
+   "prompt_imagem": "isolated island of green scale tree forest surrounded by dry brown plains, Carboniferous, untouched wilderness, aerial view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para animais com ovos protegidos, que não dependiam tanto da água, o novo mundo trouxe oportunidades. Segundo o estudo, depois do colapso os répteis ficaram mais diversos e até mudaram a dieta.",
+   "prompt_imagem": "cracked dry mud at the edge of a shrinking swamp with dead tree ferns, Carboniferous, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Alguns passaram a comer plantas, e não só insetos. É um padrão que se repete na história da vida. Uma crise que destrói um mundo abre espaço para outro.",
+   "prompt_imagem": "early plant-eating reptile with a small head and a heavy body chewing fern leaves, Late Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As florestas de carvão diminuíram. Os gigantes do chão desapareceram. E aquele pedaço da história ficou enterrado, literalmente, debaixo da terra.",
+   "prompt_imagem": "small early reptiles of different kinds spreading across dry open ground with sparse conifers, Late Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E por que existe tanto carvão dessa época? Durante muitos anos, uma explicação fez muito sucesso. A ideia era esta: as árvores do Carbonífero tinham um material resistente, a lignina, e os fungos ainda não teriam aprendido a decompô-la.",
+   "prompt_imagem": "dead trunks and branches piled in a dark swamp, slowly sinking into the water, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Sem ninguém para apodrecer a madeira, as árvores mortas se acumulavam, e o resultado era carvão. É uma história bonita. Mas, em dois mil e dezesseis, uma equipe liderada por Matthew Nelsen, com pesquisadores da Universidade Stanford e do Instituto Smithsonian, publicou na revista PNAS um estudo com outra conclusão.",
+   "prompt_imagem": "white fungus growing on a rotting log on a damp forest floor, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Primeiro, eles mostraram que as árvores de escamas não dependiam tanto da lignina. Até oitenta por cento do material daqueles pântanos vinha da casca grossa dos licopódios gigantes.",
+   "prompt_imagem": "thick fibrous bark of a fallen scale tree with diamond-shaped leaf scars lying in swamp mud, close up, Carboniferous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo, os próprios fósseis da época já mostram sinais de madeira decomposta por fungos. Para eles, o segredo está na geografia. Enquanto a Pangeia se formava, as florestas quentes e úmidas cresciam em regiões baixas que estavam afundando.",
+   "prompt_imagem": "documentary reconstruction, Lepidodendron fossil, Carboniferous Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Lepidodendron fossil"
+  },
+  {
+   "trecho": "Nessas bacias, as plantas acabavam enterradas em grande quantidade, e ficavam guardadas lá embaixo. O debate ainda continua. Mas o ponto principal não muda. Aquelas florestas ficaram presas debaixo da terra por trezentos milhões de anos.",
+   "prompt_imagem": "low-lying swamp forest basin with wide rivers and mud flats, Carboniferous, aerial view, untouched wilderness",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, muito tempo depois, foi esse carvão que alimentou as máquinas a vapor da Revolução Industrial.",
+   "prompt_imagem": "thick black coal seam between layers of grey rock in a cliff, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E agora, a promessa do começo. O que aconteceu com os insetos gigantes? Em dois mil e doze, os pesquisadores Matthew Clapham e Jered Karr, da Universidade da Califórnia em Santa Cruz, publicaram na revista PNAS um estudo com mais de dez mil e quinhentas medidas de asas de insetos fósseis.",
+   "prompt_imagem": "fossil insect wings of different sizes laid side by side on grey stone slabs, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles compararam o tamanho máximo dos insetos com as estimativas de oxigênio no ar ao longo de centenas de milhões de anos. E, por muito tempo, as duas curvas andaram juntas.",
+   "prompt_imagem": "Meganeura griffinfly flying over a Carboniferous swamp at sunset, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mais oxigênio, insetos maiores. Menos oxigênio, insetos menores. Segundo Clapham, o tamanho máximo dos insetos acompanha o oxigênio surpreendentemente bem. Até que, há cerca de cento e cinquenta milhões de anos, algo estranho aconteceu.",
+   "prompt_imagem": "small dragonfly perched on a reed, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O oxigênio voltou a subir, mas os insetos continuaram encolhendo. E o que apareceu exatamente nessa época? As aves. Lembra do céu sem concorrentes? Ele tinha acabado.",
+   "prompt_imagem": "Archaeopteryx, early feathered bird-like dinosaur with small teeth in its jaws, clawed wings and a long bony feathered tail, chasing a large dragonfly-like insect through Jurassic trees, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora havia caçadores com penas, rápidos e ágeis, perseguindo os insetos no ar. E, para um inseto, ser grande deixou de ser vantagem. Ser pequeno e manobrar rápido passou a ser o jeito de sobreviver.",
+   "prompt_imagem": "swallow bird catching an insect in flight over a pond, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os autores tratam isso como a explicação mais provável, e não como prova definitiva. Mas a ideia é impressionante: as aves, que são dinossauros vivos, podem ter sido as responsáveis por acabar com os insetos gigantes.",
+   "prompt_imagem": "sparrow perched on a branch holding an insect in its beak, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, da próxima vez que um passarinho pegar um inseto perto da sua janela, lembre-se: você está vendo uma caçada que começou há mais de cem milhões de anos.",
+   "prompt_imagem": "Meganeura griffinfly and an Arthropleura in a misty Carboniferous forest at dusk, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E agora eu quero saber: se você pudesse visitar o Carbonífero por um dia, o que você mais gostaria de ver? O grifo-voador, o Arthropleura ou as árvores de cinquenta metros?",
+   "prompt_imagem": "documentary reconstruction, dragonfly pond, Carboniferous Earth, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dragonfly pond"
+  },
+  {
+   "trecho": "Escreva nos comentários. E, se você quer continuar descobrindo o mundo antes de nós, inscreva-se no Antes de Nós. Um documentário novo toda semana.",
+   "prompt_imagem": "Carboniferous swamp forest of tall scale trees at dusk with mist over the water, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Asas de setenta centímetros"
+  },
+  {
+   "cena": 4,
+   "titulo": "O período do carvão"
+  },
+  {
+   "cena": 11,
+   "titulo": "Árvores com escamas"
+  },
+  {
+   "cena": 16,
+   "titulo": "O ar de outro planeta"
+  },
+  {
+   "cena": 21,
+   "titulo": "O grifo de Commentry"
+  },
+  {
+   "cena": 27,
+   "titulo": "Um caçador no ar"
+  },
+  {
+   "cena": 33,
+   "titulo": "O gigante da praia"
+  },
+  {
+   "cena": 39,
+   "titulo": "O rosto que faltava"
+  },
+  {
+   "cena": 46,
+   "titulo": "Por que tão grandes?"
+  },
+  {
+   "cena": 52,
+   "titulo": "Os troncos ocos de Joggins"
+  },
+  {
+   "cena": 58,
+   "titulo": "O ovo que conquistou a terra"
+  },
+  {
+   "cena": 63,
+   "titulo": "A floresta que se partiu"
+  },
+  {
+   "cena": 68,
+   "titulo": "O mistério do carvão"
+  },
+  {
+   "cena": 74,
+   "titulo": "O que encolheu os gigantes"
+  }
+ ]
+}
