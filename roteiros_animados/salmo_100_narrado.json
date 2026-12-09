@@ -1,0 +1,73 @@
+{
+  "titulo": "O salmo que se cantava na porta do templo para agradecer (Salmo 100)",
+  "gancho_tela": "CANTADO NA PORTA DO TEMPLO",
+  "referencia": "Salmos 100:1-5",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 100 🙏 Entrai pelas portas dele com louvor, e em seus átrios com hinos.\nSalmos 100:1-5 (Almeida)\nEscreva \"Amém\" e conte nos comentários uma oração que Deus já respondeu na sua vida.",
+  "hashtags": [
+    "#Salmo100",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#Gratidão",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 100:1-5 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "Título hebraico do salmo: mizmor letodah, \"salmo para ação de graças\"; oferta de ação de graças em Levítico 7:12",
+    "Motivos de gratidão dos que voltavam salvos: Salmo 107 (viajantes, presos, doentes, navegantes)",
+    "Tradição rabínica (Levítico Rabá 9:7): no futuro todas as ofertas cessarão, menos a de ação de graças"
+  ],
+  "cenas": [
+    {
+      "trecho": "Este salmo era cantado na porta do templo, por quem chegava só para agradecer. No hebraico, o título dele é salmo para ação de graças. Salmo cem. Ouça com calma.",
+      "prompt_imagem": "a brilliant golden sunrise bursting over rugged hills, powerful volumetric rays of light streaming through parting clouds, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Quem cantava estas palavras vinha subindo com uma oferta de gratidão, porque Deus tinha respondido: uma doença curada, uma viagem protegida, uma prisão que acabou, uma tempestade que passou.",
+      "prompt_imagem": "an ancient winding dirt path climbing through golden rolling hills at sunrise, soft morning mist in the valleys, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Celebrai com júbilo ao Senhor, todos os moradores da terra. Servi ao Senhor com alegria; e apresentai-vos a ele com canto.",
+      "prompt_imagem": "a vast landscape of mountains, plains and distant sea under a radiant golden dawn sky, wide high aerial view, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Sabei que o Senhor é Deus: foi ele, e não nós, que nos fez povo seu e ovelhas do seu pasto.",
+      "prompt_imagem": "a flock of sheep grazing peacefully on a green hillside pasture in warm golden evening light, tiny distant flock, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Entrai pelas portas dele com louvor, e em seus átrios com hinos: louvai-o, e bendizei o seu nome. Porque o Senhor é bom, e eterna a sua misericórdia; e a sua verdade estende-se de geração a geração.",
+      "prompt_imagem": "two tall rock cliffs forming a natural gateway with brilliant golden sunlight pouring through the opening into a green valley, untouched nature",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os antigos mestres judeus diziam que um dia todas as ofertas iam cessar, menos uma: a oferta de gratidão. O pedido passa, a dor passa. O obrigado fica para sempre.",
+      "prompt_imagem": "a deep starry night sky slowly giving way to the first light of dawn over quiet dark hills, soft glow on the horizon",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Talvez hoje você só tenha pedidos. Antes de pedir, entre pela porta como aqueles peregrinos: com um obrigado. Se você crê, escreva Amém e conte uma oração que Deus já respondeu. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunrise sky with rays of light",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
