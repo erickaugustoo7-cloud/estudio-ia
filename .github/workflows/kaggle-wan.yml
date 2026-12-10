@@ -195,3 +195,14 @@ jobs:
             saida/**/thumb.jpg
           retention-days: 14
           if-no-files-found: ignore
+      - name: Chamar o Revisor (portão de qualidade) assim que a produção termina
+        if: success()
+        env:
+          REVISOR_URL: ${{ secrets.REVISOR_URL }}
+          REVISOR_TOKEN: ${{ secrets.REVISOR_TOKEN }}
+        run: |
+          if [ -z "$REVISOR_URL" ] || [ -z "$REVISOR_TOKEN" ]; then echo "Revisor sem gatilho de API configurado: ele olha na rodada de hora em hora"; exit 0; fi
+          curl -sS -X POST "$REVISOR_URL" -H "Authorization: Bearer $REVISOR_TOKEN" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" -H "anthropic-version: 2023-06-01" \
+            -H "Content-Type: application/json" \
+            -d "{\"text\": \"Produção ${{ github.run_id }} terminou agora (${{ inputs.roteiro }}). Revise já.\"}" | head -c 300 || true
