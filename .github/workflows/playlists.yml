@@ -1,0 +1,22 @@
+name: Playlists temáticas (os 2 canais)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 14 * * *"
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - {canal: biblico, tok: YT_REFRESH_TOKEN}
+          - {canal: antes_de_nos, tok: YT_REFRESH_TOKEN_CURIOSO}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: python ferramentas/playlists.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets[matrix.tok] }}
+          CANAL: ${{ matrix.canal }}

@@ -22,7 +22,7 @@ proibido:
 
 cta: "Inscreva-se no Antes de Nós: um documentário novo toda semana."
 cta_tela_longo: "INSCREVA-SE NO ANTES DE NÓS  ·  DOCUMENTÁRIOS TODA SEMANA"
-cta_tela_curto: "SIGA O ANTES DE NÓS\\NDOCUMENTÁRIO COMPLETO NO CANAL"
+cta_tela_curto: "INSCREVA-SE\\NUM SEGREDO DA PRÉ-HISTÓRIA POR DIA"
 hashtags_fixas: ["#história", "#documentário", "#históriaantiga", "#curiosidades"]
 cor_capa: [18, 13, 9]          # véu escuro (marrom quase preto) das capas, no lugar do azul do Mensageiro
 
