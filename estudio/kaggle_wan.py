@@ -1033,6 +1033,11 @@ def main():
     elif r.get("tipo") != "novela" and not os.getenv("USAR_KAGGLE"):
         # desde 16/11 (decisão do Eric): o Kaggle fica só para a novela; os demais vídeos usam paisagens REAIS
         # (Pixabay) com imagens geradas fora do Kaggle apenas como reserva
+        if (not r.get("fundo_video") and r.get("canal", "biblico") == "biblico"
+                and r.get("tipo") in (None, "", "salmo", "historia")):
+            # Revisor 10/12: história bíblica/salmo narrado com paisagem do Pixabay = reprovado (18 vídeos com mar,
+            # floresta, neve e céu no lugar da cena). Padrão agora é imagem própria; oração continua com paisagem.
+            r["fundo_video"] = "imagens"
         if r.get("fundo_video") != "imagens":  # "imagens" = só imagens próprias (estilo do canal), sem banco de vídeos (teste 26/11)
             r["fundo_video"] = "pixabay"
         if r.get("fonte_imagem", "kaggle") == "kaggle":  # orações/Shorts: Cloudflare (ModelScope gasta Magicubes)

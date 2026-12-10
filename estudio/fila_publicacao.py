@@ -96,7 +96,9 @@ def publicar():
     barrados = [i["number"] for i in _issues("open", "fila") if "revisado" not in {l["name"] for l in i["labels"]}]
     if barrados:
         log("fila", f"aguardando o Revisor (sem 'revisado'): {', '.join(f'#{n}' for n in barrados)}")
-    erros = [i for i in _issues("open", "fila-erro") if not {l["name"] for l in i["labels"]} & sem]
+    # Revisor 10/12: a nova tentativa da fila-erro também exige "revisado" (antes passava sem revisão)
+    erros = [i for i in _issues("open", "fila-erro") if not {l["name"] for l in i["labels"]} & sem
+             and "revisado" in {l["name"] for l in i["labels"]}]
     novos: dict[str, dict] = {}
     for i in sorted(fila, key=lambda x: -x["number"]):
         novos.setdefault(_canal(i), i)
