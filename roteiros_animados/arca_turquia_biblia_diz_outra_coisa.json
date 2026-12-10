@@ -1,107 +1,113 @@
 {
-  "titulo": "Dizem que acharam a arca de Noé. A Bíblia diz outra coisa",
-  "gancho_tela": "Acharam a arca de Noé?",
-  "referencia": "Gênesis 7:16; 8:4",
-  "duracao_max": 90,
-  "volume_musica": 0.14,
-  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East before history, muted earthy tones, vertical 9:16",
-  "prefixo_imagem": "cinematic photorealistic film still:",
-  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
-  "epoca_imagem": "the rugged highlands of eastern Anatolia and the mountains of Ararat, barren volcanic slopes and deep valleys, a colossal rectangular wooden ark of rough timber planks sealed with black pitch, flood waters, wood, pitch, stone, clay and reed only, nothing modern",
-  "cenas": [
-    {
-      "trecho": "Dizem que acharam a arca de Noé na Turquia.",
-      "prompt_imagem": "a huge boat-shaped earthen ridge on a barren mountain slope seen from high above, the snow-capped peak of Mount Ararat towering in the distance, golden dawn god rays through mist",
-      "prompt_movimento": "mist drifts slowly over the slope, the light rays widen, slow aerial camera push in toward the boat-shaped ridge",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Uma colina em forma de barco, a vinte e nove quilômetros do Ararat.",
-      "prompt_imagem": "a long boat-shaped mound of brown rock and earth with pointed ends on a dry hillside seen from above, eroded ridged edges, low sun casting long shadows, distant snowy volcano",
-      "prompt_movimento": "long shadows slowly stretch, dust floats in the light, slow aerial camera glide along the mound",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Mas os geólogos que estudaram o local dizem: é rocha, formação natural.",
-      "prompt_imagem": "close-up of weathered rust-brown limonite rock layers and cracked stone on a barren hillside, raking side light revealing natural rock strata, dust in the air",
-      "prompt_movimento": "dust drifts slowly through the raking light, very slow camera slide across the rock layers",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "A Bíblia nem fala de um pico. Diz: as montanhas de Ararate.",
-      "prompt_imagem": "a vast range of rugged mountain peaks stretching to the horizon seen from very high above, dramatic clouds, shafts of light falling on many different summits",
-      "prompt_movimento": "clouds drift slowly between the peaks, light shafts move across the summits, slow aerial camera rising",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Ararate era o nome de uma região inteira, o antigo reino de Urartu.",
-      "prompt_imagem": "an ancient Urartian stone and mud-brick fortress on a rocky ridge above a wide highland valley and a great blue lake, mountains beyond, late afternoon golden light",
-      "prompt_movimento": "the lake surface shimmers, clouds drift over the mountains, slow aerial camera pull back revealing the valley",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "No décimo sétimo dia do sétimo mês, a arca pousou ali.",
-      "prompt_imagem": "a colossal rectangular wooden ark sealed with black pitch resting on a rocky mountain slope above receding flood waters, morning mist, god rays through clouds",
-      "prompt_movimento": "mist drifts slowly across the slope, water glistens and recedes, slow aerial camera orbit",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Só no décimo mês apareceram os topos das montanhas.",
-      "prompt_imagem": "dark rocky mountain peaks just emerging from a vast calm sea seen from high above, a wooden ark tiny in the distance, pale silver dawn light",
-      "prompt_movimento": "gentle swells move around the peaks, mist lifts slowly, very slow aerial camera drift",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "O detalhe mais forte não é onde ela parou. É a porta.",
-      "prompt_imagem": "close-up of the huge closed wooden side door of an ancient ark sealed with black pitch, heavy rough timber and wooden pegs, a single beam of light on the wood grain",
-      "prompt_movimento": "the beam of light shimmers on the wood, dust floats, very slow camera push in on the door",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Noé não trancou a arca. O texto diz: Então o Senhor fechou a porta.",
-      "prompt_imagem": "the colossal closed wooden ark on a muddy plain under black storm clouds seen from high above, first heavy rain falling, one bright beam of light from the sky resting on its sealed door",
-      "prompt_movimento": "storm clouds churn slowly, rain begins to pour, the light beam glows on the door, slow camera pull back",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "E Noé só saiu quando Deus falou: saia da arca. Gênesis, sete e oito.",
-      "prompt_imagem": "the great wooden door of an ancient ark lowered open on a green mountainside, bright sunrise light pouring through it, a washed valley below, a few tiny distant animals on the slope",
-      "prompt_movimento": "sunrise light grows slowly, grass sways in the breeze, mist lifts from the valley, slow camera push through the open door",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Jesus disse que a sua vinda seria como nos dias de Noé. Mateus, vinte e quatro.",
-      "prompt_imagem": "Herod's white and gold temple in Jerusalem seen from the Mount of Olives at sunset, gnarled ancient olive trees in the foreground, golden haze over the limestone city walls",
-      "prompt_movimento": "olive leaves sway gently, the golden haze shimmers, slow aerial camera drift toward the temple",
-      "vazia": true,
-      "sem_banco": true
-    },
-    {
-      "trecho": "Você não precisa achar a madeira. Precisa estar do lado de dentro da porta.",
-      "prompt_imagem": "interior of a vast ancient wooden ark, warm glow of small clay oil lamps on rough timber beams, rain streaming past a small high wooden window, calm and sheltered",
-      "prompt_movimento": "lamp flames flicker softly, rain streams outside the window, very slow camera push in",
-      "vazia": true,
-      "sem_banco": true
-    }
-  ],
-  "legenda": "Senhor, me guarda do lado de dentro da Tua porta 🙏🕊️\nGênesis 7:16 · 8:4-5 · 8:15-16 · Mateus 24:37\nComente \"Amém\" e envie para quem viu o vídeo da arca na Turquia.",
-  "hashtags": ["#arcadeNoé", "#Noé", "#Bíblia", "#Ararat", "#fé"],
-  "fontes": [
-    "Gênesis 7:16 — NVI (biblestudytools.com/nvip/genesis/7-16.html): 'Então o SENHOR fechou a porta.'",
-    "Gênesis 8:4-5 — NVI (bibleserver.com/NVIP.OL/Gênesis8): 'no décimo sétimo dia do sétimo mês, a arca pousou nas montanhas de Ararate'; 'no primeiro dia do décimo mês apareceram os topos das montanhas'",
-    "Gênesis 8:15-16 — NVI: 'Então Deus disse a Noé: Saia da arca...'",
-    "Mateus 24:37 — NVI (biblestudytools.com/nvip/mateus/24-37.html): 'Como foi nos dias de Noé, assim também será na vinda do Filho do homem.'",
-    "Ararate = região/reino de Urartu (bibliaonline.com.br/nvi/gn/8, nota do dicionário: 'Hoje: Urartu')",
-    "Sítio de Durupınar (en.wikipedia.org/wiki/Durupınar_site): formação de 164 m de limonita no monte Tendürek, 29 km ao sul do cume do Grande Ararat; geólogos (Collins, Snelling; relatório MTA 2025) afirmam que é formação natural"
-  ]
+ "titulo": "Dizem que acharam a arca de Noé. A Bíblia diz outra coisa",
+ "gancho_tela": "Acharam a arca de Noé?",
+ "referencia": "Gênesis 7:16; 8:4",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East before history, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the rugged highlands of eastern Anatolia and the mountains of Ararat, barren volcanic slopes and deep valleys, a colossal  wooden ark of rough timber planks sealed with black pitch, flood waters, wood, pitch, stone, clay and reed only, nothing modern",
+ "cenas": [
+  {
+   "trecho": "Dizem que acharam a arca de Noé na Turquia.",
+   "prompt_imagem": "a huge boat-shaped earthen ridge on a barren mountain slope seen from high above, the snow-capped peak of Mount Ararat towering in the distance, golden dawn god rays through mist",
+   "prompt_movimento": "mist drifts slowly over the slope, the light rays widen, slow aerial camera push in toward the boat-shaped ridge",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Uma colina em forma de barco, a vinte e nove quilômetros do Ararat.",
+   "prompt_imagem": "a long boat-shaped mound of brown rock and earth with pointed ends on a dry hillside seen from above, eroded ridged edges, low sun casting long shadows, distant snowy volcano",
+   "prompt_movimento": "long shadows slowly stretch, dust floats in the light, slow aerial camera glide along the mound",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas os geólogos que estudaram o local dizem: é rocha, formação natural.",
+   "prompt_imagem": "close-up of weathered rust-brown limonite rock layers and cracked stone on a barren hillside, raking side light revealing natural rock strata, dust in the air",
+   "prompt_movimento": "dust drifts slowly through the raking light, very slow camera slide across the rock layers",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A Bíblia nem fala de um pico. Diz: as montanhas de Ararate.",
+   "prompt_imagem": "a vast range of rugged mountain peaks stretching to the horizon seen from very high above, dramatic clouds, shafts of light falling on many different summits",
+   "prompt_movimento": "clouds drift slowly between the peaks, light shafts move across the summits, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ararate era o nome de uma região inteira, o antigo reino de Urartu.",
+   "prompt_imagem": "an ancient Urartian stone and mud-brick fortress on a rocky ridge above a wide highland valley and a great blue lake, mountains beyond, late afternoon golden light",
+   "prompt_movimento": "the lake surface shimmers, clouds drift over the mountains, slow aerial camera pull back revealing the valley",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No décimo sétimo dia do sétimo mês, a arca pousou ali.",
+   "prompt_imagem": "a colossal wooden ark sealed with black pitch resting on a rocky mountain slope above receding flood waters, morning mist, god rays through clouds. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
+   "prompt_movimento": "mist drifts slowly across the slope, water glistens and recedes, slow aerial camera orbit",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Só no décimo mês apareceram os topos das montanhas.",
+   "prompt_imagem": "dark rocky mountain peaks just emerging from a vast calm sea seen from high above, a wooden ark tiny in the distance, pale silver dawn light. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
+   "prompt_movimento": "gentle swells move around the peaks, mist lifts slowly, very slow aerial camera drift",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O detalhe mais forte não é onde ela parou. É a porta.",
+   "prompt_imagem": "close-up of the huge closed wooden side door of an ancient ark sealed with black pitch, heavy rough timber and wooden pegs, a single beam of light on the wood grain. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
+   "prompt_movimento": "the beam of light shimmers on the wood, dust floats, very slow camera push in on the door",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Noé não trancou a arca. O texto diz: Então o Senhor fechou a porta.",
+   "prompt_imagem": "the colossal closed wooden ark on a muddy plain under black storm clouds seen from high above, first heavy rain falling, one bright beam of light from the sky resting on its sealed door. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
+   "prompt_movimento": "storm clouds churn slowly, rain begins to pour, the light beam glows on the door, slow camera pull back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E Noé só saiu quando Deus falou: saia da arca. Gênesis, sete e oito.",
+   "prompt_imagem": "the great wooden door of an ancient ark lowered open on a green mountainside, bright sunrise light pouring through it, a washed valley below, a few tiny distant animals on the slope. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
+   "prompt_movimento": "sunrise light grows slowly, grass sways in the breeze, mist lifts from the valley, slow camera push through the open door",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Jesus disse que a sua vinda seria como nos dias de Noé. Mateus, vinte e quatro.",
+   "prompt_imagem": "Herod's white and gold temple in Jerusalem seen from the Mount of Olives at sunset, gnarled ancient olive trees in the foreground, golden haze over the limestone city walls",
+   "prompt_movimento": "olive leaves sway gently, the golden haze shimmers, slow aerial camera drift toward the temple",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Você não precisa achar a madeira. Precisa estar do lado de dentro da porta.",
+   "prompt_imagem": "interior of a vast ancient wooden ark, warm glow of small clay oil lamps on rough timber beams, rain streaming past a small high wooden window, calm and sheltered. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
+   "prompt_movimento": "lamp flames flicker softly, rain streams outside the window, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, me guarda do lado de dentro da Tua porta 🙏🕊️\nGênesis 7:16 · 8:4-5 · 8:15-16 · Mateus 24:37\nComente \"Amém\" e envie para quem viu o vídeo da arca na Turquia.",
+ "hashtags": [
+  "#arcadeNoé",
+  "#Noé",
+  "#Bíblia",
+  "#Ararat",
+  "#fé"
+ ],
+ "fontes": [
+  "Gênesis 7:16 — NVI (biblestudytools.com/nvip/genesis/7-16.html): 'Então o SENHOR fechou a porta.'",
+  "Gênesis 8:4-5 — NVI (bibleserver.com/NVIP.OL/Gênesis8): 'no décimo sétimo dia do sétimo mês, a arca pousou nas montanhas de Ararate'; 'no primeiro dia do décimo mês apareceram os topos das montanhas'",
+  "Gênesis 8:15-16 — NVI: 'Então Deus disse a Noé: Saia da arca...'",
+  "Mateus 24:37 — NVI (biblestudytools.com/nvip/mateus/24-37.html): 'Como foi nos dias de Noé, assim também será na vinda do Filho do homem.'",
+  "Ararate = região/reino de Urartu (bibliaonline.com.br/nvi/gn/8, nota do dicionário: 'Hoje: Urartu')",
+  "Sítio de Durupınar (en.wikipedia.org/wiki/Durupınar_site): formação de 164 m de limonita no monte Tendürek, 29 km ao sul do cume do Grande Ararat; geólogos (Collins, Snelling; relatório MTA 2025) afirmam que é formação natural"
+ ]
 }
