@@ -72,3 +72,14 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Prévia de capa saiu com "*ARMADURA*" escrito com asteriscos | os dois | `capa_emocional`/`capa_youtube` só aceitavam * no começo da linha | * em qualquer ponto marca a linha e nunca é escrito (476834f) | corrigido |
 | 2 disparos com `startup_failure` às 19h18–19h20 (Wan e Revisar prévias) e 1 "Revisar prévias" parado na fila há 5 h | os dois | falha do GitHub naquele horário (a produção do Short saiu pelo disparo seguinte) | observar | observação |
 | Instagram 2207076 em todos os envios (9º dia; #436, #439, #442 novos em `fila-erro`) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
+
+## 2026-12-10
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Doc. ep.10 "Insetos Gigantes" (youtu.be/dhoPWTT12eI, já no ar) com 15 cenas repetidas e quase só floresta vazia no lugar do inseto/Arthropleura/anfíbio | Antes de Nós | **nova**: desde 09/12 o ModelScope recusa TODA geração de imagem ("not supported on the international site", testado com 3 modelos); Cloudflare sem cota → tudo caiu no Pollinations, que perde o bicho | kaggle_wan: ao ver esse erro, gera no Kaggle (mesmo Z-Image-Turbo) antes do Cloudflare/Pollinations; REGRAS_FIXAS nº 30 (b83a916) | corrigido (causa) / refazer o doc = decisão do Eric |
+| Short "tumba de Alexandre" (#459, aguardando): cenas 2, 3 e 4 com a mesma imagem (carruagem) | Antes de Nós | mesma causa (mausoléu e sarcófago reprovados em todas as rodadas) | #459 recebeu `vetado`; refazer depois da correção | corrigido (causa) / refazer o Short |
+| Capa do doc. ep.10 escura e borrada (silhueta do inseto) | Antes de Nós | mesma causa | prévia com 3 opções saiu igual (Pollinations) → não aplicada; trocar quando o Kaggle/Cloudflare gerar | pendente |
+| Short isca dos insetos (#458, aguardando) tirado do doc. ep.10 | Antes de Nós | provavelmente com as mesmas cenas vazias | Eric conferir antes de aprovar | proposta |
+| Instagram 2207076 em todos os envios (12º dia; #451, #456) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Animação "Eles sabiam onde o Messias nasceria" (m4dyR6EibPs) 4 views em 34 h; Salmo 100 (uctM7L2GHgU) 2 views em 16 h | Mensageiro | ainda cedo / capa e título | observar amanhã | observação |
