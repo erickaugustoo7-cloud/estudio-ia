@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   publicar:
-    if: github.event.label.name == 'aprovado' && !contains(github.event.issue.labels.*.name, 'publicado') && !contains(github.event.issue.labels.*.name, 'vetado')
+    if: github.event.label.name == 'aprovado' && contains(github.event.issue.labels.*.name, 'revisado') && !contains(github.event.issue.labels.*.name, 'publicado') && !contains(github.event.issue.labels.*.name, 'vetado')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

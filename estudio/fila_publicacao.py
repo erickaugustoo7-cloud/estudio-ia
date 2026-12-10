@@ -50,7 +50,7 @@ def montar():
     vistos, entrou, pulou = set(), [], []
     for i in sorted(_issues(), key=lambda x: -x["number"]):  # mais novo primeiro: versão mais recente fica
         nomes = {l["name"] for l in i["labels"]}
-        if nomes & FORA:
+        if nomes & FORA or "revisado" not in nomes:  # 10/12: só o que o Revisor olhou
             continue
         d = _dados(i["body"] or "")
         if i["title"] in publicados or i["title"] in vistos:
@@ -90,7 +90,12 @@ def _publicar_um(i: dict) -> bool:
 
 def publicar():
     sem = {"publicado", "publicando", "vetado", "rejeitado"}  # 02/12: vídeo com defeito marcado "vetado" não vai ao ar
-    fila = [i for i in _issues("open", "fila") if not {l["name"] for l in i["labels"]} & sem]
+    # 10/12 (Eric): o Revisor olha toda produção ANTES de subir para as plataformas — sem "revisado", não sai
+    fila = [i for i in _issues("open", "fila") if not {l["name"] for l in i["labels"]} & sem
+            and "revisado" in {l["name"] for l in i["labels"]}]
+    barrados = [i["number"] for i in _issues("open", "fila") if "revisado" not in {l["name"] for l in i["labels"]}]
+    if barrados:
+        log("fila", f"aguardando o Revisor (sem 'revisado'): {', '.join(f'#{n}' for n in barrados)}")
     erros = [i for i in _issues("open", "fila-erro") if not {l["name"] for l in i["labels"]} & sem]
     novos: dict[str, dict] = {}
     for i in sorted(fila, key=lambda x: -x["number"]):
