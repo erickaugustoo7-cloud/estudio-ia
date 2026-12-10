@@ -17,7 +17,7 @@
   "cenas": [
     {
       "trecho": "Cientistas furaram a \"arca\" de cento e cinquenta e sete metros da Turquia.",
-      "prompt_imagem": "aerial drone photo of a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, on a grassy slope",
+      "prompt_imagem": "aerial drone photo looking straight down at a long narrow oval mound of bare brown earth with a raised earthen rim around a flat sunken center, pointed at both ends like a giant lemon, ten times longer than wide, made only of soil and rock, on a dry grassy hillside",
       "vazia": false,
       "animar": true,
       "reconstituicao": true
@@ -31,28 +31,28 @@
     },
     {
       "trecho": "Em 1959, um capitão turco viu essa forma de barco numa foto aérea.",
-      "prompt_imagem": "old black and white aerial photograph from 1959 of a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, film grain",
+      "prompt_imagem": "old black and white aerial photograph from 1959 looking straight down at a long narrow oval mound of bare brown earth with a raised earthen rim around a flat sunken center, pointed at both ends like a giant lemon, ten times longer than wide, made only of soil and rock, on a bare hillside, film grain",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Desde então, muita gente diz que ali está a Arca de Noé.",
-      "prompt_imagem": "a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, seen from the side at dawn, on a hillside",
+      "prompt_imagem": "a long narrow oval mound of bare brown earth with a raised earthen rim around a flat sunken center, pointed at both ends like a giant lemon, ten times longer than wide, made only of soil and rock, seen from a nearby hilltop at dawn, dry grass",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Em 2026, uma equipe de vinte pesquisadores passou radar no solo e perfurou até dezoito metros.",
-      "prompt_imagem": "close-up of long cylindrical drill core samples of brown soil laid side by side in an open wooden core box, layered sediment visible",
+      "prompt_imagem": "close-up of an open wooden box holding long cylindrical cores of brown soil laid side by side, on a dry hillside, layered sediment visible",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Mil amostras de solo foram para laboratórios em Ancara.",
-      "prompt_imagem": "close-up of many small numbered cloth sample bags filled with brown soil, lined up in rows on a laboratory table",
+      "prompt_imagem": "close-up of rows of small cloth bags filled with brown soil, each with a paper tag, lined up on a wooden table",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -66,7 +66,7 @@
     },
     {
       "trecho": "Em 2025, o serviço geológico turco concluiu: é natural, moldada por um deslizamento de terra.",
-      "prompt_imagem": "close-up of steeply tilted striped layers of brown and rust-colored sedimentary rock on an eroded hillside, landslide scar",
+      "prompt_imagem": "close-up of a cliff face of steeply tilted rust-orange and brown rock layers, striped like a layer cake, dry hillside",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -80,7 +80,7 @@
     },
     {
       "trecho": "O último documentário está no canal. E o que há dentro da \"arca\", ninguém provou ainda.",
-      "prompt_imagem": "aerial drone photo at sunset of a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, long shadows",
+      "prompt_imagem": "aerial drone photo at sunset looking down at a long narrow oval mound of bare brown earth with a raised earthen rim around a flat sunken center, pointed at both ends like a giant lemon, ten times longer than wide, made only of soil and rock, long shadows across the hillside",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
