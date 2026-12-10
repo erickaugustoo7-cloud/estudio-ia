@@ -1,0 +1,638 @@
+{
+ "titulo": "Noé e a Arca — o filme bíblico",
+ "titulo_youtube": "ACHARAM A ARCA DE NOÉ? | O Filme Bíblico e o Que a Bíblia Realmente Diz (Gênesis 6–9)",
+ "gancho_tela": "Acharam a arca?",
+ "referencia": "Gênesis 6–9",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.11,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 260,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, muted earthy tones, horizontal 16:9 widescreen",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+ "capa_prompt": "a colossal ancient wooden ark of rough dark timber resting high on a rugged snowy mountain ridge above the clouds, dramatic golden god rays from the right, the ark large on the right half, the left half dark stormy sky, cinematic, no people, no signs, no writing, no logos",
+ "texto_capa": [
+  "ACHARAM",
+  "*A ARCA?"
+ ],
+ "selo_capa": "Filme bíblico",
+ "cena_capa": 3,
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 63,
+  "o_que": "a Bíblia diz 'os montes de Ararate' (uma região), não um ponto exato; o que importa é que Deus se lembrou de Noé"
+ },
+ "legenda": "Dizem que acharam a Arca de Noé numa montanha da Turquia (a formação de Durupinar). Neste filme bíblico você vê a história completa de Noé, do chamado à porta que o próprio Deus fechou, do dilúvio à pomba com a folha de oliveira, e o que a Bíblia realmente diz sobre onde a arca parou.\n\nSobre Durupinar: em 2026 uma equipe fez radar e perfurações no local; os resultados das análises ainda não foram publicados e a maioria dos geólogos considera a formação natural. Nada aqui afirma que a arca foi encontrada.\n\n\"E lembrou-se Deus de Noé\" — Gênesis 8:1\n\nSe esta história tocou você, escreva \"Amém\" nos comentários e inscreva-se para ver o próximo filme bíblico.",
+ "hashtags": [
+  "#ArcaDeNoé",
+  "#Noé",
+  "#FilmeBíblico",
+  "#Bíblia",
+  "#Fé"
+ ],
+ "fontes": [
+  "Gênesis 6:5-22; 7:1-24; 8:1-22; 9:8-17 (Almeida, domínio público)",
+  "Formação de Durupinar, campanha de 2026 com radar e perfurações; análises pendentes; interpretação geológica predominante: formação natural (RTP; Olhar Digital 09/10/2026; DW)"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Acharam a arca?"
+  },
+  {
+   "cena": 5,
+   "titulo": "O mundo antes do dilúvio"
+  },
+  {
+   "cena": 13,
+   "titulo": "A ordem de construir"
+  },
+  {
+   "cena": 24,
+   "titulo": "A porta que Deus fechou"
+  },
+  {
+   "cena": 34,
+   "titulo": "O dilúvio"
+  },
+  {
+   "cena": 46,
+   "titulo": "E lembrou-se Deus de Noé"
+  },
+  {
+   "cena": 53,
+   "titulo": "O corvo e a pomba"
+  },
+  {
+   "cena": 62,
+   "titulo": "Onde a arca parou"
+  },
+  {
+   "cena": 70,
+   "titulo": "O arco nas nuvens"
+  }
+ ],
+ "cenas": [
+  {
+   "trecho": "Dizem que acharam a Arca de Noé.",
+   "prompt_imagem": "aerial view of a long boat-shaped ridge of brown earth in a remote mountain valley, golden late afternoon light",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": true,
+   "prompt_movimento": "slow drone glide over the ridge, long shadows move softly"
+  },
+  {
+   "trecho": "Fica no leste da Turquia, a uns trinta quilômetros do monte Ararat, e tem a forma de um barco com cerca de cento e cinquenta metros.",
+   "prompt_imagem": "high wide view of a boat-shaped earthen formation on a hillside, a huge snow-capped volcano far behind",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Neste ano, uma equipe de cientistas passou radar no chão, furou a terra e mandou amostras para analisar em Ancara.",
+   "prompt_imagem": "close view of dark soil core samples laid in a row on bare rocky ground, dust in the sunlight",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Mas o que a Bíblia diz sobre onde a arca parou? No final, eu te mostro o detalhe que quase ninguém percebe.",
+   "prompt_imagem": "a colossal ancient wooden ark resting high among rocky mountain peaks above the clouds, first light of dawn",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": true,
+   "prompt_movimento": "clouds drift slowly below the ark, dawn light grows, slow camera push in"
+  },
+  {
+   "trecho": "Antes, vamos voltar ao começo de tudo.",
+   "prompt_imagem": "a vast primeval valley at dawn with a wide river and green hills, mist on the water",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Gênesis conta que, naqueles dias, a terra estava corrompida diante de Deus e cheia de violência.",
+   "prompt_imagem": "a dark ancient valley at night with many scattered campfires and smoke rising, seen from very high above",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Deus olhou e viu que a maldade do homem se multiplicava.",
+   "prompt_imagem": "a stormy sky over a dark primeval plain, a single beam of light breaking through the clouds",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E a Bíblia diz algo forte: o Senhor se arrependeu de ter feito o homem, e isso lhe pesou no coração.",
+   "prompt_imagem": "heavy grey clouds gathering slowly over lonely hills, cold muted light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Mas no meio daquela geração havia um homem diferente.",
+   "prompt_imagem": "a single small campfire glowing on a lonely hilltop at sunset, wide golden sky",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Seu nome era Noé.",
+   "prompt_imagem": "a simple dark goat-hair tent on a hillside at dusk, a small cooking fire, sheep nearby",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "A Bíblia diz que Noé era justo e reto na sua geração. E diz mais: Noé andava com Deus.",
+   "prompt_imagem": "a narrow dirt path winding up a green hill toward a golden sky, soft evening light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Ele tinha três filhos: Sem, Cão e Jafé.",
+   "prompt_imagem": "three small tents side by side in a peaceful valley at sunrise, smoke rising from clay ovens",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E foi a esse homem que Deus revelou o que ia acontecer: um dilúvio de águas sobre a terra. Mas com Noé, Deus faria uma aliança.",
+   "prompt_imagem": "a beam of warm light falling on an empty rocky hilltop under a night sky full of stars",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": true,
+   "prompt_movimento": "stars twinkle, the beam of light shimmers gently, slow camera tilt down"
+  },
+  {
+   "trecho": "Deus mandou Noé fazer uma arca de madeira.",
+   "prompt_imagem": "a pile of freshly cut rough timber logs in a forest clearing, dust in the morning light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Madeira de gofer, uma árvore que até hoje ninguém sabe ao certo qual era. Com compartimentos por dentro, e coberta de betume por dentro e por fora.",
+   "prompt_imagem": "black pitch boiling in large clay pots over a fire, thick smoke rising",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "As medidas foram ditas uma a uma: trezentos côvados de comprimento.",
+   "prompt_imagem": "the enormous unfinished wooden keel of an ancient ship stretching across a dry plain, seen from high above",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Cinquenta de largura e trinta de altura.",
+   "prompt_imagem": "massive wooden ribs of a giant unfinished hull rising against the sky, scaffolding of rough poles",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Um côvado era a medida do cotovelo até a ponta dos dedos. Isso dá mais de cento e trinta metros de madeira, construídos em terra seca.",
+   "prompt_imagem": "wide view of a colossal wooden hull under construction in the middle of a dry plain, no sea anywhere",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Três andares, uma janela no alto e uma porta do lado.",
+   "prompt_imagem": "a huge wooden door frame in the side of a giant ark, ramp of planks leading up to it",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Imagina os vizinhos olhando aquilo, dia após dia, ano após ano.",
+   "prompt_imagem": "tiny figures far away at the edge of a plain looking at a giant wooden hull, seen from very high above",
+   "vazia": false,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Nenhum barco daquele tamanho. Nenhum mar por perto.",
+   "prompt_imagem": "dry cracked earth stretching to the horizon around a gigantic wooden structure, harsh midday sun",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Se você gosta de ver as histórias da Bíblia assim, contadas do começo ao fim, se inscreve no canal.",
+   "prompt_imagem": "golden light pouring through gaps between wooden planks inside a huge dark wooden hall",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E a Bíblia resume a obediência de Noé numa frase.",
+   "prompt_imagem": "an old wooden mallet and bronze tools resting on a timber beam, sawdust in a beam of light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Noé fez tudo conforme Deus lhe mandou.",
+   "prompt_imagem": "the finished colossal ark standing alone on a plain at sunset, black pitch shining",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": true,
+   "prompt_movimento": "golden sunset light slides along the hull, dust floats, slow camera glide"
+  },
+  {
+   "trecho": "Então Deus disse: entra tu e toda a tua casa na arca.",
+   "prompt_imagem": "the open side door of the giant ark glowing with warm lamp light at dusk",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E os animais vieram.",
+   "prompt_imagem": "long lines of animals walking across a plain toward a giant wooden ark, seen from very high above at dawn",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Muita gente pensa que eram só dois de cada. Mas dos animais limpos Deus mandou levar sete pares. Dos outros, um casal de cada espécie.",
+   "prompt_imagem": "pairs of deer, sheep and oxen walking up a wide wooden ramp, morning dust",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Aves de toda espécie pousando no telhado de madeira.",
+   "prompt_imagem": "flocks of birds circling and landing on the roof of a colossal wooden ark, soft clouds",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Durante sete dias, a arca foi se enchendo.",
+   "prompt_imagem": "warm lamp light inside a vast wooden hold with stalls of straw and animals resting",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Noé tinha seiscentos anos. Entraram com ele a mulher, os três filhos e as três noras. Oito pessoas ao todo.",
+   "prompt_imagem": "a weathered wooden staff leaning against the giant door of the ark, evening light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E então vem um detalhe que pouca gente nota.",
+   "prompt_imagem": "the huge wooden door of the ark slowly closing, a thin line of golden light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Não foi Noé quem fechou a porta.",
+   "prompt_imagem": "the closed giant wooden door of the ark seen from outside in dim stormy light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "A Bíblia diz: e o Senhor o fechou dentro.",
+   "prompt_imagem": "a strong beam of light from the clouds falling on the closed door of the ark",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": true,
+   "prompt_movimento": "the light beam brightens, rain begins to fall, very slow camera push in"
+  },
+  {
+   "trecho": "Quem estava dentro, estava guardado por Deus.",
+   "prompt_imagem": "inside the dark ark, a single clay oil lamp glowing on a wooden beam",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "No ano seiscentos da vida de Noé, no segundo mês, no dia dezessete,",
+   "prompt_imagem": "black storm clouds rolling over a dry plain, the first lightning",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "romperam-se todas as fontes do grande abismo.",
+   "prompt_imagem": "water bursting up from cracks in the earth, huge columns of spray, dark sky",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": true,
+   "prompt_movimento": "water erupts from the ground, spray flies, rain pours, slow camera pull back"
+  },
+  {
+   "trecho": "E as janelas dos céus se abriram.",
+   "prompt_imagem": "torrential rain pouring from a black sky over hills, flashes of lightning",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Quarenta dias e quarenta noites de chuva.",
+   "prompt_imagem": "heavy rain on the roof of the ark at night, streams of water running down the pitch",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "As águas subiram e levantaram a arca do chão.",
+   "prompt_imagem": "the giant ark lifting off the ground as dark flood water rises around it, seen from high above",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Os vales sumiram. Depois as colinas.",
+   "prompt_imagem": "flood water covering hills, only a few treetops visible, grey storm light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Até que os montes mais altos ficaram debaixo d'água.",
+   "prompt_imagem": "only the tip of a mountain peak above endless storm water, the ark small in the distance",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Quinze côvados acima dos montes, diz o texto.",
+   "prompt_imagem": "endless dark ocean under storm clouds, no land anywhere",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Por cento e cinquenta dias, as águas prevaleceram sobre a terra.",
+   "prompt_imagem": "the ark floating alone on a vast calm grey sea, seen from very high above",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Só água. E uma arca.",
+   "prompt_imagem": "a colossal wooden ark alone on an endless sea at night under a sky of stars",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": true,
+   "prompt_movimento": "gentle swells move the water, stars twinkle, slow aerial camera orbit"
+  },
+  {
+   "trecho": "Lá dentro, oito pessoas, o barulho da água e o cheiro dos animais. E o texto não registra nenhuma palavra de Deus até a terra secar.",
+   "prompt_imagem": "inside the dark ark, a small group of tiny figures around one oil lamp, seen from far above",
+   "vazia": false,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Você já viveu um tempo assim? A chuva não para e Deus parece em silêncio.",
+   "prompt_imagem": "rain running down the closed small window of the ark, dim grey light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Então vem uma das frases mais bonitas do Gênesis.",
+   "prompt_imagem": "a ray of sunlight piercing grey clouds over a calm sea",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "E lembrou-se Deus de Noé.",
+   "prompt_imagem": "a wide beam of golden light falling on the ark on a calm sea, clouds opening",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": true,
+   "prompt_movimento": "clouds part slowly, golden light spreads across the water, slow camera push in"
+  },
+  {
+   "trecho": "Não é que Deus tinha esquecido. Na Bíblia, quando Deus se lembra de alguém, ele age. E ele fez passar um vento sobre a terra.",
+   "prompt_imagem": "wind sweeping over the surface of the sea, ripples and spray in the morning light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "E as águas começaram a baixar.",
+   "prompt_imagem": "the sea slowly receding, revealing dark wet rocks of a mountain slope",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "No sétimo mês, no dia dezessete, a arca parou.",
+   "prompt_imagem": "the giant ark resting on a rocky mountain ridge as water recedes below, misty light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Ela repousou sobre os montes de Ararate.",
+   "prompt_imagem": "the ark high among rugged mountain peaks, low clouds around it, soft morning sun",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Meses depois, apareceram os cumes dos montes.",
+   "prompt_imagem": "many mountain peaks rising out of a sea of mist at sunrise",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Noé abriu a janela que tinha feito.",
+   "prompt_imagem": "a small wooden window opening high in the side of the ark, light pouring in",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Soltou um corvo, que saiu e ficou indo e voltando até as águas secarem.",
+   "prompt_imagem": "a black raven flying over grey water and bare rocks",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Depois soltou uma pomba. Ela não achou onde pousar e voltou.",
+   "prompt_imagem": "a white dove flying back toward the window of the ark over endless water",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Sete dias depois, soltou de novo.",
+   "prompt_imagem": "a white dove taking off from the edge of the ark into a pale sky",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "À tarde, a pomba voltou com uma folha nova de oliveira no bico.",
+   "prompt_imagem": "a white dove carrying a fresh green olive leaf in its beak, warm evening light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": true,
+   "prompt_movimento": "the dove flies slowly toward the camera, wings beating softly, warm light"
+  },
+  {
+   "trecho": "A vida tinha voltado a brotar.",
+   "prompt_imagem": "a young olive tree with fresh green leaves on a wet hillside after rain",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Mais sete dias. A pomba saiu e não voltou mais.",
+   "prompt_imagem": "a white dove flying away toward green distant hills at sunrise",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Noé tirou a cobertura da arca e olhou. A terra estava seca.",
+   "prompt_imagem": "view from the top of the ark over a valley of drying land and new grass",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Deus disse: sai da arca.",
+   "prompt_imagem": "the great door of the ark open, a ramp leading down to green land, sunlight",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Agora, o detalhe que eu prometi no começo.",
+   "prompt_imagem": "the ark resting high in the mountains under a clearing sky",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "A Bíblia não diz o monte Ararate. Diz os montes de Ararate.",
+   "prompt_imagem": "a vast range of rugged mountains stretching to the horizon at golden hour",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Ararate era o nome de uma região inteira, o antigo reino de Urartu, com muitas montanhas. O monte que hoje se chama Ararat recebeu esse nome muito depois.",
+   "prompt_imagem": "a wide highland region of volcanic peaks and valleys seen from very high above",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "O texto não aponta o ponto exato. E não pede que a gente procure madeira.",
+   "prompt_imagem": "the boat-shaped earth formation in the remote valley seen from far above, in soft light",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Sobre Durupinar, a maioria dos geólogos ainda diz que é uma formação natural.",
+   "prompt_imagem": "close view of layered brown rock and clay on a bare hillside",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "As análises das amostras de 2026 ainda não saíram. Pode ser que nunca prove nada.",
+   "prompt_imagem": "soil samples in a row on rocky ground at dusk",
+   "vazia": true,
+   "epoca_imagem": "remote bare brown highlands of eastern Anatolia under a wide sky, volcanic snow-capped mountain in the distance, no buildings, no roads, no vehicles, no people, nothing modern",
+   "animar": false
+  },
+  {
+   "trecho": "Mas a Bíblia já deixou o que importa.",
+   "prompt_imagem": "a rainbow over green hills after rain, golden light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "A arca parou porque Deus se lembrou de Noé.",
+   "prompt_imagem": "a beam of light on the ark resting in the mountains",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Noé saiu e levantou um altar ao Senhor.",
+   "prompt_imagem": "a simple stone altar with rising smoke on a green hillside at sunrise",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E Deus fez uma promessa: nunca mais um dilúvio destruiria a terra.",
+   "prompt_imagem": "a wide valley with a river shining after rain under a clearing sky",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "O sinal foi um arco nas nuvens.",
+   "prompt_imagem": "a brilliant double rainbow over mountains and a wide valley after the storm",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": true,
+   "prompt_movimento": "the rainbow brightens, clouds drift, birds fly across, slow camera rise"
+  },
+  {
+   "trecho": "Toda vez que você vê um arco-íris, lembra: Deus não esquece de quem é dele.",
+   "prompt_imagem": "a rainbow over a quiet field at evening, warm light",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Talvez a sua chuva ainda não parou.",
+   "prompt_imagem": "rain falling softly on green leaves, small drops shining",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Mas o mesmo Deus que fechou a porta também se lembrou de Noé.",
+   "prompt_imagem": "the closed door of the ark with warm light coming through the gaps",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "Se essa história falou com você, escreve Amém aqui nos comentários.",
+   "prompt_imagem": "a warm sunrise over the mountains with the ark resting far away",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  },
+  {
+   "trecho": "E se inscreve no canal para ver o próximo filme bíblico.",
+   "prompt_imagem": "a rainbow fading over a peaceful valley at golden hour",
+   "vazia": true,
+   "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
+   "animar": false
+  }
+ ]
+}
