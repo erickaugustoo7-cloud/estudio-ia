@@ -17,7 +17,7 @@
   "cenas": [
     {
       "trecho": "O Velociraptor não era um dinossauro só. Eram quatro.",
-      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, running across red sand dunes, dust flying, low golden sun, side view",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, leaning far forward with the head low and the long tail straight back like a seesaw, never upright, no ears, no horns, no spikes on the head, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, running across red sand dunes, dust flying, low golden sun, side view",
       "vazia": false,
       "animar": true,
       "reconstituicao": true
@@ -27,11 +27,11 @@
       "prompt_imagem": "mounted fossil skeleton of Velociraptor in a museum, long low toothy skull, long stiff tail, side view",
       "vazia": true,
       "animar": false,
-      "acervo": "Velociraptor skeleton"
+      "acervo": "Velociraptor mongoliensis mounted skeleton museum"
     },
     {
       "trecho": "Ele tinha penas e o tamanho de um coiote, bem menor que nos filmes.",
-      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, crouching on red sand beside a dry shrub, sickle claw raised on each foot, side view, soft morning light",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, leaning far forward with the head low and the long tail straight back like a seesaw, never upright, no ears, no horns, no spikes on the head, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, crouching on red sand beside a dry shrub, sickle claw raised on each foot, side view, soft morning light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -39,16 +39,16 @@
     {
       "trecho": "Por décadas, quase todo fóssil parecido achado ali ganhou o mesmo nome.",
       "prompt_imagem": "fossil skull of Velociraptor mongoliensis, long low narrow snout with curved serrated teeth, museum photo on black background, side view",
-      "acervo": "Velociraptor mongoliensis skull",
+      "acervo": "Velociraptor skull fossil photograph",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Agora, paleontólogos de Nova York reexaminaram esses crânios.",
-      "prompt_imagem": "fossil skull of a small predatory dinosaur, long flat narrow low skull shaped like a crocodile skull, many small curved teeth along the whole jaw, large round eye socket, lying half buried in red sandstone, close-up, raking light",
-      "vazia": false,
+      "prompt_imagem": "real fossil skull of Velociraptor, long low narrow snout with curved teeth, museum photo, side view",
+      "vazia": true,
       "animar": false,
-      "reconstituicao": true
+      "acervo": "Velociraptor skull fossil"
     },
     {
       "trecho": "Eles mediram quanto um crânio varia dentro de uma espécie viva, como o jacaré-americano.",
@@ -59,7 +59,7 @@
     },
     {
       "trecho": "E acharam diferenças demais: bolsas de ar e furos de nervos do focinho em outro lugar.",
-      "prompt_imagem": "extreme close-up of the head of a small predatory dinosaur in profile, head like a small crocodile: long flat narrow jaws with a row of sharp teeth, scaly skin, small nostril at the tip, sharp yellow eye, short fuzzy brown down on the neck, red desert blurred behind",
+      "prompt_imagem": "extreme close-up of the head of a small predatory dinosaur in profile, head like a small crocodile: long flat narrow jaws with a row of sharp teeth, scaly skin, small nostril at the tip, sharp yellow eye, short fuzzy brown down on the neck, red desert blurred behind, smooth flat head with no ears, no horns, no spikes",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -73,28 +73,28 @@
     },
     {
       "trecho": "No estudo da revista PNAS, o Velociraptor ganhou dois irmãos: galtuul e djadokhtari.",
-      "prompt_imagem": "two small predatory dinosaurs built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy dark brown down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, the second one with pale grey down, facing each other on red sand dunes, wide shot at sunset",
+      "prompt_imagem": "two small predatory dinosaurs built like a slim lizard running on two legs, body held horizontal, leaning far forward with the head low and the long tail straight back like a seesaw, never upright, no ears, no horns, no spikes on the head, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy dark brown down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, the second one with pale grey down, facing each other on red sand dunes, wide shot at sunset",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "E um parente de outro gênero: Pterolestes, o \"ladrão de asas\".",
-      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy black and rust down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, leaping off a red sandstone rock at dusk, claws open, side view",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, leaning far forward with the head low and the long tail straight back like a seesaw, never upright, no ears, no horns, no spikes on the head, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy black and rust down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, leaping off a red sandstone rock at dusk, claws open, side view",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Todos viveram há uns setenta e três milhões de anos. O Velociraptor nunca foi um só.",
-      "prompt_imagem": "four small predatory dinosaurs built like slim lizards running on two legs, bodies held horizontal, heads like small crocodiles with long flat toothy jaws, short fuzzy down in four different colors, long rigid tails held straight out, standing in a row on a red sand dune at sunset, wide view, long shadows",
+      "prompt_imagem": "three small predatory dinosaurs built like slim lizards, bodies held horizontal, leaning far forward with heads low and long rigid tails straight back, never upright, heads like small crocodiles with long flat toothy jaws, short fuzzy down in different colors, running in single file across red sand dunes seen from the side, wide view, long shadows",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Se inscreva: todo dia um segredo da pré-história.",
-      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, standing on top of a red sand dune at sunset, side view, the whole animal visible, warm orange light",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, leaning far forward with the head low and the long tail straight back like a seesaw, never upright, no ears, no horns, no spikes on the head, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, standing on top of a red sand dune at sunset, side view, the whole animal visible, warm orange light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
