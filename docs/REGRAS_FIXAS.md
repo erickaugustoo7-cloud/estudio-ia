@@ -94,6 +94,12 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     época própria a cena de fóssil/museu/gravura e a bicho atual (dragão-de-komodo, pombo, ave). E não peça detalhe que
     o gerador ignora ("mouth closed", "lips covering teeth", "beside a hawk"): 3 cenas caíram só por isso. Mostre o
     bicho inteiro em ação simples; o detalhe fica na narração.
+30. **Desde 09/12 o ModelScope recusa toda geração de imagem ("not supported on the international site") (10/12).**
+    O doc. ep.10 dos insetos (youtu.be/dhoPWTT12eI) saiu com 15 cenas repetidas e quase só
+    floresta vazia: tudo caiu no Pollinations, que perde o bicho pequeno no meio da mata. O código agora gera no Kaggle
+    (mesmo Z-Image-Turbo) quando o ModelScope recusa. No roteiro do Antes de Nós: o `prompt_imagem` COMEÇA pelo bicho,
+    grande no quadro ("a giant Arthropleura filling the frame, crawling on a log"), nunca "macro close-up of the legs"
+    nem bicho minúsculo na paisagem. Se o log da produção disser "reserva Kaggle falhou", avise no relatório.
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:

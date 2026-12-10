@@ -160,6 +160,9 @@ def _rodar_modelscope(cenas: list, pasta: Path, etapa: str = "imagens") -> tuple
                     log("wan", f"ModelScope {base[-3:]}: {r.status_code} {r.text[:200]}")
                     if r.status_code in (402, 429) or any(x in r.text.lower() for x in ("quota", "magicube", "balance", "insufficient")):
                         os.environ["MODELSCOPE_SEM_SALDO"] = "1"  # não insiste: o resto da produção vai direto à reserva
+                    if "not supported on the international site" in r.text.lower():
+                        # 09/12: o site internacional passou a recusar TODA geração de imagem (todos os modelos)
+                        os.environ["MODELSCOPE_SEM_SALDO"] = os.environ["MODELSCOPE_INDISPONIVEL"] = "1"
                     continue
                 tid = r.json()["task_id"]
                 for _ in range(90):
@@ -203,9 +206,40 @@ def _rodar_modelscope(cenas: list, pasta: Path, etapa: str = "imagens") -> tuple
             log("wan", f"reserva Cloudflare falhou {c['nome']}: {e}")
         return False
 
+    def via_kaggle(lista):
+        # 10/12 (melhoria contínua): com o ModelScope fora, tudo caía no Pollinations (Cloudflare sem cota) e o doc.
+        # ep.10 saiu com 15 cenas repetidas e floresta vazia no lugar dos bichos. Reserva de qualidade: o MESMO
+        # Z-Image-Turbo na GPU do Kaggle. Se o Kaggle falhar, segue a reserva antiga (Cloudflare/Pollinations).
+        if not lista or not os.getenv("KAGGLE_USERNAME") or os.getenv("SEM_KAGGLE_RESERVA"):
+            return
+        try:
+            teste = _kaggle("kernels", "list", "--mine", "--page-size", "1", check=False).lower()
+            if any(x in teste for x in ("401", "403", "unauthorized", "forbidden", "error")):
+                raise RuntimeError(teste[-200:])
+            s_k, _ = _rodar_kaggle(lista, pasta, f"{etapa}_kaggle")
+            n = 0
+            for c in lista:
+                arq = next((x for x in s_k.rglob(f"{c['nome']}.*") if x.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp")), None)
+                if arq:
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(arq), str(saida / f"{c['nome']}.png")],
+                                   check=True)
+                    n += 1
+            log("wan", f"ModelScope indisponível → Kaggle (mesmo Z-Image-Turbo): {n}/{len(lista)} imagens")
+            if not n:
+                os.environ["SEM_KAGGLE_RESERVA"] = "1"
+        except Exception as e:  # noqa: BLE001
+            os.environ["SEM_KAGGLE_RESERVA"] = "1"  # não tenta de novo nas próximas rodadas
+            log("wan", f"reserva Kaggle falhou: {str(e)[-300:]}")
+
     t = time.time()
+    if itens and not os.getenv("MODELSCOPE_SEM_SALDO"):
+        gerar(itens[0])  # sonda: descobre já na 1ª imagem se o ModelScope está gerando
+    if os.getenv("MODELSCOPE_INDISPONIVEL"):
+        via_kaggle([c for c in itens if not (saida / f"{c['nome']}.png").exists()])
+    faltam = [c for c in itens if not (saida / f"{c['nome']}.png").exists()]
     with ThreadPoolExecutor(int(os.getenv("MODELSCOPE_PARALELO", "3"))) as ex:
-        res = list(ex.map(gerar_com_reserva, itens))
+        list(ex.map(gerar_com_reserva, faltam))
+    res = [(saida / f"{c['nome']}.png").exists() for c in itens]
     rel = {"total_s": round(time.time() - t), "cenas": {i: {"ok": ok} for i, ok in enumerate(res)}}
     (saida / "relatorio.json").write_text(json.dumps(rel))
     log("wan", f"ModelScope ({etapa}): {sum(res)}/{len(itens)} imagens em {(time.time() - t) / 60:.1f} min")
