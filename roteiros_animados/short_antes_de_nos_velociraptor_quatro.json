@@ -1,0 +1,107 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "O Velociraptor não era um dinossauro só. Eram quatro",
+  "gancho_tela": "O VELOCIRAPTOR NÃO ERA UM SÓ. ERAM QUATRO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": ["youtube"],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 75 million years ago, Gobi desert of Mongolia: red and orange sand dunes, bare red sandstone cliffs, sparse dry shrubs, clear sky; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "O Velociraptor não era um dinossauro só. Eram quatro.",
+      "prompt_imagem": "a feathered Velociraptor dinosaur filling the frame, slender body covered in brown and grey feathers, long feathered arms folded like small wings, long stiff feathered tail, curved sickle claw raised on each foot, head turned toward the camera, running across red sand dunes, dust flying, low golden sun",
+      "vazia": false,
+      "animar": true,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A ciência conhece esse caçador do Gobi há mais de cem anos.",
+      "prompt_imagem": "a feathered Velociraptor dinosaur, slender body with brown and grey feathers, long feathered tail, standing alert on top of a red sandstone cliff, looking over a vast orange desert at sunrise, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele tinha penas e o tamanho de um coiote, bem menor que nos filmes.",
+      "prompt_imagem": "a feathered Velociraptor dinosaur filling the frame, small slender dromaeosaur with brown and grey feathers, feathered arms spread wide, long stiff tail, sickle claw on each foot, crouching on red sand beside a dry shrub, side view, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Por décadas, quase todo fóssil parecido achado ali ganhou o mesmo nome.",
+      "prompt_imagem": "fossil skull of Velociraptor mongoliensis, long low narrow snout with curved serrated teeth, museum photo on black background, side view",
+      "acervo": "Velociraptor skull",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Agora, paleontólogos de Nova York reexaminaram esses crânios.",
+      "prompt_imagem": "fossil skull of a small raptor dinosaur, long narrow snout with curved serrated teeth, partly embedded in red sandstone, close-up, raking light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Eles mediram quanto um crânio varia dentro de uma espécie viva, como o jacaré-americano.",
+      "prompt_imagem": "an American alligator lying on a muddy riverbank, full body, side view, swamp water and reeds, natural light",
+      "vazia": false,
+      "animar": false
+    },
+    {
+      "trecho": "E acharam diferenças demais: bolsas de ar e furos de nervos do focinho em outro lugar.",
+      "prompt_imagem": "extreme close-up of the head of a feathered Velociraptor dinosaur in profile, long narrow snout, small nostril, sharp eye, brown and grey feathers on the neck, red desert blurred behind, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O autor compara: é como chamar leão, tigre e leopardo de um bicho só.",
+      "prompt_imagem": "three big cat skulls side by side, lion, tiger and leopard, museum photo on black background, side view",
+      "acervo": "lion skull",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "No estudo da revista PNAS, o Velociraptor ganhou dois irmãos: galtuul e djadokhtari.",
+      "prompt_imagem": "two feathered Velociraptor dinosaurs facing each other on red sand dunes, one with darker brown feathers and one with paler grey feathers, long stiff tails, sickle claws, wide shot at sunset",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E um parente de outro gênero: Pterolestes, o \"ladrão de asas\".",
+      "prompt_imagem": "a small feathered raptor dinosaur Pterolestes filling the frame, long feathered arms spread open like wings, black and rust feathers, long stiff tail, leaping off a red sandstone rock at dusk",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Todos viveram há uns setenta e três milhões de anos. O Velociraptor nunca foi um só.",
+      "prompt_imagem": "four small feathered raptor dinosaurs with different feather colors standing on a red sand dune at sunset, long stiff tails, sickle claws, wide cinematic view, long shadows",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "a feathered Velociraptor dinosaur silhouetted on top of a red sand dune against a huge orange setting sun, long feathered tail, wide shot",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Um estudo publicado em dezembro de 2026 na PNAS (Napoli et al., \"Cryptic species in the dinosaur fossil record\") reexaminou fósseis do deserto de Gobi atribuídos ao Velociraptor e concluiu que eles representam quatro espécies: Velociraptor mongoliensis, os novos Velociraptor galtuul e Velociraptor djadokhtari e um gênero novo, Pterolestes fenex (\"ladrão de asas\"). Viveram na Ásia no fim do Cretáceo, entre 75 e 71 milhões de anos atrás. As diferenças estão na distribuição das cavidades de ar do crânio, na posição de uma abertura para nervos e vasos no focinho e no encaixe de alguns ossos do crânio. Para separar variação normal de espécies diferentes, a equipe usou um método treinado com jacarés-americanos e aligátores-chineses. O documentário mais recente do canal é sobre os insetos gigantes de antes dos dinossauros.\n\nVocê sabia que o Velociraptor tinha penas? Comente 👇",
+  "hashtags": ["#velociraptor", "#dinossauros", "#paleontologia", "#préhistória", "#curiosidades"],
+  "fontes": [
+    "Sci.News (08/12/2026) — Napoli et al. 2026, PNAS 123(51): e2614968123, doi 10.1073/pnas.2614968123; V. mongoliensis + V. galtuul, V. djadokhtari e Pterolestes fenex; 75–71 milhões de anos; cavidades de ar no crânio, abertura de nervos/vasos no focinho; método PRION treinado com aligátores americano e chinês; Napoli: leões, tigres e leopardos; Ruebenstahl: 'known to science for over a century': https://www.sci.news/paleontology/velociraptors-15249.html",
+    "VICE (08/12/2026) — fósseis do Gobi guardados há décadas em gavetas de museu; Stony Brook e AMNH; Pterolestes fenex = 'wing thief'; tinham penas; 'roughly the size of a coyote': https://www.vice.com/en/article/scientists-discover-3-new-dinosaur-species-after-reexamining-velociraptor-fossils/",
+    "PNAS: https://www.pnas.org/doi/10.1073/pnas.2614968123"
+  ]
+}
