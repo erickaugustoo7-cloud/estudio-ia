@@ -13,11 +13,11 @@
   "opcoes_imagem": 1,
   "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
   "prefixo_imagem": "documentary photo:",
-  "epoca_imagem": "remote volcanic highlands of eastern Anatolia, bare brown hills, dry grass, rocky slopes, a snowy volcano on the horizon, untouched ancient landscape",
+  "epoca_imagem": "eastern Turkey highlands, present day, bare brown hills and dry grass",
   "cenas": [
     {
       "trecho": "Cientistas furaram a \"arca\" de cento e cinquenta e sete metros da Turquia.",
-      "prompt_imagem": "aerial view looking straight down at a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, bare brown hills around it, late afternoon light",
+      "prompt_imagem": "aerial drone photo of a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, on a grassy slope",
       "vazia": false,
       "animar": true,
       "reconstituicao": true
@@ -31,28 +31,28 @@
     },
     {
       "trecho": "Em 1959, um capitão turco viu essa forma de barco numa foto aérea.",
-      "prompt_imagem": "vintage black and white aerial photograph looking straight down at a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, grainy 1950s film, top-down survey photo",
+      "prompt_imagem": "old black and white aerial photograph from 1959 of a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, film grain",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Desde então, muita gente diz que ali está a Arca de Noé.",
-      "prompt_imagem": "side view at dawn of a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, mist in the valley below, low sun, mysterious atmosphere",
+      "prompt_imagem": "a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, seen from the side at dawn, on a hillside",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Em 2026, uma equipe de vinte pesquisadores passou radar no solo e perfurou até dezoito metros.",
-      "prompt_imagem": "a row of long cylindrical brown rock core samples lying inside an open wooden box on dry grass, layered sediment visible, close-up, daylight",
+      "prompt_imagem": "close-up of long cylindrical drill core samples of brown soil laid side by side in an open wooden core box, layered sediment visible",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Mil amostras de solo foram para laboratórios em Ancara.",
-      "prompt_imagem": "dozens of small cloth bags filled with brown soil lined up in neat rows on a wooden table, close-up, soft daylight",
+      "prompt_imagem": "close-up of many small numbered cloth sample bags filled with brown soil, lined up in rows on a laboratory table",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -66,21 +66,21 @@
     },
     {
       "trecho": "Em 2025, o serviço geológico turco concluiu: é natural, moldada por um deslizamento de terra.",
-      "prompt_imagem": "steeply tilted layers of brown and rust sedimentary rock exposed on an eroded hillside, landslide scar above, wide view",
+      "prompt_imagem": "close-up of steeply tilted striped layers of brown and rust-colored sedimentary rock on an eroded hillside, landslide scar",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Até hoje, nenhum resultado dessas amostras saiu numa revista científica.",
-      "prompt_imagem": "close-up of a broken cylindrical rock core with rusty iron-stained layers lying on dry grass, raking light",
+      "prompt_imagem": "close-up of a broken cylindrical drill core of rock with rusty orange iron-stained layers, on a white table",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "O último documentário está no canal. E o que há dentro da \"arca\", ninguém provou ainda.",
-      "prompt_imagem": "aerial view at sunset of a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, long shadows, a snowy volcano far on the horizon, wide cinematic view",
+      "prompt_imagem": "aerial drone photo at sunset of a long narrow boat-shaped mound of brown earth, like a giant ship hull lying on the ground, pointed bow, raised rim, about ten times longer than wide, long shadows",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
