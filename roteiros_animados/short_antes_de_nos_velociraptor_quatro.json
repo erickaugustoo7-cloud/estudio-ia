@@ -17,21 +17,21 @@
   "cenas": [
     {
       "trecho": "O Velociraptor não era um dinossauro só. Eram quatro.",
-      "prompt_imagem": "a Velociraptor, a small dinosaur with a long low reptile snout full of sharp teeth, three long clawed fingers on feathered arms, a long stiff straight bony tail, feathered body filling the frame, slender body covered in brown and grey feathers, long feathered arms folded like small wings, long stiff feathered tail, curved sickle claw raised on each foot, head turned toward the camera, running across red sand dunes, dust flying, low golden sun",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, running across red sand dunes, dust flying, low golden sun, side view",
       "vazia": false,
       "animar": true,
       "reconstituicao": true
     },
     {
       "trecho": "A ciência conhece esse caçador do Gobi há mais de cem anos.",
-      "prompt_imagem": "a Velociraptor, a small dinosaur with a long low reptile snout full of sharp teeth, three long clawed fingers on feathered arms, a long stiff straight bony tail, feathered body, slender body with brown and grey feathers, long feathered tail, standing alert on top of a red sandstone cliff, looking over a vast orange desert at sunrise, wide shot",
-      "vazia": false,
+      "prompt_imagem": "mounted fossil skeleton of Velociraptor in a museum, long low toothy skull, long stiff tail, side view",
+      "vazia": true,
       "animar": false,
-      "reconstituicao": true
+      "acervo": "Velociraptor skeleton"
     },
     {
       "trecho": "Ele tinha penas e o tamanho de um coiote, bem menor que nos filmes.",
-      "prompt_imagem": "a Velociraptor, a small dinosaur with a long low reptile snout full of sharp teeth, three long clawed fingers on feathered arms, a long stiff straight bony tail, feathered body filling the frame, small slender dromaeosaur with brown and grey feathers, feathered arms spread wide, long stiff tail, sickle claw on each foot, crouching on red sand beside a dry shrub, side view, soft morning light",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, crouching on red sand beside a dry shrub, sickle claw raised on each foot, side view, soft morning light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -39,13 +39,13 @@
     {
       "trecho": "Por décadas, quase todo fóssil parecido achado ali ganhou o mesmo nome.",
       "prompt_imagem": "fossil skull of Velociraptor mongoliensis, long low narrow snout with curved serrated teeth, museum photo on black background, side view",
-      "acervo": "Velociraptor skull",
+      "acervo": "Velociraptor mongoliensis skull",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Agora, paleontólogos de Nova York reexaminaram esses crânios.",
-      "prompt_imagem": "fossil skull of a small raptor dinosaur, long narrow snout with curved serrated teeth, partly embedded in red sandstone, close-up, raking light",
+      "prompt_imagem": "fossil skull of a small predatory dinosaur, long flat narrow low skull shaped like a crocodile skull, many small curved teeth along the whole jaw, large round eye socket, lying half buried in red sandstone, close-up, raking light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -53,12 +53,13 @@
     {
       "trecho": "Eles mediram quanto um crânio varia dentro de uma espécie viva, como o jacaré-americano.",
       "prompt_imagem": "an American alligator lying on a muddy riverbank, full body, side view, swamp water and reeds, natural light",
-      "vazia": false,
-      "animar": false
+      "vazia": true,
+      "animar": false,
+      "acervo": "American alligator"
     },
     {
       "trecho": "E acharam diferenças demais: bolsas de ar e furos de nervos do focinho em outro lugar.",
-      "prompt_imagem": "extreme close-up of the head of a Velociraptor dinosaur in profile, long low reptile snout with a row of sharp teeth, scaly skin on the snout, small nostril, sharp eye, brown and grey feathers on the neck, red desert blurred behind",
+      "prompt_imagem": "extreme close-up of the head of a small predatory dinosaur in profile, head like a small crocodile: long flat narrow jaws with a row of sharp teeth, scaly skin, small nostril at the tip, sharp yellow eye, short fuzzy brown down on the neck, red desert blurred behind",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -72,28 +73,28 @@
     },
     {
       "trecho": "No estudo da revista PNAS, o Velociraptor ganhou dois irmãos: galtuul e djadokhtari.",
-      "prompt_imagem": "two Velociraptors, small dinosaurs with a long low reptile snout full of sharp teeth, three long clawed fingers on feathered arms, a long stiff straight bony tail, feathered body facing each other on red sand dunes, one with darker brown feathers and one with paler grey feathers, long stiff tails, sickle claws, wide shot at sunset",
+      "prompt_imagem": "two small predatory dinosaurs built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy dark brown down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, the second one with pale grey down, facing each other on red sand dunes, wide shot at sunset",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "E um parente de outro gênero: Pterolestes, o \"ladrão de asas\".",
-      "prompt_imagem": "Pterolestes, a small dinosaur with a long low toothy reptile snout, black and rust feathers, three clawed fingers on long feathered arms spread open, long stiff bony tail, leaping off a red sandstone rock at dusk",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy black and rust down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, leaping off a red sandstone rock at dusk, claws open, side view",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Todos viveram há uns setenta e três milhões de anos. O Velociraptor nunca foi um só.",
-      "prompt_imagem": "four Velociraptors, small dinosaurs with long low toothy reptile snouts and clawed hands, feathered bodies with different feather colors standing on a red sand dune at sunset, long stiff tails, sickle claws, wide cinematic view, long shadows",
+      "prompt_imagem": "four small predatory dinosaurs built like slim lizards running on two legs, bodies held horizontal, heads like small crocodiles with long flat toothy jaws, short fuzzy down in four different colors, long rigid tails held straight out, standing in a row on a red sand dune at sunset, wide view, long shadows",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Se inscreva: todo dia um segredo da pré-história.",
-      "prompt_imagem": "a Velociraptor, a small dinosaur with a long low reptile snout full of sharp teeth, three long clawed fingers on feathered arms, a long stiff straight bony tail, feathered body silhouetted on top of a red sand dune against a huge orange setting sun, long feathered tail, wide shot",
+      "prompt_imagem": "a small predatory dinosaur built like a slim lizard running on two legs, body held horizontal, head like a small crocodile: long flat narrow jaws lined with many sharp teeth, scaly snout, short fuzzy brown and grey down on the body, short forearms with three big hooked claws, long rigid tail held straight out behind, the size of a coyote, standing on top of a red sand dune at sunset, side view, the whole animal visible, warm orange light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
