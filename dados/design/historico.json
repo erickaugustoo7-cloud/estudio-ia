@@ -140,5 +140,20 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-10T10:24+00:00",
+  "canal": "antes_de_nos",
+  "video": "FdcrnhjRm1s",
+  "antes": {
+   "titulo": "Como Ergueram 2 Milhões de Blocos Sem Nenhuma Máquina? | Documentário",
+   "views": 25
+  },
+  "novo_titulo": "2 Milhões de Blocos Sem Máquinas: Como Ergueram a Grande Pirâmide | Documentário",
+  "capa_texto": "2 MILHÕES|DE *BLOCOS|SEM MÁQUINAS",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
