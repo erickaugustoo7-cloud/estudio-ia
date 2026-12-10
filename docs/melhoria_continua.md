@@ -83,3 +83,13 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Short isca dos insetos (#458, aguardando) tirado do doc. ep.10 | Antes de Nós | provavelmente com as mesmas cenas vazias | Eric conferir antes de aprovar | proposta |
 | Instagram 2207076 em todos os envios (12º dia; #451, #456) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
 | Animação "Eles sabiam onde o Messias nasceria" (m4dyR6EibPs) 4 views em 34 h; Salmo 100 (uctM7L2GHgU) 2 views em 16 h | Mensageiro | ainda cedo / capa e título | observar amanhã | observação |
+
+## 2026-12-10 (diretor) — Arca de Noé: 3 versões e o que cada uma ensinou
+| problema | canal | causa | correção | status |
+|---|---|---|---|---|
+| arca desenhada como casa (telhado, janelas, palafitas) | Mensageiro | prompts diziam "rectangular ark" | regra "ARCA = BARCO" em REGRAS_FIXAS; prompts com casco curvo, proa e popa | corrigido |
+| 48 de 78 cenas com vídeos genéricos do Pixabay (pôr do sol, floresta, mar) | Mensageiro | desde 16/11 o código força fundo_video=pixabay em tudo que não é novela | histórias narradas pedem "fundo_video":"imagens" | parcial (ver abaixo) |
+| selo e título "Filme bíblico" sem ser filme | Mensageiro | padrão no código | padrão trocado para "História bíblica" | corrigido |
+| com "imagens", a produção levou 3h e ~30 cenas saíram com A MESMA imagem | Mensageiro | cota diária grátis do Cloudflare (10.000 neurons) acabou no meio; 78 revisões Gemini deram 429 | PROPOSTA: história narrada usa "fonte_imagem":"modelscope" (Z-Image grátis, ~2000/dia) e no máximo ~60 cenas; o Revisor reprova imagem repetida | proposta |
+| Short reenviado com 0 views | Mensageiro | reenvio do mesmo tema no mesmo dia | regra "NÃO REENVIAR O MESMO VÍDEO" | corrigido |
+| vídeos iam ao ar sem ninguém olhar | todos | nenhum portão antes da publicação | Revisor de hora em hora + código só publica com "revisado" | corrigido |
