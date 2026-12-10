@@ -9,15 +9,15 @@
     "youtube"
   ],
   "fonte_imagem": "modelscope",
-  "fundo_video": "pixabay",
+  "fundo_video": "imagens",
   "opcoes_imagem": 1,
   "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
   "prefixo_imagem": "documentary photo:",
-  "epoca_imagem": "remote volcanic highlands of eastern Anatolia, bare brown hills, dry grass, rocky slopes, snowy volcano on the horizon; nothing modern, no cars, no roads, no buildings, no boats, no wooden ships, no people, no text, no watermark",
+  "epoca_imagem": "remote volcanic highlands of eastern Anatolia, bare brown hills, dry grass, rocky slopes, a snowy volcano on the horizon, untouched ancient landscape",
   "cenas": [
     {
       "trecho": "Cientistas furaram a \"arca\" de cento e cinquenta e sete metros da Turquia.",
-      "prompt_imagem": "aerial view of a huge elongated boat-shaped mound of brown earth with a pointed end and raised rim, lying on a grassy mountain slope in eastern Turkey, surrounded by bare hills, dramatic late afternoon light, seen from high above",
+      "prompt_imagem": "aerial view looking straight down at a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, bare brown hills around it, late afternoon light",
       "vazia": false,
       "animar": true,
       "reconstituicao": true
@@ -25,37 +25,37 @@
     {
       "trecho": "Ela fica a quase dois mil metros de altitude, perto do monte Ararat.",
       "prompt_imagem": "snow-capped Mount Ararat volcano rising above a dry brown plain, clear sky, wide landscape",
-      "busca_video": "mount ararat",
       "vazia": false,
-      "animar": false
+      "animar": false,
+      "reconstituicao": true
     },
     {
       "trecho": "Em 1959, um capitão turco viu essa forma de barco numa foto aérea.",
-      "prompt_imagem": "old black and white aerial survey photograph of a boat-shaped earth formation on a hillside, grainy film, vintage 1950s photo, top-down view",
+      "prompt_imagem": "vintage black and white aerial photograph looking straight down at a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, grainy 1950s film, top-down survey photo",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Desde então, muita gente diz que ali está a Arca de Noé.",
-      "prompt_imagem": "the long boat-shaped earth formation on the mountain slope at dawn, mist in the valley, low sun, wide view from the side, mysterious atmosphere",
+      "prompt_imagem": "side view at dawn of a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, mist in the valley below, low sun, mysterious atmosphere",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Em 2026, uma equipe de vinte pesquisadores passou radar no solo e perfurou até dezoito metros.",
-      "prompt_imagem": "long cylindrical core samples of brown soil and dark rock laid side by side in wooden core boxes on the ground, layered sediment visible, outdoor daylight, close view, no people",
+      "prompt_imagem": "a row of long cylindrical brown rock core samples lying inside an open wooden box on dry grass, layered sediment visible, close-up, daylight",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Mil amostras de solo foram para laboratórios em Ancara.",
-      "prompt_imagem": "rows of small labeled cloth sample bags filled with brown soil lined up on a table, close view, soft light, no people",
-      "busca_video": "soil samples",
+      "prompt_imagem": "dozens of small cloth bags filled with brown soil lined up in neat rows on a wooden table, close-up, soft daylight",
       "vazia": false,
-      "animar": false
+      "animar": false,
+      "reconstituicao": true
     },
     {
       "trecho": "Mas os geólogos explicam: as \"paredes\" são camadas de rocha ricas em limonita, um mineral de ferro.",
@@ -66,21 +66,21 @@
     },
     {
       "trecho": "Em 2025, o serviço geológico turco concluiu: é natural, moldada por um deslizamento de terra.",
-      "prompt_imagem": "steeply tilted layers of sedimentary rock folded on an eroded mountainside, brown and rust colors, landslide scar above, wide view",
-      "busca_video": "rock layers mountain",
+      "prompt_imagem": "steeply tilted layers of brown and rust sedimentary rock exposed on an eroded hillside, landslide scar above, wide view",
       "vazia": false,
-      "animar": false
+      "animar": false,
+      "reconstituicao": true
     },
     {
       "trecho": "Até hoje, nenhum resultado dessas amostras saiu numa revista científica.",
-      "prompt_imagem": "close view of a broken cylindrical rock core with rusty iron-stained layers lying on dry grass, raking light, no people",
+      "prompt_imagem": "close-up of a broken cylindrical rock core with rusty iron-stained layers lying on dry grass, raking light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "O último documentário está no canal. E o que há dentro da \"arca\", ninguém provou ainda.",
-      "prompt_imagem": "aerial view of the huge boat-shaped earth formation on the mountain slope at sunset, long shadows, snowy volcano far on the horizon, wide cinematic view",
+      "prompt_imagem": "aerial view at sunset of a long narrow ridge of brown earth shaped exactly like the hull of a ship, ten times longer than wide, with a pointed bow at one end and a raised rim along both sides, lying lengthwise across a gentle grassy slope, long shadows, a snowy volcano far on the horizon, wide cinematic view",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
