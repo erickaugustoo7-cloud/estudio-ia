@@ -155,5 +155,20 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-10T15:05+00:00",
+  "canal": "biblico",
+  "video": "Y7w4oyOgP9s",
+  "antes": {
+   "titulo": "ACHARAM A ARCA DE NOÉ? | O Que a Bíblia Realmente Diz (Gênesis 6–9)",
+   "views": 0
+  },
+  "novo_titulo": "ACHARAM A ARCA DE NOÉ? O Que a Bíblia Realmente Diz | Gênesis 6–9",
+  "capa_texto": "ACHARAM|*A ARCA?",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
