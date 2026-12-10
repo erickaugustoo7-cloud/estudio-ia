@@ -125,5 +125,20 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-12-10T10:21+00:00",
+  "canal": "biblico",
+  "video": "ACuu5xp4_uQ",
+  "antes": {
+   "titulo": "Se Sua Mente Não Para à Noite, Durma Ouvindo Isto | Isaías 26:3",
+   "views": 84
+  },
+  "novo_titulo": "Mente Acelerada à Noite? Ore Isto e Durma em Paz | Isaías 26:3",
+  "capa_texto": "MENTE|*ACELERADA|À NOITE?",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
