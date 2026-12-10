@@ -124,3 +124,7 @@ Até 31/12, documentário só do universo dinossauros/animais pré-históricos (
 
 ## ARCA DE NOÉ = BARCO (Eric, 10/12)
 Nas imagens a arca saiu como casa/cabana (telhado, janelas de casa, palafitas). Todo prompt com a arca descreve um BARCO gigante: casco longo e curvo de navio, proa e popa pontudas, madeira escura com betume; "NOT a house, no cabin, no house windows, no pitched roof, no stilts". Nunca "rectangular" nem "box".
+
+## NÃO É FILME (Eric, 10/12)
+Nossos vídeos bíblicos longos são histórias narradas com imagens, não filmes. Nunca usar "Filme bíblico" em título, capa (selo) ou descrição. Use "História bíblica" ou a referência (ex.: "Gênesis 6–9").
+Histórias bíblicas longas usam "fundo_video": "imagens": o padrão do sistema (vídeos de paisagem do Pixabay) pôs 48 de 78 cenas com pôr do sol, floresta e mar que não tinham nada a ver com a narração.

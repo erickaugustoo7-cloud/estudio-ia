@@ -1635,14 +1635,14 @@ def main():
     if horiz and foto_capa:  # miniatura emocional (pessoa orando + texto branco limpo)
         if not publicador.capa_emocional(foto_capa, r.get("texto_capa") or [r["titulo"]], pasta / "thumb.jpg",
                                          subtitulo=r.get("selo_capa") or ("Oração da noite" if (cauda or r.get("tipo") == "oracao")
-                                                                                 else "Filme bíblico"),
+                                                                                 else "História bíblica"),
                                          marca=canal.get("nome", "MENSAGEIRO DE FÉ"),
                                          cor_veu=tuple(canal["cor_capa"]) if canal.get("cor_capa") else None):
             foto_capa = None
     if horiz and not foto_capa:  # reserva: miniatura a partir da ilustração mais forte (sem legendas)
         k = int(r.get("cena_capa", 0))
         publicador.capa_youtube(imgs[min(k, len(imgs) - 1)], r.get("texto_capa") or [r["titulo"]], pasta / "thumb.jpg",
-                                selo=r.get("selo_capa") or ("Oração para dormir" if cauda else "Filme bíblico"),
+                                selo=r.get("selo_capa") or ("Oração para dormir" if cauda else "História bíblica"),
                                 rodape=r.get("rodape_capa") or (f"+{cauda / 60:.0f} min de música" if cauda else ""))
     roteiro = {"titulo": r["titulo"], "narracao": " ".join(c.get("trecho", "") for c in r["cenas"]),
                "legenda": r.get("legenda", r["titulo"]), "hashtags": r.get("hashtags", []), "fontes": r.get("fontes", []),
@@ -1668,7 +1668,7 @@ def main():
         if r.get("referencia") and r.get("canal") != "antes_de_nos":  # documentário não tem "leitura bíblica"
             partes.append(f"📖 Leitura bíblica: {r['referencia']}")
         partes.append(canal.get("cta_descricao") or ("🔔 Inscreva-se no Mensageiro de Fé e ative o sininho: toda noite "
-                                                       "uma nova oração para dormir e toda semana um filme bíblico completo."))
+                                                       "uma nova oração para dormir e histórias da Bíblia contadas do começo ao fim."))
         tags = [("#" + x.lstrip("#").replace(" ", "")) for x in r.get("hashtags", [])][:5]
         if tags:
             partes.append(" ".join(tags))

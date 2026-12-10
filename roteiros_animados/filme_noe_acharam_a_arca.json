@@ -1,6 +1,6 @@
 {
- "titulo": "Noé e a Arca — o filme bíblico",
- "titulo_youtube": "ACHARAM A ARCA DE NOÉ? | O Filme Bíblico e o Que a Bíblia Realmente Diz (Gênesis 6–9)",
+ "titulo": "Noé e a Arca — a história completa",
+ "titulo_youtube": "ACHARAM A ARCA DE NOÉ? O Que a Bíblia Realmente Diz | Gênesis 6–9",
  "gancho_tela": "Acharam a arca?",
  "referencia": "Gênesis 6–9",
  "formato": "horizontal",
@@ -20,14 +20,15 @@
   "ACHARAM",
   "*A ARCA?"
  ],
- "selo_capa": "Filme bíblico",
+ "selo_capa": "Gênesis 6–9",
+ "fundo_video": "imagens",
  "cena_capa": 3,
  "revelacao": {
   "promessa_cena": 3,
   "entrega_cena": 63,
   "o_que": "a Bíblia diz 'os montes de Ararate' (uma região), não um ponto exato; o que importa é que Deus se lembrou de Noé"
  },
- "legenda": "Dizem que acharam a Arca de Noé numa montanha da Turquia (a formação de Durupinar). Neste filme bíblico você vê a história completa de Noé, do chamado à porta que o próprio Deus fechou, do dilúvio à pomba com a folha de oliveira, e o que a Bíblia realmente diz sobre onde a arca parou.\n\nSobre Durupinar: em 2026 uma equipe fez radar e perfurações no local; os resultados das análises ainda não foram publicados e a maioria dos geólogos considera a formação natural. Nada aqui afirma que a arca foi encontrada.\n\n\"E lembrou-se Deus de Noé\" — Gênesis 8:1\n\nSe esta história tocou você, escreva \"Amém\" nos comentários e inscreva-se para ver o próximo filme bíblico.",
+ "legenda": "Dizem que acharam a Arca de Noé numa montanha da Turquia (a formação de Durupinar). Neste vídeo você vê a história completa de Noé, do chamado à porta que o próprio Deus fechou, do dilúvio à pomba com a folha de oliveira, e o que a Bíblia realmente diz sobre onde a arca parou.\n\nSobre Durupinar: em 2026 uma equipe fez radar e perfurações no local; os resultados das análises ainda não foram publicados e a maioria dos geólogos considera a formação natural. Nada aqui afirma que a arca foi encontrada.\n\n\"E lembrou-se Deus de Noé\" — Gênesis 8:1\n\nSe esta história tocou você, escreva \"Amém\" nos comentários e inscreva-se para ver a próxima história da Bíblia.",
  "hashtags": [
   "#ArcaDeNoé",
   "#Noé",
@@ -628,7 +629,7 @@
    "animar": false
   },
   {
-   "trecho": "E se inscreve no canal para ver o próximo filme bíblico.",
+   "trecho": "E se inscreve no canal para ver a próxima história da Bíblia.",
    "prompt_imagem": "a rainbow fading over a peaceful valley at golden hour",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
