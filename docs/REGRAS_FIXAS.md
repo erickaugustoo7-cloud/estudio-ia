@@ -128,3 +128,6 @@ Nas imagens a arca saiu como casa/cabana (telhado, janelas de casa, palafitas). 
 ## NÃO É FILME (Eric, 10/12)
 Nossos vídeos bíblicos longos são histórias narradas com imagens, não filmes. Nunca usar "Filme bíblico" em título, capa (selo) ou descrição. Use "História bíblica" ou a referência (ex.: "Gênesis 6–9").
 Histórias bíblicas longas usam "fundo_video": "imagens": o padrão do sistema (vídeos de paisagem do Pixabay) pôs 48 de 78 cenas com pôr do sol, floresta e mar que não tinham nada a ver com a narração.
+
+## NÃO REENVIAR O MESMO VÍDEO (diretor, 10/12)
+O Short da Arca reenviado com imagens corrigidas ficou com 0 views em 1h40, enquanto os Shorts do canal fazem em média ~250. Reenviar o mesmo tema/narração pode marcar o canal como conteúdo repetido, o que pesa na revisão de monetização. Erro visual se corrige ANTES de publicar: olhe capa e prévias antes do "aprovado". Vídeo que já está no ar: corrija título e capa (redesenhar.yml) e não reenvie.
