@@ -5,4 +5,7 @@
 # Radar 06/12 — pesquisa de nicho: dinossauros longos 1,12 mi (72% canais pequenos, 60% novos); pré-história Shorts 118 mil (72% novos)
 DOC | Madagascar pré-histórica: o Majungasaurus canibal, o sapo-diabo e os gigantes da ilha
 # Gerente de crescimento 06/12: docs de dinossauros/pré-história = 497 e 127 views; docs de história humana = 25–60. Doc de história humana vai para o fim da fila.
-DOC | Como o Homo sapiens saiu da África e chegou a todos os continentes (pré-história; datas e sítios com fonte)
+DOC | O T-Rex corria? O que os ossos dizem sobre velocidade, força da mordida e visão (desmentir o filme; só com fonte)
+DOC | Megalodonte: o maior tubarão que já existiu e por que ele desapareceu (desmentir mitos; só com fonte)
+DOC | Espinossauro: o dinossauro que vivia na água e a briga dos cientistas sobre ele (só com fonte)
+# adiado para 2027 (experimento E4: só dinossauros/animais pré-históricos em dezembro): DOC | Como o Homo sapiens saiu da África e chegou a todos os continentes (pré-história; datas e sítios com fonte)
