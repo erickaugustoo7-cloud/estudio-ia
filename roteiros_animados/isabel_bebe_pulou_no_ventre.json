@@ -1,0 +1,106 @@
+{
+ "titulo": "Jesus ainda nem tinha nascido. Um bebê já pulou por ele",
+ "gancho_tela": "Antes de nascer, ele pulou por Jesus",
+ "referencia": "Lucas 1:41-44",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "Galilee and Judea around 6 BC under King Herod, small villages of rough limestone houses with flat roofs and inner courtyards, terraced hills with olive trees and vineyards, dusty footpaths, clay oil lamps, wooden doors, woven wool cloth, wood, clay and stone only, nothing modern",
+ "cenas": [
+  {
+   "trecho": "Antes de nascer, um bebê pulou de alegria por Jesus.",
+   "prompt_imagem": "a dim first century stone room at night, a single clay oil lamp on a stone ledge whose flame leaps up tall and bright, a burst of warm golden light filling the room, glowing dust in the air",
+   "prompt_movimento": "the lamp flame leaps and dances, golden light pulses through the room, glowing dust swirls, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Isabel era idosa. Diziam que era estéril. E já estava no sexto mês.",
+   "prompt_imagem": "an empty wooden cradle lined with folded wool cloth in the corner of a stone house in the Judean hills, a clay oil lamp burning beside it, a thin beam of evening light from a small window",
+   "prompt_movimento": "the lamp flame flickers, dust floats slowly in the beam of light, very slow camera push in toward the cradle",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Em Nazaré, o anjo contou isso a Maria: para Deus, nada é impossível.",
+   "prompt_imagem": "the tiny village of Nazareth seen from high above on a rocky Galilean hillside at dawn, a cluster of small stone houses with flat roofs, a shaft of white heavenly light falling on one courtyard",
+   "prompt_movimento": "the shaft of light glows and widens, morning mist drifts over the hills, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Maria foi depressa. Dias de caminhada até a região montanhosa da Judeia.",
+   "prompt_imagem": "a long dusty footpath winding through the terraced Judean hills seen from high above, olive trees along the way, a tiny distant traveler walking far away in the distance, golden morning light",
+   "prompt_movimento": "golden light spreads across the hills, dust drifts along the path, olive leaves stir in the wind, slow aerial camera gliding forward",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Naquela casa havia silêncio: Zacarias estava mudo desde o dia do templo.",
+   "prompt_imagem": "a quiet stone courtyard of a Judean hill country house in the afternoon, a small wooden wax writing tablet and a bronze stylus resting on a stone bench, an olive tree casting soft shadows",
+   "prompt_movimento": "soft shadows of the olive leaves move over the stone, dust floats in the warm light, very slow camera push in toward the tablet",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Maria entrou e saudou Isabel. Só uma saudação.",
+   "prompt_imagem": "an old wooden door standing open in a thick limestone wall, bright golden sunlight pouring through the doorway into a dim stone room, long beam of light on the floor",
+   "prompt_movimento": "the sunlight beam brightens slowly, dust swirls in the doorway light, slow camera push in through the door",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Na mesma hora, o bebê agitou-se no ventre, e Isabel ficou cheia do Espírito Santo.",
+   "prompt_imagem": "a dim stone room flooded by a sudden beam of heavenly golden light from above, two clay oil lamps on a wooden table with their flames bending toward the light, glowing particles in the air",
+   "prompt_movimento": "the beam of light intensifies, lamp flames bend and flare, glowing particles swirl upward, slow camera tilting upward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Em alta voz, ela exclamou: bendita é você entre as mulheres!",
+   "prompt_imagem": "a small Judean hill village of stone houses seen from high above at golden hour, one courtyard glowing with warm light, terraced olive groves descending into the valley",
+   "prompt_movimento": "warm light pulses from the courtyard, long shadows stretch, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E perguntou: por que a mãe do meu Senhor vem me visitar?",
+   "prompt_imagem": "a rough wooden table in a stone house with a clay water jar, a round loaf of bread and a clay oil lamp, warm golden light from a small window, quiet and solemn",
+   "prompt_movimento": "the lamp flame flickers gently, warm light shifts over the bread and jar, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O bebê que está em meu ventre agitou-se de alegria. Lucas, capítulo um.",
+   "prompt_imagem": "close up of the bright flame of a clay oil lamp leaping and dancing in a dark stone room, golden sparks rising, warm glow on the rough limestone wall",
+   "prompt_movimento": "the flame leaps and dances joyfully, golden sparks rise and swirl, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Aquele bebê era João Batista. O anjo tinha dito: cheio do Espírito antes de nascer.",
+   "prompt_imagem": "the wild Judean desert beside the Jordan River seen from high above at sunrise, the river shining gold between barren hills, golden god rays breaking through clouds",
+   "prompt_movimento": "god rays sweep slowly across the desert, the river glimmers, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Antes de pregar no deserto, João já anunciava Jesus. Pulando de alegria, no ventre.",
+   "prompt_imagem": "a single clay oil lamp glowing in a dark stone room, a soft shaft of golden light falling from above onto it, glowing dust drifting in the beam",
+   "prompt_movimento": "the lamp flame rises steadily, the shaft of light slowly brightens, glowing dust drifts, slow camera tilting upward",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, que eu me alegre com a Tua chegada como João se alegrou 🙏✨\nLucas 1:36-45\nComente Amém e envie para quem está esperando o Natal 🙏",
+ "hashtags": ["#Natal", "#Maria", "#Isabel", "#JoãoBatista", "#Bíblia"],
+ "fontes": [
+  "Lucas 1:39-45 — NVI (bibliaon.com/versiculo/lucas_1_39-45; bibliaon.com/maria_visita_isabel): 'Maria preparou-se e foi depressa para uma cidade da região montanhosa da Judeia'; 'entrou na casa de Zacarias e saudou Isabel'; 'Quando Isabel ouviu a saudação de Maria, o bebê agitou-se em seu ventre, e Isabel ficou cheia do Espírito Santo'; 'Em alta voz exclamou: Bendita é você entre as mulheres'; 'por que sou tão agraciada, ao ponto de me visitar a mãe do meu Senhor?'; 'o bebê que está em meu ventre agitou-se de alegria'",
+  "Lucas 1:36-37 — NVI: Isabel, parente de Maria, vai ter um filho na velhice; aquela que diziam ser estéril está no sexto mês; 'Pois nada é impossível para Deus'",
+  "Lucas 1:15 — o anjo a Zacarias: João será cheio do Espírito Santo desde antes do seu nascimento (ARA: 'já do ventre materno')",
+  "Lucas 1:20-22, 1:62-64 — Zacarias ficou mudo desde o templo até o nascimento de João",
+  "Lucas 1:56 — Maria ficou com Isabel cerca de três meses; Nazaré (Galileia) à região montanhosa da Judeia: mais de 100 km, dias de caminhada"
+ ]
+}
