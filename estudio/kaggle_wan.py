@@ -1684,8 +1684,10 @@ def main():
     if link and canal.get("slug") == "biblico" and r.get("tipo") != "tiktok" and not total > 180 and \
             not stem.startswith(("tiktok_", "oracao_", "estudo_", "ese_")):
         n_issue = link.rstrip("/").rsplit("/", 1)[-1]
-        subprocess.run(["gh", "issue", "edit", n_issue, "--add-label", "fila"], capture_output=True)
-        log("wan", f"Issue {n_issue} entrou na fila de publicação automaticamente")
+        # 10/12 (Eric: "você está prejudicando o canal"): nada vai ao ar sem revisão visual.
+        # O Revisor (rotina antes de cada horário) olha capa + prévias com a narração e troca "revisar" por "fila".
+        subprocess.run(["gh", "issue", "edit", n_issue, "--add-label", "revisar"], capture_output=True)
+        log("wan", f"Issue {n_issue} aguardando o Revisor antes de entrar na fila")
     if no_tg and link:
         destino = ", ".join(x.capitalize() for x in r["plataformas"]) if r.get("plataformas") else \
             ("YouTube" if total > 180 else "Instagram, Facebook e YouTube")

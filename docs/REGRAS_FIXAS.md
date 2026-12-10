@@ -131,3 +131,8 @@ Histórias bíblicas longas usam "fundo_video": "imagens": o padrão do sistema 
 
 ## NÃO REENVIAR O MESMO VÍDEO (diretor, 10/12)
 O Short da Arca reenviado com imagens corrigidas ficou com 0 views em 1h40, enquanto os Shorts do canal fazem em média ~250. Reenviar o mesmo tema/narração pode marcar o canal como conteúdo repetido, o que pesa na revisão de monetização. Erro visual se corrige ANTES de publicar: olhe capa e prévias antes do "aprovado". Vídeo que já está no ar: corrija título e capa (redesenhar.yml) e não reenvie.
+
+## PORTÃO DE QUALIDADE (Eric, 10/12: "você está prejudicando o canal, não é a primeira vez")
+Histórico: capa com peixe em vídeo de dinossauro, letreiros fantasmas, selo "FILME COMPLETO", arca como casa, 48 cenas genéricas do Pixabay, Short reenviado. Todos foram ao ar sem ninguém olhar as imagens antes.
+Regra: NADA vai ao ar sem que um agente olhe a capa e a folha de prévias com a narração de cada cena. Produções automáticas abrem a Issue com o label "revisar"; só o Revisor troca para "fila". Rotinas que aprovam ("aprovado") têm que olhar a capa e as prévias antes, sempre.
+Reprova: imagem que não mostra o que a narração diz; cena genérica (pôr do sol, floresta, mar) sem ligação com a fala; objeto errado (arca como casa); letreiros, letras ou rostos deformados; nada moderno em cena bíblica ou pré-histórica; selo ou título falso ("Filme", "Filme completo"); capa que não mostra o tema do título.
