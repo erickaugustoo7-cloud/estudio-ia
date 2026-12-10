@@ -15,7 +15,7 @@
  "prefixo_imagem": "cinematic photorealistic film still:",
  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
  "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
- "capa_prompt": "a colossal ancient wooden ark of rough dark timber resting high on a rugged snowy mountain ridge above the clouds, dramatic golden god rays from the right, the ark large on the right half, the left half dark stormy sky, cinematic, no people, no signs, no writing, no logos",
+ "capa_prompt": "a colossal ancient wooden ship with a long curved boat hull, high pointed bow and stern, dark timber planks, resting high on a rugged snowy mountain ridge above the clouds, dramatic golden god rays from the right, the ark large on the right half, the left half dark stormy sky, cinematic, no people, no signs, no writing, no logos",
  "texto_capa": [
   "ACHARAM",
   "*A ARCA?"
@@ -102,7 +102,7 @@
   },
   {
    "trecho": "Mas o que a Bíblia diz sobre onde a arca parou? No final, eu te mostro o detalhe que quase ninguém percebe.",
-   "prompt_imagem": "a colossal ancient wooden ark resting high among rocky mountain peaks above the clouds, first light of dawn",
+   "prompt_imagem": "a colossal ancient wooden ark resting high among rocky mountain peaks above the clouds, first light of dawn. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": true,
@@ -209,7 +209,7 @@
   },
   {
    "trecho": "Três andares, uma janela no alto e uma porta do lado.",
-   "prompt_imagem": "a huge wooden door frame in the side of a giant ark, ramp of planks leading up to it",
+   "prompt_imagem": "a huge wooden door frame in the side of a giant ark, ramp of planks leading up to it. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -244,7 +244,7 @@
   },
   {
    "trecho": "Noé fez tudo conforme Deus lhe mandou.",
-   "prompt_imagem": "the finished colossal ark standing alone on a plain at sunset, black pitch shining",
+   "prompt_imagem": "the finished colossal ark standing alone on a plain at sunset, black pitch shining. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": true,
@@ -252,14 +252,14 @@
   },
   {
    "trecho": "Então Deus disse: entra tu e toda a tua casa na arca.",
-   "prompt_imagem": "the open side door of the giant ark glowing with warm lamp light at dusk",
+   "prompt_imagem": "the open side door of the giant ark glowing with warm lamp light at dusk. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "E os animais vieram.",
-   "prompt_imagem": "long lines of animals walking across a plain toward a giant wooden ark, seen from very high above at dawn",
+   "prompt_imagem": "long lines of animals walking across a plain toward a giant wooden ark, seen from very high above at dawn. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -273,7 +273,7 @@
   },
   {
    "trecho": "Aves de toda espécie pousando no telhado de madeira.",
-   "prompt_imagem": "flocks of birds circling and landing on the roof of a colossal wooden ark, soft clouds",
+   "prompt_imagem": "flocks of birds circling and landing on the roof of a colossal wooden ark, soft clouds. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -287,28 +287,28 @@
   },
   {
    "trecho": "Noé tinha seiscentos anos. Entraram com ele a mulher, os três filhos e as três noras. Oito pessoas ao todo.",
-   "prompt_imagem": "a weathered wooden staff leaning against the giant door of the ark, evening light",
+   "prompt_imagem": "a weathered wooden staff leaning against the giant door of the ark, evening light. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "E então vem um detalhe que pouca gente nota.",
-   "prompt_imagem": "the huge wooden door of the ark slowly closing, a thin line of golden light",
+   "prompt_imagem": "the huge wooden door of the ark slowly closing, a thin line of golden light. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "Não foi Noé quem fechou a porta.",
-   "prompt_imagem": "the closed giant wooden door of the ark seen from outside in dim stormy light",
+   "prompt_imagem": "the closed giant wooden door of the ark seen from outside in dim stormy light. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "A Bíblia diz: e o Senhor o fechou dentro.",
-   "prompt_imagem": "a strong beam of light from the clouds falling on the closed door of the ark",
+   "prompt_imagem": "a strong beam of light from the clouds falling on the closed door of the ark. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": true,
@@ -332,7 +332,7 @@
    "trecho": "romperam-se todas as fontes do grande abismo.",
    "prompt_imagem": "water bursting up from cracks in the earth, huge columns of spray, dark sky",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": true,
    "prompt_movimento": "water erupts from the ground, spray flies, rain pours, slow camera pull back"
   },
@@ -340,56 +340,56 @@
    "trecho": "E as janelas dos céus se abriram.",
    "prompt_imagem": "torrential rain pouring from a black sky over hills, flashes of lightning",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Quarenta dias e quarenta noites de chuva.",
-   "prompt_imagem": "heavy rain on the roof of the ark at night, streams of water running down the pitch",
+   "prompt_imagem": "heavy rain on the roof of the ark at night, streams of water running down the pitch. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "As águas subiram e levantaram a arca do chão.",
-   "prompt_imagem": "the giant ark lifting off the ground as dark flood water rises around it, seen from high above",
+   "prompt_imagem": "the giant ark lifting off the ground as dark flood water rises around it, seen from high above. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Os vales sumiram. Depois as colinas.",
    "prompt_imagem": "flood water covering hills, only a few treetops visible, grey storm light",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Até que os montes mais altos ficaram debaixo d'água.",
-   "prompt_imagem": "only the tip of a mountain peak above endless storm water, the ark small in the distance",
+   "prompt_imagem": "only the tip of a mountain peak above endless storm water, the ark small in the distance. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Quinze côvados acima dos montes, diz o texto.",
    "prompt_imagem": "endless dark ocean under storm clouds, no land anywhere",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Por cento e cinquenta dias, as águas prevaleceram sobre a terra.",
-   "prompt_imagem": "the ark floating alone on a vast calm grey sea, seen from very high above",
+   "prompt_imagem": "the ark floating alone on a vast calm grey sea, seen from very high above. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Só água. E uma arca.",
-   "prompt_imagem": "a colossal wooden ark alone on an endless sea at night under a sky of stars",
+   "prompt_imagem": "a colossal wooden ark alone on an endless sea at night under a sky of stars. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": true,
    "prompt_movimento": "gentle swells move the water, stars twinkle, slow aerial camera orbit"
   },
@@ -397,28 +397,28 @@
    "trecho": "Lá dentro, oito pessoas, o barulho da água e o cheiro dos animais. E o texto não registra nenhuma palavra de Deus até a terra secar.",
    "prompt_imagem": "inside the dark ark, a small group of tiny figures around one oil lamp, seen from far above",
    "vazia": false,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Você já viveu um tempo assim? A chuva não para e Deus parece em silêncio.",
-   "prompt_imagem": "rain running down the closed small window of the ark, dim grey light",
+   "prompt_imagem": "rain running down the closed small window of the ark, dim grey light. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Então vem uma das frases mais bonitas do Gênesis.",
    "prompt_imagem": "a ray of sunlight piercing grey clouds over a calm sea",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "E lembrou-se Deus de Noé.",
-   "prompt_imagem": "a wide beam of golden light falling on the ark on a calm sea, clouds opening",
+   "prompt_imagem": "a wide beam of golden light falling on the ark on a calm sea, clouds opening. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": true,
    "prompt_movimento": "clouds part slowly, golden light spreads across the water, slow camera push in"
   },
@@ -426,26 +426,26 @@
    "trecho": "Não é que Deus tinha esquecido. Na Bíblia, quando Deus se lembra de alguém, ele age. E ele fez passar um vento sobre a terra.",
    "prompt_imagem": "wind sweeping over the surface of the sea, ripples and spray in the morning light",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "E as águas começaram a baixar.",
    "prompt_imagem": "the sea slowly receding, revealing dark wet rocks of a mountain slope",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "No sétimo mês, no dia dezessete, a arca parou.",
-   "prompt_imagem": "the giant ark resting on a rocky mountain ridge as water recedes below, misty light",
+   "prompt_imagem": "the giant ark resting on a rocky mountain ridge as water recedes below, misty light. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
-   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal rectangular wooden ark of rough timber sealed with black pitch, storm clouds, nothing modern",
+   "epoca_imagem": "the ancient world of Genesis during the great flood: endless dark water, a colossal ancient wooden BOAT with a long curved ship hull, pointed bow and stern, sealed with black pitch, storm clouds, nothing modern",
    "animar": false
   },
   {
    "trecho": "Ela repousou sobre os montes de Ararate.",
-   "prompt_imagem": "the ark high among rugged mountain peaks, low clouds around it, soft morning sun",
+   "prompt_imagem": "the ark high among rugged mountain peaks, low clouds around it, soft morning sun. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -459,7 +459,7 @@
   },
   {
    "trecho": "Noé abriu a janela que tinha feito.",
-   "prompt_imagem": "a small wooden window opening high in the side of the ark, light pouring in",
+   "prompt_imagem": "a small wooden window opening high in the side of the ark, light pouring in. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -473,14 +473,14 @@
   },
   {
    "trecho": "Depois soltou uma pomba. Ela não achou onde pousar e voltou.",
-   "prompt_imagem": "a white dove flying back toward the window of the ark over endless water",
+   "prompt_imagem": "a white dove flying back toward the window of the ark over endless water. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "Sete dias depois, soltou de novo.",
-   "prompt_imagem": "a white dove taking off from the edge of the ark into a pale sky",
+   "prompt_imagem": "a white dove taking off from the edge of the ark into a pale sky. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -509,21 +509,21 @@
   },
   {
    "trecho": "Noé tirou a cobertura da arca e olhou. A terra estava seca.",
-   "prompt_imagem": "view from the top of the ark over a valley of drying land and new grass",
+   "prompt_imagem": "view from the top of the ark over a valley of drying land and new grass. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "Deus disse: sai da arca.",
-   "prompt_imagem": "the great door of the ark open, a ramp leading down to green land, sunlight",
+   "prompt_imagem": "the great door of the ark open, a ramp leading down to green land, sunlight. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "Agora, o detalhe que eu prometi no começo.",
-   "prompt_imagem": "the ark resting high in the mountains under a clearing sky",
+   "prompt_imagem": "the ark resting high in the mountains under a clearing sky. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -572,7 +572,7 @@
   },
   {
    "trecho": "A arca parou porque Deus se lembrou de Noé.",
-   "prompt_imagem": "a beam of light on the ark resting in the mountains",
+   "prompt_imagem": "a beam of light on the ark resting in the mountains. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
@@ -615,14 +615,14 @@
   },
   {
    "trecho": "Mas o mesmo Deus que fechou a porta também se lembrou de Noé.",
-   "prompt_imagem": "the closed door of the ark with warm light coming through the gaps",
+   "prompt_imagem": "the closed door of the ark with warm light coming through the gaps. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
   },
   {
    "trecho": "Se essa história falou com você, escreve Amém aqui nos comentários.",
-   "prompt_imagem": "a warm sunrise over the mountains with the ark resting far away",
+   "prompt_imagem": "a warm sunrise over the mountains with the ark resting far away. The ark is a gigantic ancient wooden BOAT: long curved ship hull with pointed bow and stern, like a huge ancient ship without sails; NOT a house, no cabin, no house windows, no pitched roof, no stilts",
    "vazia": true,
    "epoca_imagem": "the ancient world of Genesis before history: rough timber, black pitch, stone, clay, reed and wool only, wide primeval landscapes, nothing modern, no buildings with columns",
    "animar": false
