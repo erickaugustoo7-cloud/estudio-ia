@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-10T00:00+00:00",
+ "gerado": "2026-12-10T10:07+00:00",
  "canal": "Antes de Nós",
- "inscritos": 60,
- "views_total": 23122,
+ "inscritos": 62,
+ "views_total": 23259,
  "videos": 38,
  "periodo_dias": 90,
- "horas_longos": 72.0,
- "views_shorts": 21757,
- "views_longos": 1017,
+ "horas_longos": 71.7,
+ "views_shorts": 21749,
+ "views_longos": 1015,
  "por_dia": [
   [
    "2026-11-19",
@@ -146,12 +146,12 @@
  "trafego": [
   [
    "NO_LINK_OTHER",
-   21,
-   248
+   19,
+   210
   ],
   [
    "SUBSCRIBER",
-   345,
+   344,
    304
   ],
   [
@@ -161,13 +161,13 @@
   ],
   [
    "YT_SEARCH",
-   696,
-   385
+   702,
+   387
   ],
   [
    "RELATED_VIDEO",
-   625,
-   3702
+   627,
+   3739
   ],
   [
    "YT_OTHER_PAGE",
@@ -191,8 +191,8 @@
   ],
   [
    "SHORTS",
-   20881,
-   5429
+   20870,
+   5427
   ],
   [
    "SHORTS_CONTENT_LINKS",
@@ -206,7 +206,7 @@
    "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
    "publicado": "2026-12-09T19:23",
    "dur_s": 1170,
-   "views": 19,
+   "views": 24,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 0,
@@ -220,8 +220,8 @@
    "titulo": "Este dinossauro esperou 25 anos num museu para ganhar um nome",
    "publicado": "2026-12-09T14:59",
    "dur_s": 62,
-   "views": 112,
-   "likes": 3,
+   "views": 210,
+   "likes": 8,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -262,7 +262,7 @@
    "titulo": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
    "publicado": "2026-12-07T19:56",
    "dur_s": 1212,
-   "views": 183,
+   "views": 188,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 359,
@@ -304,7 +304,7 @@
    "titulo": "Hipopótamos atravessaram o mar até Madagascar",
    "publicado": "2026-12-06T14:58",
    "dur_s": 49,
-   "views": 1067,
+   "views": 1069,
    "likes": 31,
    "coment": 0,
    "min_assistidos": 188,
@@ -332,12 +332,12 @@
    "titulo": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
    "publicado": "2026-12-05T19:21",
    "dur_s": 1161,
-   "views": 79,
+   "views": 82,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 259,
-   "media_s": 298,
-   "retencao_pct": 25.7,
+   "media_s": 306,
+   "retencao_pct": 26.4,
    "inscritos": 1,
    "shares": 0
   },
@@ -351,7 +351,7 @@
    "coment": 0,
    "min_assistidos": 781,
    "media_s": 65,
-   "retencao_pct": 108.7,
+   "retencao_pct": 108.9,
    "inscritos": 1,
    "shares": 1
   },
@@ -391,9 +391,9 @@
    "views": 79,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 192,
-   "media_s": 183,
-   "retencao_pct": 16.5,
+   "min_assistidos": 174,
+   "media_s": 165,
+   "retencao_pct": 14.9,
    "inscritos": 0,
    "shares": 0
   },
@@ -528,7 +528,7 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 941,
+   "views": 942,
    "likes": 20,
    "coment": 0,
    "min_assistidos": 361,
@@ -598,7 +598,7 @@
    "titulo": "Acharam vestígios de sangue de dinossauro no Brasil",
    "publicado": "2026-11-26T10:51",
    "dur_s": 63,
-   "views": 1309,
+   "views": 1310,
    "likes": 54,
    "coment": 2,
    "min_assistidos": 451,
@@ -697,7 +697,7 @@
    "publicado": "2026-11-20T18:51",
    "dur_s": 62,
    "views": 990,
-   "likes": 14,
+   "likes": 13,
    "coment": 2,
    "min_assistidos": 185,
    "media_s": 19,
