@@ -2,10 +2,12 @@ name: Fila de publicação
 
 on:
   schedule:
-    - cron: "47 10 * * *"   # 07:47 Brasília
-    - cron: "47 14 * * *"   # 11:47
-    - cron: "47 20 * * *"   # 17:47
-    - cron: "47 23 * * *"   # 20:47
+    # 10/12 (análise): 9h–12h é a melhor faixa nos 2 canais (Mensageiro: mediana 144 views x 25 às 12h–15h;
+    # Antes de Nós: 1.021 x 458 às 15h–18h). 21h–03h vem em segundo no Mensageiro. Experimento E1 em docs/experimentos.md.
+    - cron: "17 12 * * *"   # 09:17 Brasília
+    - cron: "17 14 * * *"   # 11:17
+    - cron: "17 0 * * *"    # 21:17
+    - cron: "47 2 * * *"    # 23:47
   workflow_dispatch:
     inputs:
       acao:

@@ -115,3 +115,9 @@ Se algum item falhar, corrija antes de produzir. É melhor 1 vídeo bom do que 2
 - Linha com "data: DD/12" só pode ser usada NESSE dia. Se hoje for o dia de uma delas, use-a antes de qualquer outra; se ainda não for, pule-a (deixe no arquivo) e use a próxima sem data.
 - Visual de Natal bíblico: estábulo de pedra/caverna, manjedoura de madeira, lamparinas, céu estrelado do Oriente Médio, pastores ao longe. Nada de Papai Noel, neve, pinheiro, presentes embrulhados ou luzes modernas. Jesus (bebê ou adulto), Maria e José sem rosto visível.
 - Capas de Natal: luz quente dourada + céu azul-noite; título fala com quem assiste ("Se Você Vai Passar o Natal Sozinho…").
+
+## Antes de Nós — Shorts (experimento E2, 10/12)
+A ÚLTIMA frase falada de todo Short do Antes de Nós é a promessa do canal, curta: "Se inscreva: todo dia um segredo da pré-história." (pode variar as palavras, nunca a promessa). Shorts têm ~1.000 views mas convertem 3x menos que os do Mensageiro, que fecha com promessa diária.
+
+## Antes de Nós — Documentários (experimento E4, 10/12)
+Até 31/12, documentário só do universo dinossauros/animais pré-históricos (são os únicos que geram minutos: 2.085, 490, 359 min). Formato que mais segurou: desmentir uma ideia que todo mundo tem ("Como os Dinossauros Realmente Eram? O Que os Filmes Erraram" — 36% de retenção).
