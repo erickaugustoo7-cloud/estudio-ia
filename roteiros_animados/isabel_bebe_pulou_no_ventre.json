@@ -25,7 +25,7 @@
   },
   {
    "trecho": "Em Nazaré, o anjo contou isso a Maria: para Deus, nada é impossível.",
-   "prompt_imagem": "the tiny village of Nazareth seen from high above on a rocky Galilean hillside at dawn, a cluster of small stone houses with flat roofs, a shaft of white heavenly light falling on one courtyard",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a rocky Galilean hillside at dawn, a shaft of white heavenly light falling on one small courtyard with a clay jar",
    "prompt_movimento": "the shaft of light glows and widens, morning mist drifts over the hills, slow aerial camera descending",
    "vazia": true,
    "sem_banco": true
@@ -95,7 +95,13 @@
   }
  ],
  "legenda": "Senhor, que eu me alegre com a Tua chegada como João se alegrou 🙏✨\nLucas 1:36-45\nComente Amém e envie para quem está esperando o Natal 🙏",
- "hashtags": ["#Natal", "#Maria", "#Isabel", "#JoãoBatista", "#Bíblia"],
+ "hashtags": [
+  "#Natal",
+  "#Maria",
+  "#Isabel",
+  "#JoãoBatista",
+  "#Bíblia"
+ ],
  "fontes": [
   "Lucas 1:39-45 — NVI (bibliaon.com/versiculo/lucas_1_39-45; bibliaon.com/maria_visita_isabel): 'Maria preparou-se e foi depressa para uma cidade da região montanhosa da Judeia'; 'entrou na casa de Zacarias e saudou Isabel'; 'Quando Isabel ouviu a saudação de Maria, o bebê agitou-se em seu ventre, e Isabel ficou cheia do Espírito Santo'; 'Em alta voz exclamou: Bendita é você entre as mulheres'; 'por que sou tão agraciada, ao ponto de me visitar a mãe do meu Senhor?'; 'o bebê que está em meu ventre agitou-se de alegria'",
   "Lucas 1:36-37 — NVI: Isabel, parente de Maria, vai ter um filho na velhice; aquela que diziam ser estéril está no sexto mês; 'Pois nada é impossível para Deus'",

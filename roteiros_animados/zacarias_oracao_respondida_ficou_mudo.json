@@ -7,7 +7,7 @@
  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
  "prefixo_imagem": "cinematic photorealistic film still:",
  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
- "epoca_imagem": "Judea around 7 BC under King Herod, Herod's temple in Jerusalem of white limestone and gold, the dim Holy Place with a golden altar of incense, a golden seven-branched lampstand and a heavy embroidered veil, Judean hill country stone villages with flat roofs, olive trees, clay oil lamps, wood, wool, bronze and stone only, nothing modern",
+ "epoca_imagem": "Judea around 7 BC under King Herod, a tall cream limestone sanctuary with a flat roof and a gold-plated facade standing alone on a vast walled stone platform, the dim Holy Place with a golden altar of incense, a golden seven-branched lampstand and a heavy embroidered veil, a handful of one-story rough fieldstone huts with flat mud roofs, olive trees, clay oil lamps, wood, wool, bronze and stone only, nothing modern",
  "cenas": [
   {
    "trecho": "Deus respondeu a oração dele. E ele ficou mudo.",
@@ -18,7 +18,7 @@
   },
   {
    "trecho": "Zacarias era sacerdote. Ele e Isabel eram justos, mas sem filhos.",
-   "prompt_imagem": "Herod's temple in Jerusalem seen from high above at dawn, white limestone and gold sanctuary on its vast platform, thin smoke rising from the great altar, golden god rays over the Judean hills",
+   "prompt_imagem": "a tall cream limestone sanctuary with a flat roof and a gold-plated facade standing alone on a vast walled stone platform at dawn, thin smoke rising from a great stone altar in front of it, golden god rays",
    "prompt_movimento": "god rays shift slowly over the temple, the altar smoke drifts, slow aerial camera gliding forward",
    "vazia": true,
    "sem_banco": true
@@ -81,7 +81,7 @@
   },
   {
    "trecho": "Na hora, sua boca se abriu, e ele louvou a Deus. Lucas, capítulo um.",
-   "prompt_imagem": "a small first century stone village in the Judean hills at sunrise seen from high above, golden god rays bursting over the flat roofs and olive terraces, morning mist in the valleys",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs among olive terraces in the Judean hills at sunrise, golden god rays, morning mist in the valleys",
    "prompt_movimento": "god rays widen and sweep across the roofs, mist lifts from the valleys, slow aerial camera rising",
    "vazia": true,
    "sem_banco": true
@@ -95,7 +95,13 @@
   }
  ],
  "legenda": "Senhor, Tu te lembras das orações que eu já nem faço mais 🙏✨\nLucas 1:5-25; 1:57-64\nComente Amém e envie para quem está esperando uma resposta 🙏",
- "hashtags": ["#Natal", "#Zacarias", "#JoãoBatista", "#Bíblia", "#fé"],
+ "hashtags": [
+  "#Natal",
+  "#Zacarias",
+  "#JoãoBatista",
+  "#Bíblia",
+  "#fé"
+ ],
  "fontes": [
   "Lucas 1:5-25 — NVI (bibleserver.com/NVIP.ESV/Lucas1; bibliaon.com/versiculo/lucas_1_10-25): Zacarias, sacerdote do grupo de Abias, e Isabel, justos, sem filhos e de idade avançada; escolhido por sorteio para queimar incenso; o povo orava do lado de fora; o anjo à direita do altar do incenso; 'Não tenha medo, Zacarias; sua oração foi ouvida. Isabel, sua mulher, lhe dará um filho'; 'Como posso ter certeza disso? Sou velho'; 'Eu sou Gabriel'; ficará mudo até o dia em que isso acontecer; o povo admirado da demora; fazia sinais; v.25 'humilhação perante o povo'",
   "Lucas 1:57-64 — NVI: no oitavo dia, pediu uma tabuinha e escreveu 'O nome dele é João'; imediatamente sua boca se abriu e começou a falar, louvando a Deus",

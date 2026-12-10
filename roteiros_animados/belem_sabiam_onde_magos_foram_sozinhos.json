@@ -7,11 +7,11 @@
  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
  "prefixo_imagem": "cinematic photorealistic film still:",
  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
- "epoca_imagem": "Judea around 5 BC under King Herod, terraced limestone hills with olive trees and sheep pastures, small first century stone villages with flat roofs, Herod's Jerusalem with massive limestone walls and the white and gold temple, clay oil lamps, parchment scrolls, wood, wool and stone only, nothing modern",
+ "epoca_imagem": "Judea around 5 BC under King Herod, terraced limestone hills with olive trees and sheep pastures, small first century stone villages with flat roofs, massive limestone walls and a tall cream limestone sanctuary with a flat roof and a gold-plated facade standing alone on a vast walled stone platform, no domes, no towers, clay oil lamps, parchment scrolls, wood, wool and stone only, nothing modern",
  "cenas": [
   {
    "trecho": "Eles sabiam a cidade exata onde o Messias nasceria.",
-   "prompt_imagem": "a small first century stone village on a terraced hill at night seen from high above, one brilliant star in the deep blue night sky sending a beam of golden light down over the flat roofs",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a terraced hill at night, dark windows, only one clay oil lamp glowing in a doorway, one brilliant star in the deep blue sky sending a beam of golden light over the flat roofs",
    "prompt_movimento": "the star twinkles and its beam of light shimmers, faint mist drifts over the hills, slow aerial camera descending toward the village",
    "vazia": true,
    "sem_banco": true
@@ -25,14 +25,14 @@
   },
   {
    "trecho": "Não era Jerusalém, a cidade do rei e do templo.",
-   "prompt_imagem": "Herod's Jerusalem seen from high above at sunset, massive limestone city walls and the huge white and gold temple on its platform, golden god rays through clouds",
+   "prompt_imagem": "a tall cream limestone sanctuary with a flat roof and a gold-plated facade standing alone on a vast walled stone platform, massive limestone retaining walls, golden god rays through clouds at sunset",
    "prompt_movimento": "god rays shift slowly over the temple, thin smoke rises from the altar, slow aerial camera gliding forward",
    "vazia": true,
    "sem_banco": true
   },
   {
    "trecho": "Era uma vila nas colinas: Mas tu, Belém-Efrata, embora pequena entre os clãs de Judá,",
-   "prompt_imagem": "a tiny first century village of stone houses on a hilltop surrounded by terraced olive groves seen from very far away at dawn, morning haze in the valleys, soft golden light",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a hilltop surrounded by terraced olive groves seen from far away at dawn, morning haze in the valleys",
    "prompt_movimento": "morning haze drifts through the valleys, olive leaves shimmer, slow aerial camera drifting sideways",
    "vazia": true,
    "sem_banco": true
@@ -72,13 +72,13 @@
   },
   {
    "trecho": "Belém ficava a uns nove quilômetros. Mas os magos seguiram viagem sozinhos.",
-   "prompt_imagem": "a lonely dirt road winding south through moonlit terraced hills from the walls of Jerusalem toward a distant small village, three tiny distant camels on the road, a bright star ahead",
+   "prompt_imagem": "a lonely dirt road winding through moonlit terraced hills with olive trees, three tiny distant camels on the road, a bright star ahead in the night sky",
    "prompt_movimento": "the star glows, a light night wind moves the olive trees, slow aerial camera following the road",
    "vazia": false
   },
   {
    "trecho": "A estrela parou sobre o lugar onde estava o menino. Miquéias cinco, Mateus dois.",
-   "prompt_imagem": "a humble first century stone house with a wooden door at night, warm golden light glowing from inside, a brilliant star directly above it pouring a column of soft light onto the roof",
+   "prompt_imagem": "close view of one humble one-story fieldstone house with a flat mud roof and a wooden door at night, warm oil-lamp light glowing from inside, a brilliant star directly above pouring a column of soft light onto the roof",
    "prompt_movimento": "the column of starlight shimmers, the warm glow pulses gently, slow camera push in toward the door",
    "vazia": true,
    "sem_banco": true
@@ -92,7 +92,13 @@
   }
  ],
  "legenda": "Senhor, que eu não só saiba onde Tu estás, mas vá ao Teu encontro 🙏✨\nMiquéias 5:2 · Mateus 2:1-11\nComente Amém e envie para alguém neste Natal 🙏",
- "hashtags": ["#Natal", "#Belém", "#Jesus", "#Bíblia", "#fé"],
+ "hashtags": [
+  "#Natal",
+  "#Belém",
+  "#Jesus",
+  "#Bíblia",
+  "#fé"
+ ],
  "fontes": [
   "Miquéias 5:2 — NVI (dailyverses.net/pt/miqueias/5/2/nvi-pt): 'Mas tu, Belém-Efrata, embora pequena entre os clãs de Judá, de ti virá para mim aquele que será o governante sobre Israel.'",
   "Miquéias 1:1 — Miquéias profetizou nos dias de Jotão, Acaz e Ezequias, reis de Judá (séc. VIII a.C., cerca de 700 anos antes de Jesus)",

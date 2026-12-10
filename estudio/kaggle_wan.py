@@ -746,7 +746,10 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
     tx += f"Dialogue: 1,{_ts(0)},{_ts(dur)},Topo,,0,0,0,,{cfg.get('texto_topo', r['titulo']).upper()}\n"
     tx += f"Dialogue: 2,{_ts(0)},{_ts(dur)},Sig,,0,0,0,,{canal['nome'].upper()}\n"
     if not loop:
-        tx += f"Dialogue: 3,{_ts(max(0, dur - 3.5))},{_ts(dur)},Cta,,0,0,0,,{cfg.get('cta') or canal.get('cta_isca', '▶ ORAÇÃO COMPLETA NO VÍDEO ABAIXO')}\n"
+        # 10/12 (Revisor): a isca do estudo de Filemom (#455) dizia "ORAÇÃO COMPLETA" — o longo era um estudo
+        cta_padrao = {"estudo": "▶ ESTUDO COMPLETO NO VÍDEO ABAIXO", "documentario": "▶ VÍDEO COMPLETO ABAIXO",
+                      "historia": "▶ HISTÓRIA COMPLETA NO VÍDEO ABAIXO"}.get(r.get("tipo"))
+        tx += f"Dialogue: 3,{_ts(max(0, dur - 3.5))},{_ts(dur)},Cta,,0,0,0,,{cfg.get('cta') or cta_padrao or canal.get('cta_isca', '▶ ORAÇÃO COMPLETA NO VÍDEO ABAIXO')}\n"
     ass.write_text(tx, encoding="utf-8")
     musica = out / "musica.mp3"
     tem_musica = _preparar_musica(canal, musica, dur)
@@ -773,7 +776,9 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
     rot = {"titulo": f"{'Loop' if loop else 'Short isca'} · {titulo}", "titulo_youtube": f"{titulo_yt} #shorts"[:100],
            "narracao": " ".join(p["texto"] for p in pal),
            "legenda": cfg.get("legenda") or canal.get("legenda_isca", "").format(titulo=titulo) or
-                      (f"{titulo}. A oração completa para dormir está no vídeo relacionado. "
+                      (f"{titulo}. O {'estudo' if r.get('tipo') == 'estudo' else 'vídeo'} completo está no vídeo relacionado. "
+                       "Escreva Amém e inscreva-se no canal." if r.get("tipo") in ("estudo", "documentario", "historia") else
+                       f"{titulo}. A oração completa para dormir está no vídeo relacionado. "
                        "Escreva Amém e inscreva-se para orarmos juntos toda noite."),
            "hashtags": tags, "fontes": r.get("fontes", []),
            "plataformas": cfg.get("plataformas") or (["facebook"] if loop else ["youtube"])}

@@ -11,7 +11,7 @@
   "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
   "prefixo_imagem": "cinematic photorealistic film still:",
   "prefixo_video": "Cinematic slow subtle motion.",
-  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "epoca_imagem": "Judea around 900 BC, terraced limestone hills, a tall cream limestone sanctuary with a flat roof and a gold-plated facade standing alone on a vast walled stone platform, stone gates, clay oil lamps, wood, wool and stone only, nothing modern",
   "legenda": "Salmo 100 🙏 Entrai pelas portas dele com louvor, e em seus átrios com hinos.\nSalmos 100:1-5 (Almeida)\nEscreva \"Amém\" e conte nos comentários uma oração que Deus já respondeu na sua vida.",
   "hashtags": [
     "#Salmo100",
@@ -29,31 +29,31 @@
   "cenas": [
     {
       "trecho": "Este salmo era cantado na porta do templo, por quem chegava só para agradecer. No hebraico, o título dele é salmo para ação de graças. Salmo cem. Ouça com calma.",
-      "prompt_imagem": "a brilliant golden sunrise bursting over rugged hills, powerful volumetric rays of light streaming through parting clouds, untouched nature",
+      "prompt_imagem": "a massive ancient limestone gateway with heavy wooden doors wide open at sunrise, golden light pouring through onto worn stone steps",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Quem cantava estas palavras vinha subindo com uma oferta de gratidão, porque Deus tinha respondido: uma doença curada, uma viagem protegida, uma prisão que acabou, uma tempestade que passou.",
-      "prompt_imagem": "an ancient winding dirt path climbing through golden rolling hills at sunrise, soft morning mist in the valleys, untouched nature",
+      "prompt_imagem": "an ancient dirt path climbing terraced hills at sunrise toward a distant walled stone platform, a small woven basket of bread and a clay jar resting on a rock by the path",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Celebrai com júbilo ao Senhor, todos os moradores da terra. Servi ao Senhor com alegria; e apresentai-vos a ele com canto.",
-      "prompt_imagem": "a vast landscape of mountains, plains and distant sea under a radiant golden dawn sky, wide high aerial view, untouched nature",
+      "prompt_imagem": "a wide valley of terraced hills under a radiant golden dawn sky, thin columns of smoke rising from many distant fieldstone huts",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Sabei que o Senhor é Deus: foi ele, e não nós, que nos fez povo seu e ovelhas do seu pasto.",
-      "prompt_imagem": "a flock of sheep grazing peacefully on a green hillside pasture in warm golden evening light, tiny distant flock, untouched nature",
+      "prompt_imagem": "a flock of sheep grazing on a green hillside pasture with a low stone sheepfold, warm golden evening light",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Entrai pelas portas dele com louvor, e em seus átrios com hinos: louvai-o, e bendizei o seu nome. Porque o Senhor é bom, e eterna a sua misericórdia; e a sua verdade estende-se de geração a geração.",
-      "prompt_imagem": "two tall rock cliffs forming a natural gateway with brilliant golden sunlight pouring through the opening into a green valley, untouched nature",
+      "prompt_imagem": "an open ancient stone courtyard gate with tall wooden doors, golden sunlight pouring through onto a vast stone pavement and steps",
       "vazia": true,
       "animar": false
     },
@@ -65,9 +65,10 @@
     },
     {
       "trecho": "Talvez hoje você só tenha pedidos. Antes de pedir, entre pela porta como aqueles peregrinos: com um obrigado. Se você crê, escreva Amém e conte uma oração que Deus já respondeu. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
-      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunrise sky with rays of light",
+      "prompt_imagem": "a wooden door slightly open in a limestone wall at golden sunrise, warm light spilling out over the stone threshold",
       "vazia": true,
       "animar": false
     }
-  ]
+  ],
+  "fundo_video": "imagens"
 }
