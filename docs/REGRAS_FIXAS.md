@@ -123,7 +123,7 @@ A ÚLTIMA frase falada de todo Short do Antes de Nós é a promessa do canal, cu
 Até 31/12, documentário só do universo dinossauros/animais pré-históricos (são os únicos que geram minutos: 2.085, 490, 359 min). Formato que mais segurou: desmentir uma ideia que todo mundo tem ("Como os Dinossauros Realmente Eram? O Que os Filmes Erraram" — 36% de retenção).
 
 ## ARCA DE NOÉ = BARCO (Eric, 10/12)
-Nas imagens a arca saiu como casa/cabana (telhado, janelas de casa, palafitas). Todo prompt com a arca descreve um BARCO gigante: casco longo e curvo de navio, proa e popa pontudas, madeira escura com betume; "NOT a house, no cabin, no house windows, no pitched roof, no stilts". Nunca "rectangular" nem "box".
+Nas imagens a arca saiu como casa/cabana (telhado, janelas de casa, palafitas). Todo prompt com a arca descreve um BARCO gigante: casco longo e curvo de navio, proa e popa pontudas, madeira escura com betume; "NOT a house, no cabin, no house windows, no pitched roof, no stilts". Nunca "rectangular" nem "box". Também "no mast, no sails" (a reserva de CPU desenhou caravela com velas, 11/12).
 
 ## NÃO É FILME (Eric, 10/12)
 Nossos vídeos bíblicos longos são histórias narradas com imagens, não filmes. Nunca usar "Filme bíblico" em título, capa (selo) ou descrição. Use "História bíblica" ou a referência (ex.: "Gênesis 6–9").

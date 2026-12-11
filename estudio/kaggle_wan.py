@@ -181,6 +181,36 @@ def _rodar_modelscope(cenas: list, pasta: Path, etapa: str = "imagens") -> tuple
                 log("wan", f"ModelScope erro {c['nome']}: {e}")
         return False
 
+    _cpu = {}
+    _cpu_lock = __import__("threading").Lock()
+
+    def _cpu_sdxl(cena, destino, **_):
+        # 11/12: reserva SEM COTA — SDXL-Turbo na CPU do próprio runner do GitHub (~55 s por imagem, custo zero).
+        # Testado em 11/12 (ferramentas/teste_imagem_cpu.py): bem melhor que o Pollinations anônimo, que desenhava
+        # dinossauro como ave e repetia imagens. Fica antes do Pollinations.
+        if os.getenv("SEM_CPU_SDXL"):
+            return False
+        with _cpu_lock:
+            if "pipe" not in _cpu:
+                try:
+                    import torch
+                    from diffusers import AutoPipelineForText2Image
+                    torch.set_num_threads(os.cpu_count() or 4)
+                    _cpu["pipe"] = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo",
+                                                                            torch_dtype=torch.float32).to("cpu")
+                    log("wan", "reserva CPU (SDXL-Turbo) carregada")
+                except Exception as e:  # noqa: BLE001
+                    os.environ["SEM_CPU_SDXL"] = "1"
+                    log("wan", f"reserva CPU indisponível: {str(e)[-200:]}")
+                    return False
+            w, h = cena.get("largura", 768), cena.get("altura", 1344)
+            esc = 768 / max(w, h)  # SDXL-Turbo rende bem até ~768 px; o vídeo amplia depois
+            w2, h2 = max(256, int(w * esc) // 8 * 8), max(256, int(h * esc) // 8 * 8)
+            img = _cpu["pipe"](prompt=cena["prompt_imagem"], num_inference_steps=2, guidance_scale=0.0,
+                               width=w2, height=h2).images[0]
+            img.resize((w, h)).save(destino, quality=93)
+            return True
+
     def gerar_com_reserva(c):
         # 24/11: a API de imagem do ModelScope consome "Magicubes" (~200/dia grátis). Sem saldo ou com erro,
         # a imagem sai pela Cloudflare (cota diária própria) em vez de derrubar a produção.
@@ -190,7 +220,7 @@ def _rodar_modelscope(cenas: list, pasta: Path, etapa: str = "imagens") -> tuple
             from estudio.agentes import visual
             w, h = (int(x) for x in c.get("resolucao", "768x1344").split("x"))
             jpg = saida / f"{c['nome']}.jpg"
-            for nome, fonte in (("Cloudflare", visual._cloudflare), ("Pollinations", visual._pollinations)):
+            for nome, fonte in (("Cloudflare", visual._cloudflare), ("CPU SDXL-Turbo", _cpu_sdxl), ("Pollinations", visual._pollinations)):
                 try:
                     ok = fonte(cena={"prompt_imagem": c["prompt"], "largura": w, "altura": h}, destino=jpg,
                                usados=set(), canal={}, seed=int(c.get("seed", 42)))
