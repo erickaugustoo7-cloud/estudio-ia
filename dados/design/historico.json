@@ -142,6 +142,66 @@
   }
  },
  {
+  "quando": "2026-12-10T10:21+00:00",
+  "canal": "biblico",
+  "video": "p1oaE6Gc4gw",
+  "antes": {
+   "titulo": "(registro perdido — readicionado em 11/12)",
+   "views": 37
+  },
+  "novo_titulo": "Quando o Medo Vem à Noite, Diga Isto a Deus | Salmo 56",
+  "capa_texto": "",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
+ },
+ {
+  "quando": "2026-12-10T10:21+00:00",
+  "canal": "biblico",
+  "video": "lWLE2uql7mI",
+  "antes": {
+   "titulo": "(registro perdido — readicionado em 11/12)",
+   "views": 6
+  },
+  "novo_titulo": "Ansiedade Antes de Dormir? Entregue Tudo a Deus Agora | 1 Pedro 5:7",
+  "capa_texto": "",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
+ },
+ {
+  "quando": "2026-12-10T10:21+00:00",
+  "canal": "antes_de_nos",
+  "video": "IrGdzcMHq3M",
+  "antes": {
+   "titulo": "(registro perdido — readicionado em 11/12)",
+   "views": 37
+  },
+  "novo_titulo": "Os Animais Gigantes Que Nossos Ancestrais Enfrentaram | Documentário",
+  "capa_texto": "",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
+ },
+ {
+  "quando": "2026-12-10T10:21+00:00",
+  "canal": "antes_de_nos",
+  "video": "YtsFa7pcm4M",
+  "antes": {
+   "titulo": "(registro perdido — readicionado em 11/12)",
+   "views": 48
+  },
+  "novo_titulo": "Como os Primeiros Humanos Sobreviviam ao Frio Sem Roupas? | Documentário",
+  "capa_texto": "",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
+ },
+ {
   "quando": "2026-12-10T10:24+00:00",
   "canal": "antes_de_nos",
   "video": "FdcrnhjRm1s",
