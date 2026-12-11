@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-10T10:07+00:00",
+ "gerado": "2026-12-11T02:32+00:00",
  "canal": "Antes de Nós",
- "inscritos": 62,
- "views_total": 23259,
- "videos": 38,
+ "inscritos": 63,
+ "views_total": 23402,
+ "videos": 39,
  "periodo_dias": 90,
- "horas_longos": 71.7,
- "views_shorts": 21749,
- "views_longos": 1015,
+ "horas_longos": 73.9,
+ "views_shorts": 22001,
+ "views_longos": 1122,
  "por_dia": [
   [
    "2026-11-19",
@@ -130,8 +130,8 @@
   ],
   [
    "2026-12-06",
-   2250,
-   765,
+   2244,
+   764,
    9,
    3
   ],
@@ -141,18 +141,25 @@
    592,
    5,
    0
+  ],
+  [
+   "2026-12-08",
+   359,
+   208,
+   2,
+   0
   ]
  ],
  "trafego": [
   [
    "NO_LINK_OTHER",
-   19,
-   210
+   20,
+   211
   ],
   [
    "SUBSCRIBER",
-   344,
-   304
+   444,
+   408
   ],
   [
    "YT_CHANNEL",
@@ -161,18 +168,18 @@
   ],
   [
    "YT_SEARCH",
-   702,
-   387
+   716,
+   389
   ],
   [
    "RELATED_VIDEO",
-   627,
-   3739
+   631,
+   3759
   ],
   [
    "YT_OTHER_PAGE",
-   37,
-   43
+   38,
+   54
   ],
   [
    "EXT_URL",
@@ -186,13 +193,13 @@
   ],
   [
    "NOTIFICATION",
-   21,
-   8
+   23,
+   9
   ],
   [
    "SHORTS",
-   20870,
-   5427
+   21107,
+   5497
   ],
   [
    "SHORTS_CONTENT_LINKS",
@@ -202,11 +209,25 @@
  ],
  "lista": [
   {
+   "id": "1yFKdsDrlXk",
+   "titulo": "Existiu um inseto com asas de 70 centímetros #shorts",
+   "publicado": "2026-12-10T14:31",
+   "dur_s": 13,
+   "views": 976,
+   "likes": 11,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "dhoPWTT12eI",
    "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
    "publicado": "2026-12-09T19:23",
    "dur_s": 1170,
-   "views": 24,
+   "views": 34,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 0,
@@ -220,8 +241,8 @@
    "titulo": "Este dinossauro esperou 25 anos num museu para ganhar um nome",
    "publicado": "2026-12-09T14:59",
    "dur_s": 62,
-   "views": 210,
-   "likes": 8,
+   "views": 318,
+   "likes": 9,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -237,9 +258,9 @@
    "views": 81,
    "likes": 3,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 43,
+   "media_s": 57,
+   "retencao_pct": 102.7,
    "inscritos": 0,
    "shares": 0
   },
@@ -251,9 +272,9 @@
    "views": 130,
    "likes": 6,
    "coment": 0,
-   "min_assistidos": 8,
+   "min_assistidos": 9,
    "media_s": 12,
-   "retencao_pct": 91.6,
+   "retencao_pct": 88.2,
    "inscritos": 0,
    "shares": 0
   },
@@ -262,13 +283,13 @@
    "titulo": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
    "publicado": "2026-12-07T19:56",
    "dur_s": 1212,
-   "views": 188,
+   "views": 195,
    "likes": 3,
    "coment": 0,
-   "min_assistidos": 359,
-   "media_s": 439,
-   "retencao_pct": 36.2,
-   "inscritos": 1,
+   "min_assistidos": 474,
+   "media_s": 386,
+   "retencao_pct": 31.9,
+   "inscritos": 2,
    "shares": 0
   },
   {
@@ -279,9 +300,9 @@
    "views": 773,
    "likes": 11,
    "coment": 0,
-   "min_assistidos": 104,
+   "min_assistidos": 132,
    "media_s": 19,
-   "retencao_pct": 32.8,
+   "retencao_pct": 33.1,
    "inscritos": 2,
    "shares": 0
   },
@@ -290,7 +311,7 @@
    "titulo": "Dinossauros carnívoros não mordiam como você imagina",
    "publicado": "2026-12-06T20:49",
    "dur_s": 56,
-   "views": 1054,
+   "views": 1055,
    "likes": 39,
    "coment": 0,
    "min_assistidos": 283,
@@ -304,7 +325,7 @@
    "titulo": "Hipopótamos atravessaram o mar até Madagascar",
    "publicado": "2026-12-06T14:58",
    "dur_s": 49,
-   "views": 1069,
+   "views": 1070,
    "likes": 31,
    "coment": 0,
    "min_assistidos": 188,
@@ -318,12 +339,12 @@
    "titulo": "Antes dos dinossauros, a Terra quase perdeu toda a vida #shorts",
    "publicado": "2026-12-05T20:49",
    "dur_s": 17,
-   "views": 1235,
+   "views": 1236,
    "likes": 13,
    "coment": 0,
    "min_assistidos": 126,
    "media_s": 14,
-   "retencao_pct": 87.6,
+   "retencao_pct": 87.2,
    "inscritos": 3,
    "shares": 0
   },
@@ -332,7 +353,7 @@
    "titulo": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
    "publicado": "2026-12-05T19:21",
    "dur_s": 1161,
-   "views": 82,
+   "views": 83,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 259,
@@ -346,8 +367,8 @@
    "titulo": "Quase 100 machados de pedra escondidos no deserto do Kalahari",
    "publicado": "2026-12-04T19:29",
    "dur_s": 60,
-   "views": 1095,
-   "likes": 34,
+   "views": 1100,
+   "likes": 35,
    "coment": 0,
    "min_assistidos": 781,
    "media_s": 65,
@@ -360,7 +381,7 @@
    "titulo": "Um anfíbio de 6 metros caçava antes dos dinossauros",
    "publicado": "2026-12-04T15:00",
    "dur_s": 64,
-   "views": 1016,
+   "views": 1017,
    "likes": 21,
    "coment": 0,
    "min_assistidos": 224,
@@ -388,7 +409,7 @@
    "titulo": "O Predador Mais Forte da História Não Foi o T-Rex | Documentário",
    "publicado": "2026-12-03T19:22",
    "dur_s": 1111,
-   "views": 79,
+   "views": 80,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 174,
@@ -402,7 +423,7 @@
    "titulo": "Um caçador de 227 milhões de anos foi achado em Portugal",
    "publicado": "2026-12-03T14:59",
    "dur_s": 65,
-   "views": 1042,
+   "views": 1044,
    "likes": 23,
    "coment": 0,
    "min_assistidos": 396,
@@ -416,7 +437,7 @@
    "titulo": "Os Dinossauros do Brasil: O Que Viveu Aqui Antes de Nós | Documentário",
    "publicado": "2026-12-02T09:25",
    "dur_s": 1086,
-   "views": 131,
+   "views": 132,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 490,
@@ -458,7 +479,7 @@
    "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
    "publicado": "2026-11-29T20:49",
    "dur_s": 62,
-   "views": 530,
+   "views": 533,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 131,
@@ -500,12 +521,12 @@
    "titulo": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
    "publicado": "2026-11-28T19:22",
    "dur_s": 1165,
-   "views": 506,
+   "views": 507,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 2085,
-   "media_s": 372,
-   "retencao_pct": 32,
+   "min_assistidos": 2086,
+   "media_s": 370,
+   "retencao_pct": 31.8,
    "inscritos": 3,
    "shares": 2
   },
@@ -528,7 +549,7 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 942,
+   "views": 949,
    "likes": 20,
    "coment": 0,
    "min_assistidos": 361,
@@ -570,7 +591,7 @@
    "titulo": "Qual Foi a Primeira Cidade do Mundo? A Resposta Surpreende | Documentário",
    "publicado": "2026-11-26T18:04",
    "dur_s": 1134,
-   "views": 61,
+   "views": 62,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 359,
@@ -603,7 +624,7 @@
    "coment": 2,
    "min_assistidos": 451,
    "media_s": 32,
-   "retencao_pct": 52.2,
+   "retencao_pct": 52.1,
    "inscritos": 10,
    "shares": 0
   },
@@ -623,15 +644,15 @@
   },
   {
    "id": "IrGdzcMHq3M",
-   "titulo": "Os Animais Gigantes Que Viveram Com os Primeiros Humanos | Documentário",
+   "titulo": "Os Animais Gigantes Que Nossos Ancestrais Enfrentaram | Documentário",
    "publicado": "2026-11-24T23:33",
    "dur_s": 1126,
-   "views": 35,
+   "views": 37,
    "likes": 3,
    "coment": 2,
-   "min_assistidos": 198,
-   "media_s": 560,
-   "retencao_pct": 49.8,
+   "min_assistidos": 218,
+   "media_s": 562,
+   "retencao_pct": 50.0,
    "inscritos": 1,
    "shares": 0
   },
@@ -679,7 +700,7 @@
   },
   {
    "id": "FdcrnhjRm1s",
-   "titulo": "Como Ergueram 2 Milhões de Blocos Sem Nenhuma Máquina? | Documentário",
+   "titulo": "2 Milhões de Blocos Sem Máquinas: Como Ergueram a Grande Pirâmide | Documentário",
    "publicado": "2026-11-23T20:42",
    "dur_s": 1192,
    "views": 25,
@@ -721,10 +742,10 @@
   },
   {
    "id": "YtsFa7pcm4M",
-   "titulo": "Como os Humanos Sobreviveram Antes de Inventar as Roupas? | Documentário",
+   "titulo": "Como os Primeiros Humanos Sobreviviam ao Frio Sem Roupas? | Documentário",
    "publicado": "2026-11-19T10:09",
    "dur_s": 1205,
-   "views": 47,
+   "views": 48,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 232,
