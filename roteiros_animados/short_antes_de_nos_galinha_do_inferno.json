@@ -1,0 +1,117 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Existiu uma \"galinha do inferno\" — e ela comia frutas",
+  "gancho_tela": "EXISTIU UMA \"GALINHA DO INFERNO\" QUE COMIA FRUTAS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 67 million years ago, western North America: humid lowland forest with ferns, magnolia trees and slow muddy rivers; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Existiu uma \"galinha do inferno\". E ela comia frutas.",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, standing on two strong legs with the body held horizontal and a long stiff bony tail sticking straight out behind, two long arms ending in three long hooked claws, long slender neck, small head with a short tall toothless beak like a parrot's and a low rounded bony crest on top, body covered in short shaggy dark brown and rust feathers like an emu, no wings, holding a round red fruit in its beak, among ferns under a magnolia tree, side view, close-up, warm morning light",
+      "vazia": false,
+      "animar": true,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ela viveu no fim da era dos dinossauros, no mesmo lugar do Tiranossauro.",
+      "prompt_imagem": "mounted fossil skeleton of Tyrannosaurus rex in a museum hall, huge skull with big teeth, side view",
+      "acervo": "Tyrannosaurus rex skeleton",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Em 2011, um colecionador achou o esqueleto dela em Montana, nos Estados Unidos.",
+      "prompt_imagem": "eroded grey and tan badlands hills of Hell Creek in eastern Montana, layered bare clay slopes, dry grass, blue sky, present day, wide landscape",
+      "acervo": "Hell Creek Formation badlands Montana",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Era do tamanho de um peru, uns doze quilos, com bico e nenhum dente.",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, walking on two strong legs with the body held horizontal and a long stiff bony tail straight out behind, two long arms ending in three long hooked claws, long slender neck, short tall toothless beak like a parrot's, low rounded bony crest, body covered in short shaggy dark brown feathers like an emu, no wings, walking along a muddy riverbank among ferns, full body, side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O nome científico é Infernogallus: a galinha de Hell Creek, o \"riacho do inferno\".",
+      "prompt_imagem": "mounted fossil skeleton of a caenagnathid oviraptorosaur dinosaur, Anzu wyliei, toothless beaked skull with a tall crest, long neck, long arms with claws, long tail, museum",
+      "acervo": "Anzu wyliei skeleton",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Por mais de cem anos, ninguém sabia como era o crânio desses bichos.",
+      "prompt_imagem": "close-up of the fossil skull of a caenagnathid oviraptorosaur dinosaur, Anzu, short toothless beak and tall bony crest, museum",
+      "acervo": "Anzu wyliei skull",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Agora, tomografias mostraram algo raro: a mandíbula deslizava para frente e para trás.",
+      "prompt_imagem": "extreme close-up of the head of a small dinosaur in profile, short tall toothless beak like a parrot's, sharp yellow eye, low rounded bony crest, short dark brown feathers on the head and neck, no teeth, beak slightly open, ferns blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Como a de um papagaio que come frutas.",
+      "prompt_imagem": "Pesquet's parrot, vulturine parrot with black and red plumage, perched on a branch eating a fig, close-up",
+      "acervo": "Pesquet's parrot",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ela amassava frutas de caroço e raspava a polpa da semente com a língua.",
+      "prompt_imagem": "close-up of the toothless parrot-like beak of a small brown-feathered dinosaur mashing a soft round purple fruit with a big seed, juice dripping, ferns behind, side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Segundo o estudo, é a primeira prova de um dinossauro feito para comer frutas.",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, body held horizontal, long stiff bony tail straight out behind, two long arms with three hooked claws reaching up to pull a branch heavy with round red fruits, short tall toothless beak like a parrot's, short shaggy dark brown feathers like an emu, no wings, under a magnolia tree, full body, side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Enquanto o Tiranossauro caçava, a galinha do inferno comia frutas.",
+      "prompt_imagem": "wide view of a humid prehistoric forest clearing: in the foreground one small turkey-sized beaked dinosaur with a long bony tail and short brown feathers eating fruit on the ground, far in the background between the trees one huge dark Tyrannosaurus rex walking, partly hidden by mist, body horizontal, side view, morning mist",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O último documentário está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, body held horizontal, long stiff bony tail straight out behind, two long arms with three hooked claws, short tall toothless beak like a parrot's, low rounded crest, short shaggy dark brown feathers like an emu, no wings, standing on a mossy log at sunrise, side view, the whole animal visible, warm golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Infernogallus jamesi, apelidado de \"galinha do inferno\", é um oviraptorossauro (família Caenagnathidae) do fim do Cretáceo, da Formação Hell Creek (Montana, Dakotas e Wyoming), onde viveu no mesmo ambiente do T. rex e do Triceratops. Pesava cerca de 12 kg, do tamanho de um peru, e tinha bico sem dentes. O esqueleto principal foi achado em 2011 no leste de Montana e está no Royal Ontario Museum (Toronto); outros quatro esqueletos parciais vieram de Montana, Dakota do Norte e Dakota do Sul. Tomografias mostraram que a mandíbula deslizava para frente e para trás, como a de papagaios que comem frutas; segundo os autores, ele amassava frutas de caroço para tirar a polpa da semente, e não há pedras de moer no estômago. O estudo (Funston et al., Nature Communications, 2026) apresenta a primeira evidência de um dinossauro não avião com adaptações especializadas para comer frutas. O papel desses animais na expansão das plantas com fruto ainda é incerto.\n\nVocê imaginava um dinossauro comendo frutas? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#préhistória",
+    "#tiranossauro",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Science News (13/11/2026) — 'hell chicken', oviraptorossauro, ~12 kg, mandíbula para frente e para trás, raspava a polpa de sementes grandes com a língua; achado em 2011 no leste de Montana + 4 esqueletos parciais; 'primeira evidência' de adaptação a frutas em dinossauro não avião; Funston et al., Nature Communications, doi 10.1038/s41467-026-78343-w: https://www.sciencenews.org/article/hell-chicken-dinosaur-terror-fruit-eat",
+    "Stony Brook University via Newswise (27/10/2026) — Hell Creek, convivia com T. rex e Triceratops; ~12 kg; tomografias; comparação com o papagaio Psittrichas; 'por mais de 100 anos não sabíamos como eram os crânios'; exposto no Royal Ontario Museum: https://www.newswise.com/articles/dinosaur-discovery-reveals-a-specialized-fruit-eater",
+    "Popular Science (28/10/2026) — 72–66 milhões de anos; frutas de caroço; ausência de gastrólitos; incerteza sobre o papel na evolução das plantas: https://www.popsci.com/science/hell-chicken-dinosaur/",
+    "NBC Montana (10/12/2026) — Infernogallus jamesi, crânio quase completo achado em julho de 2011 no nordeste do condado de Garfield, Montana: https://nbcmontana.com/news/local/dinosaur-discovered-in-montana-reveals-evidence-of-specialized-fruit-eating-species"
+  ]
+}
