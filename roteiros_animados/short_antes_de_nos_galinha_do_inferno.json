@@ -17,10 +17,10 @@
   "cenas": [
     {
       "trecho": "Existiu uma \"galinha do inferno\". E ela comia frutas.",
-      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, standing on two strong legs with the body held horizontal and a long stiff bony tail sticking straight out behind, two long arms ending in three long hooked claws, long slender neck, small head with a short tall toothless beak like a parrot's and a low rounded bony crest on top, body covered in short shaggy dark brown and rust feathers like an emu, no wings, holding a round red fruit in its beak, among ferns under a magnolia tree, side view, close-up, warm morning light",
-      "vazia": false,
-      "animar": true,
-      "reconstituicao": true
+      "prompt_imagem": "life restoration of the oviraptorosaur dinosaur Anzu wyliei, feathered body, long tail, clawed arms, toothless beak with tall crest",
+      "acervo": "Anzu wyliei restoration",
+      "vazia": true,
+      "animar": false
     },
     {
       "trecho": "Ela viveu no fim da era dos dinossauros, no mesmo lugar do Tiranossauro.",
@@ -38,7 +38,7 @@
     },
     {
       "trecho": "Era do tamanho de um peru, uns doze quilos, com bico e nenhum dente.",
-      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, walking on two strong legs with the body held horizontal and a long stiff bony tail straight out behind, two long arms ending in three long hooked claws, long slender neck, short tall toothless beak like a parrot's, low rounded bony crest, body covered in short shaggy dark brown feathers like an emu, no wings, walking along a muddy riverbank among ferns, full body, side view",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, walking on two strong legs with the body held horizontal and a long stiff bony tail straight out behind, two long arms ending in three long hooked claws, long slender neck, short tall toothless beak like a parrot's, low rounded bony crest, body covered in short shaggy dark brown feathers like an emu, no wings, walking along a muddy riverbank among ferns, full body, side view, standing on the ground on scaly reptilian legs, clearly a dinosaur and NOT a modern bird, not perched on a branch, no flight wings, long reptile tail and clawed hands visible",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -59,7 +59,7 @@
     },
     {
       "trecho": "Agora, tomografias mostraram algo raro: a mandíbula deslizava para frente e para trás.",
-      "prompt_imagem": "extreme close-up of the head of a small dinosaur in profile, short tall toothless beak like a parrot's, sharp yellow eye, low rounded bony crest, short dark brown feathers on the head and neck, no teeth, beak slightly open, ferns blurred behind",
+      "prompt_imagem": "side view of the head and long neck of a small feathered oviraptorosaur dinosaur like Anzu, tall bony crest on the head, short tall toothless beak, reptilian eye, not a modern bird, ferns behind",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -73,28 +73,28 @@
     },
     {
       "trecho": "Ela amassava frutas de caroço e raspava a polpa da semente com a língua.",
-      "prompt_imagem": "close-up of the toothless parrot-like beak of a small brown-feathered dinosaur mashing a soft round purple fruit with a big seed, juice dripping, ferns behind, side view",
+      "prompt_imagem": "a small brown-feathered oviraptorosaur dinosaur like Anzu standing on the ground on scaly legs, holding a soft purple fruit in its clawed hands and biting it with its toothless crested beak, juice dripping, long reptile tail visible, NOT a modern bird, not perched, ferns behind, side view",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Segundo o estudo, é a primeira prova de um dinossauro feito para comer frutas.",
-      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, body held horizontal, long stiff bony tail straight out behind, two long arms with three hooked claws reaching up to pull a branch heavy with round red fruits, short tall toothless beak like a parrot's, short shaggy dark brown feathers like an emu, no wings, under a magnolia tree, full body, side view",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, body held horizontal, long stiff bony tail straight out behind, two long arms with three hooked claws reaching up to pull a branch heavy with round red fruits, short tall toothless beak like a parrot's, short shaggy dark brown feathers like an emu, no wings, under a magnolia tree, full body, side view, standing on the ground on scaly reptilian legs, clearly a dinosaur and NOT a modern bird, not perched on a branch, no flight wings, long reptile tail and clawed hands visible",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Enquanto o Tiranossauro caçava, a galinha do inferno comia frutas.",
-      "prompt_imagem": "wide view of a humid prehistoric forest clearing: in the foreground one small turkey-sized beaked dinosaur with a long bony tail and short brown feathers eating fruit on the ground, far in the background between the trees one huge dark Tyrannosaurus rex walking, partly hidden by mist, body horizontal, side view, morning mist",
+      "prompt_imagem": "wide view of a humid prehistoric forest clearing: in the foreground one small turkey-sized beaked dinosaur with a long bony tail and short brown feathers eating fruit on the ground, far in the background between the trees one huge dark Tyrannosaurus rex walking, partly hidden by mist, body horizontal, side view, morning mist, standing on the ground on scaly reptilian legs, clearly a dinosaur and NOT a modern bird, not perched on a branch, no flight wings, long reptile tail and clawed hands visible",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "O último documentário está no canal. Se inscreva: todo dia um segredo da pré-história.",
-      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, body held horizontal, long stiff bony tail straight out behind, two long arms with three hooked claws, short tall toothless beak like a parrot's, low rounded crest, short shaggy dark brown feathers like an emu, no wings, standing on a mossy log at sunrise, side view, the whole animal visible, warm golden light",
+      "prompt_imagem": "one single small dinosaur with ONE head, the size of a turkey, body held horizontal, long stiff bony tail straight out behind, two long arms with three hooked claws, short tall toothless beak like a parrot's, low rounded crest, short shaggy dark brown feathers like an emu, no wings, standing on a mossy log at sunrise, side view, the whole animal visible, warm golden light, standing on the ground on scaly reptilian legs, clearly a dinosaur and NOT a modern bird, not perched on a branch, no flight wings, long reptile tail and clawed hands visible",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
