@@ -1,2 +1,3 @@
 redisparar amanhã: roteiros_animados/salmo_116_narrado.json
 redisparar amanhã: roteiros_animados/cesar_decreto_profecia_belem.json (só depois de renovar o token do Kaggle — login falhou em 11/12)
+redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado #482/#483 em 11/12, ModelScope sem saldo; já corrigido)

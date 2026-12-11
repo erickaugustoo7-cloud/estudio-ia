@@ -22,7 +22,7 @@
  "capa_prompt": "cinematic documentary image of Majungasaurus, a large two-legged predatory dinosaur with a short deep skull covered in rough wrinkled skin, a single small bony bump on top of the head, tiny arms, thick muscular legs and a long stiff tail, scaly grey-brown skin, roaring with open jaws full of curved teeth, standing on the right side of the frame on a dry red riverbank in Madagascar at golden hour, the left half of the frame dark and empty for text, realistic, 16:9, no text",
  "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
  "prefixo_imagem": "documentary photo:",
- "epoca_imagem": "prehistoric Madagascar island, dry forests, red earth, rivers, floodplains and coasts in warm natural light, untouched ancient natural world only, no text, no watermark",
+ "epoca_imagem": "prehistoric Madagascar island, dry forests, red earth, rivers, floodplains and coasts in warm natural light, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people, no text, no watermark",
  "epoca_curta": "prehistoric Madagascar",
  "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
  "legenda": "Antes dos lêmures, Madagascar teve um dinossauro canibal. Neste documentário: o Majungasaurus e as marcas de mordida da própria espécie (Rogers, Krause e Curry Rogers, Nature, 2003); o Beelzebufo, o \"sapo do inferno\" (PNAS, 2008; revisto na PLoS One, 2014); o Simosuchus, crocodiliforme que provavelmente comia plantas (SVP Memoir 10, 2010); o Masiakasaurus knopfleri, batizado em homenagem a Mark Knopfler (Nature, 2001); o bebê de Rapetosaurus que nasceu independente e morreu de fome (Science, 2016); a Vorombe titan, maior ave já registrada (Royal Society Open Science, 2018); os lêmures gigantes como o Archaeoindris; os primeiros humanos na ilha (Science Advances, 2018). E, no fim, o que realmente derrubou os gigantes: carvão de queimadas, gado zebu e a virada para o pastoreio há cerca de mil anos (Hixon et al., Scientific Reports, 2022; Godfrey et al., Journal of Human Evolution, 2019; Godfrey e Burns, Cambridge Prisms: Extinction, 2025).\n\nSe você pudesse ver de perto um só animal da Madagascar pré-histórica, qual seria? Escreva nos comentários.",
@@ -75,7 +75,7 @@
  "cenas": [
   {
    "trecho": "Em Madagascar, viveu um dinossauro que comia a própria espécie. Quando a maioria das pessoas pensa em Madagascar, imagina lêmures, baobás e bichos pequenos e simpáticos.",
-   "prompt_imagem": "Majungasaurus, a large two-legged predatory dinosaur filling the frame, short deep skull with rough wrinkled skin and a single small bony bump on top of the head, tiny arms, thick muscular legs, body held horizontal with a long stiff tail, scaly grey-brown skin, roaring on a dry riverbank, documentary reconstruction",
+   "prompt_imagem": "one single Majungasaurus, a large two-legged predatory dinosaur with ONE head, short deep skull with rough wrinkled skin and a single small bony bump on top of the head, tiny arms, thick muscular legs, body held horizontal with a long stiff tail, scaly grey-brown skin, roaring on an empty wild dry riverbank with only dry trees behind it, documentary reconstruction",
    "vazia": false,
    "animar": false
   },
@@ -93,7 +93,7 @@
   },
   {
    "trecho": "Mas, antes, vamos voltar setenta milhões de anos. Naquela época, essa mesma terra tinha um caçador de cabeça com chifre que deixava marcas de dente nos ossos dos próprios parentes.",
-   "prompt_imagem": "Majungasaurus predatory dinosaur filling the frame, head lowered, sniffing the bones of a dead dinosaur on cracked dry mud, documentary reconstruction",
+   "prompt_imagem": "one single Majungasaurus predatory dinosaur filling the frame, head lowered, sniffing the bones of a dead dinosaur on cracked dry mud, empty wild floodplain with only dry trees behind it, documentary reconstruction",
    "vazia": false,
    "animar": false
   },
@@ -136,13 +136,13 @@
   },
   {
    "trecho": "O que eles encontraram, ano após ano, foi um ecossistema inteiro do fim da era dos dinossauros, com uns setenta milhões de anos. Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
-   "prompt_imagem": "exposed white and red sedimentary rock layers in an eroded hillside with fossil bones weathering out of the ground, close up, natural light",
+   "prompt_imagem": "exposed white and red sedimentary rock layers in an eroded wild hillside with large dinosaur fossil bones weathering out of the ground, outdoors, no skulls, no museum, close up, natural light",
    "vazia": false,
    "animar": false
   },
   {
    "trecho": "O maior predador daquele mundo se chama Majungasaurus. O nome vem de Majunga, antigo nome da região de Mahajanga, onde os fósseis aparecem. Ele andava sobre duas pernas fortes, tinha braços minúsculos, quase inúteis, e uma cauda longa que equilibrava o corpo.",
-   "prompt_imagem": "Majungasaurus, a large two-legged predatory dinosaur filling the frame, short deep skull covered in rough wrinkled skin with a single small bony bump on top of the head, tiny arms, thick legs, long stiff tail, walking across a dry floodplain, documentary reconstruction",
+   "prompt_imagem": "one single Majungasaurus, a large two-legged predatory dinosaur filling the frame, short deep skull covered in rough wrinkled skin with a single small bony bump on top of the head, tiny arms, thick legs, long stiff tail, walking across an empty wild dry floodplain with only dry trees behind it, documentary reconstruction",
    "vazia": false,
    "animar": false
   },
@@ -298,7 +298,7 @@
   },
   {
    "trecho": "Mas ele não tinha nada do crocodilo que você imagina. Tinha uns sessenta centímetros de comprimento, um corpo curto e gordinho, coberto por uma armadura de placas de osso.",
-   "prompt_imagem": "Simosuchus walking on short legs through a dry semi-arid landscape with sparse plants, Late Cretaceous, documentary reconstruction",
+   "prompt_imagem": "Simosuchus, a small prehistoric crocodile relative about as long as a bicycle, very short blunt rounded snout, short stubby tail, low wide body completely covered in rows of bony armor plates like a crocodile's back, walking on short sprawling legs through a dry semi-arid landscape with sparse plants, Late Cretaceous, documentary reconstruction",
    "vazia": false,
    "animar": false
   },
