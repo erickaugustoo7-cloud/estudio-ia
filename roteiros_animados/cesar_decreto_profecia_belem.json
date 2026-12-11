@@ -1,0 +1,113 @@
+{
+ "titulo": "O imperador de Roma cumpriu uma profecia sem saber",
+ "gancho_tela": "Roma cumpriu uma profecia sem saber",
+ "referencia": "Lucas 2:1-5",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "fundo_video": "imagens",
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the Roman Empire around 6 BC under Caesar Augustus: marble temples of imperial Rome and the terraced limestone hills of Galilee and Judea with olive trees, dusty footpaths, stone, wood, clay and wool only, nothing modern",
+ "cenas": [
+  {
+   "trecho": "O homem mais poderoso do mundo cumpriu uma profecia sem saber.",
+   "prompt_imagem": "a rolled parchment scroll sealed with a blob of red wax lying on a polished marble table in a vast Roman marble hall with tall columns, a dramatic shaft of golden light falling on the scroll, glowing dust in the air",
+   "prompt_movimento": "the shaft of light brightens slowly, glowing dust swirls around the scroll, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Em Roma, César Augusto publicou um decreto: recensear todo o império.",
+   "prompt_imagem": "ancient imperial Rome seen from high above at dawn, white marble temples with columns and red terracotta tile roofs, a wide stone forum, morning mist and golden god rays",
+   "prompt_movimento": "golden light spreads over the marble temples, mist drifts slowly, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O censo servia para cobrar impostos. Cada um ia à sua cidade.",
+   "prompt_imagem": "a pile of small bronze Roman coins on a rough wooden table beside a closed wooden wax tablet and a bronze stylus, warm light from a small stone window",
+   "prompt_movimento": "warm light glints on the coins, dust floats in the window beam, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Bem longe de Roma, na pequena Nazaré, Maria esperava um filho.",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a rocky Galilean hillside at dusk, olive trees around them, a soft beam of golden light falling on one small courtyard",
+   "prompt_movimento": "the beam of light glows softly, olive leaves stir in the evening wind, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "José pertencia à casa de Davi. E a cidade de Davi era Belém.",
+   "prompt_imagem": "a small hill village of one-story rough fieldstone huts with flat mud roofs on a terraced limestone ridge in the Judean hills, stone sheep pens and olive groves below, warm afternoon light",
+   "prompt_movimento": "warm light moves across the ridge, sheep pen dust drifts, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Uns cento e trinta quilômetros, dias de caminhada, com Maria grávida.",
+   "prompt_imagem": "a long dusty footpath winding south through terraced hills and olive trees seen from high above, two tiny distant travelers walking far away on the path, long golden evening shadows",
+   "prompt_movimento": "dust drifts along the path, olive leaves stir, long shadows stretch, slow aerial camera gliding forward",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Setecentos anos antes, Miqueias escreveu: de ti, Belém, virá o governante de Israel.",
+   "prompt_imagem": "an old rolled parchment scroll tied with a leather cord resting on a rough stone ledge in a dark stone room, a single shaft of pale light falling on it, glowing dust",
+   "prompt_movimento": "the shaft of light slowly brightens on the scroll, dust drifts in the beam, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Para Roma, era só um censo. Mas levou Maria até Belém.",
+   "prompt_imagem": "a straight ancient Roman road paved with large worn stones running through barren hills toward a tiny distant hill village at sunset, golden god rays breaking through clouds",
+   "prompt_movimento": "god rays sweep slowly over the road, clouds drift, slow aerial camera gliding toward the distant village",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O detalhe: numa inscrição da época, Augusto era chamado deus e salvador.",
+   "prompt_imagem": "a tall weathered white marble stele standing among the ruins of a Greek temple with Ionic columns on a hillside, harsh golden sunlight and long shadows, dust in the air",
+   "prompt_movimento": "sunlight shifts slowly across the marble, dust floats, slow camera tilting upward along the stele",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E o aniversário dele era chamado de começo das boas notícias para o mundo.",
+   "prompt_imagem": "a golden laurel wreath resting on a white marble pedestal in an empty Roman temple hall with tall columns, cold light falling from a high opening in the roof",
+   "prompt_movimento": "the cold light beam shifts slowly, dust drifts around the laurel wreath, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Por causa do decreto dele, o verdadeiro Salvador nasceu em Belém. Lucas, capítulo dois.",
+   "prompt_imagem": "a small rock cave used as a stable on a Judean hillside at night, a rough wooden manger filled with straw inside, warm glow of a clay oil lamp, a brilliant star shining in the deep blue sky above",
+   "prompt_movimento": "the lamp light flickers warmly in the cave, the star twinkles, slow camera push in toward the manger",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O homem mais poderoso do mundo assinou o decreto. Quem escreveu a história foi Deus.",
+   "prompt_imagem": "a tiny hill village of stone huts under an immense starry night sky seen from high above, one brilliant beam of heavenly light falling from the stars onto a small cave on the hillside",
+   "prompt_movimento": "the beam of light glows and widens, stars twinkle, slow aerial camera rising upward toward the sky",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, a minha história está nas Tuas mãos, mesmo quando outros decidem por mim 🙏✨\nLucas 2:1-5 · Miqueias 5:2\nComente Amém e envie para quem está esperando o Natal 🙏",
+ "hashtags": [
+  "#Natal",
+  "#Belém",
+  "#CésarAugusto",
+  "#Profecia",
+  "#Bíblia"
+ ],
+ "fontes": [
+  "Lucas 2:1-5 — NVI (bibliaon.com/versiculo/lucas_2_1-5): 'Naqueles dias, César Augusto publicou um decreto ordenando o recenseamento de todo o império romano'; 'E todos iam para a sua cidade natal, a fim de alistar-se'; 'José também foi da cidade de Nazaré da Galileia para a Judeia, para Belém, cidade de Davi, porque pertencia à casa e à linhagem de Davi'; 'com Maria, que lhe estava prometida em casamento e esperava um filho'",
+  "Miqueias 5:2 — NVI: 'Mas tu, Belém-Efrata, embora pequena entre os clãs de Judá, de ti virá para mim aquele que será o governante sobre Israel' (profeta do séc. VIII a.C., ~700 anos antes)",
+  "Inscrição do calendário de Priene (9 a.C.), en.wikipedia.org/wiki/Priene_calendar_inscription: Augusto enviado 'as a savior'; 'the birthday of the god Augustus was the beginning of the good tidings [euangelion] for the world'",
+  "Distância Nazaré–Belém: cerca de 80 milhas (~130 km), 4 a 10 dias de caminhada — aleteia.org/2017/01/24/biblical-travel-how-far-to-where-and-what-about-the-donkey",
+  "O censo romano servia de base para a cobrança de impostos (tributo provincial)"
+ ]
+}
