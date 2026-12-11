@@ -98,3 +98,4 @@ Se um problema registrado voltar, a correção anterior não bastou.
 - Teste isolado (teste-imagem-cpu.yml): SDXL-Turbo na CPU, ~55 s por imagem, qualidade melhor que o Pollinations anônimo (erra velas na arca e luzes modernas).
 - DESLIGADA no mesmo dia: os termos do GitHub Actions vetam atividade sem relação com o software do repositório. Gerar imagens em massa ali repete o padrão que provavelmente levou ao banimento do Kaggle. Não religar sem decisão do Eric.
 - A produção de teste (Durupinar, 16:17Z) terminou em 17 min sem usar a reserva: o ModelScope/Cloudflare atenderam.
+| Prévias de capa do Designer (11/12) borradas e em close cortado (Salmo 91, Salmo 23, Primeira cidade) | os dois | ModelScope sem saldo + cota diária da Cloudflare esgotada → caiu no Pollinations | prévias reprovadas, nada aplicado; nova rodada às 00h10 UTC com a cota renovada | observação |
