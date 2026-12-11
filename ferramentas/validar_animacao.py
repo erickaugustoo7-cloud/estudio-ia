@@ -173,6 +173,11 @@ for i, c in enumerate(cenas, 1):
         erros.append(f"cena {i}: pessoa como assunto da imagem → conte pela cena/objeto ({re.search(PESSOAS, sem_neg).group(0)})")
     if not novela and r.get("canal") != "e_se" and re.search(MODERNO, re.sub(r"\bno [a-z ]+", "", p)):
         erros.append(f"cena {i}: objeto moderno no prompt")
+    # 11/12 (Revisor, #481 César/Belém): "warm glow of a clay oil lamp" virou luminária suspensa com bulbo de vidro;
+    # a revisão recusou todas as opções e a cena do nascimento saiu com a imagem da cena anterior (coroa de louros).
+    if re.search(r"\blamps?\b|\blanterns?\b", sem_neg) and "saucer" not in sem_neg:
+        erros.append(f"cena {i}: lamparina vira luminária moderna → tire a luz de lamparina ou use "
+                     "'a small open clay saucer lamp with one bare flame, no glass' sobre a mesa/chão")
     m = (c.get("prompt_movimento") or "").lower()
     if not novela and re.search(r"\b(turns?|walks?|raises?|bows?|looks? at|kneel|stands? up|sits? down)\b", m):
         erros.append(f"cena {i}: movimento de pessoa no prompt_movimento")
