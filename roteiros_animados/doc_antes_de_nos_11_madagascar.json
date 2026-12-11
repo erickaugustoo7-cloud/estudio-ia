@@ -1,0 +1,646 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Madagascar Antes dos Lêmures",
+ "titulo_youtube": "Madagascar Antes dos Lêmures: o Dinossauro Canibal e os Gigantes que a Ilha Perdeu | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "DINOSSAURO",
+  "*CANIBAL"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of Majungasaurus, a large two-legged predatory dinosaur with a short deep skull covered in rough wrinkled skin, a single small bony bump on top of the head, tiny arms, thick muscular legs and a long stiff tail, scaly grey-brown skin, roaring with open jaws full of curved teeth, standing on the right side of the frame on a dry red riverbank in Madagascar at golden hour, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "prehistoric Madagascar island, dry forests, red earth, rivers, floodplains and coasts in warm natural light, untouched ancient natural world only, no text, no watermark",
+ "epoca_curta": "prehistoric Madagascar",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Antes dos lêmures, Madagascar teve um dinossauro canibal. Neste documentário: o Majungasaurus e as marcas de mordida da própria espécie (Rogers, Krause e Curry Rogers, Nature, 2003); o Beelzebufo, o \"sapo do inferno\" (PNAS, 2008; revisto na PLoS One, 2014); o Simosuchus, crocodiliforme que provavelmente comia plantas (SVP Memoir 10, 2010); o Masiakasaurus knopfleri, batizado em homenagem a Mark Knopfler (Nature, 2001); o bebê de Rapetosaurus que nasceu independente e morreu de fome (Science, 2016); a Vorombe titan, maior ave já registrada (Royal Society Open Science, 2018); os lêmures gigantes como o Archaeoindris; os primeiros humanos na ilha (Science Advances, 2018). E, no fim, o que realmente derrubou os gigantes: carvão de queimadas, gado zebu e a virada para o pastoreio há cerca de mil anos (Hixon et al., Scientific Reports, 2022; Godfrey et al., Journal of Human Evolution, 2019; Godfrey e Burns, Cambridge Prisms: Extinction, 2025).\n\nSe você pudesse ver de perto um só animal da Madagascar pré-histórica, qual seria? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#madagascar",
+  "#préhistória",
+  "#paleontologia",
+  "#documentário",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "ScienceDaily (03/04/2003) — Rogers, Krause & Curry Rogers, Nature: primeira evidência clara de canibalismo em dinossauros; marcas que batem com o espaçamento dos dentes e das serrilhas; 'não sabemos se matou ou se aproveitou os restos'; clima semiárido e sazonal: https://www.sciencedaily.com/releases/2003/04/030403073456.htm",
+  "Science News — sulcos de ~0,48 mm vs serrilhas de ~0,5 mm em 10 dentes; mordidas com 10–17 mm entre si; mais de 20 casos; Masiakasaurus e dois crocodilos descartados: https://www.sciencenews.org/article/family-meal-cannibal-dinosaur-known-its-bones",
+  "NC State (2013) — Cretaceous Cold Case No. 4, leitos de ossos escavados desde 1995: https://news.ncsu.edu/2013/06/tp-ccc4",
+  "LiveScience/NSF — Majungasaurus ~21 pés (~6,5 m) e cabeça com calombo; Masiakasaurus, Rapetosaurus, Simosuchus, Majungasuchus 'boca de hipopótamo'; expedições desde 1993; Madagascar isolada há ~85–90 milhões de anos: https://www.livescience.com/2862-bizarre-creatures-madagascar.html",
+  "UCL (02/2008) — Beelzebufo, Evans, Jones & Krause, PNAS: até ~40 cm e ~4 kg; parecido com os sapos-de-chifre; dieta provável de insetos e pequenos vertebrados: https://www.ucl.ac.uk/news/2008/feb/giant-frog-jumps-continents",
+  "National Geographic (29/01/2014) — PLoS One 9(1): e87236: Beelzebufo mais blindado e menor (~19 cm o exemplar mais completo), pesado para saltar, enterrado na seca, talvez pequeno demais para comer filhotes de Majungasaurus: https://www.nationalgeographic.com/science/article/fossil-frog-from-hell-gets-a-new-look",
+  "ScienceDaily (10/12/2010) — monografia do Simosuchus clarki (SVP Memoir 10): ~66 milhões de anos, ~60 cm, focinho curto, dentes em forma de folha, provavelmente herbívoro, cauda mais curta entre os crocodiliformes; Brochu: 'o mais bizarro': https://www.sciencedaily.com/releases/2010/12/101210094416.htm",
+  "Science News (29/01/2001) — Masiakasaurus knopfleri, Sampson et al., Nature: 1,8 m, 'lagarto feroz', dentes inferiores da frente quase horizontais, homenagem a Mark Knopfler: https://www.sciencenews.org/article/rock-guitarist-inspires-rock-hounds",
+  "Scientific American — Masiakasaurus ~80 libras (~36 kg); mais ossos quando tocava Dire Straits: https://www.scientificamerican.com/article/a-dentally-bizarre-dinosa/",
+  "National Geographic (21/04/2016) e ScienceDaily — Curry Rogers et al., Science 352:450: bebê de Rapetosaurus ~3,4 kg ao nascer, ~40 kg ao morrer, 39–77 dias, independente, sinais de fome em ecossistema sob seca: https://www.nationalgeographic.com/animals/article/160421-baby-dinosaur-titanosaur-fossil-independent",
+  "EurekAlert/ZSL (26/09/2018) — Hansford & Turvey, Royal Society Open Science 5:181295: Vorombe titan ('ave grande'), ~3 m, até ~800 kg, 4 espécies em 3 gêneros, extintas há ~1.000 anos, papel ecológico: https://www.eurekalert.org/news-releases/815634",
+  "Smithsonian Magazine — antes até 15 espécies; ovo com volume de ~150 ovos de galinha: https://www.smithsonianmag.com/smart-news/newly-described-elephant-bird-biggest-yet-180970424/",
+  "Wikipedia — Archaeoindris fontoynontii: ~160 kg, tamanho de gorila macho, lêmure-preguiça, maior primata de Madagascar, datações de ~2.300 anos: https://en.wikipedia.org/wiki/Archaeoindris",
+  "Mongabay (04/04/2019) — Godfrey et al., Journal of Human Evolution 130: 'Subsistence Shift Hypothesis', extinções entre 700 e 1000 d.C.; Hadropithecus 27–35 kg, mais de 3x o indri: https://news.mongabay.com/2019/04/human-population-boom-led-to-madagascars-megafauna-extinction-study/",
+  "Mongabay (12/09/2018) — Hansford et al., Science Advances 4:eaat6925: marcas de corte em ossos de aves-elefante, presença humana mais de 6.000 anos antes do suposto (antes: 2.400–4.000 anos): https://news.mongabay.com/2018/09/humans-reached-madagascar-6000-years-earlier-than-previously-thought/",
+  "Max Planck de Geoantropologia (22/11/2022) — Hixon et al., Scientific Reports 12:18504: gigantes sobreviveram a secas dos últimos 6.000 anos; há ~1.000 anos, pico de carvão e ossos de zebu e cães: https://www.gea.mpg.de/107211/madagascar-s-megafaunal-extinctions",
+  "UMass Amherst (09/06/2025) — Godfrey & Burns, Cambridge Prisms: Extinction: primeiros forrageadores com impacto mínimo; 'a expansão do agropastoralismo': https://www.umass.edu/news/article/review-led-umass-amherst-paleontologist-laurie-godfrey-explores-causes-large",
+  "Smithsonian Magazine — Li et al., Science Advances: megasseca + humanos como estresse adicional: https://www.smithsonianmag.com/smart-news/droughts-and-human-interference-wiped-out-madagascars-gigantic-wildlife-1500-years-ago-180976094/"
+ ],
+ "short_isca": {
+  "texto_topo": "DINOSSAURO CANIBAL",
+  "titulo": "Em Madagascar, viveu um dinossauro que comia a própria espécie",
+  "hashtags": [
+   "dinossauros",
+   "madagascar",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 79,
+  "o_que": "O que derrubou os gigantes de Madagascar: não foi só a caça nem só a seca, mas as queimadas e o gado zebu da virada para o pastoreio há ~1.000 anos (Hixon et al. 2022; Godfrey et al. 2019; Godfrey & Burns 2025)"
+ },
+ "cenas": [
+  {
+   "trecho": "Em Madagascar, viveu um dinossauro que comia a própria espécie. Quando a maioria das pessoas pensa em Madagascar, imagina lêmures, baobás e bichos pequenos e simpáticos.",
+   "prompt_imagem": "Majungasaurus, a large two-legged predatory dinosaur filling the frame, short deep skull with rough wrinkled skin and a single small bony bump on top of the head, tiny arms, thick muscular legs, body held horizontal with a long stiff tail, scaly grey-brown skin, roaring on a dry riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Essa imagem está muito incompleta. Neste documentário, vamos conhecer os gigantes perdidos dessa ilha. E, no final, eu vou te contar o que realmente acabou com eles.",
+   "prompt_imagem": "ring-tailed lemur sitting on a tree branch in a Madagascar dry forest, black and white striped tail hanging down, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não foi o que quase todo mundo imagina. Não foi só a caça, e não foi só a seca. Três estudos recentes apontam para um culpado muito mais silencioso.",
+   "prompt_imagem": "dense smoke from a wildfire rising over a dry forest and grassland at dusk, Madagascar, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, antes, vamos voltar setenta milhões de anos. Naquela época, essa mesma terra tinha um caçador de cabeça com chifre que deixava marcas de dente nos ossos dos próprios parentes.",
+   "prompt_imagem": "Majungasaurus predatory dinosaur filling the frame, head lowered, sniffing the bones of a dead dinosaur on cracked dry mud, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Tinha um sapo armado como um tanque, que os cientistas apelidaram de sapo do inferno. Tinha um crocodilo que comia plantas e um dinossauro batizado em homenagem a um guitarrista de rock.",
+   "prompt_imagem": "Beelzebufo, a huge round-bodied prehistoric frog filling the frame, enormous wide mouth, heavy bony armored skull plates, warty olive brown skin, half buried in mud at the edge of a pond, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, muito depois dos dinossauros, a ilha ganhou outros gigantes: a maior ave que já existiu e lêmures com o peso de um gorila.",
+   "prompt_imagem": "Vorombe, a gigantic extinct flightless elephant bird filling the frame, very tall with thick pillar-like legs, long neck, small head with a stout beak, coarse shaggy dark brown plumage, walking through a dry spiny forest of Madagascar, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Madagascar é a quarta maior ilha do planeta e fica no Oceano Índico, a leste da África. Mas ela nem sempre foi uma ilha. Há muito tempo, fazia parte de um enorme bloco de terra junto com a África, a Índia, a América do Sul e a Antártida.",
+   "prompt_imagem": "satellite view of the island of Madagascar in the deep blue Indian Ocean east of Africa, clouds, realistic",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo os geofísicos citados pela Fundação Nacional de Ciência dos Estados Unidos, Madagascar ficou isolada no oceano há cerca de oitenta e cinco a noventa milhões de anos.",
+   "prompt_imagem": "ancient supercontinent breaking apart, landmasses separated by a widening ocean, realistic geological globe view from space",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os detalhes de quando e onde as antigas ligações se romperam ainda são discutidos. Ilhas isoladas são laboratórios da evolução. Os animais que ficam presos nelas seguem caminhos próprios, e muitas vezes ficam muito diferentes dos parentes do continente.",
+   "prompt_imagem": "documentary reconstruction, ocean waves aerial, prehistoric Madagascar, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean waves aerial"
+  },
+  {
+   "trecho": "Por décadas, quase não se sabia nada sobre os dinossauros de Madagascar. Isso mudou em mil novecentos e noventa e três, quando uma equipe liderada pelo paleontólogo David Krause começou a escavar as rochas do noroeste da ilha.",
+   "prompt_imagem": "rugged red sandstone hills and dry riverbeds in northwestern Madagascar under a hot blue sky, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O que eles encontraram, ano após ano, foi um ecossistema inteiro do fim da era dos dinossauros, com uns setenta milhões de anos. Se você gosta de descobrir como era o mundo antes de nós, inscreva-se no canal e ative o sininho. Toda semana tem documentário novo por aqui.",
+   "prompt_imagem": "exposed white and red sedimentary rock layers in an eroded hillside with fossil bones weathering out of the ground, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O maior predador daquele mundo se chama Majungasaurus. O nome vem de Majunga, antigo nome da região de Mahajanga, onde os fósseis aparecem. Ele andava sobre duas pernas fortes, tinha braços minúsculos, quase inúteis, e uma cauda longa que equilibrava o corpo.",
+   "prompt_imagem": "Majungasaurus, a large two-legged predatory dinosaur filling the frame, short deep skull covered in rough wrinkled skin with a single small bony bump on top of the head, tiny arms, thick legs, long stiff tail, walking across a dry floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A cabeça era curta e alta, com a pele cheia de rugosidades e um calombo no alto do crânio, como um pequeno chifre. Os cientistas descrevem esse caçador com cerca de seis metros e meio de comprimento.",
+   "prompt_imagem": "head of a Majungasaurus dinosaur in close up, short tall skull with wrinkled rough scaly skin and a small rounded bump on top, open jaws with curved blade-like teeth, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Majungasaurus pertencia a um grupo chamado abelissauros, predadores típicos dos continentes do sul. Ele não era parente próximo do Tiranossauro, mas ocupava um papel parecido: era o topo da cadeia alimentar da ilha.",
+   "prompt_imagem": "Majungasaurus standing over a lakeshore at dawn, the top predator of a Late Cretaceous island landscape, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os dentes eram como lâminas curvas, com pequenas serrilhas na borda, parecidas com as de uma faca de pão. E foram justamente essas serrilhas que deixaram uma assinatura.",
+   "prompt_imagem": "single fossil theropod dinosaur tooth, curved and blade-like with fine serrations along the edge, macro close up on grey rock, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Uma assinatura gravada em ossos que, por milhões de anos, ninguém tinha lido. Porque, quando os paleontólogos começaram a olhar de perto os ossos de Majungasaurus, perceberam que muitos deles estavam riscados. E os riscos tinham um formato muito familiar.",
+   "prompt_imagem": "fossil dinosaur bone in rock with long parallel scratch grooves on its surface, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em abril de dois mil e três, três pesquisadores publicaram um estudo na revista Nature: Raymond Rogers, David Krause e Kristina Curry Rogers. Eles analisaram ossos de Majungasaurus cobertos de marcas de mordida.",
+   "prompt_imagem": "fossil dinosaur rib bone with deep parallel tooth gouges across its surface, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Havia sulcos paralelos, espaçados entre dez e dezessete milímetros, como as pontas de uma fileira de dentes. E dentro de alguns sulcos havia riscos ainda menores, quase microscópicos.",
+   "prompt_imagem": "row of parallel bite grooves on a large fossil bone, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Esses riscos tinham, em média, cerca de meio milímetro entre si. Os pesquisadores mediram as serrilhas de dez dentes de Majungasaurus escolhidos ao acaso. O espaçamento era praticamente o mesmo: cerca de meio milímetro.",
+   "prompt_imagem": "microscopic fine parallel striations inside a groove on fossil bone, scientific macro photograph",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mais de vinte casos, os ossos mordidos eram de Majungasaurus. E o espaçamento das marcas batia com a mandíbula do próprio Majungasaurus. Os cientistas também testaram outros suspeitos.",
+   "prompt_imagem": "serrated edge of a fossil predatory dinosaur tooth with tiny evenly spaced denticles, extreme macro close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Havia um dinossauro carnívoro menor na ilha e dois crocodilos grandes. Nenhum deles encaixava nas marcas. Segundo os autores, era a primeira evidência clara de canibalismo entre dinossauros.",
+   "prompt_imagem": "Masiakasaurus, a small slender two-legged predatory dinosaur with lizard-like scaly skin and a long stiff tail, standing on a riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, aqui, é importante ser honesto com o que os ossos dizem. Eles mostram que um Majungasaurus comeu outro. Eles não mostram se ele matou ou se apenas encontrou um corpo e se alimentou dele.",
+   "prompt_imagem": "Majungasaurus dinosaur feeding on the carcass of another Majungasaurus on a dry riverbank, from a distance, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por que um predador comeria a própria espécie? O próprio Raymond Rogers disse que eles não sabem se o Majungasaurus matou aqueles indivíduos ou se aproveitou os restos que encontrou.",
+   "prompt_imagem": "Majungasaurus dinosaur walking alone across cracked dry mud of a vanished river under a harsh sun, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas o ambiente ajuda a entender. Há setenta milhões de anos, o noroeste de Madagascar tinha um clima semiárido e marcado por estações. Havia períodos de chuva e períodos longos de seca, com grandes variações de comida e de água.",
+   "prompt_imagem": "dry season landscape with a nearly dried up river, cracked mud and withered shrubs under a hazy sky, Late Cretaceous, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nesses momentos, rios secavam, plantas murchavam e muitos animais morriam ao mesmo tempo. As camadas de rocha da região guardam vários depósitos com muitos ossos juntos, que os paleontólogos chamam de leitos de ossos.",
+   "prompt_imagem": "many dinosaur bones jumbled together in a dried riverbed after a drought, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A hipótese de Rogers é que, em épocas de crise, o Majungasaurus pode ter se alimentado das carcaças dos próprios mortos para sobreviver. Isso não faz dele um monstro.",
+   "prompt_imagem": "Majungasaurus dinosaur scavenging a carcass at the edge of a shrinking pond, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Muitos predadores de hoje fazem o mesmo quando a comida falta. Crocodilos, ursos e até alguns lagartos já foram vistos comendo indivíduos da própria espécie. O Majungasaurus era, acima de tudo, um oportunista num mundo difícil.",
+   "prompt_imagem": "Nile crocodile lying on a sandy riverbank in the sun, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E ele não era o único morador estranho daquela paisagem. Nas mesmas rochas, os cientistas encontraram um animal que ganhou um apelido assustador.",
+   "prompt_imagem": "dense layer of jumbled fossil bones exposed in a sandstone bank, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e oito, os pesquisadores Susan Evans, Marc Jones e David Krause apresentaram um sapo fóssil na revista científica PNAS. O nome dele é Beelzebufo, e o apelido logo se espalhou: o sapo do inferno.",
+   "prompt_imagem": "Beelzebufo, a huge round-bodied prehistoric frog filling the frame, enormous wide mouth, heavy bony armored skull plates, warty olive brown skin, sitting in mud at the edge of a pond, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os primeiros cálculos impressionaram. A Universidade de Londres divulgou que ele podia ter até quarenta centímetros de corpo, sem contar as pernas, e uns quatro quilos.",
+   "prompt_imagem": "front view of Beelzebufo, giant prehistoric frog with a very wide mouth and bony ridged head, sitting in shallow water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele lembrava os sapos-de-chifre que vivem hoje na América do Sul, aqueles de boca enorme, que engolem quase tudo o que cabe nela. Mas aqui vem uma correção que quase ninguém conta.",
+   "prompt_imagem": "South American horned frog with a huge wide mouth sitting in leaf litter, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e catorze, com fósseis novos, a mesma equipe revisou o animal. O exemplar mais completo tinha uns dezenove centímetros. Ainda é um sapo grande, mas bem menor do que a primeira estimativa.",
+   "prompt_imagem": "fossil frog skull with rough pitted bony surface on grey rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em compensação, ele era ainda mais estranho. O crânio era coberto de placas de osso, como uma armadura. Ele provavelmente era pesado demais para saltar bem.",
+   "prompt_imagem": "front view of Beelzebufo, giant prehistoric frog with a very wide mouth and bony ridged head, sitting in shallow water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os autores sugerem que, nas épocas mais quentes e secas, ele passava o tempo enterrado, total ou parcialmente. E a famosa ideia de que ele comia filhotes de dinossauro?",
+   "prompt_imagem": "Beelzebufo giant frog half buried in dry cracked mud, only its armored head showing, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo a revisão, talvez ele nem fosse grande o bastante para engolir um filhote de Majungasaurus. A dieta mais provável eram insetos e pequenos vertebrados, como lagartos.",
+   "prompt_imagem": "Beelzebufo giant frog catching a small lizard with its wide mouth at night beside a pond, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Se o sapo do inferno parece estranho, espere até conhecer o Simosuchus. Ele foi descrito pela primeira vez em dois mil, a partir de um crânio e de parte do esqueleto muito bem preservados.",
+   "prompt_imagem": "Simosuchus, a small chubby prehistoric crocodile relative filling the frame, very short blunt rounded snout, short tank-like body covered in bony armor plates, very short tail, standing on dry ground among low shrubs, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e dez, uma monografia inteira foi dedicada a ele. O Simosuchus era um parente dos crocodilos que viveu há cerca de sessenta e seis milhões de anos, perto do fim da era dos dinossauros.",
+   "prompt_imagem": "fossil skull of a small crocodile relative with a very short rounded snout on grey rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas ele não tinha nada do crocodilo que você imagina. Tinha uns sessenta centímetros de comprimento, um corpo curto e gordinho, coberto por uma armadura de placas de osso.",
+   "prompt_imagem": "Simosuchus walking on short legs through a dry semi-arid landscape with sparse plants, Late Cretaceous, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O focinho era curto e arredondado, e a cauda era a mais curta de todos os crocodiliformes conhecidos. E os dentes eram pequenos e em forma de folha.",
+   "prompt_imagem": "Simosuchus small armored prehistoric crocodile relative chewing green leaves of a low shrub, close up, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo os pesquisadores, eles mostram que o Simosuchus provavelmente se alimentava de plantas. Ele vivia em terra firme, num ambiente seco, e não era equipado para caçar.",
+   "prompt_imagem": "tiny leaf-shaped fossil teeth on a dark background, macro close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O paleontólogo Christopher Brochu, da Universidade de Iowa, o chamou de, facilmente, o crocodiliforme mais bizarro já encontrado. Nas mesmas rochas, havia também crocodilos de verdade, predadores.",
+   "prompt_imagem": "Simosuchus resting beside a dry shrub in the late afternoon sun, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um deles, o Majungasuchus, tinha uma boca larga que os pesquisadores compararam à de um hipopótamo.",
+   "prompt_imagem": "Majungasuchus, a large prehistoric crocodile with a very wide broad mouth, lying in a muddy river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em janeiro de dois mil e um, uma equipe liderada por Scott Sampson, da Universidade de Utah, descreveu na revista Nature um pequeno dinossauro carnívoro de Madagascar.",
+   "prompt_imagem": "Masiakasaurus, a small slender two-legged predatory dinosaur filling the frame, lizard-like scaly skin, long low head with the front teeth of the lower jaw sticking straight forward out of the mouth, long stiff tail, body held horizontal, standing at a riverbank, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele tinha cerca de um metro e oitenta de comprimento e uns trinta e seis quilos. O nome do gênero, Masiakasaurus, vem da palavra malgaxe masiaka, que quer dizer feroz.",
+   "prompt_imagem": "Masiakasaurus dinosaur running along a sandy riverbank, leaning far forward, tail straight back, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Lagarto feroz. O que chamou a atenção foram os dentes. Os primeiros dentes da mandíbula de baixo cresciam quase na horizontal, apontando para frente. Nenhum outro dinossauro conhecido tinha uma boca assim.",
+   "prompt_imagem": "head of Masiakasaurus dinosaur in close up, long low snout with the front lower teeth pointing straight forward, scaly skin, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os cientistas suspeitam que esses dentes serviam para fisgar presas pequenas e escorregadias, como peixes, lagartos e pequenos mamíferos. Mas, como sempre, é uma hipótese. E o nome da espécie tem uma história divertida.",
+   "prompt_imagem": "Masiakasaurus dinosaur catching a fish in a shallow river, splash of water, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela se chama knopfleri, em homenagem a Mark Knopfler, cofundador e guitarrista da banda Dire Straits. A equipe costumava ouvir a música dele enquanto escavava, debaixo de um calor forte.",
+   "prompt_imagem": "Masiakasaurus dinosaur on a rock at sunset, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os pesquisadores contaram que, sempre que a música tocava, eles pareciam encontrar mais ossos. Então, em algum lugar entre os ossos de setenta milhões de anos, existe um dinossauro com nome de estrela do rock.",
+   "prompt_imagem": "excavation pit with partly exposed fossil bones in pale sandstone under a hot sun, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora, imagine o maior animal daquela ilha. Era o Rapetosaurus, um titanossauro, do grupo dos saurópodes de pescoço comprido, os maiores animais que já andaram sobre a terra.",
+   "prompt_imagem": "Rapetosaurus, a huge long-necked titanosaur sauropod dinosaur filling the frame, small head, very long neck and tail, thick pillar legs, walking across a dry floodplain, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e dezesseis, a paleontóloga Kristina Curry Rogers e colegas publicaram na revista Science o estudo de um Rapetosaurus muito especial: um bebê. Pelos cálculos dos pesquisadores, ele nasceu com cerca de três quilos e meio.",
+   "prompt_imagem": "baby sauropod dinosaur hatchling next to broken round eggshells in a sandy nest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando morreu, algumas semanas depois, já pesava uns quarenta quilos. A estimativa é que ele tinha entre trinta e nove e setenta e sete dias de vida.",
+   "prompt_imagem": "small baby long-necked sauropod dinosaur walking alone across dry cracked ground, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os ossos das pernas desse bebê já eram construídos como os de um adulto. Para os autores, isso indica que ele não precisava de cuidados dos pais depois de sair do ovo.",
+   "prompt_imagem": "small fossil leg bones of a baby dinosaur laid out on grey rock, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele nascia pronto para se virar sozinho. Mas o fim dele foi triste. As cartilagens de crescimento nos ossos lembram as que aparecem em animais que passam fome.",
+   "prompt_imagem": "microscope view of a thin slice of fossil bone showing growth layers, scientific image",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os pesquisadores acreditam que o filhote morreu de fome, num ecossistema castigado pela seca. É a mesma seca que talvez tenha empurrado o Majungasaurus para o canibalismo.",
+   "prompt_imagem": "lonely baby titanosaur dinosaur searching for food among dead dry shrubs under a hazy sun, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um mundo duro, em que até os gigantes nasciam sozinhos e lutavam para chegar ao dia seguinte. E esse mundo inteiro estava prestes a acabar.",
+   "prompt_imagem": "drought stricken Late Cretaceous landscape with dead trees and dry riverbed, untouched wilderness, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Há cerca de sessenta e seis milhões de anos, um asteroide caiu onde hoje é o México e a era dos dinossauros terminou. Madagascar não escapou.",
+   "prompt_imagem": "giant asteroid glowing as it streaks through the sky above a Late Cretaceous forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Majungasaurus, o Rapetosaurus, o Simosuchus e o pequeno Masiakasaurus desapareceram para sempre. Mas a ilha não ficou vazia. Ao longo de dezenas de milhões de anos, novos animais chegaram e evoluíram ali, isolados do resto do mundo.",
+   "prompt_imagem": "empty dry plain with scattered dinosaur bones under a dark smoky sky, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É desse tempo muito mais recente que vêm os bichos que você talvez conheça, como os lêmures e a fossa, um predador parecido com um gato comprido.",
+   "prompt_imagem": "ring-tailed lemurs sitting together on a rock in a dry forest, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, até pouco tempo atrás, em termos geológicos, Madagascar tinha também uma segunda geração de gigantes. Segundo pesquisas reunidas pelo Instituto Max Planck de Geoantropologia, a ilha tinha lêmures do tamanho de gorilas, aves de três metros de altura e hipopótamos-pigmeus.",
+   "prompt_imagem": "Vorombe, a gigantic extinct flightless elephant bird with thick pillar legs and coarse dark brown plumage, walking past a herd of small pygmy hippopotamuses in a marsh, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Havia também tartarugas gigantes. Esses animais não são de setenta milhões de anos atrás. Muitos deles ainda estavam vivos há pouco mais de mil anos, quando, em outras partes do mundo, já existiam cidades, reinos e livros. E o mais impressionante deles era uma ave.",
+   "prompt_imagem": "giant tortoise with a high domed shell walking through dry grassland, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As aves-elefante viviam só em Madagascar. Não voavam, tinham pernas grossas como pilares e eram parentes distantes dos avestruzes e das emas. Por mais de um século, os cientistas brigaram sobre quantas espécies existiam.",
+   "prompt_imagem": "Vorombe, a gigantic extinct flightless elephant bird filling the frame, very tall with thick pillar-like legs, long neck, small head with a stout beak, coarse shaggy dark brown plumage, walking through a dry spiny forest of Madagascar, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Já se falou em até quinze. Em dois mil e dezoito, os pesquisadores James Hansford e Samuel Turvey, da Sociedade Zoológica de Londres, reanalisaram os ossos conhecidos e chegaram a uma conclusão diferente: eram quatro espécies, em três gêneros.",
+   "prompt_imagem": "two huge flightless elephant birds with thick legs and shaggy brown plumage drinking at a river, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E uma delas ganhou um nome novo: Vorombe titan. Vorombe quer dizer ave grande, em malgaxe. Segundo o estudo, publicado na revista Royal Society Open Science, ela tinha cerca de três metros de altura e podia chegar a uns oitocentos quilos.",
+   "prompt_imagem": "giant flightless elephant bird standing tall over tall grass, seen from below, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É a maior ave de que se tem registro. Os ovos também eram gigantes. Um só tinha o volume de cerca de cento e cinquenta ovos de galinha.",
+   "prompt_imagem": "huge cream-colored elephant bird egg on sand next to a small chicken egg for scale, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Hansford lembra que esses animais tinham um papel importante: comiam plantas, controlavam a vegetação e espalhavam sementes pelas fezes. Segundo ele, Madagascar ainda sofre hoje os efeitos da extinção dessas aves. As aves-elefante desapareceram há cerca de mil anos. E elas não estavam sozinhas.",
+   "prompt_imagem": "elephant bird eating fruit from a low tree in a Madagascar forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os lêmures de hoje pesam, no máximo, alguns quilos. Mas, até pouco tempo atrás, Madagascar tinha lêmures enormes. O maior deles se chama Archaeoindris. As estimativas indicam uns cento e sessenta quilos, mais ou menos o peso de um gorila macho adulto.",
+   "prompt_imagem": "Archaeoindris, an enormous extinct giant lemur filling the frame, heavy-bodied primate with thick brown fur, long powerful arms and a short muzzle, sitting on the forest floor, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É o maior primata já conhecido de Madagascar. Ele fazia parte de um grupo chamado lêmures-preguiça. Alguns parentes dele tinham braços longos e mãos em forma de gancho, e provavelmente passavam muito tempo pendurados nos galhos, como as preguiças de hoje.",
+   "prompt_imagem": "Palaeopropithecus, an extinct sloth lemur with very long arms and hook-like hands, hanging upside down from a thick branch, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Outro gigante era o Megaladapis, que podia passar de um metro e trinta de comprimento. Ele tinha uma cabeça comprida e vivia agarrado aos troncos, um pouco como um coala.",
+   "prompt_imagem": "Megaladapis, a large extinct lemur with a long heavy head and thick fur, clinging to a tree trunk, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E havia o Hadropithecus, com uns trinta quilos, mais de três vezes o peso do indri, o maior lêmure vivo. Alguns ossos de Archaeoindris têm uns dois mil e trezentos anos.",
+   "prompt_imagem": "Hadropithecus, an extinct ground-dwelling lemur with a short face and sturdy body, walking on all fours through dry grassland, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ou seja, esses animais ainda estavam vivos quando os primeiros humanos já circulavam pelo litoral da ilha. E isso leva à pergunta mais importante deste documentário.",
+   "prompt_imagem": "sandy coast of western Madagascar with dry forest behind the beach, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Se os gigantes resistiram a milhões de anos de mudanças, o que aconteceu com eles nos últimos dois mil anos?",
+   "prompt_imagem": "giant lemur feeding on leaves high in a tree in a dry forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante muito tempo, os cientistas acharam que os humanos tinham chegado a Madagascar há uns dois mil anos. Em dois mil e dezoito, James Hansford e colegas publicaram na revista Science Advances uma análise de ossos de aves-elefante guardados em museus.",
+   "prompt_imagem": "wooden outrigger canoe pulled up on a white sandy beach in Madagascar at dawn, calm turquoise sea, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Alguns tinham marcas de corte, golpes e fraturas, compatíveis com animais abatidos e cortados por pessoas. Segundo os autores, esses ossos indicam presença humana mais de seis mil anos antes do que se pensava.",
+   "prompt_imagem": "large pale leg bone of an extinct giant bird lying on a museum table, with fine cut marks visible on its surface, close up, natural light, present day",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Outras evidências até então tinham entre dois mil e quatrocentos e quatro mil anos. Essa data ainda é debatida, e novas pesquisas continuam tentando descobrir quem eram essas pessoas e de onde vieram.",
+   "prompt_imagem": "macro close up of straight cut marks and chop marks on an old pale animal bone, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas uma coisa chama a atenção. Se os humanos já estavam na ilha há tanto tempo, então eles conviveram com as aves-elefante e os lêmures gigantes durante milhares de anos.",
+   "prompt_imagem": "elephant bird walking near a river mouth at sunrise, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os primeiros grupos viviam de coleta, pesca e caça. Para a pesquisadora Laurie Godfrey, da Universidade de Massachusetts, esses primeiros moradores tiveram um impacto pequeno sobre os gigantes.",
+   "prompt_imagem": "simple reed-roofed shelter and a smoking cooking fire on a quiet beach at dusk, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então a pergunta continua de pé. Se a caça não acabou com eles logo de cara, o que mudou? A resposta, segundo estudos recentes, está numa camada fina de carvão e em alguns ossos de boi.",
+   "prompt_imagem": "thin dark layer of charcoal in a pale sediment core, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e dois, uma equipe liderada por Sean Hixon, do Instituto Max Planck, analisou três lagoas costeiras e uma caverna no sudoeste de Madagascar.",
+   "prompt_imagem": "shallow coastal pond surrounded by dry spiny forest in southwest Madagascar, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado surpreendeu. Os gigantes tinham sobrevivido a vários períodos secos nos últimos seis mil anos. Ou seja, a seca sozinha não bastava para explicar o desaparecimento.",
+   "prompt_imagem": "long sediment core split in half on a laboratory bench showing pale layers and a thin black charcoal band, present day, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O sinal humano aparece nos últimos dois mil anos. Mas a mudança decisiva veio há cerca de mil anos. Nas camadas dessa época, a quantidade de carvão de queimadas dispara.",
+   "prompt_imagem": "dense smoke from a wildfire rising over a dry forest and grassland at dusk, Madagascar, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, junto com ele, aparecem ossos de zebus, o gado de corcova, e de cães. É exatamente o momento em que os gigantes desaparecem. Um estudo de dois mil e dezenove, liderado por Laurie Godfrey, chegou a uma ideia parecida: a grande virada foi a mudança no modo de vida, da caça e coleta para a criação de gado e a agricultura.",
+   "prompt_imagem": "herd of humped zebu cattle grazing on open grassland with scattered burnt tree stumps, Madagascar, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e cinco, Godfrey e Stephen Burns resumiram assim: o fator decisivo foi a expansão da agricultura e do pastoreio. A floresta foi queimada para abrir pastagens.",
+   "prompt_imagem": "zebu cattle walking along a red dirt path past baobab trees at sunset, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O gado passou a comer o que os gigantes comiam. E os animais grandes, que se reproduzem devagar, não tiveram para onde ir. Outro estudo, na Science Advances, lembra que as secas também pesaram, mas como um estresse a mais, não como a causa principal.",
+   "prompt_imagem": "giant elephant bird standing alone at the edge of a burnt forest, documentary reconstruction",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, quem acabou com os gigantes de Madagascar não foi um caçador com uma lança. Foi o fogo e o gado, devagar, ao longo de alguns séculos.",
+   "prompt_imagem": "burnt black tree stumps in a cleared field with smoke, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os lêmures que você vê hoje são os sobreviventes desse mundo. Se você pudesse ver de perto um só animal da Madagascar pré-histórica, qual seria? Escreva aqui nos comentários. E inscreva-se no Antes de Nós: um documentário novo toda semana.",
+   "prompt_imagem": "ring-tailed lemur mother with a baby on her back in a dry forest, natural light",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O canibal da ilha"
+  },
+  {
+   "cena": 6,
+   "titulo": "Uma ilha à deriva"
+  },
+  {
+   "cena": 11,
+   "titulo": "O caçador de cabeça com chifre"
+  },
+  {
+   "cena": 16,
+   "titulo": "As marcas nos ossos"
+  },
+  {
+   "cena": 22,
+   "titulo": "Fome na estação seca"
+  },
+  {
+   "cena": 28,
+   "titulo": "O sapo do inferno"
+  },
+  {
+   "cena": 35,
+   "titulo": "O crocodilo que comia plantas"
+  },
+  {
+   "cena": 42,
+   "titulo": "O dinossauro com nome de guitarrista"
+  },
+  {
+   "cena": 48,
+   "titulo": "O bebê que nasceu sozinho"
+  },
+  {
+   "cena": 55,
+   "titulo": "Depois do fim do mundo"
+  },
+  {
+   "cena": 60,
+   "titulo": "A maior ave que já existiu"
+  },
+  {
+   "cena": 65,
+   "titulo": "Lêmures do tamanho de um gorila"
+  },
+  {
+   "cena": 71,
+   "titulo": "Os primeiros humanos"
+  },
+  {
+   "cena": 77,
+   "titulo": "O que realmente derrubou os gigantes"
+  }
+ ]
+}

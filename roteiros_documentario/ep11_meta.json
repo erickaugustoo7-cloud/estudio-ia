@@ -1,0 +1,75 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Madagascar Antes dos Lêmures",
+ "titulo_youtube": "Madagascar Antes dos Lêmures: o Dinossauro Canibal e os Gigantes que a Ilha Perdeu | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "DINOSSAURO",
+  "*CANIBAL"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of Majungasaurus, a large two-legged predatory dinosaur with a short deep skull covered in rough wrinkled skin, a single small bony bump on top of the head, tiny arms, thick muscular legs and a long stiff tail, scaly grey-brown skin, roaring with open jaws full of curved teeth, standing on the right side of the frame on a dry red riverbank in Madagascar at golden hour, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "prehistoric Madagascar island, dry forests, red earth, rivers, floodplains and coasts in warm natural light, untouched ancient natural world only, no text, no watermark",
+ "epoca_curta": "prehistoric Madagascar",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Antes dos lêmures, Madagascar teve um dinossauro canibal. Neste documentário: o Majungasaurus e as marcas de mordida da própria espécie (Rogers, Krause e Curry Rogers, Nature, 2003); o Beelzebufo, o \"sapo do inferno\" (PNAS, 2008; revisto na PLoS One, 2014); o Simosuchus, crocodiliforme que provavelmente comia plantas (SVP Memoir 10, 2010); o Masiakasaurus knopfleri, batizado em homenagem a Mark Knopfler (Nature, 2001); o bebê de Rapetosaurus que nasceu independente e morreu de fome (Science, 2016); a Vorombe titan, maior ave já registrada (Royal Society Open Science, 2018); os lêmures gigantes como o Archaeoindris; os primeiros humanos na ilha (Science Advances, 2018). E, no fim, o que realmente derrubou os gigantes: carvão de queimadas, gado zebu e a virada para o pastoreio há cerca de mil anos (Hixon et al., Scientific Reports, 2022; Godfrey et al., Journal of Human Evolution, 2019; Godfrey e Burns, Cambridge Prisms: Extinction, 2025).\n\nSe você pudesse ver de perto um só animal da Madagascar pré-histórica, qual seria? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#madagascar",
+  "#préhistória",
+  "#paleontologia",
+  "#documentário",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "ScienceDaily (03/04/2003) — Rogers, Krause & Curry Rogers, Nature: primeira evidência clara de canibalismo em dinossauros; marcas que batem com o espaçamento dos dentes e das serrilhas; 'não sabemos se matou ou se aproveitou os restos'; clima semiárido e sazonal: https://www.sciencedaily.com/releases/2003/04/030403073456.htm",
+  "Science News — sulcos de ~0,48 mm vs serrilhas de ~0,5 mm em 10 dentes; mordidas com 10–17 mm entre si; mais de 20 casos; Masiakasaurus e dois crocodilos descartados: https://www.sciencenews.org/article/family-meal-cannibal-dinosaur-known-its-bones",
+  "NC State (2013) — Cretaceous Cold Case No. 4, leitos de ossos escavados desde 1995: https://news.ncsu.edu/2013/06/tp-ccc4",
+  "LiveScience/NSF — Majungasaurus ~21 pés (~6,5 m) e cabeça com calombo; Masiakasaurus, Rapetosaurus, Simosuchus, Majungasuchus 'boca de hipopótamo'; expedições desde 1993; Madagascar isolada há ~85–90 milhões de anos: https://www.livescience.com/2862-bizarre-creatures-madagascar.html",
+  "UCL (02/2008) — Beelzebufo, Evans, Jones & Krause, PNAS: até ~40 cm e ~4 kg; parecido com os sapos-de-chifre; dieta provável de insetos e pequenos vertebrados: https://www.ucl.ac.uk/news/2008/feb/giant-frog-jumps-continents",
+  "National Geographic (29/01/2014) — PLoS One 9(1): e87236: Beelzebufo mais blindado e menor (~19 cm o exemplar mais completo), pesado para saltar, enterrado na seca, talvez pequeno demais para comer filhotes de Majungasaurus: https://www.nationalgeographic.com/science/article/fossil-frog-from-hell-gets-a-new-look",
+  "ScienceDaily (10/12/2010) — monografia do Simosuchus clarki (SVP Memoir 10): ~66 milhões de anos, ~60 cm, focinho curto, dentes em forma de folha, provavelmente herbívoro, cauda mais curta entre os crocodiliformes; Brochu: 'o mais bizarro': https://www.sciencedaily.com/releases/2010/12/101210094416.htm",
+  "Science News (29/01/2001) — Masiakasaurus knopfleri, Sampson et al., Nature: 1,8 m, 'lagarto feroz', dentes inferiores da frente quase horizontais, homenagem a Mark Knopfler: https://www.sciencenews.org/article/rock-guitarist-inspires-rock-hounds",
+  "Scientific American — Masiakasaurus ~80 libras (~36 kg); mais ossos quando tocava Dire Straits: https://www.scientificamerican.com/article/a-dentally-bizarre-dinosa/",
+  "National Geographic (21/04/2016) e ScienceDaily — Curry Rogers et al., Science 352:450: bebê de Rapetosaurus ~3,4 kg ao nascer, ~40 kg ao morrer, 39–77 dias, independente, sinais de fome em ecossistema sob seca: https://www.nationalgeographic.com/animals/article/160421-baby-dinosaur-titanosaur-fossil-independent",
+  "EurekAlert/ZSL (26/09/2018) — Hansford & Turvey, Royal Society Open Science 5:181295: Vorombe titan ('ave grande'), ~3 m, até ~800 kg, 4 espécies em 3 gêneros, extintas há ~1.000 anos, papel ecológico: https://www.eurekalert.org/news-releases/815634",
+  "Smithsonian Magazine — antes até 15 espécies; ovo com volume de ~150 ovos de galinha: https://www.smithsonianmag.com/smart-news/newly-described-elephant-bird-biggest-yet-180970424/",
+  "Wikipedia — Archaeoindris fontoynontii: ~160 kg, tamanho de gorila macho, lêmure-preguiça, maior primata de Madagascar, datações de ~2.300 anos: https://en.wikipedia.org/wiki/Archaeoindris",
+  "Mongabay (04/04/2019) — Godfrey et al., Journal of Human Evolution 130: 'Subsistence Shift Hypothesis', extinções entre 700 e 1000 d.C.; Hadropithecus 27–35 kg, mais de 3x o indri: https://news.mongabay.com/2019/04/human-population-boom-led-to-madagascars-megafauna-extinction-study/",
+  "Mongabay (12/09/2018) — Hansford et al., Science Advances 4:eaat6925: marcas de corte em ossos de aves-elefante, presença humana mais de 6.000 anos antes do suposto (antes: 2.400–4.000 anos): https://news.mongabay.com/2018/09/humans-reached-madagascar-6000-years-earlier-than-previously-thought/",
+  "Max Planck de Geoantropologia (22/11/2022) — Hixon et al., Scientific Reports 12:18504: gigantes sobreviveram a secas dos últimos 6.000 anos; há ~1.000 anos, pico de carvão e ossos de zebu e cães: https://www.gea.mpg.de/107211/madagascar-s-megafaunal-extinctions",
+  "UMass Amherst (09/06/2025) — Godfrey & Burns, Cambridge Prisms: Extinction: primeiros forrageadores com impacto mínimo; 'a expansão do agropastoralismo': https://www.umass.edu/news/article/review-led-umass-amherst-paleontologist-laurie-godfrey-explores-causes-large",
+  "Smithsonian Magazine — Li et al., Science Advances: megasseca + humanos como estresse adicional: https://www.smithsonianmag.com/smart-news/droughts-and-human-interference-wiped-out-madagascars-gigantic-wildlife-1500-years-ago-180976094/"
+ ],
+ "short_isca": {
+  "texto_topo": "DINOSSAURO CANIBAL",
+  "titulo": "Em Madagascar, viveu um dinossauro que comia a própria espécie",
+  "hashtags": [
+   "dinossauros",
+   "madagascar",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 79,
+  "o_que": "O que derrubou os gigantes de Madagascar: não foi só a caça nem só a seca, mas as queimadas e o gado zebu da virada para o pastoreio há ~1.000 anos (Hixon et al. 2022; Godfrey et al. 2019; Godfrey & Burns 2025)"
+ }
+}
