@@ -93,3 +93,8 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | com "imagens", a produção levou 3h e ~30 cenas saíram com A MESMA imagem | Mensageiro | cota diária grátis do Cloudflare (10.000 neurons) acabou no meio; 78 revisões Gemini deram 429 | PROPOSTA: história narrada usa "fonte_imagem":"modelscope" (Z-Image grátis, ~2000/dia) e no máximo ~60 cenas; o Revisor reprova imagem repetida | proposta |
 | Short reenviado com 0 views | Mensageiro | reenvio do mesmo tema no mesmo dia | regra "NÃO REENVIAR O MESMO VÍDEO" | corrigido |
 | vídeos iam ao ar sem ninguém olhar | todos | nenhum portão antes da publicação | Revisor de hora em hora + código só publica com "revisado" | corrigido |
+
+## 2026-12-11 (diretor) — reserva de imagens na CPU do GitHub
+- Teste isolado (teste-imagem-cpu.yml): SDXL-Turbo na CPU, ~55 s por imagem, qualidade melhor que o Pollinations anônimo (erra velas na arca e luzes modernas).
+- DESLIGADA no mesmo dia: os termos do GitHub Actions vetam atividade sem relação com o software do repositório. Gerar imagens em massa ali repete o padrão que provavelmente levou ao banimento do Kaggle. Não religar sem decisão do Eric.
+- A produção de teste (Durupinar, 16:17Z) terminou em 17 min sem usar a reserva: o ModelScope/Cloudflare atenderam.
