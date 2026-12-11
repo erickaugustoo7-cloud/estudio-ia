@@ -100,7 +100,10 @@ jobs:
           python -c "import torch" 2>/dev/null || pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q transformers opencv-python-headless
           echo "PROFUNDIDADE=1" >> "$GITHUB_ENV"
-      - name: Reserva de imagens sem cota (SDXL-Turbo na CPU) — 11/12
+      - name: Reserva de imagens sem cota (SDXL-Turbo na CPU) — 11/12, DESLIGADA
+        # Desligada em 11/12: os termos do GitHub Actions só permitem atividade ligada ao software do repositório;
+        # gerar imagens em massa no runner é o mesmo padrão de uso que provavelmente levou ao banimento do Kaggle.
+        if: false
         continue-on-error: true
         timeout-minutes: 8
         run: |
