@@ -11,7 +11,7 @@
   "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
   "prefixo_imagem": "cinematic photorealistic film still:",
   "prefixo_video": "Cinematic slow subtle motion.",
-  "epoca_imagem": "Judea in the first century, terraced limestone hills and olive groves, clay oil lamps, wood, wool and stone only, nothing modern",
+  "epoca_imagem": "Judea in the first century, terraced limestone hills and olive groves, nothing modern",
   "legenda": "Salmo 116 🙏 Amo ao Senhor, porque ele ouviu a minha voz e a minha súplica.\nSalmos 116:1-9 (Almeida)\nEscreva \"Amém\" se Deus já te tirou de uma noite escura.",
   "hashtags": [
     "#Salmo116",
@@ -41,7 +41,7 @@
     },
     {
       "trecho": "Amo ao Senhor, porque ele ouviu a minha voz e a minha súplica. Porque inclinou para mim os seus ouvidos; portanto, invocá-lo-ei enquanto viver.",
-      "prompt_imagem": "a quiet starry sky over dark limestone hills with the first soft glow of dawn on the horizon, a single clay oil lamp burning on a stone ledge",
+      "prompt_imagem": "a quiet starry sky over dark limestone hills with the first soft glow of dawn on the horizon",
       "vazia": true,
       "animar": false
     },
@@ -67,7 +67,7 @@
     },
     {
       "trecho": "Jesus caminhou para a noite mais escura cantando que Deus livra da morte. E três dias depois, o túmulo estava vazio. Se a sua noite está escura, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
-      "prompt_imagem": "an empty rock-cut tomb with a large round stone rolled aside at sunrise, golden light pouring into the dark entrance, olive trees nearby",
+      "prompt_imagem": "a dark square doorway cut into a flat vertical rock cliff face, a huge round flat stone disc like a millstone leaning beside the open doorway, at sunrise, golden light pouring into the dark entrance, olive trees nearby",
       "vazia": true,
       "animar": false,
       "sem_banco": true

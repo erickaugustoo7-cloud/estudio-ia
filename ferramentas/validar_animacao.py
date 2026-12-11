@@ -176,5 +176,12 @@ for i, c in enumerate(cenas, 1):
     m = (c.get("prompt_movimento") or "").lower()
     if not novela and re.search(r"\b(turns?|walks?|raises?|bows?|looks? at|kneel|stands? up|sits? down)\b", m):
         erros.append(f"cena {i}: movimento de pessoa no prompt_movimento")
+# 11/12 (Revisor, #476 Salmo 116): "clay oil lamps" na epoca_imagem pôs lamparina/jarro em TODAS as cenas,
+# a revisão de imagens recusou 5 de 7 e o vídeo saiu com a mesma imagem (corda) em 5 cenas.
+_obj = re.search(r"\b(lamps?|jars?|cups?|bread|pots?|bowls?|ropes?|scrolls?|tables?|candles?|baskets?|vessels?|volcano\w*)\b",
+                 re.sub(r"\bno [a-z ,]+", "", (r.get("epoca_imagem") or "").lower()))
+if _obj:
+    erros.append(f"epoca_imagem com objeto de cenário ('{_obj.group(0)}'): ela é colada em TODAS as cenas — diga só lugar e época; "
+                 "o objeto vai no prompt da cena que fala dele")
 print("OK" if not erros else "PROBLEMAS:\n- " + "\n- ".join(erros))
 sys.exit(1 if erros else 0)
