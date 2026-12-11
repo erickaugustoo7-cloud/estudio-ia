@@ -57,6 +57,17 @@ Não exija nada além da descrição: a imagem não precisa contar a história i
 Responda só com JSON: {{"ok": true|false, "motivo": "curto, citando o item que falhou", "novo_prompt": "prompt em inglês corrigido e mais simples (sem mencionar pessoas que não devem aparecer), se ok=false"}}"""
 
 
+# 11/12 (Revisor, #479 Durupınar e #480 Velociraptor): o item 1 ("nada moderno") era aplicado a cenas de HOJE
+# (museu, amostras de solo, testemunho de sondagem, monte Ararat hoje) → todas as opções reprovadas e o vídeo saiu
+# com a MESMA imagem em 2 a 4 cenas. Em cena de hoje, o cenário normal de hoje é permitido.
+EPOCA_HOJE = re.compile(r"\b(today|present[- ]day|modern day|nowadays|museum|lab(?:oratory)?)\b|\bhoje\b", re.I)
+HOJE_ITEM1 = """
+ATENÇÃO: esta cena se passa HOJE (época acima). No item 1, objetos normais desse cenário NÃO são erro: vitrine, base ou
+iluminação de museu, mesa, caixa, sacos e etiquetas lisas de amostra, testemunho de sondagem, ferramenta de campo,
+estrada, cerca ou poste ao longe. Reprove no item 1 só o que contradiz a descrição (carro em primeiro plano, prédio
+no lugar da paisagem pedida). Letras legíveis continuam proibidas (item 5) e gente continua proibida (itens 2 e 3)."""
+
+
 PERGUNTA_STOCK = """Este é um quadro de um vídeo de banco de imagens (Pixabay) usado como fundo num vídeo do canal {canal}
 ({regras}). Trecho narrado: "{trecho}". Examine a imagem inteira, inclusive fundo e cantos.
 Reprove SÓ se houver algo destes: pessoa (mesmo pequena ao fundo) ou parte do corpo; prédio, casa, igreja, castelo ou
@@ -117,10 +128,12 @@ def _avaliar(chave, canal, cena, img, rigoroso=False) -> dict:
     modelo_pergunta = PERGUNTA_STOCK if cena.get("stock") else PERGUNTA_DESENHO if canal.get("desenho") else \
         PERGUNTA_DOCUMENTARIO if canal.get("documentario") else \
         PERGUNTA_NOVELA if canal.get("moderno") else (PERGUNTA_RIGOROSA if rigoroso else PERGUNTA)
-    texto = modelo_pergunta.format(canal=canal["nome"], trecho=cena.get("trecho", ""),
-                            epoca=cena.get("epoca_imagem") or canal.get("epoca_imagem", "a da narração"),
+    epoca = cena.get("epoca_imagem") or canal.get("epoca_imagem", "a da narração")
+    texto = modelo_pergunta.format(canal=canal["nome"], trecho=cena.get("trecho", ""), epoca=epoca,
                             prompt=cena.get("prompt_imagem", ""),
                             regras=canal.get("regra_visual_pessoas", "nenhuma"))
+    if modelo_pergunta is PERGUNTA_RIGOROSA and (cena.get("museu") or EPOCA_HOJE.search(epoca)):
+        texto += HOJE_ITEM1  # 11/12 (Revisor, #479/#480): cena de hoje reprovada por mesa, saco, poste, vitrine
     corpo = {"contents": [{"parts": [{"inline_data": {"mime_type": "image/jpeg", "data": _miniatura(img, 896 if rigoroso else 432)}},
                                      {"text": texto}]}],
              "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
