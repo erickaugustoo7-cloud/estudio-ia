@@ -1,0 +1,489 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: o Príncipe da Paz para quem não tem paz em casa neste Natal (Isaías 9:6)",
+ "titulo_youtube": "Se Não Há Paz na Sua Casa Neste Natal, Ore Isto Antes de Dormir | Isaías 9:6",
+ "gancho_tela": "Sem paz em casa neste Natal?",
+ "referencia": "Isaías 9:6",
+ "cena_capa": 40,
+ "texto_capa": [
+  "SEM PAZ",
+  "*EM CASA?",
+  "ORE ISTO HOJE"
+ ],
+ "capa_prompt": "a tired Brazilian mother in her forties sitting alone at a set Christmas dinner table at night, simple warm candle light, hands clasped in prayer, eyes closed, worried face slowly finding peace, warm golden light and deep blue night through the window, cinematic photo",
+ "legenda": "\"Porque um menino nos nasceu, um filho se nos deu; e o principado está sobre os seus ombros… Príncipe da Paz\" (Isaías 9:6). Uma oração para dormir para quem não tem paz em casa neste Natal. Primeiro, a história que quase ninguém conta: a casa de Nazaré onde José resolveu deixar Maria em segredo, o anjo no sonho, a viagem até Belém, o \"não havia lugar para eles\" e os anjos anunciando \"paz na terra\". Depois oramos juntos pelo casamento, pelos filhos, pelos parentes brigados, pelo perdão e pelo peso das contas — e você descobre onde Isaías disse que fica o peso da paz.\n\nEscreva nos comentários o nome da sua família: eu vou orar pela sua casa. Comente \"Amém\" e inscreva-se para orarmos juntos toda noite.",
+ "hashtags": [
+  "#Isaías9",
+  "#PríncipeDaPaz",
+  "#OraçãoParaDormir",
+  "#Natal",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Isaías 9:6-7 — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/kjv+arc/is/9 e bible.com/bible-verses/212/ISA.9.ARC",
+  "Mateus 1:18-24 — Almeida Revista e Atualizada, conferido em bibliaonline.com.br/ara/mt/1; Mateus 1:19 citado na Almeida Atualizada (biblestudytools.com/aa/mateus/1-19.html)",
+  "Lucas 2:1-14 — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/kjv+arc/lc/2",
+  "Lucas 15:5 — Almeida Atualizada, conferido em biblestudytools.com/aa/lucas/15-5.html",
+  "Shalom (Strong 7965), de shalam (H7999, 'estar completo'); BDB: completeness, soundness, welfare, peace; título messiânico 'sar shalom' em Is 9:5 (hebr.) = 9:6 — biblehub.com/hebrew/7965.htm",
+  "João 14:27, Filipenses 4:7, Salmo 4:8, Romanos 12:18 (paráfrase) — Almeida, textos já conferidos nos roteiros anteriores do canal"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Sem paz em casa neste Natal"
+  },
+  {
+   "cena": 3,
+   "titulo": "A casa de Nazaré quase se desfez"
+  },
+  {
+   "cena": 10,
+   "titulo": "Não havia lugar para eles"
+  },
+  {
+   "cena": 14,
+   "titulo": "Paz na terra"
+  },
+  {
+   "cena": 17,
+   "titulo": "Do jeito que a minha casa está"
+  },
+  {
+   "cena": 22,
+   "titulo": "Pelo casamento e pelos filhos"
+  },
+  {
+   "cena": 28,
+   "titulo": "Perdão dentro de casa"
+  },
+  {
+   "cena": 32,
+   "titulo": "Por quem não tem paz esta noite"
+  },
+  {
+   "cena": 35,
+   "titulo": "Onde fica o peso da paz"
+  },
+  {
+   "cena": 42,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 51,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 36,
+  "o_que": "Isaías 9:6 diz que 'o principado está sobre os seus ombros' e chama o menino de Príncipe da Paz (Sar Shalom; shalom vem de shalam, 'estar completo' — paz como casa inteira, não só ausência de briga); 9:7: 'da paz não haverá fim'; e o mesmo Jesus contou do pastor que acha a ovelha e 'põe-na sobre os ombros, cheio de júbilo' (Lc 15:5): o peso da paz da sua casa está nos ombros dele, não nos seus"
+ },
+ "short_isca": {
+  "cenas": [
+   41
+  ],
+  "texto_topo": "SEM PAZ EM CASA?",
+  "titulo": "Se não há paz na sua casa neste Natal, ouça isto 🙏",
+  "hashtags": [
+   "natal",
+   "oracao",
+   "familia"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Não há paz na sua casa neste Natal? Fica comigo esta noite. Talvez a mesa vá estar cheia… e mesmo assim cada um vai estar longe do outro.",
+   "prompt_imagem": "golden sunset over a calm sea with soft pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "No fim desta oração, eu vou te mostrar onde o profeta Isaías disse que fica o peso da paz. E não é nos seus ombros. Guarde essa pergunta até lá.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez seja uma briga que ninguém resolveu. Um silêncio pesado no corredor. Um filho que não liga. Um casamento que esfriou. Ajeite o travesseiro. Respire devagar. Esta noite é para você.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Antes da noite de Belém, houve uma noite difícil numa casa de Nazaré. Uma moça chamada Maria estava prometida em casamento a um carpinteiro chamado José.",
+   "prompt_imagem": "olive trees on a quiet hillside at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E antes de morarem juntos, Maria apareceu grávida. Mateus conta assim mesmo, sem esconder. Imagine o silêncio naquela casa. A vergonha. As perguntas que ninguém tinha coragem de fazer.",
+   "prompt_imagem": "storm clouds gathering over a wide empty plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "José não entendia. E a Bíblia diz: \"como José, seu esposo, era justo, e não a queria infamar, intentou deixá-la secretamente.\" Ele já tinha decidido ir embora em silêncio.",
+   "prompt_imagem": "a lone tree on a hill under a cloudy evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare nisso. A primeira família do Natal quase se desfez antes de Jesus nascer. Se a sua casa está rachada hoje, você não é o primeiro. Deus já entrou numa casa assim.",
+   "prompt_imagem": "waves breaking softly on dark rocks at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas, enquanto José pensava nessas coisas, um anjo do Senhor apareceu a ele em sonho e disse: \"José, filho de Davi, não temas receber Maria, tua mulher.\"",
+   "prompt_imagem": "a starry night sky over quiet mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o anjo deu o nome do menino: Jesus, porque Ele salvaria o seu povo dos seus pecados. E lembrou a promessa antiga: Emanuel. Deus conosco.",
+   "prompt_imagem": "sunrise breaking through clouds over a mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "José acordou e fez o que o anjo mandou. Recebeu Maria. Não tinha todas as respostas. Mas escolheu ficar. Às vezes a paz de uma casa começa assim: alguém decide não ir embora.",
+   "prompt_imagem": "bright sun rays bursting through clouds over a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Meses depois, um decreto de César Augusto obrigou todos a se alistarem. E José subiu de Nazaré até Belém, a cidade de Davi, com Maria grávida. Uma viagem longa, com Maria no fim da gravidez, por estradas de terra e de pedra.",
+   "prompt_imagem": "a dusty country road through dry hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta história está falando com você, inscreva-se no canal. Toda noite a gente ora junto aqui. E se quiser, escreva nos comentários o nome da sua família. Eu vou orar por ela.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Em Belém, Lucas conta que Maria deu à luz o seu filho primogênito, envolveu-o em panos e deitou-o numa manjedoura, \"porque não havia lugar para eles na estalagem.\"",
+   "prompt_imagem": "a rocky desert canyon at sunset with warm orange light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Não havia lugar. Talvez você conheça essa frase. Não há lugar para conversar em casa. Não há lugar para chorar. Não há lugar para você na mesa da família.",
+   "prompt_imagem": "a wide dark field under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E foi justamente ali, sem lugar, que o céu se abriu. Uma multidão de anjos louvava a Deus dizendo: \"Glória a Deus nas alturas, paz na terra, boa vontade para com os homens!\"",
+   "prompt_imagem": "northern lights over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Paz na terra. Anunciada sobre um estábulo, para uma família cansada, longe de casa. A paz de Deus não esperou a casa ficar perfeita. Ela veio para a casa como estava.",
+   "prompt_imagem": "the first light of dawn over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Setecentos anos antes, Isaías já tinha escrito o nome desse menino: \"Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.\" Não um mensageiro da paz. O Príncipe dela.",
+   "prompt_imagem": "a calm river under the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora feche os olhos. Coloque a mão no peito. Respire fundo… e repita comigo, no seu coração.",
+   "prompt_imagem": "fog drifting slowly over a quiet lake at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor… eu chego aqui do jeito que eu estou. Cansado. Eu não vou fingir que está tudo bem na minha casa. Tu já sabes de cada porta batida e de cada palavra que doeu.",
+   "prompt_imagem": "a quiet river bend with autumn trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tem dias em que eu sou a pessoa que fere. Tem dias em que eu sou a pessoa ferida. E tem noites, como esta, em que eu só quero um pouco de silêncio bom.",
+   "prompt_imagem": "soft golden light over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Príncipe da Paz, entra na minha casa como entraste na casa de José. Não espera ela ficar arrumada. Entra agora, do jeito que ela está.",
+   "prompt_imagem": "dark clouds parting over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E sabe… tem um detalhe no versículo de Isaías que quase ninguém percebe. Ele diz onde fica o peso. Fique comigo. Já vamos chegar nele.",
+   "prompt_imagem": "a lake at blue hour with distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego o meu casamento. O que esfriou. O que virou só conta e rotina. Devolve a ternura. Devolve a conversa no fim do dia.",
+   "prompt_imagem": "a warm sunset over a peaceful countryside meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se o casamento já acabou, Senhor, cuida do que ficou. Dos filhos que vivem entre duas casas. Dá paz no Natal deles também.",
+   "prompt_imagem": "two rivers meeting in a green valley seen from above",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu Te entrego os meus filhos. O que se fechou no quarto. O que saiu de casa brigado. O que não atende o telefone. Tu sabes onde ele está agora. Guarda ele esta noite.",
+   "prompt_imagem": "a gentle meadow with daisies under a blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, se na minha casa alguém está doente, ou bebendo demais, ou trancado numa tristeza que ninguém entende, eu levanto essa pessoa agora até Ti. Põe a Tua mão onde a minha não alcança.",
+   "prompt_imagem": "a frozen lake at dawn with soft pink light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E cuida dos pais, dos irmãos, dos parentes com quem eu não falo mais. Senhor, eu não consigo consertar todos eles. Mas Tu consegues chegar onde eu não chego.",
+   "prompt_imagem": "moonlight reflecting on a quiet ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra da pergunta do começo? Onde fica o peso da paz? A resposta está numa palavra que você já ouviu muitas vezes. Falta pouco.",
+   "prompt_imagem": "rain drops on a calm pond surface",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, agora a parte difícil. Tem gente nessa casa que eu preciso perdoar. E eu não sei se consigo sozinho. Me ajuda a soltar a mágoa antes que ela vire muro.",
+   "prompt_imagem": "sun rays through morning fog in a forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E me ajuda a pedir perdão também. A dizer \"eu errei\" sem esperar o outro dizer primeiro. Foi o que José fez: ele não exigiu explicação. Ele ficou.",
+   "prompt_imagem": "a rocky coastline with waves at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tua Palavra diz: se for possível, quanto depender de mim, que eu tenha paz com todos. Então mostra o que depende de mim. E me dá descanso sobre o que não depende.",
+   "prompt_imagem": "a long path through a misty meadow at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu também Te entrego o peso que cai sobre a casa: a conta atrasada, o emprego incerto, o cansaço que vira grito. Dá o pão de cada dia. E dá paciência para dividir ele.",
+   "prompt_imagem": "golden wheat field moving in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E agora eu oro por você que está ouvindo. Talvez você vá passar a ceia sorrindo por fora e sangrando por dentro. Deus vê o que ninguém na mesa vê.",
+   "prompt_imagem": "a quiet forest clearing with soft light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu oro por quem vai passar o Natal longe da família por causa de uma briga. Por quem foi deixado de fora. Senhor, abre uma porta que hoje parece trancada.",
+   "prompt_imagem": "a waterfall in a lush green forest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E por cada nome escrito nos comentários. Tu conheces cada casa, cada quarto, cada travesseiro molhado. Coloca a Tua paz onde a nossa acabou.",
+   "prompt_imagem": "a calm sea under a crescent moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora respire devagar. Porque chegou a hora da palavra que eu te prometi.",
+   "prompt_imagem": "a starry sky over a silent desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Isaías escreveu: \"um menino nos nasceu, um filho se nos deu; e o principado está sobre os seus ombros.\" O governo. O peso. Está sobre os ombros dele.",
+   "prompt_imagem": "the full moon rising over a quiet ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E \"Príncipe da Paz\", no hebraico, é Sar Shalom. Shalom vem de uma raiz que quer dizer estar completo, inteiro. Paz, para Deus, não é só ninguém brigando. É uma casa inteira de novo.",
+   "prompt_imagem": "dew drops on a spider web glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E o versículo seguinte promete: \"Do incremento deste principado e da paz, não haverá fim.\" A paz dele não acaba depois da ceia. Ela cresce.",
+   "prompt_imagem": "sunlight breaking through storm clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora escute isto. Anos depois, aquele menino cresceu e contou a história de um pastor que perdeu uma ovelha. Quando a encontrou, o que ele fez? \"Põe-na sobre os ombros, cheio de júbilo.\"",
+   "prompt_imagem": "a bright sunrise over misty mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Os mesmos ombros. O peso da paz da sua casa não foi colocado nos seus ombros. Foi colocado nos ombros dele. E nesses ombros cabe a sua família… e cabe você.",
+   "prompt_imagem": "golden light over a calm sea at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se na sua casa ninguém se fala direito neste Natal, ouça: o peso da paz não está nos seus ombros. Está nos ombros do Príncipe da Paz. Hoje você pode descansar.",
+   "prompt_imagem": "soft clouds glowing pink over a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então solte os ombros agora. Deixe o corpo pesar no colchão. E ouça, bem devagar, as promessas para esta noite.",
+   "prompt_imagem": "gentle waves on a moonlit beach",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Jesus disse: \"Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá.\" Não é a paz de um dia sem briga. É a paz dele.",
+   "prompt_imagem": "a misty forest at night with soft moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Cristo Jesus.\" Guardará. Como um soldado na porta do seu coração.",
+   "prompt_imagem": "fireflies glowing over a quiet meadow at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Davi escreveu esse salmo numa noite de angústia. E mesmo assim decidiu se deitar em paz.",
+   "prompt_imagem": "a calm river reflecting the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire… e solte. Entregue a Deus o rosto de cada pessoa da sua casa. Os que você ama fácil. E os que você ama com dificuldade.",
+   "prompt_imagem": "a peaceful lake at sunset with golden reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire de novo… e solte. Entregue a briga que ficou sem fim. Entregue a ceia de amanhã. Entregue a conversa que você ainda não teve coragem de ter.",
+   "prompt_imagem": "a quiet valley under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Você não precisa resolver tudo hoje. Amanhã é outro dia, e a misericórdia dele chega antes de você acordar. Esta noite, o seu único trabalho é descansar.",
+   "prompt_imagem": "a mountain meadow under moonlight with drifting mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, obrigado porque o Natal começou numa casa que quase se desfez. Obrigado porque José ficou. Obrigado porque Tu vieste para um lugar sem lugar.",
+   "prompt_imagem": "a sunrise over a wide river delta",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigado pela minha família, mesmo com as rachaduras. Obrigado pelo que ainda tem conserto. E pelo que só Tu podes refazer. Eu descanso nos Teus ombros esta noite.",
+   "prompt_imagem": "an old olive grove under a soft blue evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu abençoo você. Que o Príncipe da Paz entre na sua casa neste Natal. Que a palavra dura vire abraço. Que a porta fechada se abra devagar.",
+   "prompt_imagem": "a sky full of stars over calm mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, deixe o seu Amém nos comentários, inscreva-se no canal e compartilhe com alguém que não tem paz em casa.",
+   "prompt_imagem": "the moon over a quiet sea with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. O peso não é seu. Está nos ombros do Príncipe da Paz… e Ele está com você. Em nome de Jesus. Amém.",
+   "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
