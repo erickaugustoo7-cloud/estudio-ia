@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-11T02:32+00:00",
+ "gerado": "2026-12-11T17:14+00:00",
  "canal": "Antes de Nós",
  "inscritos": 63,
- "views_total": 23402,
+ "views_total": 24538,
  "videos": 39,
  "periodo_dias": 90,
  "horas_longos": 73.9,
@@ -153,8 +153,8 @@
  "trafego": [
   [
    "NO_LINK_OTHER",
-   20,
-   211
+   18,
+   209
   ],
   [
    "SUBSCRIBER",
@@ -168,13 +168,13 @@
   ],
   [
    "YT_SEARCH",
-   716,
+   720,
    389
   ],
   [
    "RELATED_VIDEO",
-   631,
-   3759
+   633,
+   3761
   ],
   [
    "YT_OTHER_PAGE",
@@ -198,8 +198,8 @@
   ],
   [
    "SHORTS",
-   21107,
-   5497
+   21103,
+   5496
   ],
   [
    "SHORTS_CONTENT_LINKS",
@@ -213,7 +213,7 @@
    "titulo": "Existiu um inseto com asas de 70 centímetros #shorts",
    "publicado": "2026-12-10T14:31",
    "dur_s": 13,
-   "views": 976,
+   "views": 978,
    "likes": 11,
    "coment": 0,
    "min_assistidos": 0,
@@ -227,7 +227,7 @@
    "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
    "publicado": "2026-12-09T19:23",
    "dur_s": 1170,
-   "views": 34,
+   "views": 36,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 0,
@@ -241,7 +241,7 @@
    "titulo": "Este dinossauro esperou 25 anos num museu para ganhar um nome",
    "publicado": "2026-12-09T14:59",
    "dur_s": 62,
-   "views": 318,
+   "views": 322,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 0,
@@ -255,7 +255,7 @@
    "titulo": "Dentes de 100 mil anos que não batem com nenhuma espécie humana conhecida",
    "publicado": "2026-12-08T20:50",
    "dur_s": 56,
-   "views": 81,
+   "views": 83,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 43,
@@ -283,7 +283,7 @@
    "titulo": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
    "publicado": "2026-12-07T19:56",
    "dur_s": 1212,
-   "views": 195,
+   "views": 198,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 474,
@@ -314,7 +314,7 @@
    "views": 1055,
    "likes": 39,
    "coment": 0,
-   "min_assistidos": 283,
+   "min_assistidos": 282,
    "media_s": 30,
    "retencao_pct": 55.0,
    "inscritos": 8,
@@ -353,7 +353,7 @@
    "titulo": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
    "publicado": "2026-12-05T19:21",
    "dur_s": 1161,
-   "views": 83,
+   "views": 84,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 259,
@@ -479,7 +479,7 @@
    "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
    "publicado": "2026-11-29T20:49",
    "dur_s": 62,
-   "views": 533,
+   "views": 535,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 131,
@@ -521,7 +521,7 @@
    "titulo": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
    "publicado": "2026-11-28T19:22",
    "dur_s": 1165,
-   "views": 507,
+   "views": 509,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 2086,
@@ -549,7 +549,7 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 949,
+   "views": 950,
    "likes": 20,
    "coment": 0,
    "min_assistidos": 361,
@@ -563,7 +563,7 @@
    "titulo": "Um satélite achou um prédio egípcio enterrado na lama",
    "publicado": "2026-11-27T14:50",
    "dur_s": 65,
-   "views": 1237,
+   "views": 1238,
    "likes": 39,
    "coment": 0,
    "min_assistidos": 674,
