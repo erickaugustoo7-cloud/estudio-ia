@@ -14,7 +14,6 @@
 # Honestidade: a "arca" do vídeo viral (Durupinar, Turquia) é tratada pelos geólogos como formação natural; não dizer que acharam a arca. Gancho = o que a Bíblia diz de verdade.
 # pulada 11/12 (já há roteiros_animados/historia_jesus_01_anunciacao.json, Lucas 1:26-38): Marcante | Maria disse sim sabendo o que podiam falar dela (Lucas 1:26-38)
 # pulada 11/12 (já há roteiros/jose_pai_de_jesus.json, sonho de José em Mateus 1:20-24): Marcante | José ia deixar Maria em segredo. Um sonho mudou tudo (Mateus 1:18-25)
-Marcante | Não havia lugar para eles. O Rei nasceu e foi deitado numa manjedoura (Lucas 2:6-7)
 Marcante | O primeiro anúncio do Natal não foi para reis. Foi para pastores no meio da noite (Lucas 2:8-12)
 Marcante | Uma multidão de anjos encheu o céu e disse uma frase que até hoje se repete (Lucas 2:13-20)
 Marcante | Ele esperou a vida inteira para segurar um bebê no templo (Lucas 2:25-35)

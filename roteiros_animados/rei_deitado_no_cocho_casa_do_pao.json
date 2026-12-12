@@ -1,0 +1,115 @@
+{
+ "titulo": "O Rei nasceu e foi deitado num cocho. Não foi por acaso",
+ "gancho_tela": "O Rei deitado num cocho",
+ "referencia": "Lucas 2:6-7",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "fundo_video": "imagens",
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "Bethlehem in Judea around 5 BC under King Herod: terraced limestone hills with olive trees and sheep pastures, one-story rough fieldstone houses with flat mud roofs, starry Middle Eastern night sky, stone, wood, clay, straw and wool only, nothing modern",
+ "cenas": [
+  {
+   "trecho": "O Rei do mundo nasceu e foi deitado num cocho.",
+   "prompt_imagem": "a rough stone feeding trough filled with golden straw inside a dark stone-walled room, strips of plain linen cloth on its rim, a single shaft of silver starlight falling on the straw from a small window, glowing dust in the air",
+   "prompt_movimento": "the shaft of starlight brightens slowly, glowing dust swirls over the straw, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Belém, na Judeia. José e Maria vieram de Nazaré para o censo.",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a terraced limestone hillside at night, olive trees, a dusty footpath winding up to them, a vast starry sky with one bright star",
+   "prompt_movimento": "stars twinkle softly, olive leaves stir in the night wind, slow camera gliding up the footpath",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Chegou a hora. Maria deu à luz o primogênito e o envolveu em panos.",
+   "prompt_imagem": "long strips of plain undyed linen cloth folded on a rough wooden bench beside a small crackling fire on a stone floor, warm orange firelight, deep shadows on fieldstone walls",
+   "prompt_movimento": "the fire flickers, warm light dances on the linen and the walls, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E o colocou numa manjedoura, porque não havia lugar para eles na hospedaria.",
+   "prompt_imagem": "a closed heavy wooden door in a rough fieldstone house wall at night, straw scattered on the stone threshold, cold blue moonlight, a thin line of warm firelight under the door",
+   "prompt_movimento": "the thin line of firelight flickers, straw stirs in a light breeze, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas a palavra grega ali é kataluma: quarto de hóspedes, não pousada.",
+   "prompt_imagem": "a small spare sleeping room built on the flat roof of a fieldstone house, woven reed mats and folded wool blankets crowding the floor, moonlight through a small square opening",
+   "prompt_movimento": "moonlight shifts slowly across the mats, dust drifts in the beam, slow camera pan",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A mesma palavra da sala da Última Ceia, em Lucas vinte e dois.",
+   "prompt_imagem": "an upper room with whitewashed stone walls and a long low wooden table, broken round flatbread and a plain clay cup on the table, golden evening light through a small window",
+   "prompt_movimento": "golden light slowly fills the room, dust floats in the window beam, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Nas casas simples da época, os animais dormiam na parte de baixo.",
+   "prompt_imagem": "inside a one-room fieldstone house at night seen from high above, a raised stone floor with wool blankets, and two steps down a lower floor where a donkey and three sheep rest on straw, warm firelight",
+   "prompt_movimento": "firelight flickers on the stone, the animals breathe slowly, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Sem lugar no quarto de hóspedes, restou onde os animais comiam.",
+   "prompt_imagem": "a shallow hollow carved into a stone floor and filled with hay, a donkey's muzzle resting beside it, warm firelight and a pale beam of starlight falling on the hay",
+   "prompt_movimento": "the beam of starlight brightens on the hay, wisps of straw stir, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E esse cocho virou o sinal do anjo aos pastores: deitado numa manjedoura.",
+   "prompt_imagem": "dark rolling hills of sheep pastures outside a small stone village at night seen from far above, a tiny distant flock of sheep, a brilliant column of golden light pouring from the sky onto the hillside",
+   "prompt_movimento": "the column of golden light pulses gently, clouds drift around it, slow aerial camera pushing forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O detalhe final: Belém quer dizer casa do pão. Lucas, capítulo dois.",
+   "prompt_imagem": "round flat loaves of bread on a woven straw mat on a stone floor beside a basalt hand mill with spilled flour, golden morning light through a doorway, flour dust glowing in the air",
+   "prompt_movimento": "flour dust swirls in the golden beam, light grows warmer, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Anos depois, aquele bebê diria: eu sou o pão da vida. João, seis.",
+   "prompt_imagem": "five round barley loaves in a woven basket on a grassy hillside above the Sea of Galilee at golden hour, calm water shining far below, golden god rays",
+   "prompt_movimento": "grass sways in the breeze, god rays shimmer over the water, slow camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O pão da vida foi deitado onde se come. Ele veio alimentar você.",
+   "prompt_imagem": "a rough stone feeding trough filled with golden straw glowing in a warm beam of golden light from above, strips of plain linen cloth on its rim, a dark stone-walled room with a starry sky through a small window",
+   "prompt_movimento": "the golden beam slowly intensifies, dust particles rise, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor Jesus, pão da vida, vem alimentar a minha casa neste Natal 🙏✨\nLucas 2:6-7 · João 6:35\nComente Amém e envie para alguém neste Natal 🙏",
+ "hashtags": [
+  "#Natal",
+  "#Belém",
+  "#Manjedoura",
+  "#Jesus",
+  "#Bíblia"
+ ],
+ "fontes": [
+  "Lucas 2:6-7 — NVI (bibliaonline.com.br/nvi/lc/2/6,7): 'Enquanto estavam lá, chegou o tempo de nascer o bebê, e ela deu à luz o seu primogênito. Envolveu-o em panos e o colocou em uma manjedoura, porque não havia lugar para eles na hospedaria.'",
+  "Lucas 2:12 — 'Isto servirá de sinal para vocês: encontrarão o bebê envolto em panos e deitado numa manjedoura' (bibliaon.com/versiculo/lucas_2_7-12)",
+  "Lucas 2:1-5 — censo de César Augusto; José vai de Nazaré a Belém, cidade de Davi",
+  "Tyndale House, 'Not in that poor lowly stable' (tyndale.cam.ac.uk/explore/articles/not-in-that-poor-lowly-stable): kataluma = sala/quarto de hóspedes em casa particular; a mesma palavra em Lucas 22:11 (sala da Última Ceia); para pousada Lucas usa pandocheion (Lucas 10:34); 'most families would live in a single-room house, with a lower compartment for animals to be brought in at night'; cochos como depressões com feno no piso",
+  "GotQuestions, 'Por que Jesus nasceu em uma manjedoura?' — manjedoura = cocho; kataluma 'pode ser traduzida como quarto de hóspedes'",
+  "Belém (hebraico Beit Lechem) = 'casa do pão'",
+  "João 6:35 — 'Eu sou o pão da vida'"
+ ]
+}
