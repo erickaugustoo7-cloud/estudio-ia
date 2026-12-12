@@ -76,4 +76,6 @@ h = json.loads(hist.read_text()) if hist.exists() else []
 h.append({"quando": datetime.now(timezone.utc).isoformat(timespec="minutes"), "canal": slug, "video": vid, "antes": antes,
           "novo_titulo": os.getenv("NOVO_TITULO"), "capa_texto": os.getenv("CAPA_TEXTO"), "feito": feito})
 hist.write_text(json.dumps(h, ensure_ascii=False, indent=1))
+# 12/12 (melhoria contínua): cópia da entrada para o workflow readicionar se o push der conflito no historico.json
+Path(os.getenv("RUNNER_TEMP", "/tmp"), "redesenho.json").write_text(json.dumps(h[-1], ensure_ascii=False))
 print("REDESENHO", json.dumps(h[-1], ensure_ascii=False))
