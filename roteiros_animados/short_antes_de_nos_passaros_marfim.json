@@ -13,39 +13,39 @@
   "opcoes_imagem": 1,
   "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
   "prefixo_imagem": "documentary photo:",
-  "epoca_imagem": "Swabian Jura, southern Germany, Ice Age art from about 40,000 years ago",
+  "epoca_imagem": "Swabian Jura, southern Germany, during the Ice Age about 40,000 years ago",
   "cenas": [
     {
       "trecho": "Pássaros de quarenta mil anos, menores que uma unha.",
-      "prompt_imagem": "museum macro photo, present day: a tiny cream-colored carving of a resting bird made of mammoth ivory, worn and cracked surface, lying on black velvet next to a small centimeter ruler, soft spotlight, no hands",
+      "prompt_imagem": "museum macro photo, present day: a tiny cream-colored carved figurine of a small plump BIRD with a short beak, round head and folded feathered wings, made of old ivory, lying on its belly like a resting bird, worn and cracked surface, on black velvet, soft spotlight, no ruler, no labels, no hands, no elephants, no mammoths",
       "acervo": "Hohle Fels bird figurine ivory",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Foram esculpidos em marfim de mamute, numa caverna da Alemanha.",
-      "prompt_imagem": "one single woolly mammoth with ONE head and long curved ivory tusks walking across a cold grassy steppe, shaggy reddish-brown hair, limestone cliffs behind, light snow, whole animal visible, side view, untouched ancient wilderness with no buildings, no roads, no people",
+      "prompt_imagem": "one single woolly mammoth with ONE head and long curved ivory tusks walking across a cold grassy steppe, shaggy reddish-brown hair, plain bare grey limestone cliffs behind with no paintings and no carvings, light snow, whole animal visible, side view, untouched ancient wilderness with no buildings, no roads, no people",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Na caverna Hohle Fels, elas saíram da terra em 2025, a metro e meio uma da outra.",
-      "prompt_imagem": "present day: the wide dark arched entrance of the Hohle Fels limestone cave in a green wooded valley of the Swabian Jura, Germany, grey rock face, no people",
+      "prompt_imagem": "present day: the wide dark arched entrance of the Hohle Fels limestone cave in a green wooded valley of the Swabian Jura, Germany, grey rock face, empty dark cave interior, no pedestal, no display, no people",
       "acervo": "Hohle Fels cave entrance",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Cada uma mede uns dois centímetros. Juntas, pesam só dois gramas.",
-      "prompt_imagem": "museum macro photo, present day: two tiny cream-colored mammoth ivory bird carvings, each about two centimeters long, side by side on black velvet beside a small centimeter ruler, soft spotlight, no hands",
+      "prompt_imagem": "museum macro photo, present day: two tiny cream-colored carved BIRD figurines side by side on black velvet, the left one a small plump bird with a short beak lying on its belly, the right one a broken bird with spread feathered wings, made of old ivory, soft spotlight, no ruler, no labels, no hands, no elephants, no mammoths",
       "acervo": "Ice Age ivory bird figurine Blaubeuren",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Uma parece uma ave deitada, talvez chocando os ovos.",
-      "prompt_imagem": "a rock ptarmigan bird sitting low on its nest among tundra moss and small stones, round plump body, mottled grey-brown summer feathers, calm, close view, untouched ancient wilderness with no buildings, no roads, no people",
+      "prompt_imagem": "outdoors in the wild: a rock ptarmigan bird sitting low on its nest among tundra moss and small stones, round plump body, mottled grey-brown feathers, calm, close view, untouched ancient wilderness with no buildings, no museum, no display cases, no signs, no people",
       "acervo": "Lagopus muta nest",
       "vazia": false,
       "animar": false,
@@ -53,7 +53,7 @@
     },
     {
       "trecho": "A outra está de asas abertas, mas perdeu pedaços do corpo.",
-      "prompt_imagem": "museum macro photo, present day: a small broken cream-colored ivory carving of a bird with outstretched wings, one wing tip missing, ancient cracked surface, on black velvet, soft spotlight, no hands",
+      "prompt_imagem": "museum macro photo, present day: a small broken cream-colored carved figurine of a BIRD with outstretched feathered wings and a short beak, one wing tip missing, made of old ivory, ancient cracked surface, on black velvet, soft spotlight, no labels, no hands, no elephants",
       "acervo": "ivory bird figurine Paleolithic",
       "vazia": true,
       "animar": false
@@ -82,21 +82,21 @@
     },
     {
       "trecho": "Quem esculpiu, e por quê? Ninguém sabe. Talvez fossem amuletos levados junto ao corpo.",
-      "prompt_imagem": "the dark inside of a limestone cave at night, a small campfire on the rocky floor lighting the rough grey walls, a few mammoth tusks and bones lying near the fire, no people, untouched ancient wilderness",
+      "prompt_imagem": "the dark inside of a limestone cave at night, a small campfire on the rocky floor lighting the rough bare grey walls with no paintings, a few mammoth tusks and bones lying near the fire, no people, untouched ancient wilderness",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Mas alguém, há quarenta mil anos, fez pássaros menores que uma unha.",
-      "prompt_imagem": "museum macro photo, present day: a tiny cream-colored carving of a resting bird made of mammoth ivory, worn surface, on black velvet, dramatic soft spotlight from above, no hands",
+      "prompt_imagem": "museum macro photo, present day: a tiny cream-colored carved figurine of a small plump BIRD with a short beak, round head and folded feathered wings, made of old ivory, worn surface, on black velvet, dramatic soft spotlight from above, no labels, no hands, no elephants, no mammoths",
       "acervo": "Hohle Fels ivory figurine",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "O documentário mais recente está no canal. Se inscreva: todo dia um segredo da pré-história.",
-      "prompt_imagem": "a small herd of three woolly mammoths walking in single file across a snowy Ice Age valley below limestone cliffs, long curved tusks, shaggy hair, seen from the side, low golden light, untouched ancient wilderness with no buildings, no roads, no people",
+      "prompt_imagem": "a small herd of three woolly mammoths walking in single file across a snowy Ice Age valley below bare grey limestone cliffs with no paintings and no carvings, long curved tusks, shaggy hair, seen from the side, low golden light, untouched ancient wilderness with no buildings, no roads, no people",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
