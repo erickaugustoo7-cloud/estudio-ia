@@ -1,0 +1,117 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Pássaros de 40 mil anos menores que uma unha",
+  "gancho_tela": "PÁSSAROS DE 40 MIL ANOS MENORES QUE UMA UNHA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Swabian Jura, southern Germany, Ice Age art from about 40,000 years ago",
+  "cenas": [
+    {
+      "trecho": "Pássaros de quarenta mil anos, menores que uma unha.",
+      "prompt_imagem": "museum macro photo, present day: a tiny cream-colored carving of a resting bird made of mammoth ivory, worn and cracked surface, lying on black velvet next to a small centimeter ruler, soft spotlight, no hands",
+      "acervo": "Hohle Fels bird figurine ivory",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Foram esculpidos em marfim de mamute, numa caverna da Alemanha.",
+      "prompt_imagem": "one single woolly mammoth with ONE head and long curved ivory tusks walking across a cold grassy steppe, shaggy reddish-brown hair, limestone cliffs behind, light snow, whole animal visible, side view, untouched ancient wilderness with no buildings, no roads, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Na caverna Hohle Fels, elas saíram da terra em 2025, a metro e meio uma da outra.",
+      "prompt_imagem": "present day: the wide dark arched entrance of the Hohle Fels limestone cave in a green wooded valley of the Swabian Jura, Germany, grey rock face, no people",
+      "acervo": "Hohle Fels cave entrance",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Cada uma mede uns dois centímetros. Juntas, pesam só dois gramas.",
+      "prompt_imagem": "museum macro photo, present day: two tiny cream-colored mammoth ivory bird carvings, each about two centimeters long, side by side on black velvet beside a small centimeter ruler, soft spotlight, no hands",
+      "acervo": "Ice Age ivory bird figurine Blaubeuren",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Uma parece uma ave deitada, talvez chocando os ovos.",
+      "prompt_imagem": "a rock ptarmigan bird sitting low on its nest among tundra moss and small stones, round plump body, mottled grey-brown summer feathers, calm, close view, untouched ancient wilderness with no buildings, no roads, no people",
+      "acervo": "Lagopus muta nest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A outra está de asas abertas, mas perdeu pedaços do corpo.",
+      "prompt_imagem": "museum macro photo, present day: a small broken cream-colored ivory carving of a bird with outstretched wings, one wing tip missing, ancient cracked surface, on black velvet, soft spotlight, no hands",
+      "acervo": "ivory bird figurine Paleolithic",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os pesquisadores suspeitam de um lagópode, uma ave do frio da Era do Gelo.",
+      "prompt_imagem": "a white rock ptarmigan bird standing on snow in a cold open valley, round plump body, pure white winter feathers, small black beak, feathered feet, low winter sun, untouched ancient wilderness with no buildings, no roads, no people",
+      "acervo": "Lagopus muta winter",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Na região, as esculturas dessa época mostram quase sempre mamutes e leões.",
+      "prompt_imagem": "museum photo, present day: a small Ice Age mammoth figurine carved from ivory, from the Vogelherd cave, on a plain dark stand, soft light",
+      "acervo": "Vogelherd mammoth figurine",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Pássaros, só nessa caverna. Agora são três.",
+      "prompt_imagem": "museum photo, present day: an ancient ivory carving of a long-necked water bird, like a cormorant or duck, from Hohle Fels cave, on a plain dark stand, soft light",
+      "acervo": "Hohle Fels water bird",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Quem esculpiu, e por quê? Ninguém sabe. Talvez fossem amuletos levados junto ao corpo.",
+      "prompt_imagem": "the dark inside of a limestone cave at night, a small campfire on the rocky floor lighting the rough grey walls, a few mammoth tusks and bones lying near the fire, no people, untouched ancient wilderness",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas alguém, há quarenta mil anos, fez pássaros menores que uma unha.",
+      "prompt_imagem": "museum macro photo, present day: a tiny cream-colored carving of a resting bird made of mammoth ivory, worn surface, on black velvet, dramatic soft spotlight from above, no hands",
+      "acervo": "Hohle Fels ivory figurine",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O documentário mais recente está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "a small herd of three woolly mammoths walking in single file across a snowy Ice Age valley below limestone cliffs, long curved tusks, shaggy hair, seen from the side, low golden light, untouched ancient wilderness with no buildings, no roads, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Duas figuras de pássaro esculpidas em marfim de mamute, com cerca de 40 mil anos (período Aurignaciano), foram encontradas em 2025 na caverna Hohle Fels, no Jura da Suábia (sul da Alemanha), na mesma camada, a cerca de 1,5 m uma da outra. Cada uma mede aproximadamente 2 x 1 x 0,5 cm e elas pesam hoje 1,3 g e 0,7 g. Uma, inteira, parece uma ave deitada, talvez chocando ovos; a outra, incompleta, tem as asas abertas. Os pesquisadores suspeitam que ao menos uma seja um lagópode (ptarmigan); a outra pode ser outro tetraonídeo ou uma ave de rapina. Com elas, já são três esculturas de pássaro da Hohle Fels (a primeira, uma ave aquática, foi achada em 2001–2002); nenhum outro sítio da região tem uma. A Universidade de Tübingen as declarou o \"Achado do Ano\"; estão em exposição no Museu de Pré-História de Blaubeuren (urmu). Função e espécie seguem em aberto: talvez fossem amuletos pessoais.\n\nPor que alguém esculpiria um pássaro tão pequeno? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#eradogelo",
+    "#arqueologia",
+    "#arte",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Universidade de Tübingen (comunicado, 29/07/2026; republicado no ScienceDaily em 05/12/2026) — duas aves de marfim de mamute, ~40 mil anos, Aurignaciano, Hohle Fels; achadas em 2025 na mesma camada a ~1,5 m; ~2 x 1 x 0,5 cm; 1,3 g e 0,7 g; ave deitada (talvez chocando) e ave de asas abertas incompleta; suspeita de lagópode; três aves na Hohle Fels, nenhuma em outro sítio da região; possivelmente amuletos; 'Fund des Jahres': https://uni-tuebingen.de/en/university/news-and-publications/press-release/two-bird-figurines-found-in-world-heritage-site-of-hohle-fels-are-declared-find-of-the-year/ e https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+    "Smithsonian Magazine (31/07/2026) — 'thumbnail-sized'; mamutes e leões mais comuns; primeira ave (aquática) achada em 2001/2002; exposição no Museu de Pré-História de Blaubeuren até 04/04/2027: https://www.smithsonianmag.com/smart-news/archaeologists-discover-two-thumbnail-sized-bird-sculptures-carved-from-mammoth-ivory-40000-years-ago-180989239/"
+  ]
+}
