@@ -245,5 +245,20 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-12T00:15+00:00",
+  "canal": "antes_de_nos",
+  "video": "7cQQwVkmq4I",
+  "antes": {
+   "titulo": "Qual Foi a Primeira Cidade do Mundo? A Resposta Surpreende | Documentário",
+   "views": 62
+  },
+  "novo_titulo": "Uma Cidade Sem Portas, Mais Velha Que as Pirâmides | Documentário",
+  "capa_texto": "CIDADE|*SEM PORTAS|9 MIL ANOS",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
