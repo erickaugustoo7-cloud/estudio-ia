@@ -100,6 +100,14 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     (mesmo Z-Image-Turbo) quando o ModelScope recusa. No roteiro do Antes de Nós: o `prompt_imagem` COMEÇA pelo bicho,
     grande no quadro ("a giant Arthropleura filling the frame, crawling on a log"), nunca "macro close-up of the legs"
     nem bicho minúsculo na paisagem. Se o log da produção disser "reserva Kaggle falhou", avise no relatório.
+31. **No máximo 2 produções do MESMO roteiro por dia; sem cota, o redisparo espera a virada (12/12).** Entre 10/12
+    18h e 11/12 16h o Short da "arca" de Durupınar foi produzido 6 vezes e o do Velociraptor 4 (#469–#484): cada
+    rodada gasta a cota grátis de imagens (Cloudflare) e de revisão (Gemini), e o doc. de Madagascar e o Short da
+    "galinha do inferno", que vieram depois, saíram do gerador mais fraco (casas de hoje, dinossauro como pássaro) e
+    foram vetados. Antes de redisparar, olhe o log da última produção: se tiver "Workers Paid plan" (Cloudflare sem
+    cota) E "Pollinations sem saldo (402)", NÃO redispare no mesmo dia — anote em `pautas/redisparar.txt` para depois
+    das 00h UTC, quando a cota renova. ("Kaggle falhou (token vencido?)" aparece em toda produção desde 10/12 e sozinho
+    não impede.)
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:
