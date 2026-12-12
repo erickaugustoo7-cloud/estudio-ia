@@ -1,0 +1,115 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Espinossauros mordiam a cara uns dos outros. Um osso provou",
+  "gancho_tela": "ESPINOSSAUROS MORDIAM A CARA UNS DOS OUTROS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Middle Cretaceous period, about 95 million years ago, North Africa: wide shallow muddy rivers with sandbanks, conifers and ferns on the banks, hazy hot sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Espinossauros mordiam a cara uns dos outros.",
+      "prompt_imagem": "life restoration of the dinosaur Spinosaurus aegyptiacus, long narrow crocodile-like snout, tall sail on the back, standing in a river",
+      "acervo": "Spinosaurus aegyptiacus life restoration",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "A prova é um pedaço de mandíbula de vinte e dois centímetros.",
+      "prompt_imagem": "fossil lower jaw fragment of the dinosaur Spinosaurus with conical tooth sockets, museum specimen",
+      "acervo": "Spinosaurus jaw fossil",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ele foi comprado em 2017 de um comerciante no Marrocos.",
+      "prompt_imagem": "red and ochre sandstone cliffs of the Kem Kem beds in the Moroccan Sahara, layered rock, dry desert, blue sky, present day, wide landscape",
+      "acervo": "Kem Kem Group Morocco",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O dono viveu há uns noventa e cinco milhões de anos.",
+      "prompt_imagem": "mounted skeleton of Spinosaurus in a museum hall, long low skull, tall spines on the back forming a sail, side view",
+      "acervo": "Spinosaurus skeleton",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Nele há onze ferimentos fundos. Sete formam duas fileiras, como os dentes de outra boca.",
+      "prompt_imagem": "close-up of the long narrow fossil snout of Spinosaurus with conical teeth, museum specimen",
+      "acervo": "Spinosaurus snout fossil",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E o osso cresceu em volta dos furos. Ele sobreviveu às mordidas.",
+      "prompt_imagem": "one single Spinosaurus with ONE head standing in a shallow muddy river, long narrow crocodile-like snout full of straight conical teeth, a few pale healed scars on the side of its lower jaw, tall sail of skin on its back, short hind legs, long flat paddle-like tail, rough scaly reptile skin, whole animal visible, side view, empty wild riverbank with only conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Pela cicatrização, foram possivelmente três brigas, com meses de intervalo.",
+      "prompt_imagem": "two Spinosaurus dinosaurs facing each other in a shallow muddy river, long narrow crocodile-like jaws wide open, one biting the side of the other's long snout, water splashing, tall sails of skin on their backs, rough scaly reptile skin, seen from the side, empty wild river with sandbanks behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Segundo o estudo, quem mordeu foi outro espinossauro, do mesmo tamanho.",
+      "prompt_imagem": "two Spinosaurus dinosaurs of the same size standing head to head in a shallow river, long narrow crocodile-like snouts almost touching, tall sails of skin on their backs, rough scaly reptile skin, side view, hazy hot light, empty wild river with sandbanks behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Tiranossauros também brigavam assim. Num espinossauro, é a primeira prova.",
+      "prompt_imagem": "fossil skull of Tyrannosaurus rex with huge teeth, museum specimen, side view",
+      "acervo": "Tyrannosaurus rex skull",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Território, parceira ou comida? Ninguém sabe.",
+      "prompt_imagem": "one single Spinosaurus with ONE head wading through a wide shallow river at dusk, long narrow crocodile-like snout, tall sail of skin on its back glowing in the low sun, long flat paddle-like tail, rough scaly reptile skin, whole animal visible, side view, empty wild river with only conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas espinossauros mordiam a cara uns dos outros.",
+      "prompt_imagem": "scale model restoration of Spinosaurus aegyptiacus with tall sail and long crocodile-like snout",
+      "acervo": "Spinosaurus model",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O documentário mais recente está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "life restoration of the dinosaur Spinosaurus aegyptiacus swimming, long tail, tall sail",
+      "acervo": "Spinosaurus swimming restoration",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "legenda": "Um pedaço de 22 cm da mandíbula inferior esquerda de um espinossauro (Spinosaurus sp., espécime FSAC KK 5511), do Marrocos, com cerca de 95 milhões de anos, tem 11 ferimentos fundos, a maioria bem cicatrizada. Sete deles se alinham em duas fileiras, como os dentes de uma mandíbula rival, e o osso cresceu em volta dos furos: o animal sobreviveu. Pelo grau de cicatrização, os ferimentos podem ter vindo de três episódios diferentes. Segundo os autores, as marcas são provavelmente mordidas de outro espinossauro de tamanho parecido, em disputas de mordida no rosto, comportamento já conhecido em tiranossauros. O motivo das brigas (território, parceiros ou comida) não pode ser determinado. O fóssil foi comprado em 2017 de um comerciante em Erfoud, Marrocos. Estudo: Jacobs et al., Journal of Vertebrate Paleontology, 9/12/2026, doi 10.1080/02724634.2026.2761418.\n\nPor que você acha que eles brigavam? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#espinossauro",
+    "#paleontologia",
+    "#préhistória",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News (10/12/2026) — mandíbula inferior esquerda de 220 mm, FSAC KK 5511, comprada em 2017 em Erfoud (Marrocos) por Nick Longrich; ~95 milhões de anos; 11 lesões fundas, a maioria cicatrizada; 7 em duas fileiras; osso cresceu em volta; possivelmente 3 episódios; 'provavelmente' outro Spinosaurus de tamanho similar; tiranossauros; motivo incerto; Jacobs et al., J. Vertebrate Paleontology, doi 10.1080/02724634.2026.2761418: https://www.sci.news/paleontology/spinosaurus-intraspecific-combat-15255.html",
+    "Popular Science (09/12/2026) — 11 ferimentos fundos em várias brigas, cicatrizados em vida; comparação com tiranossauros; motivo (território, parceiros, comida) desconhecido: https://www.popsci.com/science/spinosaurus-dinosaur-face-biting-fights/"
+  ]
+}
