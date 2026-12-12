@@ -247,6 +247,21 @@
   }
  },
  {
+  "quando": "2026-12-12T00:14+00:00",
+  "canal": "biblico",
+  "video": "RQgcEFMWVOo",
+  "antes": {
+   "titulo": "Ouça o Salmo 23 e Durma em Paz Esta Noite | Oração da Noite",
+   "views": 36
+  },
+  "novo_titulo": "Cansado e Sem Forças? Durma Ouvindo o Salmo 23 | Oração Para Dormir",
+  "capa_texto": "SEM|*FORÇAS?|DURMA EM PAZ",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
+ },
+ {
   "quando": "2026-12-12T00:15+00:00",
   "canal": "antes_de_nos",
   "video": "7cQQwVkmq4I",
