@@ -1,0 +1,477 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: oração das mães — Maria guardava tudo no coração (Lucas 2:19,51; Isaías 66:13)",
+ "titulo_youtube": "Mãe, Se Você Guarda Tudo no Coração, Ore Isto Antes de Dormir | Lucas 2:19",
+ "gancho_tela": "Mãe, você guarda tudo sozinha?",
+ "referencia": "Lucas 2:19",
+ "cena_capa": 40,
+ "texto_capa": [
+  "MÃE,",
+  "*DESCANSA",
+  "DEUS CUIDA"
+ ],
+ "capa_prompt": "a tired Brazilian mother in her forties sitting on the edge of a bed at night, hand on her chest, eyes closed in prayer, a soft tear on her cheek, warm lamp light and deep blue night through the window, peaceful and tender, cinematic photo",
+ "legenda": "\"Mas Maria guardava todas essas coisas, conferindo-as em seu coração\" (Lucas 2:19). Uma oração para dormir para as mães que guardam tudo no coração e ninguém vê o peso. Primeiro, a história de Maria em Lucas 2: a manjedoura, a espada anunciada por Simeão e os três dias procurando o menino em Jerusalém — \"eles não compreenderam\", e mesmo assim \"sua mãe guardava no coração todas essas coisas\" (Lucas 2:51). Depois oramos juntos pelos filhos perto e longe, pelo cansaço, pela casa, pelo perdão — e você descobre o que quer dizer a palavra grega que Lucas usou para o que Maria fazia com o que não entendia. \"Como a alguém que sua mãe consola, assim eu vos consolarei\" (Isaías 66:13).\n\nEscreva nos comentários o nome dos seus filhos: eu vou orar por eles. Comente \"Amém\" e inscreva-se para orarmos juntos toda noite.",
+ "hashtags": [
+  "#OraçãoDasMães",
+  "#Lucas2",
+  "#OraçãoParaDormir",
+  "#Natal",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Lucas 2:7, 2:19, 2:22, 2:33-35, 2:41-51 — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/arc+kjv/lc/2/19 e bibliaonline.com.br/arc+dour/lc/2",
+  "Isaías 66:13 — Almeida Revista e Corrigida, conferido em bible.com/bible-verses/212/ISA.66.ARC",
+  "Lucas 2:19 no grego: synetērei (Strong G4933, 'conservar junto; lembrar') e symballousa (Strong G4820, 'combinar, juntar, considerar') — biblehub.com/strongs/luke/2-19.htm",
+  "João 19:25-27 (Maria junto à cruz; 'Mulher, eis aí o teu filho') e Atos 1:14 (Maria orando com os discípulos) — Almeida",
+  "Salmo 121:4, 1 Pedro 5:7, Salmo 4:8 — Almeida, textos já conferidos nos roteiros anteriores do canal"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Mãe, você guarda tudo sozinha"
+  },
+  {
+   "cena": 3,
+   "titulo": "Maria guardava todas essas coisas"
+  },
+  {
+   "cena": 7,
+   "titulo": "A espada de Simeão"
+  },
+  {
+   "cena": 10,
+   "titulo": "Três dias procurando o filho"
+  },
+  {
+   "cena": 17,
+   "titulo": "Do jeito que eu estou"
+  },
+  {
+   "cena": 22,
+   "titulo": "Pelos filhos, perto e longe"
+  },
+  {
+   "cena": 27,
+   "titulo": "Pelo cansaço, pela casa e pelo perdão"
+  },
+  {
+   "cena": 32,
+   "titulo": "A palavra que Lucas usou"
+  },
+  {
+   "cena": 41,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 50,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 34,
+  "o_que": "Em Lucas 2:19 'guardava' é synetērei (conservar junto, lembrar) e 'conferindo' é symballousa (juntar, combinar, pôr lado a lado): Maria não entendia (Lc 2:50) e juntava os pedaços — anjos, manjedoura, a espada de Simeão, os três dias — que fizeram sentido na cruz (Jo 19:26), no túmulo vazio e em Atos 1:14; o que você não entende hoje é pedaço, não lixo; e Deus consola como mãe (Is 66:13)"
+ },
+ "short_isca": {
+  "cenas": [
+   40
+  ],
+  "texto_topo": "MÃE, OUÇA ISTO",
+  "titulo": "Mãe, se você guarda tudo no coração e ninguém vê, ouça isto 🙏",
+  "hashtags": [
+   "oracao",
+   "mae",
+   "natal"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Mãe, você guarda tudo no coração e ninguém vê o peso? Fica comigo esta noite. A casa dormiu… e a sua cabeça ainda está acordada, pensando em cada filho.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "No fim desta oração, eu vou te mostrar a palavra grega que Lucas usou para o que Maria fazia com aquilo que ela não entendia. E ela muda o jeito de você deitar hoje.",
+   "prompt_imagem": "golden sunset over a calm sea with soft pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez seja um filho que se afastou. Um diagnóstico. Uma conta que você escondeu para ninguém se preocupar. Um choro que você engoliu para não assustar a casa. Ajeite o travesseiro. Esta noite é para você.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "A Bíblia fala duas vezes de uma mãe que guardava coisas no coração. Era Maria. E as duas vezes aparecem no mesmo capítulo, Lucas dois.",
+   "prompt_imagem": "olive trees on a quiet hillside at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A primeira foi na noite em que Jesus nasceu. Lucas conta que Maria deu à luz o seu filho primogênito, envolveu-o em panos e deitou-o numa manjedoura.",
+   "prompt_imagem": "a starry night sky over quiet desert hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Pouco depois, uns pastores chegaram contando que anjos tinham aparecido no campo. Todos se admiravam. E Lucas escreve: \"Mas Maria guardava todas essas coisas, conferindo-as em seu coração.\"",
+   "prompt_imagem": "a wide dark field under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare. Todo mundo falava. Maria ficou em silêncio. Ela não tinha todas as respostas. Tinha um bebê nos braços, um estábulo emprestado e um coração cheio de perguntas.",
+   "prompt_imagem": "a calm river under the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Semanas depois, quando levaram o menino ao templo, um homem idoso chamado Simeão pegou o menino nos braços, abençoou a família e disse uma frase dura para Maria.",
+   "prompt_imagem": "sunrise breaking through clouds over a mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "\"E uma espada traspassará também a tua própria alma.\" Imagine ouvir isso com um bebê tão pequeno no colo. Maria voltou para casa com essa frase guardada também.",
+   "prompt_imagem": "storm clouds gathering over a wide empty plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta história está falando com você, inscreva-se no canal. Toda noite a gente ora junto aqui. E escreva nos comentários o nome dos seus filhos: eu vou orar por eles.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Doze anos depois, a família subiu a Jerusalém para a festa da Páscoa, como fazia todo ano. Na volta, caminhavam em caravana com parentes e conhecidos.",
+   "prompt_imagem": "a dusty country road through dry hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Andaram um dia inteiro pensando que o menino vinha no grupo. À noite procuraram entre os parentes. Ele não estava. Toda mãe sabe o frio que dá na barriga nessa hora.",
+   "prompt_imagem": "a lone tree on a hill under a cloudy evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Voltaram a Jerusalém. E Lucas diz que só passados três dias o acharam no templo, sentado no meio dos doutores, ouvindo e perguntando.",
+   "prompt_imagem": "a rocky desert canyon at sunset with warm orange light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Maria disse o que qualquer mãe diria: \"Filho, por que fizeste assim para conosco?\" Ela contou que eles o procuravam, aflitos.",
+   "prompt_imagem": "waves breaking softly on dark rocks at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Ele respondeu: \"Não sabeis que me convém tratar dos negócios de meu Pai?\" E Lucas confessa: \"eles não compreenderam as palavras que lhes dizia.\"",
+   "prompt_imagem": "dark clouds over a calm grey sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Eles não compreenderam. A mãe de Jesus não entendeu o próprio filho. E mesmo assim o versículo seguinte diz: \"E sua mãe guardava no coração todas essas coisas.\"",
+   "prompt_imagem": "the first light of dawn over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Talvez você também não entenda o seu filho agora. Nem o caminho que a vida dele tomou. Maria não entendia… e não largou. Ela guardou.",
+   "prompt_imagem": "a quiet river bend with autumn trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora feche os olhos. Coloque a mão no peito. Respire fundo… e repita comigo, no seu coração.",
+   "prompt_imagem": "fog drifting slowly over a quiet lake at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor… eu chego aqui do jeito que eu estou. Cansada. Eu cuido de todo mundo, e às vezes ninguém pergunta como eu estou. Hoje eu quero que Tu perguntes.",
+   "prompt_imagem": "soft golden light over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não vou fingir que estou bem. Tem coisa guardada no meu peito que eu nunca contei. Medo pelos filhos. Culpa pelo que eu não consegui dar. Tu já sabes de tudo.",
+   "prompt_imagem": "a frozen lake at dawn with soft pink light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu sou mãe, mas também sou filha. Também preciso de colo. Esta noite eu deito a cabeça no Teu.",
+   "prompt_imagem": "a warm sunset over a peaceful countryside meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E sabe… aquela palavra que Lucas usou para Maria tem um sentido que quase ninguém percebe. Ela fala de pedaços. Fique comigo. Já vamos chegar nela.",
+   "prompt_imagem": "a lake at blue hour with distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego os meus filhos. Um por um. Pelo nome. O que está perto e o que está longe. O pequeno que dorme no quarto ao lado e o grande que não liga mais.",
+   "prompt_imagem": "a gentle meadow with daisies under a blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu sabes onde cada um está agora. Eu não consigo ir atrás de todos. Mas Tu consegues. Guarda os meus filhos esta noite, onde quer que eles estejam.",
+   "prompt_imagem": "moonlight reflecting on a quiet ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se algum deles escolheu um caminho que me assusta, eu não desisto dele. Como Maria procurou três dias, eu continuo procurando de joelhos. Traz ele de volta para Ti.",
+   "prompt_imagem": "a long path through a misty meadow at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E pelas mães que esperam um filho que ainda não veio. Pelas que perderam um filho cedo demais. Pelas que criam sozinhas. Senhor, abraça cada uma agora.",
+   "prompt_imagem": "a calm sea under a crescent moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra da palavra que eu te prometi? Ela tem a ver com o que você faz quando a vida não faz sentido. Falta pouco.",
+   "prompt_imagem": "rain drops on a calm pond surface",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu também Te entrego o meu corpo cansado. As costas que doem. A pressão. Os exames que eu fico adiando porque sempre tem alguém antes de mim. Cuida de mim também.",
+   "prompt_imagem": "sun rays through morning fog in a forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu Te entrego a casa. As contas do fim de ano. O Natal que eu quero dar e o dinheiro que não dá. Dá o pão de cada dia. E tira de mim a vergonha de não ter mais.",
+   "prompt_imagem": "golden wheat field moving in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E me ajuda a perdoar. O pai que não ajudou. A sogra que feriu. A minha própria mãe, que talvez não soube me cuidar. Eu solto essa mágoa agora nas Tuas mãos.",
+   "prompt_imagem": "a rocky coastline with waves at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E me ajuda a me perdoar também. Pelos gritos de cansaço. Pelas vezes que eu não estive. Tu não esperas uma mãe perfeita. Tu esperas uma mãe que volta para Ti.",
+   "prompt_imagem": "bright sun rays bursting through clouds over a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E agora eu oro por você que está ouvindo. Por cada nome escrito nos comentários. Senhor, Tu conheces cada travesseiro molhado de mãe nesta noite.",
+   "prompt_imagem": "a quiet forest clearing with soft light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora respire devagar. Porque chegou a hora da palavra que eu te prometi.",
+   "prompt_imagem": "a starry sky over a silent desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Quando Lucas escreve que Maria guardava, ele usa uma palavra grega que quer dizer conservar junto, proteger, lembrar. Ela não jogava fora o que doía nem o que não entendia.",
+   "prompt_imagem": "the full moon rising over a quiet ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E quando escreve conferindo, a palavra é symballousa. Vem de um verbo que quer dizer juntar, combinar, pôr uma coisa ao lado da outra. Como quem junta pedaços.",
+   "prompt_imagem": "dew drops on a spider web glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Maria não entendia o quadro inteiro. Então ela juntava os pedaços. Os anjos. A manjedoura. A espada de Simeão. Os três dias de procura. Guardava cada pedaço, sem jogar nenhum fora.",
+   "prompt_imagem": "sunlight breaking through storm clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Anos depois, a espada chegou. João conta que, junto à cruz de Jesus, estava sua mãe. E Ele, na dor, olhou para ela: \"Mulher, eis aí o teu filho.\" Mesmo ali, Ele cuidou dela.",
+   "prompt_imagem": "a bright sunrise over misty mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E ao terceiro dia, de novo três dias, o túmulo estava vazio. E a última vez que a Bíblia fala de Maria, no livro de Atos, ela está orando junto com os discípulos. Os pedaços fizeram sentido.",
+   "prompt_imagem": "golden light over a calm sea at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então escute. O que você não entende hoje não é lixo. É pedaço. Guarde. Deus está juntando o quadro, mesmo quando você só vê o pedaço que dói.",
+   "prompt_imagem": "soft clouds glowing pink over a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E Deus mesmo se compara a uma mãe. Em Isaías Ele diz: \"Como a alguém que sua mãe consola, assim eu vos consolarei.\" O Deus que você vê em cada colo que você dá… agora quer te dar colo.",
+   "prompt_imagem": "a waterfall in a lush green forest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mãe, se você guarda tudo no coração e ninguém vê, ouça: nada do que você guardou se perdeu. Deus está juntando os pedaços. E esta noite é Ele quem cuida de você.",
+   "prompt_imagem": "a peaceful lake at sunset with golden reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então solte os ombros agora. Deixe o corpo pesar no colchão. E ouça, bem devagar, as promessas para esta noite.",
+   "prompt_imagem": "gentle waves on a moonlit beach",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Salmo cento e vinte e um: \"Eis que não tosquenejará nem dormirá o guarda de Israel.\" Você pode fechar os olhos. Ele fica acordado pelos seus filhos.",
+   "prompt_imagem": "a misty forest at night with soft moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Pedro escreveu: \"lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.\" Toda. Até a que você nunca contou para ninguém.",
+   "prompt_imagem": "fireflies glowing over a quiet meadow at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Davi escreveu isso numa noite de angústia. E mesmo assim se deitou em paz.",
+   "prompt_imagem": "a calm river reflecting the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire… e solte. Entregue a Deus o rosto de cada filho. Os que te dão alegria. E os que te tiram o sono.",
+   "prompt_imagem": "a quiet valley under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Inspire de novo… e solte. Entregue o pedaço que você não entende. Não precisa entender hoje. Só guarde, como Maria guardou, e deixe Deus juntar.",
+   "prompt_imagem": "a mountain meadow under moonlight with drifting mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Você não precisa vigiar a casa esta noite. Amanhã é outro dia, e a misericórdia dele chega antes de você acordar. Esta noite, o seu único trabalho é descansar.",
+   "prompt_imagem": "northern lights over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, obrigada pela mãe que eu sou, mesmo cansada. Obrigada por cada filho, mesmo os que me preocupam. Obrigada porque Tu guardas o que eu guardo.",
+   "prompt_imagem": "a sunrise over a wide river delta",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigada porque nenhuma lágrima de mãe se perde contigo. E porque no Natal Tu escolheste vir pelos braços de uma mãe. Eu descanso nos Teus braços esta noite.",
+   "prompt_imagem": "an old olive grove under a soft blue evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu abençoo você. Que o Deus que consola como mãe enxugue o seu rosto. Que os seus filhos sejam guardados. Que os pedaços da sua história façam sentido no tempo dele.",
+   "prompt_imagem": "a sky full of stars over calm mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, deixe o seu Amém nos comentários, inscreva-se no canal e compartilhe com uma mãe que precisa ouvir isto.",
+   "prompt_imagem": "the moon over a quiet sea with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz, mãe. Nada do que você guardou se perdeu. Deus está juntando os pedaços… e Ele está com você. Em nome de Jesus. Amém.",
+   "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
