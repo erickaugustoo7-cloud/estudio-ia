@@ -275,5 +275,19 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-12T01:02+00:00",
+  "canal": "antes_de_nos",
+  "video": "dhoPWTT12eI",
+  "antes": {
+   "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
+   "views": 36
+  },
+  "novo_titulo": "",
+  "capa_texto": "INSETOS|*GIGANTES|ANTES DOS DINOSSAUROS",
+  "feito": {
+   "capa": true
+  }
  }
 ]
