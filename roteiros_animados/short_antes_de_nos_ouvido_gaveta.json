@@ -1,0 +1,111 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um crânio esquecido numa gaveta mudou a história da audição",
+  "gancho_tela": "ESTE CRÂNIO MUDOU A HISTÓRIA DA AUDIÇÃO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Permian period, about 270 million years ago, north central Texas: dry red floodplains with seed ferns and early conifers; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este crânio do tamanho de um morango mudou a história da audição.",
+      "prompt_imagem": "museum macro photo, present day: a tiny rust-red fossil reptile skull the size of a strawberry, egg-shaped eye sockets, a row of tiny teeth, the tip of the snout broken off, lying on black velvet, soft spotlight, no labels, no ruler, no hands, no text",
+      "acervo": "Araeoscelis skull fossil",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Passou décadas numa gaveta do museu Smithsonian, nos Estados Unidos.",
+      "prompt_imagem": "museum collection storage room, present day: an open shallow wooden specimen drawer full of small rust-red fossil bones resting in little cardboard trays, rows of closed grey metal cabinets behind, soft light, no people, no labels, no text",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "É de um parente dos répteis do tamanho de uma lagartixa grande: o Araeoscelis.",
+      "prompt_imagem": "one single small slender reptile, Araeoscelis, with ONE head, small pointed head with big round eyes, long thin neck, long slim body, very long thin whip-like tail, four thin sprawling legs with long toes, small pebbly brown scales, resting on a flat red sandstone rock among small ferns, whole animal visible, side view, close view, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu há mais de duzentos e setenta milhões de anos, no Texas.",
+      "prompt_imagem": "a dry open plain of brick-red mud and sandstone with low seed ferns, horsetails and a few small primitive conifers, a shallow muddy stream, hazy hot sky, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os ancestrais dos répteis tinham o osso do ouvido grudado no crânio.",
+      "prompt_imagem": "one single stocky early reptile-like animal with ONE head, broad flat blunt head, thick short sprawling legs, heavy low body, long thick tail, rough grey-brown scaly skin, lying on red mud beside a shallow stream, whole animal visible, side view, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Só ouviam sons graves, como trovão ao longe.",
+      "prompt_imagem": "a dark thunderstorm far away over a dry flat plain of red mud and low ferns, heavy grey clouds, one lightning bolt on the horizon, dim light, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+      "vazia": true,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Uma tomografia de quase duas mil e trezentas imagens abriu o crânio osso por osso.",
+      "prompt_imagem": "present day: a glowing translucent blue X-ray style 3D scan of a small reptile skull floating on a pure black background, every small bone visible, big round eye socket, tiny teeth, no text, no labels, no screens, no people",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O osso do ouvido dele já não era todo grudado. Mexia um pouquinho.",
+      "prompt_imagem": "present day: close-up of a glowing translucent blue X-ray style 3D scan of the back of a small reptile skull, one small rod-shaped ear bone highlighted in bright orange, pure black background, no text, no labels, no arrows, no people",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ele ouvia uma ou duas oitavas mais agudo que qualquer bicho antes dele.",
+      "prompt_imagem": "one single small slender reptile, Araeoscelis, with ONE head, small pointed head with big round eyes, long thin neck, long slim body, very long thin whip-like tail, four thin sprawling legs with long toes, small pebbly brown scales, head raised and turned to one side, alert, listening, standing among ferns on red earth at dusk, close view, side view, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Isso recua em vinte e cinco milhões de anos a origem do ouvido dos répteis atuais.",
+      "prompt_imagem": "outdoors in the wild: a living tokay gecko clinging to a tree trunk at night, big golden eyes, blue-grey skin with orange spots, close view, no buildings, no people, no museum",
+      "epoca_imagem": "today, a living modern animal in its natural habitat, untouched nature, no buildings",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tudo isso num crânio do tamanho de um morango.",
+      "prompt_imagem": "museum macro photo, present day: a tiny rust-red fossil reptile skull the size of a strawberry, seen from the side, egg-shaped eye socket, tiny teeth, on black velvet, dramatic soft spotlight from above, no labels, no hands, no text",
+      "acervo": "Araeoscelis fossil",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O documentário mais recente está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "one single small slender reptile, Araeoscelis, with ONE head, small pointed head with big round eyes, long thin neck, long slim body, very long thin whip-like tail, four thin sprawling legs with long toes, small pebbly brown scales, walking across red mud between low ferns at golden hour, whole animal visible, side view, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Um crânio de Araeoscelis, parente antigo dos répteis do tamanho de uma lagartixa grande, com mais de 270 milhões de anos (Permiano Inferior), achado em 1989 por Nicholas Hotton III nos Red Beds do centro-norte do Texas e guardado há décadas no acervo do Museu Nacional de História Natural do Smithsonian, foi escaneado em microtomografia (quase 2.300 imagens). O crânio, do tamanho de um morango, mostra um osso do ouvido ainda grande, mas que já não era totalmente fundido ao crânio: ele captava sons mais agudos que os de seus contemporâneos, que só ouviam frequências baixas. Segundo a pesquisadora Kelsey Jenkins, ele ouvia \"uma ou duas oitavas acima\" de qualquer animal anterior — ainda longe dos agudos, mas um grande avanço. O achado empurra a origem do ouvido dos répteis modernos uns 25 milhões de anos para trás. O coautor, Hans Sues, morreu em 2026, no meio da pesquisa. Estudo: Jenkins & Sues, Palaeontology, 10/12/2026, doi 10.1111/pala.70100.\n\nQue som você acha que ele ouviu primeiro? Comente 👇",
+  "hashtags": [
+    "#préhistória",
+    "#paleontologia",
+    "#fóssil",
+    "#ciência",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Smithsonian, comunicado SI-356-2026 (10/12/2026) — Araeoscelis, >270 milhões de anos, Permiano Inferior; crânio 'roughly the size of a strawberry', sem a ponta do focinho; animal 'roughly the size of a large gecko'; achado no Texas (Red Beds) em 1989 por Nicholas Hotton III, guardado no acervo 'decades ago', tirado de uma gaveta por Hans Sues; micro-CT com 'nearly 2,300 different shots'; osso do ouvido grande mas 'no longer completely fused to the skull'; outros ancestrais 'could register only low frequency sounds'; 'an octave or two higher than anything before it'; origem do ouvido moderno dos répteis 25 milhões de anos antes; Kelsey Jenkins (autora principal) e Hans Sues (coautor, morreu em 2026); Palaeontology, doi 10.1111/pala.70100: https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+  ]
+}
