@@ -1,0 +1,490 @@
+{
+  "titulo": "As Cartas de Paulo — Ep. 7: 1 Coríntios 13, o capítulo do amor escrito para uma igreja dividida",
+  "serie": "As Cartas de Paulo",
+  "parte": 7,
+  "titulo_youtube": "O Texto Mais Lido em Casamentos Foi Escrito Para Uma Igreja em Guerra | As Cartas de Paulo, Ep. 7",
+  "gancho_tela": "Escrito para uma igreja brigando",
+  "referencia": "1 Coríntios 13:1-13",
+  "tipo": "estudo",
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "cena_capa": 31,
+  "texto_capa": [
+    "NÃO FOI",
+    "ESCRITO PARA",
+    "*CASAMENTOS"
+  ],
+  "selo_capa": "As Cartas de Paulo",
+  "capa_prompt": "cinematic photo of an ancient round polished bronze hand mirror lying on a rough wooden table beside a rolled papyrus letter tied with a cord, warm golden light from the right, the left half of the frame dark and empty for text, shallow depth of field, 16:9, no signs, no writing, no logos",
+  "estilo_imagem": "cinematic real photography, warm natural light, ultra detailed, horizontal 16:9, no people, no text",
+  "prefixo_imagem": "cinematic photo:",
+  "prefixo_video": "Slow gentle cinematic motion.",
+  "epoca_imagem": "real objects and natural landscapes; no people, no modern things, no text",
+  "fonte_imagem": "cloudflare",
+  "fundo_video": "pixabay",
+  "estilo_voz": "maduro, acolhedor, firme e contemplativo, como um professor que ama a Bíblia e fala com carinho a quem está sofrendo; ritmo calmo, com pausas",
+  "legenda": "“O amor é sofredor, é benigno” (1 Coríntios 13:4) é lido em casamentos no mundo inteiro — mas Paulo escreveu essas palavras, de Éfeso, para uma igreja dividida: facções (“eu sou de Paulo”, “eu, de Apolo”), irmãos se processando e uma Ceia em que uns passavam fome enquanto outros se embriagavam. Neste sétimo episódio da série As Cartas de Paulo, estudamos 1 Coríntios 13 versículo a versículo: o metal que soa, o amor descrito com verbos, o “tudo suporta” (que não é aceitar violência calado), o “em parte” — e o espelho de bronze do versículo 12: “agora, vemos por espelho em enigma; mas, então, veremos face a face… conhecerei como também sou conhecido”.\n\nSe você está passando por uma dor que não entende ou se a sua casa está em guerra, escreva nos comentários “o amor nunca falha” e o seu pedido. Vamos orar juntos. Inscreva-se para acompanhar a série.\n\nCitações bíblicas: Almeida Revista e Corrigida.",
+  "hashtags": [
+    "#1Corintios13",
+    "#EstudoBiblico",
+    "#CartasDePaulo",
+    "#ApostoloPaulo",
+    "#OAmorNuncaFalha"
+  ],
+  "fontes": [
+    "1 Coríntios 13:1-13 — Almeida Revista e Corrigida (conferido em https://www.bibliaonline.com.br/arc+kjv/1co/13)",
+    "1 Coríntios 1:11-12 (família de Cloe, facções); 3:1 (meninos em Cristo); 6:1-6 (tribunais); 8:1 (a ciência incha); 11:20-21 (Ceia); 12:12-31 (um só corpo; caminho mais excelente); 16:8 (Éfeso até o Pentecostes) — Almeida Revista e Corrigida; Atos 18:11 (um ano e seis meses em Corinto)",
+    "First Epistle to the Corinthians (Wikipedia): escrita provavelmente em Éfeso, c. 53–57 d.C., para tratar de facções; informações de 'os de Cloe' e carta dos coríntios — https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+    "Corinth (World History Encyclopedia): saque por Lúcio Múmio em 146 a.C.; colônia de Júlio César em 44 a.C.; exportava pedra e peças de bronze; visita de Paulo c. 51 d.C. — https://www.worldhistory.org/corinth/",
+    "PBS, In the Footsteps of Paul — Corinth: Estrabão, 'senhora de dois portos, um para a Ásia, outro para a Itália'; maior população da Grécia em meados do séc. I; fama de luxo — https://www.pbs.org/empires/peterandpaul/footsteps/footsteps_6_2.html",
+    "Encyclopedia of the Bible, 'Mirror' (Bible Gateway): espelhos de metal polido; espelhos de vidro só a partir do séc. I d.C.; 1Co 13:12 = ver de modo indireto e imperfeito — https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Mirror",
+    "Strong's G2072 esoptron (Bible Hub): espelho de metal polido, imagem indistinta; 1Co 13:12 'di' esoptrou en ainigmati' — https://biblehub.com/strongs/new/greek/2072.htm"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "O texto de casamento que nasceu numa briga"
+    },
+    {
+      "cena": 3,
+      "titulo": "Corinto, a cidade de dois portos"
+    },
+    {
+      "cena": 7,
+      "titulo": "As notícias que chegaram a Éfeso"
+    },
+    {
+      "cena": 12,
+      "titulo": "O metal que soa (1Co 13:1-3)"
+    },
+    {
+      "cena": 16,
+      "titulo": "O que o amor faz (1Co 13:4-7)"
+    },
+    {
+      "cena": 21,
+      "titulo": "“Tudo suporta” não é aceitar violência"
+    },
+    {
+      "cena": 24,
+      "titulo": "O amor nunca falha (1Co 13:8-11)"
+    },
+    {
+      "cena": 28,
+      "titulo": "Quando você não entende a dor"
+    },
+    {
+      "cena": 30,
+      "titulo": "O espelho de bronze (1Co 13:12)"
+    },
+    {
+      "cena": 37,
+      "titulo": "Os três que permanecem (1Co 13:13)"
+    },
+    {
+      "cena": 39,
+      "titulo": "Para quem está sofrendo — oração"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 2,
+    "entrega_cena": 30,
+    "o_que": "O espelho do v.12 era de metal polido (bronze), de imagem escura e borrada — e Corinto vendia bronze; 'enigma' = charada. Hoje vemos a dor em parte, mas 'então, veremos face a face… conhecerei como também sou conhecido': você vê embaçado, mas Deus te conhece por inteiro e te ama."
+  },
+  "short_isca": {
+    "cenas": [
+      38
+    ],
+    "trecho": "Se você está atravessando uma dor que não entende, você vê em parte, como num espelho embaçado. Mas Deus não te vê embaçado. Ele te conhece por inteiro, e te ama assim mesmo.",
+    "texto_topo": "PARA QUEM NÃO ENTENDE",
+    "titulo": "Se você está atravessando uma dor que não entende, ouça isto 🙏",
+    "hashtags": [
+      "1corintios13",
+      "consolo",
+      "estudobiblico"
+    ]
+  },
+  "cenas": [
+    {
+      "trecho": "O texto mais lido em casamentos foi escrito para uma igreja brigando. “O amor é sofredor, é benigno”… Paulo não escreveu isso para noivos sorrindo no altar. Escreveu para irmãos que estavam se ferindo uns aos outros.",
+      "busca_video": "ancient scroll",
+      "prompt_imagem": "a rolled papyrus letter tied with a cord lying on a rough wooden table, one beam of golden light from a small window",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Talvez você esteja vivendo o oposto desse texto. Uma casa onde ninguém se fala. Um casamento frio. Uma família dividida, uma igreja que machucou. Ou uma dor que você não entende, e que faz Deus parecer longe.",
+      "busca_video": "rain on window",
+      "prompt_imagem": "heavy rain falling on rough grey stones at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "Fica comigo até o final. Eu vou te mostrar o que um espelho daquele tempo tem a ver com a dor que você não consegue entender… e uma frase de Paulo que muda o jeito de atravessar essa dor.",
+      "busca_video": "bronze mirror",
+      "prompt_imagem": "an ancient round polished bronze hand mirror lying face up on dark wood, its surface dim and cloudy, warm side light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Vamos começar pela cidade. Corinto, na Grécia, tinha sido destruída pelos romanos no ano cento e quarenta e seis antes de Cristo. Cem anos depois, em quarenta e quatro antes de Cristo, Júlio César a refundou como colônia romana.",
+      "busca_video": "ancient ruins",
+      "prompt_imagem": "ancient greek stone ruins with tall weathered doric columns on a hill under a clear sky, golden afternoon light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Ela ficava num istmo, uma faixa estreita de terra entre dois mares. O geógrafo Estrabão escreveu que Corinto era senhora de dois portos: um voltado para a Ásia, outro para a Itália. Era rica, cheia de comércio e de gente de passagem.",
+      "busca_video": "sea harbor",
+      "prompt_imagem": "a calm turquoise sea bay with an ancient stone harbor jetty and wooden boats tied up, seen from a hill",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "No tempo de Paulo, era a cidade mais populosa da Grécia, com fama de luxo e de prazeres sem freio. Também vendia para fora pedra e peças de bronze. Guarde esse detalhe do bronze: ele vai voltar.",
+      "busca_video": "bronze metal",
+      "prompt_imagem": "a pile of ancient bronze bowls and plates glowing in warm light on a stone workbench",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Paulo chegou ali por volta do ano cinquenta e um. O livro de Atos conta que ele ficou em Corinto um ano e seis meses, ensinando. Nasceu uma igreja de gente comum: trabalhadores, escravos, alguns poucos ricos.",
+      "busca_video": "stone road",
+      "prompt_imagem": "an ancient paved stone road leading toward a greek city gate at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Depois Paulo seguiu viagem. Alguns anos mais tarde, em Éfeso, do outro lado do mar Egeu, ele escreveu: “Ficarei, porém, em Éfeso até ao Pentecostes”. E foi lá que chegaram notícias ruins de Corinto.",
+      "busca_video": "aegean sea",
+      "prompt_imagem": "the wide blue Aegean sea at dawn seen from a rocky coast, soft mist on the horizon",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Paulo conta quem trouxe as notícias: “os da família de Cloe”. E o que eles disseram doía: havia contendas na igreja. Uns diziam: “Eu sou de Paulo”. Outros: “Eu, de Apolo”. Outros: “Eu, de Cefas”.",
+      "busca_video": "broken pottery",
+      "prompt_imagem": "a cracked clay jar split in two pieces on a stone floor, dramatic side light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E piorava. Irmãos estavam levando irmãos aos tribunais da cidade. Na Ceia do Senhor, uns comiam antes dos outros: um ficava com fome, enquanto outro se embriagava. A mesa que devia unir virou lugar de humilhação.",
+      "busca_video": "bread table",
+      "prompt_imagem": "a long rough wooden table with torn bread and an overturned clay cup, crumbs scattered, dim light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E nos cultos havia disputa pelos dons espirituais. Quem falava em línguas parecia mais importante. Cada um queria aparecer mais que o outro. Era uma igreja cheia de talento… e vazia de amor.",
+      "busca_video": "stone courtyard",
+      "prompt_imagem": "an empty ancient stone courtyard at evening with long shadows, a few wooden benches facing each other",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Antes de seguir: se você quer acompanhar a série As Cartas de Paulo até o fim, inscreva-se no canal. Agora, veja o que Paulo escreveu para essa igreja em guerra.",
+      "busca_video": "sunrise clouds",
+      "prompt_imagem": "golden sunrise light breaking through clouds over calm hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "No capítulo doze, ele explica que a igreja é um só corpo com muitos membros. E termina com esta frase: “E eu vos mostrarei um caminho ainda mais excelente.” O capítulo treze é esse caminho, escrito bem no meio da briga.",
+      "busca_video": "mountain path",
+      "prompt_imagem": "a narrow footpath climbing through green hills toward bright light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "O primeiro versículo: “Ainda que eu falasse as línguas dos homens e dos anjos e não tivesse amor, seria como o metal que soa ou como o sino que tine.” Lembra do bronze de Corinto? Todo mundo ali conhecia aquele barulho.",
+      "busca_video": "bronze bell",
+      "prompt_imagem": "an ancient bronze cymbal and a small bronze bell resting on a stone ledge, metallic shine",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Paulo pega exatamente o dom de que eles mais se orgulhavam, as línguas, e diz: sem amor, isso é só barulho de metal. Faz som, chama atenção… e não alimenta ninguém.",
+      "busca_video": "metal",
+      "prompt_imagem": "close-up of hammered bronze metal surface catching a sharp beam of light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Depois ele vai subindo. Ainda que eu tivesse o dom de profecia, toda a ciência, uma fé que transportasse montes… sem amor, nada seria. Ainda que eu desse tudo aos pobres e entregasse o corpo para ser queimado, “nada disso me aproveitaria”.",
+      "busca_video": "mountain clouds",
+      "prompt_imagem": "a massive mountain peak rising above clouds in dramatic light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "Então vem a parte que todo mundo conhece: “O amor é sofredor, é benigno”. Sofredor quer dizer paciente, aquele que aguenta muito tempo sem explodir. Benigno é quem faz o bem, mesmo quando não recebe de volta.",
+      "busca_video": "olive tree",
+      "prompt_imagem": "an old twisted olive tree standing alone in a field in soft morning light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "E aqui está um detalhe pouco percebido. No grego, quase tudo nessa lista são verbos, não adjetivos. Paulo não descreve um sentimento bonito. Ele descreve o que o amor faz, todos os dias, na prática.",
+      "busca_video": "hands bread",
+      "prompt_imagem": "two hands breaking a round flat loaf of bread over a wooden table, warm light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E cada item responde a um problema de Corinto. “Não é invejoso”: eles disputavam dons. “Não se ensoberbece”: a mesma ideia de inchar de orgulho que Paulo já tinha usado com eles, quando escreveu: “A ciência incha, mas o amor edifica.”",
+      "busca_video": "stone wall",
+      "prompt_imagem": "a carefully built ancient dry stone wall, each stone fitted to the next, golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "“Não busca os seus interesses”: na Ceia, cada um pensava no próprio prato. “Não se irrita, não suspeita mal”: no meio de facções, todo mundo desconfiava de todo mundo. Paulo está pondo um espelho diante da igreja.",
+      "busca_video": "wooden table",
+      "prompt_imagem": "a simple wooden table with clay bowls set evenly for many places, shared food in the middle",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "“Não folga com a injustiça, mas folga com a verdade.” E então: “tudo sofre, tudo crê, tudo espera, tudo suporta.” Quatro vezes “tudo”. É um amor que não desiste no meio do caminho.",
+      "busca_video": "river stones",
+      "prompt_imagem": "a clear stream flowing steadily around large smooth stones in a forest",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "Mas atenção: “tudo suporta” não quer dizer aceitar violência calado. Paulo escreve para uma igreja onde os mais fracos estavam sendo humilhados, e ele os defende. Suportar é não desistir de amar, não é deixar de se proteger.",
+      "busca_video": "stone shelter",
+      "prompt_imagem": "a sturdy stone shelter wall standing firm against strong wind and blowing grass",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Agora pensa na sua casa. A paciência com o filho que voltou tarde. A gentileza com o marido calado. O silêncio que não devolve a ofensa. Isso não aparece em foto de casamento, mas é isso que Paulo chama de amor.",
+      "busca_video": "wooden door",
+      "prompt_imagem": "an old wooden door of a stone house slightly open, warm golden light coming from inside",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Mas a frase que eu te prometi ainda está mais à frente. Antes dela, Paulo diz uma coisa que parece estranha para quem está sofrendo. E é ela que prepara o caminho.",
+      "busca_video": "dawn sky",
+      "prompt_imagem": "a dark sky slowly turning gold at dawn over quiet hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo, depois íntimo"
+    },
+    {
+      "trecho": "“O amor nunca falha.” As profecias vão acabar, as línguas vão cessar, a ciência vai desaparecer. Tudo aquilo de que Corinto se orgulhava era passageiro. Só o amor fica.",
+      "busca_video": "stars night",
+      "prompt_imagem": "a deep starry night sky over a silent desert ridge",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "E ele explica por quê: “porque, em parte, conhecemos e, em parte, profetizamos. Mas, quando vier o que é perfeito”, o que é em parte vai acabar. Repara: até o apóstolo Paulo só conhecia em parte.",
+      "busca_video": "fog forest",
+      "prompt_imagem": "a forest path half hidden in thick morning fog, light filtering through the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo"
+    },
+    {
+      "trecho": "E isso é um consolo. Você não precisa entender tudo para continuar crendo. Nem Paulo entendia. Ninguém tem a peça inteira do quebra-cabeça enquanto está aqui.",
+      "busca_video": "fog hills",
+      "prompt_imagem": "rolling hills partly covered by low fog, only the nearest hill clearly visible",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Depois Paulo usa uma imagem de criança: “Quando eu era menino, falava como menino…” e, ao crescer, “acabei com as coisas de menino”. Ele já tinha chamado os coríntios de “meninos em Cristo”. Brigar por quem é maior é coisa de criança.",
+      "busca_video": "wooden toy",
+      "prompt_imagem": "a small simple ancient wooden toy and a clay ball left on a stone step in warm light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "professor que explica com carinho, ritmo calmo",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Agora fala comigo. Talvez você tenha orado e a resposta não veio. Talvez tenha perdido alguém, recebido um diagnóstico, visto um filho se afastar. E a pergunta não sai da sua cabeça: por quê?",
+      "busca_video": "rain stones",
+      "prompt_imagem": "raindrops falling into a dark puddle on old stone pavement",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Você olha para a sua vida e não enxerga sentido. É como olhar para alguma coisa e ver tudo borrado. Paulo sabia exatamente o que é isso. E escreveu uma frase para esse momento.",
+      "busca_video": "blurry light",
+      "prompt_imagem": "soft blurred golden lights seen through mist at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora eu vou cumprir o que prometi no começo. Versículo doze: “Porque, agora, vemos por espelho em enigma; mas, então, veremos face a face.”",
+      "busca_video": "bronze mirror",
+      "prompt_imagem": "an ancient round polished bronze hand mirror on a dark wooden table, its dim surface catching faint golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Os espelhos daquele tempo não eram de vidro como os nossos. Eram de metal polido, quase sempre bronze. A imagem saía escura, torta, embaçada. Você se via… mas pela metade.",
+      "busca_video": "bronze mirror",
+      "prompt_imagem": "close-up of the cloudy, scratched surface of an ancient bronze mirror reflecting only a dim warm glow",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Agora lembra: Corinto era uma cidade que vendia bronze. Cada leitor daquela carta já tinha se olhado num metal desses. E a palavra que Paulo usa, “enigma”, no grego quer dizer charada, algo que a gente vê e não decifra.",
+      "busca_video": "bronze metal",
+      "prompt_imagem": "ancient bronze bowls and a bronze mirror on a stone workbench in a dim room, warm light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "É assim que vemos a nossa dor hoje: em parte, embaçada, sem decifrar. Paulo não promete que você vai entender tudo agora. Ele promete outra coisa: “então, veremos face a face”. O borrado não é para sempre.",
+      "busca_video": "sunrise fog",
+      "prompt_imagem": "the sun rising and burning away thick fog over a valley, everything becoming clear",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E a frase continua: “agora, conheço em parte, mas, então, conhecerei como também sou conhecido.” É aqui que está o tesouro. Você vê embaçado. Mas Deus não te vê embaçado. Você já é conhecido por inteiro.",
+      "busca_video": "sun rays clouds",
+      "prompt_imagem": "bright rays of sunlight streaming down through dark clouds onto a green field",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Cada lágrima que ninguém viu. Cada noite em claro. Cada coisa que você nem consegue colocar em palavras. Nada em você é enigma para Ele. E Ele ama exatamente quem Ele conhece por inteiro.",
+      "busca_video": "water drops",
+      "prompt_imagem": "drops of water falling slowly into a still clear pool, golden light ripples",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Faz um teste: leia de novo o capítulo e, onde está escrito “amor”, coloque o nome de Jesus. Jesus é sofredor, é benigno. Jesus tudo suporta. Jesus nunca falha. Esse é o amor que está olhando para você agora.",
+      "busca_video": "cross sunrise",
+      "prompt_imagem": "a simple rough wooden cross on a hill against a glowing sunrise sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Paulo fecha assim: “Agora, pois, permanecem a fé, a esperança e o amor, estes três; mas o maior destes é o amor.” Por quê? Porque um dia a fé vira visão e a esperança se cumpre. Mas o amor continua, face a face.",
+      "busca_video": "golden field",
+      "prompt_imagem": "a wide wheat field glowing in golden evening light under a calm sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Então ouça. Se você está atravessando uma dor que não entende, você vê em parte, como num espelho embaçado. Mas Deus não te vê embaçado. Ele te conhece por inteiro, e te ama assim mesmo.",
+      "busca_video": "calm lake",
+      "prompt_imagem": "a calm lake reflecting the morning sky like a clear mirror, soft mist on the water",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Ore comigo: Senhor, eu não entendo tudo o que estou vivendo. Eu vejo em parte. Mas eu creio que Tu me conheces por inteiro. Segura a minha mão enquanto a imagem ainda está escura.",
+      "busca_video": "hands open",
+      "prompt_imagem": "two open hands resting palms up on rough linen in soft golden light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "E, Senhor, onde a minha casa está em guerra, me dá esse amor que é paciente, que não guarda rancor, que não desiste. Começa por mim. Em nome de Jesus. Amém.",
+      "busca_video": "doorway light",
+      "prompt_imagem": "an open wooden doorway of a stone house with golden morning light pouring in across the floor",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas",
+      "sem_banco": true
+    },
+    {
+      "trecho": "Se você está passando por uma dor que não entende, ou se a sua casa está em guerra, escreva nos comentários “o amor nunca falha” e o seu pedido. Vamos orar juntos.",
+      "busca_video": "sunrise mountains",
+      "prompt_imagem": "soft sunrise over layered mountains with gentle mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Se este estudo tocou você, inscreva-se no canal e acompanhe a série As Cartas de Paulo. No próximo episódio: Romanos doze, e o que Paulo quis dizer com “transformai-vos pela renovação do vosso entendimento”.",
+      "busca_video": "river flowing",
+      "prompt_imagem": "a gentle river flowing through a green valley at morning",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Hoje você vê em parte. Um dia, verá face a face. Até lá, você é conhecido e amado por inteiro. A graça e a paz de Deus fiquem com você.",
+      "busca_video": "sunset sea",
+      "prompt_imagem": "calm sea at golden sunset with gentle waves on the shore",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    }
+  ]
+}
