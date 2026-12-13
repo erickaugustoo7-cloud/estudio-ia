@@ -1,0 +1,484 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: Emanuel — Deus está com você esta noite (Mateus 1:23; Mateus 28:20; Isaías 7:14)",
+ "titulo_youtube": "Se Você Sente Que Deus Está Longe, Ouça Isto Antes de Dormir | Mateus 1:23",
+ "gancho_tela": "Deus está longe de você?",
+ "referencia": "Mateus 1:23",
+ "cena_capa": 50,
+ "texto_capa": [
+  "ELE NÃO",
+  "*FOI EMBORA",
+  "DEUS CONTIGO"
+ ],
+ "capa_prompt": "a tired Brazilian woman in her forties lying awake in bed at night, hand on her chest, eyes closed in prayer, a single tear, soft warm lamp light and a deep blue starry night through the window, hopeful and tender, cinematic photo",
+ "legenda": "\"Eis que a virgem conceberá e dará à luz um filho, e ele será chamado pelo nome de Emanuel. (Emanuel traduzido é: Deus conosco)\" (Mateus 1:23). Uma oração para dormir para quem sente que Deus está longe. Primeiro, a história: o rei Acaz, cujo coração tremia \"como se movem as árvores do bosque com o vento\" (Isaías 7:2), recebeu o sinal do Emanuel (Isaías 7:14); séculos depois, José, de noite, sem saber o que fazer, ouviu em sonho: \"José, filho de Davi, não temas\" (Mateus 1:20). Depois oramos juntos pela mente ansiosa, pela família, pelos doentes, pelas contas e pelo perdão — e no final você descobre onde Mateus guardou essa promessa no livro dele, da primeira página à última frase: \"eis que eu estou convosco todos os dias\" (Mateus 28:20).\n\nEscreva o seu pedido nos comentários: eu vou orar por ele. Comente \"Amém\" e inscreva-se para orarmos juntos toda noite.",
+ "hashtags": [
+  "#Emanuel",
+  "#OraçãoParaDormir",
+  "#Mateus1",
+  "#Natal",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Mateus 1:18-25 — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/roth+arc/mt/1 e bible.com/bible-verses/212/MAT.1.ARC",
+  "Isaías 7:1-2, 7:4, 7:14 — Almeida Corrigida Fiel, conferido em bibliaonline.com.br/acf/is/7",
+  "Mateus 28:20 — Almeida Revista e Corrigida, conferido em bible.com/bible/212/MAT.28.20.ARC; ESV (esv.org) Mt 1:23 'God with us' / 28:20 'I am with you always'",
+  "Hebreus 13:5 — ARC, conferido em bibliaonline.com.br/arc+kjv/hb/13",
+  "Isaías 41:10, Salmo 139:12, Salmo 4:8 — Almeida, textos já conferidos nos roteiros anteriores do canal"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Deus está longe de você?"
+  },
+  {
+   "cena": 3,
+   "titulo": "Um rei com o coração tremendo"
+  },
+  {
+   "cena": 9,
+   "titulo": "A noite de José"
+  },
+  {
+   "cena": 13,
+   "titulo": "Emanuel: Deus conosco"
+  },
+  {
+   "cena": 18,
+   "titulo": "Do jeito que eu estou"
+  },
+  {
+   "cena": 24,
+   "titulo": "Pela mente e pela família"
+  },
+  {
+   "cena": 29,
+   "titulo": "Saúde, contas e perdão"
+  },
+  {
+   "cena": 37,
+   "titulo": "Onde Mateus guardou a promessa"
+  },
+  {
+   "cena": 44,
+   "titulo": "Promessas para dormir"
+  },
+  {
+   "cena": 51,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 39,
+  "o_que": "Mateus abre a história de Jesus com 'Emanuel, Deus conosco' (Mt 1:23) e fecha o livro inteiro com a última frase de Jesus ressuscitado: 'eis que eu estou convosco todos os dias, até à consumação dos séculos' (Mt 28:20) — o evangelho está embrulhado nessa promessa; e 'todos os dias' inclui os dias ruins e esta noite"
+ },
+ "short_isca": {
+  "cenas": [
+   50
+  ],
+  "texto_topo": "SE DEUS PARECE LONGE",
+  "titulo": "Se você sente que Deus foi embora, ouça isto antes de dormir 🙏",
+  "hashtags": [
+   "oracao",
+   "emanuel",
+   "natal"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Deus está longe de você esta noite? Mateus responde que não. Fica comigo. A casa ficou quieta… e foi justamente agora que a distância apertou.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "No fim desta oração, eu vou te mostrar onde Mateus escondeu esta promessa no livro dele. Está na primeira página… e na última frase. E isso muda o jeito de você deitar hoje.",
+   "prompt_imagem": "golden sunset over a calm sea with soft pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você ore e sinta que fala sozinho. Talvez tenha um diagnóstico na gaveta, um filho que não liga, uma conta vencida. Você está cansado de ser forte. Ajeite o travesseiro. Esta noite é para você.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Antes de existir uma manjedoura, existiu um rei com medo. Seu nome era Acaz, rei de Judá, uns setecentos anos antes de Jesus nascer.",
+   "prompt_imagem": "dry rocky hills under a dark stormy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Dois reis se juntaram contra ele: o da Síria e o de Israel. Quando chegou a notícia, a Bíblia diz que o coração dele se moveu como se movem as árvores do bosque com o vento.",
+   "prompt_imagem": "tall trees bending in a strong wind under grey clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Você conhece esse tremor. É o coração que balança quando o telefone toca tarde da noite, ou quando o exame demora a sair.",
+   "prompt_imagem": "a lone tree on a hill under a cloudy evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Foi para esse rei assustado que Deus mandou o profeta Isaías com um sinal: Eis que a virgem conceberá, e dará à luz um filho, e chamará o seu nome Emanuel.",
+   "prompt_imagem": "sunrise breaking through clouds over a mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Isaías disse ao rei uma frase que vale para você hoje: acautela-te, e aquieta-te; não temas, nem se desanime o teu coração. Deus mandou o rei com medo se aquietar.",
+   "prompt_imagem": "a quiet lake at dusk with soft purple light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare: a primeira vez que essa palavra aparece não foi num dia de festa. Foi no dia em que um coração tremia de medo. Emanuel nasceu como resposta ao medo.",
+   "prompt_imagem": "a calm river under the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Séculos se passaram. Gerações morreram esperando. E então, numa cidade pequena da Galileia, um carpinteiro chamado José recebeu uma notícia que derrubou o chão dele.",
+   "prompt_imagem": "a quiet valley with olive trees at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Maria, a moça com quem ele ia se casar, estava grávida. E o filho não era dele. Mateus conta que José era justo e não queria expor Maria à vergonha.",
+   "prompt_imagem": "dark clouds drifting over an empty plain at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então ele decidiu deixá-la em segredo. Imagine as noites dele. Os planos desfeitos. A dor calada. Um homem bom deitado no escuro, sem saber o que fazer.",
+   "prompt_imagem": "the moon behind thin clouds over a dark forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se esta história está falando com você, inscreva-se no canal. Toda noite a gente ora junto aqui. E escreva nos comentários o seu pedido: eu vou orar por ele.",
+   "prompt_imagem": "a quiet beach at twilight with soft waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E foi no meio dessa noite que Deus falou. Mateus escreve: em sonho, lhe apareceu um anjo do Senhor, dizendo: José, filho de Davi, não temas.",
+   "prompt_imagem": "a starry night sky over quiet desert hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O anjo disse que o menino vinha do Espírito Santo, e que José lhe poria o nome de Jesus, porque ele salvaria o seu povo dos seus pecados.",
+   "prompt_imagem": "first light of dawn over a wide quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Mateus explica tudo com aquela antiga palavra de Isaías. O menino seria chamado Emanuel. E ele mesmo traduz para nós: Emanuel quer dizer Deus conosco.",
+   "prompt_imagem": "a waterfall in a green forest with soft light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Perceba o detalhe. Deus não apagou o problema de José. A gravidez continuou. Os comentários da vila continuaram. Mas José não ia mais carregar aquilo sozinho.",
+   "prompt_imagem": "a gentle stream flowing over smooth stones",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E a Bíblia diz que José, despertando do sonho, fez como o anjo lhe ordenara. Ele dormiu com medo… e acordou com Deus ao lado. É isso que eu peço para você hoje.",
+   "prompt_imagem": "sunrise over misty green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora feche os olhos. Coloque a mão no peito. Respire fundo… solte devagar. E repita comigo, no seu coração.",
+   "prompt_imagem": "calm ocean waves at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor… eu não vou fingir que estou bem. Tem noites em que eu oro e parece que o teto devolve as minhas palavras. Parece que o Senhor foi embora.",
+   "prompt_imagem": "a dark mountain lake reflecting a few stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu cansei de ser forte na frente de todo mundo. Cansei de dizer que está tudo bem. Aqui, contigo, eu posso deitar o peso. Eu não preciso fingir para o Senhor.",
+   "prompt_imagem": "rain drops falling softly on a calm pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas o Teu nome é Emanuel. Deus conosco. Então, mesmo quando eu não sinto, o Senhor está aqui. Neste quarto. Nesta cama. Neste cansaço.",
+   "prompt_imagem": "soft moonlight over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu Te entrego o meu coração que balança como as árvores no vento. Acalma esse tremor, Senhor. Do mesmo jeito que acalmaste o coração de José naquela noite.",
+   "prompt_imagem": "tall grass moving gently in the evening breeze",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tem uma coisa que Mateus fez de propósito com essa promessa, e quase ninguém percebe. Fica comigo, que já vamos chegar nela.",
+   "prompt_imagem": "a long country road through fields at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego a minha mente. Os pensamentos que não param. As conversas que eu repito na cabeça. O medo do que pode acontecer amanhã.",
+   "prompt_imagem": "fog rolling slowly over a quiet mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Onde a minha ansiedade grita, que a Tua presença fale mais baixo e mais forte. Tu disseste: Não temas, porque eu sou contigo. Eu escolho acreditar.",
+   "prompt_imagem": "a peaceful lake with mountains at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu Te entrego a minha família. Senhor, sê Emanuel dentro da minha casa. Na mesa, no quarto dos meus filhos, no silêncio entre mim e quem eu amo.",
+   "prompt_imagem": "warm golden light over a flower meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se um filho está longe, vai até onde ele está. Se ele se afastou de Ti, alcança o coração dele onde eu não consigo chegar. Tu estás lá também.",
+   "prompt_imagem": "a winding river through a green valley seen from above",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E por quem se sente sozinho esta noite, Senhor. A viúva, o idoso esquecido, a mãe que cria os filhos sozinha, quem mora longe da família. Sê Deus conosco para cada um deles.",
+   "prompt_imagem": "a single bright star above a dark quiet sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, por quem está doente esta noite… num hospital, numa cama de casa, esperando um resultado. Fica ao lado dessa cama. Segura essa mão por mim.",
+   "prompt_imagem": "soft clouds glowing pink at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E pelas contas, pelo trabalho, pelo emprego que falta. Tu vês a gaveta das contas. Tu conheces o tamanho do mês. Provê, Senhor. Abre a porta certa.",
+   "prompt_imagem": "a field of golden wheat under a blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu ainda vou te mostrar onde Mateus guardou essa promessa no livro dele. Mas antes, deixa eu orar por uma dor que muita gente esconde.",
+   "prompt_imagem": "the moon rising over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Senhor, tem gente ouvindo isto que acha que Te decepcionou demais. Que se afastou, que errou, que acha que perdeu o direito de voltar.",
+   "prompt_imagem": "a dark forest path with a soft light ahead",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra essa pessoa do primeiro nome que o anjo deu ao menino: Jesus, porque ele salvará o seu povo dos seus pecados. Ele não veio para os perfeitos. Veio para ficar com quem caiu.",
+   "prompt_imagem": "sunbeams breaking through clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E me ajuda a perdoar, Senhor. Quem me feriu. Quem me abandonou. E me ajuda a me perdoar também. Eu não quero dormir carregando pedra no peito.",
+   "prompt_imagem": "a gentle waterfall into a clear pool",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego também o que eu não entendo. Como José, eu não sei o fim da minha história. Mas eu sei quem está comigo dentro dela. Isso basta para eu dormir.",
+   "prompt_imagem": "clouds parting over a mountain at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva agora nos comentários. Um nome, uma situação, uma palavra só. Eu vou ler e orar por ele.",
+   "prompt_imagem": "calm turquoise water along a quiet coast",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora presta atenção. Lembra que eu prometi te mostrar onde Mateus guardou essa promessa? Na primeira página do livro, ele escreve Emanuel: Deus conosco.",
+   "prompt_imagem": "a wide night sky full of stars over a mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Depois ele conta tudo. Os milagres, a traição, a cruz, o túmulo vazio. E quando chega na última frase do livro inteiro, quem fala é Jesus ressuscitado.",
+   "prompt_imagem": "the sun rising slowly over a calm ocean horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E qual é a última frase? E eis que eu estou convosco todos os dias, até à consumação dos séculos. Mateus vinte e oito, versículo vinte.",
+   "prompt_imagem": "golden sunrise light flooding a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Você percebe? O livro começa com Deus conosco e termina com eu estou convosco. A história inteira de Jesus está embrulhada nessa promessa, do começo ao fim.",
+   "prompt_imagem": "a rainbow over green hills after rain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E Jesus não disse alguns dias. Não disse nos dias bons. Disse todos os dias. O dia do diagnóstico. O dia da briga. O dia do enterro. E esta noite também.",
+   "prompt_imagem": "a calm lake mirroring pink clouds at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Acaz tremia como árvore no vento. José deitou sem saber o que fazer. E a resposta para os dois foi a mesma: Deus conosco. Essa resposta agora é sua.",
+   "prompt_imagem": "tall trees standing still under a clear starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Obrigado, Senhor. Obrigado porque eu não estou sozinho nesta cama. Obrigado pelo dia que passou, mesmo o que doeu. Obrigado porque amanhã o Senhor já está lá.",
+   "prompt_imagem": "a field of wildflowers at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Agora, deixa essas palavras descerem devagar. Respire fundo… e solte. Cada vez que o ar sair, solte um peso nas mãos de Deus.",
+   "prompt_imagem": "gentle waves on a quiet beach under the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Davi também conhecia noites escuras. E ele escreveu: Nem ainda as trevas me encobrem de ti; mas a noite resplandece como o dia. Para Deus, o seu quarto não está escuro.",
+   "prompt_imagem": "the milky way over a dark mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Davi orou assim: Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança. Salmo quatro, versículo oito.",
+   "prompt_imagem": "a still pond under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Deus disse: Não te deixarei, nem te desampararei. Nem quando você esquece de orar. Nem quando a fé fica pequena. Ele não sai do seu lado.",
+   "prompt_imagem": "soft waves washing over pebbles under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Repita no seu coração, devagar: Deus está comigo. Deus está comigo… agora. Respire fundo… e solte.",
+   "prompt_imagem": "soft mist over a calm river at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Deus está comigo quando eu durmo. Deus está comigo quando eu acordo. Deus está comigo amanhã, todos os dias.",
+   "prompt_imagem": "stars slowly turning over quiet hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Se você está deitado sentindo que Deus foi embora, ouça isto: Ele não foi. O nome dele é Emanuel, Deus conosco. Ele está aí, no escuro, do seu lado, agora.",
+   "prompt_imagem": "a full moon over a calm sea with silver light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu abençoo você. Que o Deus que acalmou o coração de José acalme o seu. Que os seus filhos sejam guardados. Que a sua casa tenha paz esta noite.",
+   "prompt_imagem": "a sky full of stars over calm mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, deixe o seu Amém nos comentários, inscreva-se no canal e compartilhe com alguém que está se sentindo longe de Deus.",
+   "prompt_imagem": "the moon over a quiet sea with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. Do primeiro dia ao último, Ele está com você… todos os dias. Em nome de Jesus. Amém.",
+   "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
