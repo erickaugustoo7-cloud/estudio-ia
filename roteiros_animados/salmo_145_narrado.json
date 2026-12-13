@@ -1,0 +1,75 @@
+{
+  "titulo": "O salmo que os judeus rezam três vezes por dia há séculos (Salmo 145)",
+  "gancho_tela": "REZADO 3 VEZES POR DIA",
+  "referencia": "Salmos 145:1-13",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "ancient Judea, terraced limestone hills and olive groves, untouched nature, nothing modern",
+  "legenda": "Salmo 145 🙏 Grande é o Senhor e muito digno de louvor; e a sua grandeza, inescrutável.\nSalmos 145:1-13 (Almeida)\nEscreva \"Amém\" e louve a Deus hoje, de manhã à noite.",
+  "hashtags": [
+    "#Salmo145",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#Louvor",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 145:1-13 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "Talmude Babilônico, Berakhot 4b — quem diz o Salmo 145 três vezes ao dia tem lugar no mundo vindouro",
+    "Ashrei: Salmo 145, acróstico alfabético hebraico, rezado no Shacharit (2x) e no Minchá"
+  ],
+  "cenas": [
+    {
+      "trecho": "Há séculos, os judeus rezam este salmo três vezes por dia. Salmo cento e quarenta e cinco. Ouça com calma.",
+      "prompt_imagem": "a blazing golden sunrise bursting over terraced limestone hills and olive groves, huge rays of light through morning mist",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "É o único salmo com o título louvor de Davi. Cada versículo começa com uma letra do alfabeto hebraico, em ordem. E os rabinos ensinavam: quem o reza três vezes ao dia tem lugar no mundo vindouro.",
+      "prompt_imagem": "an old blank parchment scroll partly unrolled on a rough wooden table beside a window of rough stone, warm morning sunlight falling across it",
+      "vazia": true,
+      "animar": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Eu te exaltarei, ó Deus, Rei meu, e bendirei o teu nome pelos séculos dos séculos. Cada dia te bendirei e louvarei o teu nome pelos séculos dos séculos. Grande é o Senhor e muito digno de louvor; e a sua grandeza, inescrutável.",
+      "prompt_imagem": "a rocky mountain summit at sunrise rising above a sea of golden clouds, endless sky, warm volumetric light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Uma geração louvará as tuas obras à outra geração e anunciará as tuas proezas. Falarei da magnificência gloriosa da tua majestade e das tuas obras maravilhosas. E se falará da força dos teus feitos terríveis; e contarei a tua grandeza. Publicarão abundantemente a memória da tua grande bondade e cantarão a tua justiça.",
+      "prompt_imagem": "a long ancient dirt road winding over green hills and past old olive trees far into the distance, soft morning light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Piedoso e benigno é o Senhor, sofredor e de grande misericórdia. O Senhor é bom para todos, e as suas misericórdias são sobre todas as suas obras. Todas as tuas obras te louvarão, ó Senhor, e os teus santos te bendirão.",
+      "prompt_imagem": "a peaceful green valley with wildflowers, grazing sheep far away and a small clear stream, warm glowing light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Falarão da glória do teu reino e relatarão o teu poder, para que façam saber aos filhos dos homens as tuas proezas e a glória da magnificência do teu reino. O teu reino é um reino eterno; o teu domínio estende-se a todas as gerações.",
+      "prompt_imagem": "a vast starry night sky with the Milky Way over dark quiet desert hills, the first glow of dawn on the horizon",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Da primeira à última letra, de manhã à noite: Deus merece louvor o dia inteiro. É por isso que ele é rezado três vezes por dia. Escreva Amém e louve com eles. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light",
+      "vazia": true,
+      "animar": false,
+      "sem_banco": true
+    }
+  ],
+  "fundo_video": "imagens"
+}
