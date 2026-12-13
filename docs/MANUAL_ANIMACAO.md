@@ -14,6 +14,8 @@
 Uma animação por execução: passagem bíblica marcante em **estilo cinematográfico realista, 45–75 s**, 8 a 12 planos, narrada.
 **Modelo aprovado pelo Eric (07/11): `roteiros_animados/daniel_cova_leoes.json`** — copie os campos `estilo_imagem`,
 `prefixo_imagem`, `prefixo_video` e adapte só `epoca_imagem` à época/lugar da história.
+**Dois lugares na mesma história (ex.: Roma e Judeia):** use `epoca_imagem` por cena. O gerador desenha tudo o que a época cita, então
+"marble temples of imperial Rome" na época geral põe templos de mármore nas aldeias de Nazaré e Belém (13/12, #496). Nas cenas de aldeia, cite só casas de pedra, oliveiras e caminhos.
 O formato foi aprovado pelo Eric em 06/11 (exemplo: `roteiros_animados/ressurreicao.json`).
 
 ## Passo a passo
