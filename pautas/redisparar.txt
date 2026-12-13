@@ -1,3 +1,4 @@
 redisparar amanhã: roteiros_animados/short_antes_de_nos_galinha_do_inferno.json (vetado #485 em 11/12: dinossauro saiu como ave moderna; Cloudflare/Pollinations sem cota; prompts já corrigidos)
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json
 disparar após 00h UTC de 14/12 (doc novo, nunca produzido; 13/12 às 13h UTC havia 2 produções em andamento e o log do dia tinha Cloudflare 'Workers Paid plan' + Pollinations 402 + ModelScope sem saldo): roteiros_animados/doc_antes_de_nos_12_t_rex.json
+redisparar amanhã: roteiros_animados/estudo_cartas_paulo_07_amor_igreja_em_guerra.json (vetado #499 em 13/12: cenas do espelho de bronze — revelação — saíram como floresta; cota de imagens esgotada; roteiro ok)
