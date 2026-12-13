@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-12T02:24+00:00",
+ "gerado": "2026-12-13T01:06+00:00",
  "canal": "Antes de Nós",
  "inscritos": 63,
- "views_total": 24538,
- "videos": 40,
+ "views_total": 25272,
+ "videos": 42,
  "periodo_dias": 90,
- "horas_longos": 76.1,
- "views_shorts": 22219,
- "views_longos": 1180,
+ "horas_longos": 77.1,
+ "views_shorts": 23327,
+ "views_longos": 1210,
  "por_dia": [
   [
    "2026-11-19",
@@ -155,18 +155,25 @@
    183,
    1,
    0
+  ],
+  [
+   "2026-12-10",
+   1144,
+   192,
+   2,
+   0
   ]
  ],
  "trafego": [
   [
    "NO_LINK_OTHER",
-   20,
-   233
+   22,
+   270
   ],
   [
    "SUBSCRIBER",
-   476,
-   429
+   504,
+   430
   ],
   [
    "YT_CHANNEL",
@@ -175,18 +182,18 @@
   ],
   [
    "YT_SEARCH",
-   745,
-   397
+   785,
+   403
   ],
   [
    "RELATED_VIDEO",
-   657,
-   3846
+   659,
+   3869
   ],
   [
    "YT_OTHER_PAGE",
-   38,
-   54
+   41,
+   55
   ],
   [
    "EXT_URL",
@@ -200,13 +207,18 @@
   ],
   [
    "NOTIFICATION",
-   23,
+   25,
    9
   ],
   [
    "SHORTS",
-   21295,
-   5541
+   22360,
+   5663
+  ],
+  [
+   "HASHTAGS",
+   2,
+   1
   ],
   [
    "SHORTS_CONTENT_LINKS",
@@ -216,12 +228,40 @@
  ],
  "lista": [
   {
+   "id": "zMEsNZh4r10",
+   "titulo": "Pássaros de 40 mil anos menores que uma unha",
+   "publicado": "2026-12-13T00:21",
+   "dur_s": 69,
+   "views": 25,
+   "likes": 3,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
+   "id": "HVAw2ZIHb1s",
+   "titulo": "Espinossauros mordiam a cara uns dos outros. Um osso provou",
+   "publicado": "2026-12-12T14:19",
+   "dur_s": 64,
+   "views": 275,
+   "likes": 2,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "wIZhchB9YnU",
    "titulo": "A \"arca\" de 157 metros da Turquia. O que acharam?",
    "publicado": "2026-12-11T17:38",
    "dur_s": 62,
-   "views": 561,
-   "likes": 19,
+   "views": 629,
+   "likes": 21,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -234,13 +274,13 @@
    "titulo": "Existiu um inseto com asas de 70 centímetros #shorts",
    "publicado": "2026-12-10T14:31",
    "dur_s": 13,
-   "views": 976,
-   "likes": 11,
+   "views": 1108,
+   "likes": 12,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
+   "min_assistidos": 104,
+   "media_s": 18,
+   "retencao_pct": 143.2,
+   "inscritos": 1,
    "shares": 0
   },
   {
@@ -248,7 +288,7 @@
    "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
    "publicado": "2026-12-09T19:23",
    "dur_s": 1170,
-   "views": 36,
+   "views": 45,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 61,
@@ -265,10 +305,10 @@
    "views": 322,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 50,
-   "media_s": 22,
-   "retencao_pct": 36.0,
-   "inscritos": 1,
+   "min_assistidos": 70,
+   "media_s": 19,
+   "retencao_pct": 32.0,
+   "inscritos": 2,
    "shares": 0
   },
   {
@@ -276,7 +316,7 @@
    "titulo": "Dentes de 100 mil anos que não batem com nenhuma espécie humana conhecida",
    "publicado": "2026-12-08T20:50",
    "dur_s": 56,
-   "views": 83,
+   "views": 85,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 43,
@@ -290,7 +330,7 @@
    "titulo": "O Velociraptor de verdade tinha o tamanho de um peru #shorts",
    "publicado": "2026-12-07T20:49",
    "dur_s": 14,
-   "views": 130,
+   "views": 132,
    "likes": 6,
    "coment": 0,
    "min_assistidos": 9,
@@ -304,12 +344,12 @@
    "titulo": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
    "publicado": "2026-12-07T19:56",
    "dur_s": 1212,
-   "views": 198,
+   "views": 199,
    "likes": 3,
    "coment": 0,
-   "min_assistidos": 504,
-   "media_s": 401,
-   "retencao_pct": 33.2,
+   "min_assistidos": 505,
+   "media_s": 390,
+   "retencao_pct": 32.2,
    "inscritos": 2,
    "shares": 0
   },
@@ -335,9 +375,9 @@
    "views": 1055,
    "likes": 39,
    "coment": 0,
-   "min_assistidos": 282,
+   "min_assistidos": 283,
    "media_s": 30,
-   "retencao_pct": 55.0,
+   "retencao_pct": 55.1,
    "inscritos": 8,
    "shares": 0
   },
@@ -363,7 +403,7 @@
    "views": 1237,
    "likes": 13,
    "coment": 0,
-   "min_assistidos": 126,
+   "min_assistidos": 127,
    "media_s": 14,
    "retencao_pct": 87.2,
    "inscritos": 3,
@@ -374,12 +414,12 @@
    "titulo": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
    "publicado": "2026-12-05T19:21",
    "dur_s": 1161,
-   "views": 84,
+   "views": 96,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 273,
-   "media_s": 313,
-   "retencao_pct": 27.0,
+   "min_assistidos": 291,
+   "media_s": 334,
+   "retencao_pct": 28.8,
    "inscritos": 1,
    "shares": 0
   },
@@ -391,9 +431,9 @@
    "views": 1100,
    "likes": 35,
    "coment": 0,
-   "min_assistidos": 781,
+   "min_assistidos": 783,
    "media_s": 65,
-   "retencao_pct": 108.9,
+   "retencao_pct": 108.8,
    "inscritos": 1,
    "shares": 1
   },
@@ -433,9 +473,9 @@
    "views": 80,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 179,
-   "media_s": 167,
-   "retencao_pct": 15.1,
+   "min_assistidos": 197,
+   "media_s": 185,
+   "retencao_pct": 16.7,
    "inscritos": 0,
    "shares": 0
   },
@@ -444,12 +484,12 @@
    "titulo": "Um caçador de 227 milhões de anos foi achado em Portugal",
    "publicado": "2026-12-03T14:59",
    "dur_s": 65,
-   "views": 1044,
+   "views": 1046,
    "likes": 23,
    "coment": 0,
    "min_assistidos": 396,
    "media_s": 38,
-   "retencao_pct": 58.9,
+   "retencao_pct": 58.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -503,9 +543,9 @@
    "views": 536,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 131,
+   "min_assistidos": 132,
    "media_s": 25,
-   "retencao_pct": 41.2,
+   "retencao_pct": 41.4,
    "inscritos": 2,
    "shares": 0
   },
@@ -542,12 +582,12 @@
    "titulo": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
    "publicado": "2026-11-28T19:22",
    "dur_s": 1165,
-   "views": 512,
+   "views": 514,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 2086,
-   "media_s": 368,
-   "retencao_pct": 31.6,
+   "media_s": 367,
+   "retencao_pct": 31.5,
    "inscritos": 3,
    "shares": 2
   },
@@ -570,12 +610,12 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 950,
+   "views": 951,
    "likes": 20,
    "coment": 0,
-   "min_assistidos": 361,
-   "media_s": 41,
-   "retencao_pct": 65.5,
+   "min_assistidos": 363,
+   "media_s": 40,
+   "retencao_pct": 65.0,
    "inscritos": 3,
    "shares": 0
   },
@@ -589,7 +629,7 @@
    "coment": 0,
    "min_assistidos": 675,
    "media_s": 54,
-   "retencao_pct": 83.5,
+   "retencao_pct": 83.4,
    "inscritos": 4,
    "shares": 0
   },
@@ -668,12 +708,12 @@
    "titulo": "Os Animais Gigantes Que Nossos Ancestrais Enfrentaram | Documentário",
    "publicado": "2026-11-24T23:33",
    "dur_s": 1126,
-   "views": 39,
+   "views": 40,
    "likes": 3,
    "coment": 2,
-   "min_assistidos": 237,
-   "media_s": 586,
-   "retencao_pct": 52.0,
+   "min_assistidos": 260,
+   "media_s": 595,
+   "retencao_pct": 52.8,
    "inscritos": 1,
    "shares": 0
   },
@@ -769,7 +809,7 @@
    "views": 48,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 232,
+   "min_assistidos": 233,
    "media_s": 480,
    "retencao_pct": 39.9,
    "inscritos": 0,
