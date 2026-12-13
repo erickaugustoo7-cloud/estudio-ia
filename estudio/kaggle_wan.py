@@ -1365,6 +1365,7 @@ def main():
                     pendentes.remove(i)
         if not escolhidas and not prontas:  # todas as cenas com vídeo real/museu também valem
             raise SystemExit("nenhuma imagem passou na revisão — produção interrompida para não sair com erros")
+        _usos_reuso = {}
         for i in range(len(cenas_img)):
             if i in prontas:
                 img = pasta / f"cena_{i}.jpg"
@@ -1376,7 +1377,17 @@ def main():
                 avisos.append(f"Cena {i + 1}: imagem sem revisão (Gemini indisponível) — confira antes de aprovar.")
             if not escolhida:  # reprovada em todas as rodadas: repete a cena aprovada mais próxima (com outro movimento)
                 pool = escolhidas or prontas  # sem nenhuma IA aprovada: repete o vídeo real/peça de museu mais próxima
-                j = min(pool, key=lambda k: (abs(k - i), k > i))
+                # 13/12 (Revisor): a doc Madagascar abriu com o MESMO pôr do sol em 4 cenas do gancho ("dinossauro
+                # canibal" sem dinossauro). Agora: prefere a cena aprovada com o mesmo assunto (palavras do prompt),
+                # e nenhuma imagem doa para mais de 2 cenas (aparece no máximo 3x).
+                def _pal(t):
+                    return {w for w in re.findall(r"[a-zà-ú]{5,}", (t or "").lower())
+                            if w not in {"documentary", "reconstruction", "frame", "filling", "single", "behind", "natural", "light"}}
+                alvo = _pal(cenas_img[i].get("prompt_imagem"))
+                j = min(pool, key=lambda k: (_usos_reuso.get(k, 0) >= 2,
+                                             -len(alvo & _pal(cenas_img[k].get("prompt_imagem"))),
+                                             abs(k - i), k > i))
+                _usos_reuso[j] = _usos_reuso.get(j, 0) + 1
                 escolhida = pool[j]
                 cenas_img[i]["animar_bloqueado"] = True
                 avisos.append(f"Cena {i + 1}: nenhuma imagem passou ({motivos.get(i, '')}); usei a imagem da cena {j + 1}.")
