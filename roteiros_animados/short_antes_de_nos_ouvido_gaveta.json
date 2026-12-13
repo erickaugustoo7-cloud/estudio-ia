@@ -17,7 +17,7 @@
   "cenas": [
     {
       "trecho": "Este crânio do tamanho de um morango mudou a história da audição.",
-      "prompt_imagem": "museum macro photo, present day: a tiny rust-red fossil reptile skull the size of a strawberry, egg-shaped eye sockets, a row of tiny teeth, the tip of the snout broken off, lying on black velvet, soft spotlight, no labels, no ruler, no hands, no text",
+      "prompt_imagem": "museum macro photo, present day, side view: a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, rust-red fossil bone the size of a strawberry, tip of the snout broken off, lying on black velvet, soft spotlight, no labels, no ruler, no hands, no text",
       "acervo": "Araeoscelis skull fossil",
       "vazia": true,
       "animar": false
@@ -58,13 +58,13 @@
     },
     {
       "trecho": "Uma tomografia de quase duas mil e trezentas imagens abriu o crânio osso por osso.",
-      "prompt_imagem": "present day: a glowing translucent blue X-ray style 3D scan of a small reptile skull floating on a pure black background, every small bone visible, big round eye socket, tiny teeth, no text, no labels, no screens, no people",
+      "prompt_imagem": "present day, side view: a glowing translucent blue X-ray style 3D scan of ONLY a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, no body, no neck, no ribs, no skeleton, floating on a pure black background, no text, no labels, no screens, no people",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "O osso do ouvido dele já não era todo grudado. Mexia um pouquinho.",
-      "prompt_imagem": "present day: close-up of a glowing translucent blue X-ray style 3D scan of the back of a small reptile skull, one small rod-shaped ear bone highlighted in bright orange, pure black background, no text, no labels, no arrows, no people",
+      "prompt_imagem": "present day, side view close-up: a glowing translucent blue X-ray style 3D scan of the back half of a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, one small thin rod-shaped ear bone behind the eye socket highlighted in bright orange, no body, no skeleton, pure black background, no text, no labels, no arrows, no people",
       "vazia": true,
       "animar": false
     },
@@ -77,14 +77,14 @@
     },
     {
       "trecho": "Isso recua em vinte e cinco milhões de anos a origem do ouvido dos répteis atuais.",
-      "prompt_imagem": "outdoors in the wild: a living tokay gecko clinging to a tree trunk at night, big golden eyes, blue-grey skin with orange spots, close view, no buildings, no people, no museum",
+      "prompt_imagem": "outdoors in the wild: a living tokay gecko LIZARD clinging flat to a tree trunk at night, smooth scaly reptile skin, NO ears, NO fur, NO whiskers, wide flat lizard head, big golden eyes with vertical pupils, blue-grey skin with orange spots, sticky toe pads, close view, no buildings, no people, no museum",
       "epoca_imagem": "today, a living modern animal in its natural habitat, untouched nature, no buildings",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "Tudo isso num crânio do tamanho de um morango.",
-      "prompt_imagem": "museum macro photo, present day: a tiny rust-red fossil reptile skull the size of a strawberry, seen from the side, egg-shaped eye socket, tiny teeth, on black velvet, dramatic soft spotlight from above, no labels, no hands, no text",
+      "prompt_imagem": "museum macro photo, present day, side view: a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, rust-red fossil bone the size of a strawberry, on black velvet, dramatic soft spotlight from above, no labels, no hands, no text",
       "acervo": "Araeoscelis fossil",
       "vazia": true,
       "animar": false
