@@ -10,6 +10,14 @@
 > "O pão dos pobres nas mãos de Jesus"). Títulos abstratos de 2–4 palavras ("Terei confiança", "Pausa no meio do dia")
 > ficaram com 3–7 views. Veja docs/REGRAS_FIXAS.md, regras 12–14.
 
+> **Nome do personagem no título (experimento E9, 13/12):** se a história tem um personagem conhecido (Noé, Abraão,
+> Isaque, Jacó, José, Moisés, Gideão, Davi, Elias, Zacarias, Pedro, Maria…), o NOME aparece nas 4 primeiras palavras
+> do `titulo` e do `gancho_tela`. Nunca troque o nome por "ele", "ela", "esse homem", "eles". Dados: com o nome,
+> mediana de 606 views (7 animações); com pronome, 67 (18). "Deus respondeu a oração dele. E ele ficou mudo" (Zacarias)
+> fez 1 view; "Ele bateu e ninguém abriu" (Pedro), 248; "Isaque perguntou pelo cordeiro", 833. No feed a pessoa decide
+> em 1 segundo, e só o nome conhecido diz do que se trata. Personagem sem nome na Bíblia: use o traço que todo mundo
+> conhece ("O leproso que voltou", "A mulher do poço"), nunca só o pronome.
+
 
 Uma animação por execução: passagem bíblica marcante em **estilo cinematográfico realista, 45–75 s**, 8 a 12 planos, narrada.
 **Modelo aprovado pelo Eric (07/11): `roteiros_animados/daniel_cova_leoes.json`** — copie os campos `estilo_imagem`,

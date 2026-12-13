@@ -110,6 +110,11 @@ O que os grandes canais de oração fazem e nós não fazíamos:
   ("Se a Ansiedade Não Te Deixa Dormir, Ore Isso Agora"), ordem gentil ("Não Durma Sem Fazer Esta Oração"),
   promessa da Palavra ("Deus Não Dorme: Entregue Seu Pedido e Durma em Paz").
   Nunca comece com "ORAÇÃO DA NOITE" (é genérico e some na busca); o tipo vai no fim, depois do "|".
+- **Oração para dormir = ancorada num SALMO, e o título termina com "| Salmo N" (experimento E8, 13/12).** Com "Salmo N"
+  no título: mediana de 97 views (7 orações); com Isaías, João, Marcos, Lucas, Jonas ou 1 Pedro: 38 (9), no mesmo
+  horário e com a mesma duração. As pessoas buscam "salmo 91/23/27 para dormir"; ninguém busca "Marcos 10" como oração.
+  O salmo é o texto central (lido devagar no fim); outros versículos entram só como apoio dentro da oração.
+  Ex.: "Se Você Está Sem Forças Esta Noite, Ore Isto | Salmo 121". Vale também para o Natal ("| Salmo 96").
 - `texto_capa` = **3 linhas**: curta / PALAVRA-CHAVE / complemento (a linha mais curta sai ENORME). Ex.:
   ["ORE ISSO", "ANTES", "DE DORMIR"], ["SENHOR,", "CUIDA", "DA MINHA CASA"], ["ENTREGUE", "TUDO", "A DEUS HOJE"].
 - A miniatura agora é gerada sozinha no estilo dos grandes canais: foto emocional de uma pessoa orando à direita,

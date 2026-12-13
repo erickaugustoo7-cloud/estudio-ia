@@ -9,8 +9,9 @@ DOC | Megalodonte: o maior tubarão que já existiu e por que ele desapareceu (d
 DOC | Espinossauro: o dinossauro que vivia na água e a briga dos cientistas sobre ele (só com fonte)
 # adiado para 2027 (experimento E4: só dinossauros/animais pré-históricos em dezembro): DOC | Como o Homo sapiens saiu da África e chegou a todos os continentes (pré-história; datas e sítios com fonte)
 # Radar 13/12 — pesquisa de nicho: dinossauros longos 1,15 mi (80% canais pequenos, 64% novos); pré-história Shorts 146 mil / longos 558 mil (60% novos)
-SHORT | Pterossauro guardado 150 anos num museu de Cambridge foi identificado por uma brasileira (Hintighernia edingerae, parente do Tapejara do Ceará — Aventuras na História 12/12)
-SHORT | Aranhas-chicote de 115 milhões de anos no Ceará: as mais antigas da família no mundo (Maara, Chapada do Araripe — Papers in Palaeontology/UFC, 10/12)
-SHORT | Tumba de 2.200 anos com seis coroas douradas encontrada na Romênia (necrópole grega de Callatis — 11/12)
+# Gerente de crescimento 13/12 (E7): Short com "dinossauro" no título = 4,9 inscritos/1.000 views (12 Shorts); sem a palavra = 1,2 (17), com o mesmo alcance (~1.000 views). Shorts de dinossauro/bicho da época dos dinossauros primeiro; todo título leva "dinossauro(s)".
+SHORT | [título com "dinossauros": ex. "Um réptil voador da época dos dinossauros ficou 150 anos esquecido num museu"] Pterossauro guardado 150 anos num museu de Cambridge foi identificado por uma brasileira (Hintighernia edingerae, parente do Tapejara do Ceará — Aventuras na História 12/12)
+SHORT | [título com "dinossauros": ex. "Aranhas que viveram com os dinossauros foram achadas no Ceará"] Aranhas-chicote de 115 milhões de anos no Ceará: as mais antigas da família no mundo (Maara, Chapada do Araripe — Papers in Palaeontology/UFC, 10/12)
+# adiado (E7: Short sem dinossauro converte 4× menos): SHORT | Tumba de 2.200 anos com seis coroas douradas encontrada na Romênia (necrópole grega de Callatis — 11/12)
 DOC | Pterossauros: os répteis que dominaram o céu — do tamanho de um pardal ao de uma girafa (Quetzalcoatlus, Tapejara e os do Araripe; só com fonte)
 DOC | Os gigantes de pescoço longo: como os saurópodes viraram os maiores animais que já andaram na Terra (Argentinossauro, Patagotitan; só com fonte)

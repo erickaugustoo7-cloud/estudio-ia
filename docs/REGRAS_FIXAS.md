@@ -127,6 +127,10 @@ Se algum item falhar, corrija antes de produzir. É melhor 1 vídeo bom do que 2
 ## Antes de Nós — Shorts (experimento E2, 10/12)
 A ÚLTIMA frase falada de todo Short do Antes de Nós é a promessa do canal, curta: "Se inscreva: todo dia um segredo da pré-história." (pode variar as palavras, nunca a promessa). Shorts têm ~1.000 views mas convertem 3x menos que os do Mensageiro, que fecha com promessa diária.
 
+## Antes de Nós — Shorts: "dinossauro" no título (experimento E7, 13/12)
+Todo título de Short do Antes de Nós tem a palavra "dinossauro(s)". Se o bicho não é dinossauro, ancore no tempo: "da época dos dinossauros", "antes dos dinossauros", "viveu com os dinossauros". Short de história humana (Egito, tumbas, machados) só entra se a pauta não tiver outro.
+Por quê: com o mesmo alcance (~1.000 views), Shorts com "dinossauro" no título deram 4,9 inscritos por 1.000 views (12 Shorts) e os sem a palavra, 1,2 (17). Quem se inscreve quer "mais disso"; dinossauro é paixão que volta, curiosidade avulsa não. Melhor exemplo: "Acharam uma cobra da época dos dinossauros no meio de uma cidade" (1.430 views, +6).
+
 ## Antes de Nós — Documentários (experimento E4, 10/12)
 Até 31/12, documentário só do universo dinossauros/animais pré-históricos (são os únicos que geram minutos: 2.085, 490, 359 min). Formato que mais segurou: desmentir uma ideia que todo mundo tem ("Como os Dinossauros Realmente Eram? O Que os Filmes Erraram" — 36% de retenção).
 
