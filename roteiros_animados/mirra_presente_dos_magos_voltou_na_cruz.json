@@ -1,0 +1,113 @@
+{
+  "titulo": "O terceiro presente dos magos voltou no dia da cruz",
+  "gancho_tela": "Um presente estranho para um bebê",
+  "referencia": "Mateus 2:11; Marcos 15:23; João 19:39",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "Judea in the first century, terraced limestone hills with olive trees, small stone villages with flat mud roofs, rock-cut tombs in limestone cliffs, no domes, no towers, wood, wool, linen and stone only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Um dos presentes dos magos era estranho para um bebê.",
+      "prompt_imagem": "an open carved cedar wood chest on a rough stone floor, filled with dark reddish-brown lumps of myrrh resin glistening, a single beam of silver starlight falling on it from a small window, deep shadows",
+      "prompt_movimento": "the beam of starlight shimmers, dust floats slowly in the light, very slow camera push in toward the resin",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Em Belém, eles entraram na casa e viram o menino com Maria.",
+      "prompt_imagem": "close view of one humble one-story fieldstone house with a flat mud roof and an open wooden door on a terraced hill at night, warm firelight glowing from inside, a brilliant star directly above pouring a column of soft light onto the roof",
+      "prompt_movimento": "the column of starlight shimmers, the warm glow flickers gently, slow camera push in toward the open door",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Abriram os seus tesouros e lhe deram presentes: ouro, incenso e mirra.",
+      "prompt_imagem": "three small open carved wooden caskets side by side on a woven wool rug on a stone floor, one full of gleaming gold, one full of pale white frankincense resin tears, one full of dark red myrrh resin, warm volumetric firelight",
+      "prompt_movimento": "firelight flickers over the gold and the resin, dust drifts in the warm light, slow camera gliding sideways along the caskets",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Ouro era presente de rei. Eles procuravam o rei dos judeus.",
+      "prompt_imagem": "a heap of gleaming ancient gold coins and small gold bars in an open cedar chest in a dark stone room, one dramatic golden god ray falling on the gold",
+      "prompt_movimento": "the god ray slowly brightens, the gold glints and sparkles, slow camera push in",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Incenso era queimado no templo, no altar, diante de Deus.",
+      "prompt_imagem": "a tall cream limestone sanctuary with a flat roof and a gold-plated facade standing alone on a vast walled stone platform, a thin column of white smoke rising before it into the morning sky, golden god rays through clouds, seen from high above",
+      "prompt_movimento": "the white smoke rises and curls slowly, god rays shift over the sanctuary, slow aerial camera gliding forward",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "E mirra? Uma resina amarga, usada em perfumes e para sepultar os mortos.",
+      "prompt_imagem": "close-up of rough reddish-brown myrrh resin tears on a dark weathered wooden board beside a thorny desert shrub branch, dim amber light, floating dust",
+      "prompt_movimento": "dust floats through the amber light, the light slowly dims, very slow camera push in on the resin",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Uns trinta anos depois, na cruz, deram a Jesus vinho misturado com mirra.",
+      "prompt_imagem": "a rough clay cup of dark wine resting on a stone in the foreground, behind it a bare rocky hill under a heavy dark sky with three small wooden crosses far away in the distance",
+      "prompt_movimento": "dark clouds roll slowly across the sky, a faint wind stirs dust over the rocks, slow camera push in toward the cup",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Ele não bebeu. E, depois da morte, a mirra voltou mais uma vez.",
+      "prompt_imagem": "the same rough clay cup of dark wine left untouched on a rock, the wine still full to the brim, a bare rocky hill and a black stormy sky behind, a thin beam of light breaking through the clouds",
+      "prompt_movimento": "the thin beam of light widens slowly, storm clouds drift, very slow camera pulling back",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Nicodemos trouxe cerca de trinta e quatro quilos de mirra e aloés para o sepultamento.",
+      "prompt_imagem": "long strips of folded white linen cloth and a large heap of reddish myrrh resin and dark aloe wood on a stone slab inside a rock-cut tomb, a beam of evening light from the doorway",
+      "prompt_movimento": "the beam of evening light shifts slowly, dust floats in the tomb, very slow camera push in toward the linen",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Mateus dois, Marcos quinze, João dezenove: a mirra no começo e no fim.",
+      "prompt_imagem": "a huge round flat stone disc like a millstone rolled in front of a dark square doorway cut into a flat vertical rock cliff face, olive trees around, golden sunset god rays",
+      "prompt_movimento": "sunset god rays slowly fade, olive leaves tremble in a light wind, slow aerial camera rising",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Aquele presente estranho já dizia: esse bebê nasceu para dar a vida por você.",
+      "prompt_imagem": "an open carved cedar wood chest with dark red myrrh resin on the stone floor of a humble house at night, a column of soft starlight falling on it through the open wooden door",
+      "prompt_movimento": "the column of starlight brightens gently, dust floats in the light, very slow camera pulling back",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Siga o Mensageiro de Fé e envie para alguém neste Natal.",
+      "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a terraced hill with olive trees at dawn, morning haze in the valleys, golden god rays breaking over the hills",
+      "prompt_movimento": "morning haze drifts through the valleys, god rays widen slowly, slow aerial camera drifting sideways",
+      "vazia": true,
+      "sem_banco": true
+    }
+  ],
+  "legenda": "Senhor, obrigado por teres vindo para dar a vida por mim 🙏✨\nMateus 2:11 · Marcos 15:23 · João 19:39-40\nComente Amém e envie para alguém neste Natal 🙏",
+  "hashtags": [
+    "#Natal",
+    "#Magos",
+    "#Jesus",
+    "#Bíblia",
+    "#fé"
+  ],
+  "fontes": [
+    "Mateus 2:11 — NVI (bibleserver.com/NVIP.OL/Mateus2): 'Ao entrarem na casa, viram o menino com Maria, sua mãe, e, prostrando-se, o adoraram. Então abriram os seus tesouros e lhe deram presentes: ouro, incenso e mirra.'",
+    "Mateus 2:2 — os magos perguntam: 'Onde está o recém-nascido rei dos judeus?'",
+    "Êxodo 30:1,7-8,34-36; Lucas 1:9 — o incenso era queimado no altar diante do Senhor, no santuário",
+    "Marcos 15:23 — NVI: 'Então lhe deram vinho misturado com mirra, mas ele não o bebeu.'",
+    "João 19:39-40 — NVI (bibleserver.com/NVIP.OL/João19): 'Nicodemos levou cerca de trinta e quatro quilos de uma mistura de mirra e aloés' ... 'de acordo com os costumes judaicos de sepultamento.'",
+    "Mirra: resina amarga de arbustos espinhosos (Commiphora) da Arábia e do Chifre da África, usada em perfumes, unguentos e no preparo de corpos para o sepultamento"
+  ]
+}
