@@ -1,0 +1,594 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O T-Rex de Verdade",
+ "titulo_youtube": "O T-Rex Conseguia Te Alcançar? O Que o Cinema Errou Sobre o Tiranossauro | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O T-REX",
+  "*NÃO CORRIA"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull, roaring with open jaws full of large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, standing on the right side of the frame on an empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it, dramatic golden hour light, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Late Cretaceous North America, conifer forests, ferns, rivers and wide floodplains in warm natural light, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people, no text, no watermark",
+ "epoca_curta": "Late Cretaceous North America",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O tiranossauro do cinema alcança um jipe. O de verdade, não. Neste documentário: a velocidade do T-rex (Hutchinson e Garcia, Nature, 2002; Sellers et al., PeerJ, 2017), o passeio a ~4,6 km/h calculado pela cauda de Trix (van Bijlert et al., Royal Society Open Science, 2021), a visão de caçador (Stevens, Journal of Vertebrate Paleontology, 2006) e o melhor nariz entre os carnívoros (Zelenitsky e Therrien, Proc. Royal Society B, 2008), a mordida que moía ossos (Gignac e Erickson, Scientific Reports, 2017), os 40 anos para crescer (Woodward, Myhrvold e Horner, PeerJ, 2026), quantos T-rex existiram (Marshall et al., Science, 2021) e, no fim, o impostor: o Nanotyrannus dos Dinossauros Duelistas (Zanno e Napoli, Nature, 2025).\n\nO que mais te surpreendeu sobre o tiranossauro de verdade? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#trex",
+  "#tiranossauro",
+  "#paleontologia",
+  "#documentário",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Univ. of Manchester (18/07/2017) — Sellers et al., PeerJ (doi:10.7717/peerj.3420): correr daria cargas inaceitáveis no esqueleto, 'any running would simply break the dinosaur's legs'; modelos antigos até 45 mph: https://www.manchester.ac.uk/discover/news/tyrannosaurus-rex-couldnt-run-says-new-research",
+  "Science News Explores (28/08/2017) — mesma pesquisa: 15 partes do corpo, +5.000 h de simulação, caminhada segura até pouco menos de 28 km/h, 'could catch most people', crítica de Eric Snively (grounded running); estimativas antigas 18–72 km/h: https://www.snexplores.org/article/t-rex-may-not-have-been-able-run-it-was-still-pretty-fast",
+  "ScienceDaily/Stanford (04/03/2002) — Hutchinson & Garcia, Nature (28/02/2002): ~43% do peso em músculo por perna para 45 mph; galinhas e humanos têm quase o dobro do necessário, jacaré metade; galinha de 6 t precisaria ~99%; faixa possível 10–25 mph: https://www.sciencedaily.com/releases/2002/02/020228072635.htm",
+  "EurekAlert/Naturalis (21/04/2021) — van Bijlert, Schulp & van Soest, Royal Society Open Science (doi:10.1098/rsos.201441): Trix, cauda como ponte suspensa, 4,6 km/h: https://www.eurekalert.org/news-releases/700790",
+  "Live Science — passo de 1,9 m; faixa 2,88–5,9 km/h; adulto ~12 m, 3,6 m de altura, 5–7 t (AMNH); Scotty 8.870 kg; comentário de Hutchinson: https://www.livescience.com/t-rex-slow-walker-tail.html",
+  "Science News (28/06/2006) — Kent Stevens, Journal of Vertebrate Paleontology: visão binocular de 55°, maior que a dos gaviões; acuidade até 13x a humana (águia 3,6x); até 6 km contra 1,6 km; inspirado pela cena do filme; frase das narinas: https://www.sciencenews.org/article/sight-saur-eyes-t-rex-vision-was-among-natures-best",
+  "Mental Floss (10/10/2012) — origem do mito 'não se mexa' (filme e livro de Michael Crichton, DNA de anfíbio): https://www.mentalfloss.com/science/paleontology/it-true-t-rex-could-only-see-things-were-moving",
+  "ScienceDaily/Univ. of Calgary (29/10/2008) — Zelenitsky & Therrien, Proc. Royal Society B: T. rex tinha o melhor olfato entre os dinossauros carnívoros; caçar à noite, territórios grandes: https://www.sciencedaily.com/releases/2008/10/081028205650.htm",
+  "Gignac & Erickson, Scientific Reports 7:2012 (17/05/2017): mordida 8.526–34.522 N, pressão no dente 718–2.974 MPa, a maior já estimada: https://pmc.ncbi.nlm.nih.gov/articles/PMC5435714",
+  "Science News (22/10/2018) — Gignac & Erickson: mais que o dobro de um crocodilo; mordidas repetidas para moer ossos, medula e sais de fosfato: https://www.sciencenews.org/article/tyrannosaurus-rex-pulverized-bones-incredible-amount-force",
+  "Oklahoma State Univ. (14/01/2026) — Woodward, Myhrvold & Horner, PeerJ 14:e20469: 17 exemplares, ~40 anos e ~8 t, antes ~25 anos; Jane e Petey fora da curva: https://news.okstate.edu/articles/health-sciences/2026/new-study-reveals-t-rex-didnt-reach-full-size-until-40-osu-chs-paleontology-holly-woodward.html",
+  "ScienceDaily (05/03/2026) — mesmo estudo: luz polarizada, cada osso guarda só 10–20 anos, curva composta: https://www.sciencedaily.com/releases/2026/03/260304184226.htm",
+  "ScienceDaily/UC Berkeley (15/04/2021) — Marshall et al., Science: ~20.000 adultos por vez (fator 10), ~2,5 bilhões no total, ~127.000 gerações, ~2,5 milhões de anos, 1 por 100 km², maturidade 15,5 anos, menos de 100 indivíduos achados: https://www.sciencedaily.com/releases/2021/04/210415142623.htm",
+  "NPR (30/10/2025) — Zanno & Napoli, Nature: Dinossauros Duelistas (Hell Creek, Montana, 2006), ~20 anos, metade do tamanho e 1/10 da massa de um T. rex, braços fortes, Nanotyrannus lethaeus; Holtz: não sabemos como era um T. rex jovem: https://www.npr.org/2025/10/30/nx-s1-5589172/tyrannosaurus-rex-dueling-dinosaurs-fossil-new-species",
+  "EurekAlert/NC State (30/10/2025) — Nature doi:10.1038/s41586-025-09801-6, NCSM 40000, +200 fósseis examinados, 'flips decades of T. rex research on its head': https://www.eurekalert.org/news-releases/1103512"
+ ],
+ "short_isca": {
+  "texto_topo": "O T-REX NÃO CORRIA",
+  "titulo": "O T-Rex do cinema alcança um jipe. O de verdade, não",
+  "hashtags": [
+   "dinossauros",
+   "trex",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 67,
+  "o_que": "O impostor: o Nanotyrannus dos Dinossauros Duelistas era um adulto de ~20 anos, outra espécie; muitos 'T. rex adolescentes' eram outro predador (Zanno & Napoli, Nature, 2025)"
+ },
+ "cenas": [
+  {
+   "trecho": "O tiranossauro do cinema alcança um jipe. O de verdade, não. Em mil novecentos e noventa e três, uma cena entrou para a memória de uma geração inteira.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, roaring with open jaws, charging straight toward the camera along a muddy forest track, motion blur, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it, dramatic light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um tiranossauro gigantesco corre atrás de um jipe, e o carro mal consegue escapar. No mesmo filme, um personagem sussurra para uma criança: não se mexa, ele não consegue ver a gente se a gente não se mexer.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, striding fast across an open plain, seen from the side, dust rising behind its feet, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Neste documentário, vamos colocar essas ideias à prova com o que os ossos realmente dizem. E, no final, eu vou te contar a descoberta de dois mil e vinte e cinco que virou de cabeça para baixo décadas de pesquisa sobre o tiranossauro.",
+   "prompt_imagem": "close-up of the huge head of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, one large eye looking toward the camera, dense ferns in the foreground, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela envolve um fóssil guardado por quase vinte anos e um impostor que enganou os cientistas. Mas, antes, vamos testar o corredor veloz e o caçador meio cego do filme, com velocidade, visão, olfato, mordida e crescimento. E vamos conhecer o animal de verdade.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, standing still at the edge of a dark conifer forest at dusk, head lowered, sniffing the air, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O nome científico é Tyrannosaurus rex. Em português, algo como o lagarto tirano rei. Ele viveu no fim da era dos dinossauros, no oeste da América do Norte, nos últimos milhões de anos antes do asteroide que encerrou aquele mundo.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking across a wide river floodplain, wide shot showing its whole body from head to tail, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo o Museu Americano de História Natural, um adulto chegava a cerca de doze metros de comprimento e três metros e meio de altura. A média de peso ficava entre cinco e sete toneladas.",
+   "prompt_imagem": "map-like aerial view of a vast shallow inland sea splitting an ancient North American continent, coastal plains and forests, realistic geological view from high above",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O maior exemplar conhecido foi apelidado de Scotty e foi encontrado na província de Saskatchewan, no Canadá. As estimativas passam de oito toneladas e meia. O tiranossauro andava sobre duas pernas enormes, com o corpo inclinado para a frente, a cabeça baixa e uma cauda longa e rígida que funcionava como contrapeso.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex skeleton, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex skeleton"
+  },
+  {
+   "trecho": "Como uma gangorra. Os braços eram curtos, com apenas dois dedos. E a cabeça era imensa, quase toda feita de mandíbula e dentes. Se você está gostando de ver os filmes sendo colocados à prova, inscreva-se no Antes de Nós e ative o sininho.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, seen from the side showing its long stiff tail held straight back as a counterweight and its tiny arms, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Toda semana tem documentário novo sobre o mundo antes de nós. Quantos tiranossauros existiram? Em dois mil e vinte e um, uma equipe liderada pelo paleontólogo Charles Marshall, da Universidade da Califórnia em Berkeley, tentou responder isso na revista Science.",
+   "prompt_imagem": "two Tyrannosaurus rex far apart on a huge empty plain under a big sky, each one alone, seen from the side, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A estimativa deles é que cerca de vinte mil tiranossauros adultos viviam ao mesmo tempo, com uma margem de erro grande, de dez vezes para mais ou para menos.",
+   "prompt_imagem": "three Tyrannosaurus rex walking far apart in single file across a huge empty plain, seen from the side, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Algo como um animal a cada cem quilômetros quadrados. Ao longo de cerca de dois milhões e meio de anos e cento e vinte e sete mil gerações, uns dois bilhões e meio de tiranossauros teriam nascido e morrido.",
+   "prompt_imagem": "exposed grey and tan badlands rock layers with a large dark fossil bone weathering out of the ground, outdoors, no skulls, no museum, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, de todos eles, os cientistas encontraram menos de cem indivíduos. Ou seja, quase tudo o que sabemos sobre o rei dos dinossauros vem de poucos esqueletos.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex"
+  },
+  {
+   "trecho": "Por isso cada osso novo pode mudar a história. E é exatamente isso que vem acontecendo.",
+   "prompt_imagem": "large dark fossil dinosaur bone half buried in tan sandstone at a dig site, brushes beside it, outdoors, no skulls, no museum, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Comecemos pela velocidade. Por décadas, os palpites sobre o quanto um tiranossauro conseguia correr variaram muito. Alguns modelos antigos chegavam a setenta e dois quilômetros por hora.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, running fast across an open plain, seen from the side, dust flying, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Isso é mais rápido do que qualquer ser humano já correu. Em fevereiro de dois mil e dois, dois pesquisadores publicaram na revista Nature um cálculo diferente.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, striding fast toward the camera across a muddy plain, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eram John Hutchinson, na época na Universidade Stanford, e Mariano Garcia. A pergunta deles era simples. Quanto músculo um animal precisa ter nas pernas para correr rápido?",
+   "prompt_imagem": "ostrich running fast across a dry savanna, strong muscular legs, seen from the side, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Bons corredores, como galinhas, avestruzes e seres humanos, têm muito músculo nas pernas. Segundo os autores, galinhas e humanos têm quase o dobro do músculo necessário para correr sobre duas pernas.",
+   "prompt_imagem": "chicken running across a farmyard of bare earth, strong legs mid-stride, close-up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Já um jacaré tem só metade do que precisaria para correr de verdade. Os pesquisadores fizeram as contas para um tiranossauro adulto. Para correr a setenta e dois quilômetros por hora com as pernas dobradas, ele precisaria de quase quarenta e três por cento do peso do corpo em músculos em cada perna.",
+   "prompt_imagem": "large alligator walking slowly on a muddy riverbank, low wide body, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Somando as duas pernas, isso daria mais de oitenta por cento do corpo só de músculos das pernas. Não sobraria espaço para o resto do animal.",
+   "prompt_imagem": "close-up of the enormous muscular thigh and leg of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin taking a step in mud, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles também imaginaram uma galinha gigante, com seis toneladas. Para correr rápido, ela precisaria de cerca de noventa e nove por cento do corpo em músculos em cada perna.",
+   "prompt_imagem": "big chicken standing on bare earth in a farmyard, side view, strong legs, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ou seja, impossível. A conclusão foi que o tiranossauro adulto não era um velocista. A faixa possível, segundo eles, ficava entre dezesseis e quarenta quilômetros por hora.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking with long strides through a shallow stream, water splashing, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quinze anos depois, outra equipe resolveu testar a pergunta de um jeito diferente. Em julho de dois mil e dezessete, pesquisadores liderados por William Sellers, da Universidade de Manchester, na Inglaterra, publicaram um estudo na revista PeerJ.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex leg bone, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex leg bone"
+  },
+  {
+   "trecho": "Eles montaram um tiranossauro virtual no computador, com quinze partes do corpo, e simularam cada passo. As simulações rodaram por mais de cinco mil horas em supercomputadores.",
+   "prompt_imagem": "3D digital model of a Tyrannosaurus rex skeleton made of glowing blue lines on a dark background, scientific visualization, side view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A diferença é que, desta vez, o modelo também media a força que cada passo colocava sobre os ossos. O resultado foi surpreendente. Em qualquer velocidade de corrida, as pernas sofreriam tanta pressão que os ossos, principalmente os da parte de baixo da perna, provavelmente se danificariam ou quebrariam.",
+   "prompt_imagem": "close-up of the scaly three-toed foot of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin pressing deep into wet mud, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nas palavras da universidade, qualquer corrida simplesmente quebraria as pernas do dinossauro. Isso não quer dizer que o tiranossauro era lento como uma tartaruga. O modelo indicou que ele podia andar depressa, com passos longos, até pouco menos de vinte e oito quilômetros por hora.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, taking a long fast walking stride, one leg lifted, seen from the side, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É um pouco mais rápido do que a velocidade máxima de maratonistas de elite. Por isso, os pesquisadores lembraram que, se estivesse vivo hoje, o tiranossauro provavelmente conseguiria alcançar a maioria das pessoas.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking briskly along a sandy riverbank, seen from the front three-quarter view, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, a cena do jipe estava errada, mas a ideia de fugir dele a pé também não seria tão simples. E é bom dizer que nem todos concordam.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, striding toward the camera along a dry riverbed, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O paleontólogo Eric Snively, por exemplo, sugeriu que o tiranossauro poderia usar uma passada intermediária, entre andar e correr, e chegar um pouco mais rápido. O debate continua.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, standing on a ridge at sunset, silhouette against an orange sky, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Até aqui falamos da velocidade máxima. Mas e no dia a dia? Quão rápido um tiranossauro caminhava, sem pressa nenhuma? Em abril de dois mil e vinte e um, um estudante holandês chamado Pasha van Bijlert, junto com os pesquisadores Anne Schulp e Knoek van Soest, publicou uma resposta na revista Royal Society Open Science.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex skeleton Naturalis, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex skeleton Naturalis"
+  },
+  {
+   "trecho": "Eles estudaram Trix, um tiranossauro exposto no Naturalis, o Museu Nacional de História Natural da Holanda, na cidade de Leiden. A ideia deles foi olhar para a cauda.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking calmly through a sunny clearing among conifers, relaxed slow pace, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ao andar, a cauda de um tiranossauro balançava para cima e para baixo, presa por ligamentos, mais ou menos como uma ponte suspensa. Toda estrutura assim tem um ritmo natural de balanço.",
+   "prompt_imagem": "close-up of the long thick scaly tail of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin swaying as it walks, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E caminhar no mesmo ritmo da cauda gasta menos energia. Com um modelo em três dimensões do esqueleto de Trix, eles calcularam esse ritmo. Depois, multiplicaram pela largura de cada passo, de cerca de um metro e noventa.",
+   "prompt_imagem": "3D digital wireframe model of a dinosaur tail and hips made of glowing lines on a dark background, scientific visualization",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado foi uma velocidade de caminhada confortável de cerca de quatro vírgula seis quilômetros por hora. É praticamente a velocidade de uma pessoa andando na rua.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking slowly along a forest edge, seen from the side, mid-step, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ou seja, no passeio do dia a dia, o maior predador do seu tempo caminhava no mesmo ritmo que você. O paleontólogo John Hutchinson, que não participou do estudo, elogiou a ideia, mas lembrou que o modelo ainda deixa de fora os músculos e o balanço de um lado para o outro.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, strolling through low ferns in soft afternoon light, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, juntando os estudos, temos este retrato. Um gigante que passeava devagar, que podia acelerar numa caminhada rápida, mas que provavelmente nunca saía do chão com as duas pernas ao mesmo tempo, como um corredor de verdade. Agora vamos para a segunda ideia do filme. Aquela que mandava ficar parado.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking across a wide meadow of ferns toward distant hills, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No filme, o conselho era ficar imóvel, porque o tiranossauro só enxergaria o que se move. No livro que deu origem ao filme, o escritor Michael Crichton explicava isso com uma invenção.",
+   "prompt_imagem": "close-up of the head of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin turning toward the camera, both eyes facing forward, ferns in front, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O DNA de anfíbio usado para recriar os dinossauros teria prejudicado a visão deles. O filme manteve o problema e deixou a explicação de fora. Mas e o tiranossauro de verdade?",
+   "prompt_imagem": "green frog sitting on a wet leaf, close-up, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e seis, o pesquisador Kent Stevens, da Universidade de Oregon, nos Estados Unidos, decidiu investigar. Ele contou que a cena do filme foi justamente o que o inspirou.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, staring straight at the camera from the edge of a dense forest, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Stevens reconstruiu a face de sete tipos de dinossauros e calculou o campo de visão binocular de cada um. É a área que os dois olhos enxergam ao mesmo tempo, o que permite calcular distâncias.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus skull, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus skull"
+  },
+  {
+   "trecho": "O tiranossauro tinha cerca de cinquenta e cinco graus de visão binocular. Segundo o estudo, publicado no Journal of Vertebrate Paleontology, isso é mais do que a dos gaviões de hoje.",
+   "prompt_imagem": "hawk perched on a dead branch, eyes facing forward, sharp focus, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os olhos dele ficavam virados para a frente, num focinho estreito. Era a visão de um caçador. E Stevens foi além. Nas estimativas mais otimistas, a nitidez da visão do tiranossauro poderia ser até treze vezes maior do que a de uma pessoa.",
+   "prompt_imagem": "front view close-up of the head of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, both eyes facing forward over a narrow snout, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para comparar, a de uma águia é cerca de três vezes e meia a nossa. Ele também poderia distinguir objetos a até seis quilômetros de distância, contra cerca de um quilômetro e meio para nós.",
+   "prompt_imagem": "bald eagle head close-up, sharp eyes, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "São estimativas de melhor caso, mas apontam na mesma direção. Stevens resumiu de um jeito curioso. Se você estivesse suando de medo a dois centímetros e meio das narinas de um tiranossauro, ele descobriria que você estava ali de qualquer jeito.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, scanning a wide valley from a hilltop, head raised slightly, distant hills, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E as narinas importam. Em dois mil e oito, as pesquisadoras Darla Zelenitsky e François Therrien analisaram, com tomografias, o crânio de vários dinossauros carnívoros. Elas mediram o bulbo olfativo, a parte do cérebro ligada ao olfato.",
+   "prompt_imagem": "close-up of the nostrils and snout of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin sniffing the ground, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado, publicado na revista Proceedings of the Royal Society B, foi que o tiranossauro tinha o melhor nariz de todos os dinossauros carnívoros estudados. Segundo Zelenitsky, ele não recusaria uma carcaça de graça, mas o olfato também poderia servir para caçar à noite ou se orientar em territórios enormes.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking through a misty forest at night under moonlight, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então, ficar parado diante de um tiranossauro provavelmente não ajudaria em nada. Ele te veria. E, se por acaso não visse, sentiria o seu cheiro.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, peering through tall ferns toward the camera, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora vamos à arma principal: a boca. Muito antes de qualquer cálculo, os paleontólogos já tinham pistas. Ossos de outros dinossauros aparecem com marcas profundas de dentes de tiranossauro, como se tivessem sido esmagados.",
+   "prompt_imagem": "close-up of the open jaws of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, rows of huge thick teeth, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em maio de dois mil e dezessete, os pesquisadores Paul Gignac e Gregory Erickson publicaram um estudo na revista Scientific Reports para entender como isso era possível.",
+   "prompt_imagem": "large fossil dinosaur bone with deep tooth puncture marks, lying on bare rock, outdoors, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles partiram das mordidas medidas nos parentes vivos dos dinossauros, as aves e os crocodilos, e das marcas que o tiranossauro deixou nos fósseis. A força de mordida estimada nos maiores exemplares chegou a cerca de trinta e quatro mil e quinhentos newtons.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex tooth, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex tooth"
+  },
+  {
+   "trecho": "Segundo os pesquisadores, é mais que o dobro da mordida de um crocodilo. Mas o número mais impressionante não é esse. É a pressão na ponta de cada dente.",
+   "prompt_imagem": "large crocodile with jaws wide open on a muddy riverbank, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Como a força se concentrava numa área pequena, a pressão chegava a quase três mil megapascais. Segundo os autores, é a maior pressão de dente já estimada para qualquer animal.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, biting down on a large bone on the ground, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com isso, o tiranossauro conseguia fazer algo que quase nenhum réptil faz: quebrar e moer ossos. Os pesquisadores descrevem um comportamento de mordidas repetidas, mastigando no mesmo lugar até o osso se partir.",
+   "prompt_imagem": "close-up of the huge serrated teeth of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Dentro dos ossos havia medula e sais minerais, uma comida muito nutritiva. Então o cinema acertou ao mostrar uma mordida devastadora. Na verdade, talvez tenha sido até modesto.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, roaring with open jaws in the rain, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Todo tiranossauro gigante começou pequeno. Mas quanto tempo ele levava para virar um adulto de oito toneladas? Os ossos guardam essa resposta. Assim como os troncos das árvores, os ossos de dinossauros formam anéis de crescimento, mais ou menos um por ano.",
+   "prompt_imagem": "a young Tyrannosaurus rex, slim and long-legged, walking through ferns, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por muito tempo, a melhor estimativa era que o tiranossauro parava de crescer por volta dos vinte e cinco anos. E o estudo de Berkeley usou a idade de quinze anos e meio para a maturidade sexual.",
+   "prompt_imagem": "cross-section of a tree trunk showing many annual growth rings, close up, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, no começo de dois mil e vinte e seis, um novo estudo publicado na revista PeerJ mudou essa conta. A paleontóloga Holly Woodward, da Universidade Estadual de Oklahoma, junto com Nathan Myhrvold e Jack Horner, analisou cortes finos dos ossos das pernas de dezessete tiranossauros, de filhotes a adultos enormes.",
+   "prompt_imagem": "paleontology laboratory table with a fossil bone sample and a microscope, today, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Iluminando essas fatias com um tipo especial de luz polarizada, eles encontraram anéis de crescimento que antes passavam despercebidos. Como cada osso só guarda os últimos dez ou vinte anos de vida, a equipe costurou os registros de vários indivíduos numa única curva de crescimento, usando estatística avançada.",
+   "prompt_imagem": "microscope view of fossil bone tissue under polarized light, bright colorful rings and patterns, scientific close-up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O resultado: o tiranossauro levava cerca de quarenta anos para atingir o tamanho máximo, por volta de oito toneladas. Quinze anos a mais do que se pensava.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, an enormous old adult with scarred skin, standing in a river valley, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Woodward disse que este é o maior conjunto de dados já reunido para o Tyrannosaurus rex. E disse também que, mesmo depois de mais de um século de estudo, ele continua surpreendendo os paleontólogos.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex femur, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex femur"
+  },
+  {
+   "trecho": "Mas o estudo trouxe outro detalhe. Dois fósseis famosos, apelidados de Jane e Petey, simplesmente não encaixavam na curva. Eles cresciam de um jeito estatisticamente diferente dos outros. E esse detalhe nos leva à revelação que eu prometi no começo.",
+   "prompt_imagem": "thin cross-section slice of a fossil dinosaur bone under a microscope, colorful concentric growth rings, scientific close-up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e seis, no estado de Montana, nos Estados Unidos, foi encontrado um dos fósseis mais impressionantes já desenterrados. Um tricerátopo e um tiranossauro pequeno, enterrados juntos, como se tivessem morrido lutando.",
+   "prompt_imagem": "Hell Creek badlands of Montana, eroded grey and tan hills under a blue sky, outdoors, untouched landscape, wide shot",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele ganhou o apelido de Dinossauros Duelistas. Hoje está no Museu de Ciências Naturais da Carolina do Norte, nos Estados Unidos. Durante décadas, os paleontólogos discutiram uma questão.",
+   "prompt_imagem": "two fossil dinosaur skeletons lying entwined in pale rock, a horned dinosaur skeleton and a smaller two-legged predatory dinosaur skeleton, outdoors at the dig site, top view, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Alguns crânios de tiranossauros pequenos, como o famoso Jane, seriam adolescentes de Tyrannosaurus rex ou uma espécie diferente, chamada Nanotyrannus? A maioria achava que eram adolescentes.",
+   "prompt_imagem": "small narrow fossil skull of a predatory dinosaur with many thin teeth, lying on pale rock at a dig site, outdoors, natural light, close up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Muitos estudos sobre como o tiranossauro crescia, como caçava e como mudava com a idade foram feitos com base nesses animais. Em trinta de outubro de dois mil e vinte e cinco, a paleontóloga Lindsay Zanno e o pesquisador James Napoli publicaram na revista Nature a análise do tiranossauro dos Dinossauros Duelistas.",
+   "prompt_imagem": "a young Tyrannosaurus rex, slim and long-legged, walking through ferns, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles também examinaram mais de duzentos fósseis de tiranossauros. Os anéis de crescimento, a fusão das vértebras e a anatomia mostraram que o animal tinha cerca de vinte anos quando morreu.",
+   "prompt_imagem": "microscope view of fossil bone tissue under polarized light, bright colorful growth rings, scientific close-up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele já era praticamente adulto. Não ia crescer muito mais. E, mesmo adulto, tinha cerca de metade do tamanho e um décimo do peso de um tiranossauro rex.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, standing far away on a plain while a much smaller slim predatory dinosaur walks in the foreground, both seen from the side, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele também tinha mais dentes, menos vértebras na cauda e braços fortes, com mãos e garras grandes, que provavelmente usava para agarrar presas. Bem diferente do tiranossauro, que Zanno descreveu como uma boca sobre pernas.",
+   "prompt_imagem": "Nanotyrannus, a slim medium-sized two-legged predatory dinosaur with a long narrow skull full of thin teeth, relatively long strong arms with big hooked claws, body leaning forward, tail straight back, small pebbly lizard-like scales, close-up of its strong arms and large hooked claws reaching forward, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A conclusão foi clara. O Nanotyrannus era um animal diferente, que viveu na mesma época e no mesmo lugar que o tiranossauro. E os pesquisadores foram além: descreveram até uma segunda espécie, batizada de Nanotyrannus lethaeus.",
+   "prompt_imagem": "Nanotyrannus, a slim medium-sized two-legged predatory dinosaur with a long narrow skull full of thin teeth, relatively long strong arms with big hooked claws, body leaning forward, tail straight back, small pebbly lizard-like scales, running through ferns, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo Zanno, esse fóssil não só encerra o debate, como vira de cabeça para baixo décadas de pesquisa sobre o tiranossauro. Isso significa que muitos fósseis que chamávamos de tiranossauro adolescente provavelmente eram outro predador.",
+   "prompt_imagem": "close-up of two entwined fossil dinosaur skeletons in pale rock, a horned skull next to the jaws of a smaller predatory dinosaur, outdoors at the dig site, natural light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Como disse o paleontólogo Thomas Holtz, que não participou do estudo, agora os cientistas já não sabem como era um tiranossauro jovem. Lembra de Jane e Petey, os dois fósseis que não encaixavam na curva de crescimento?",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus skull, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus skull"
+  },
+  {
+   "trecho": "Eles são justamente os que Zanno e Napoli apontam como Nanotyrannus. Os próprios autores do estudo de crescimento lembram que só os anéis não provam que eram outra espécie.",
+   "prompt_imagem": "documentary reconstruction, Nanotyrannus, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Nanotyrannus"
+  },
+  {
+   "trecho": "Mas as duas linhas de pesquisa apontam na mesma direção. Então, durante décadas, parte do que se ensinava sobre o tiranossauro jovem pode ter sido, na verdade, sobre outro animal. Um impostor de braços fortes, escondido dentro da família do rei.",
+   "prompt_imagem": "Nanotyrannus, a slim medium-sized two-legged predatory dinosaur with a long narrow skull full of thin teeth, relatively long strong arms with big hooked claws, body leaning forward, tail straight back, small pebbly lizard-like scales, standing alone on a riverbank at dusk, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Vamos juntar as peças. O tiranossauro de verdade não alcançaria um jipe em alta velocidade. Correr de verdade provavelmente quebraria os ossos das pernas dele. No dia a dia, passeava no ritmo de uma pessoa, mas numa caminhada rápida podia alcançar a maioria de nós.",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, walking slowly across an open plain at golden hour, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele não era cego para quem fica parado. Pelo contrário: tinha olhos voltados para a frente, provavelmente mais afiados que os nossos, e o melhor nariz entre os dinossauros carnívoros.",
+   "prompt_imagem": "close-up of the head of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin looking toward the camera, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A mordida era real, e talvez mais forte do que o cinema imaginou, capaz de moer ossos. Ele levava cerca de quarenta anos para chegar ao tamanho máximo.",
+   "prompt_imagem": "close-up of the open jaws of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, outdoors in the wild, no museum, no display cases, no pedestal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E parte dos fósseis que chamávamos de adolescentes de tiranossauro provavelmente pertence a outro predador, o Nanotyrannus. Tudo isso vem de menos de cem esqueletos de um animal que, segundo as estimativas, teve bilhões de indivíduos.",
+   "prompt_imagem": "Nanotyrannus, a slim two-legged predatory dinosaur with long strong arms, narrow skull, small pebbly scales, standing on a riverbank, outdoors in the wild",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Cada fóssil novo ainda pode mudar a história. Se você gosta de descobrir como o mundo antes de nós realmente era, inscreva-se no Antes de Nós.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex, Late Cretaceous North America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex"
+  },
+  {
+   "trecho": "Toda semana tem um documentário novo por aqui. E me conta nos comentários: o que mais te surpreendeu sobre o tiranossauro de verdade?",
+   "prompt_imagem": "one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur filling the frame, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull with powerful jaws and large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, seen from behind walking into the sunset over a vast valley, empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O monstro do filme"
+  },
+  {
+   "cena": 4,
+   "titulo": "O rei dos lagartos tiranos"
+  },
+  {
+   "cena": 13,
+   "titulo": "A cena do jipe"
+  },
+  {
+   "cena": 21,
+   "titulo": "Ossos que iam quebrar"
+  },
+  {
+   "cena": 28,
+   "titulo": "Um passeio a cinco quilômetros por hora"
+  },
+  {
+   "cena": 35,
+   "titulo": "Não se mexa"
+  },
+  {
+   "cena": 46,
+   "titulo": "A mordida que moía ossos"
+  },
+  {
+   "cena": 53,
+   "titulo": "Quarenta anos para crescer"
+  },
+  {
+   "cena": 60,
+   "titulo": "O impostor"
+  },
+  {
+   "cena": 72,
+   "titulo": "O que sobra do filme"
+  }
+ ]
+}

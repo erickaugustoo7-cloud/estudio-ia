@@ -1,0 +1,72 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O T-Rex de Verdade",
+ "titulo_youtube": "O T-Rex Conseguia Te Alcançar? O Que o Cinema Errou Sobre o Tiranossauro | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O T-REX",
+  "*NÃO CORRIA"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single Tyrannosaurus rex with ONE head, a huge two-legged predatory dinosaur, body leaning far forward, head low, tail straight back like a seesaw, never upright, massive deep skull, roaring with open jaws full of large teeth, tiny two-fingered arms, thick muscular legs, small pebbly lizard-like scales, grey-brown skin, standing on the right side of the frame on an empty wild Late Cretaceous floodplain with only ferns and conifer trees behind it, dramatic golden hour light, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Late Cretaceous North America, conifer forests, ferns, rivers and wide floodplains in warm natural light, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people, no text, no watermark",
+ "epoca_curta": "Late Cretaceous North America",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O tiranossauro do cinema alcança um jipe. O de verdade, não. Neste documentário: a velocidade do T-rex (Hutchinson e Garcia, Nature, 2002; Sellers et al., PeerJ, 2017), o passeio a ~4,6 km/h calculado pela cauda de Trix (van Bijlert et al., Royal Society Open Science, 2021), a visão de caçador (Stevens, Journal of Vertebrate Paleontology, 2006) e o melhor nariz entre os carnívoros (Zelenitsky e Therrien, Proc. Royal Society B, 2008), a mordida que moía ossos (Gignac e Erickson, Scientific Reports, 2017), os 40 anos para crescer (Woodward, Myhrvold e Horner, PeerJ, 2026), quantos T-rex existiram (Marshall et al., Science, 2021) e, no fim, o impostor: o Nanotyrannus dos Dinossauros Duelistas (Zanno e Napoli, Nature, 2025).\n\nO que mais te surpreendeu sobre o tiranossauro de verdade? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#trex",
+  "#tiranossauro",
+  "#paleontologia",
+  "#documentário",
+  "#história",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Univ. of Manchester (18/07/2017) — Sellers et al., PeerJ (doi:10.7717/peerj.3420): correr daria cargas inaceitáveis no esqueleto, 'any running would simply break the dinosaur's legs'; modelos antigos até 45 mph: https://www.manchester.ac.uk/discover/news/tyrannosaurus-rex-couldnt-run-says-new-research",
+  "Science News Explores (28/08/2017) — mesma pesquisa: 15 partes do corpo, +5.000 h de simulação, caminhada segura até pouco menos de 28 km/h, 'could catch most people', crítica de Eric Snively (grounded running); estimativas antigas 18–72 km/h: https://www.snexplores.org/article/t-rex-may-not-have-been-able-run-it-was-still-pretty-fast",
+  "ScienceDaily/Stanford (04/03/2002) — Hutchinson & Garcia, Nature (28/02/2002): ~43% do peso em músculo por perna para 45 mph; galinhas e humanos têm quase o dobro do necessário, jacaré metade; galinha de 6 t precisaria ~99%; faixa possível 10–25 mph: https://www.sciencedaily.com/releases/2002/02/020228072635.htm",
+  "EurekAlert/Naturalis (21/04/2021) — van Bijlert, Schulp & van Soest, Royal Society Open Science (doi:10.1098/rsos.201441): Trix, cauda como ponte suspensa, 4,6 km/h: https://www.eurekalert.org/news-releases/700790",
+  "Live Science — passo de 1,9 m; faixa 2,88–5,9 km/h; adulto ~12 m, 3,6 m de altura, 5–7 t (AMNH); Scotty 8.870 kg; comentário de Hutchinson: https://www.livescience.com/t-rex-slow-walker-tail.html",
+  "Science News (28/06/2006) — Kent Stevens, Journal of Vertebrate Paleontology: visão binocular de 55°, maior que a dos gaviões; acuidade até 13x a humana (águia 3,6x); até 6 km contra 1,6 km; inspirado pela cena do filme; frase das narinas: https://www.sciencenews.org/article/sight-saur-eyes-t-rex-vision-was-among-natures-best",
+  "Mental Floss (10/10/2012) — origem do mito 'não se mexa' (filme e livro de Michael Crichton, DNA de anfíbio): https://www.mentalfloss.com/science/paleontology/it-true-t-rex-could-only-see-things-were-moving",
+  "ScienceDaily/Univ. of Calgary (29/10/2008) — Zelenitsky & Therrien, Proc. Royal Society B: T. rex tinha o melhor olfato entre os dinossauros carnívoros; caçar à noite, territórios grandes: https://www.sciencedaily.com/releases/2008/10/081028205650.htm",
+  "Gignac & Erickson, Scientific Reports 7:2012 (17/05/2017): mordida 8.526–34.522 N, pressão no dente 718–2.974 MPa, a maior já estimada: https://pmc.ncbi.nlm.nih.gov/articles/PMC5435714",
+  "Science News (22/10/2018) — Gignac & Erickson: mais que o dobro de um crocodilo; mordidas repetidas para moer ossos, medula e sais de fosfato: https://www.sciencenews.org/article/tyrannosaurus-rex-pulverized-bones-incredible-amount-force",
+  "Oklahoma State Univ. (14/01/2026) — Woodward, Myhrvold & Horner, PeerJ 14:e20469: 17 exemplares, ~40 anos e ~8 t, antes ~25 anos; Jane e Petey fora da curva: https://news.okstate.edu/articles/health-sciences/2026/new-study-reveals-t-rex-didnt-reach-full-size-until-40-osu-chs-paleontology-holly-woodward.html",
+  "ScienceDaily (05/03/2026) — mesmo estudo: luz polarizada, cada osso guarda só 10–20 anos, curva composta: https://www.sciencedaily.com/releases/2026/03/260304184226.htm",
+  "ScienceDaily/UC Berkeley (15/04/2021) — Marshall et al., Science: ~20.000 adultos por vez (fator 10), ~2,5 bilhões no total, ~127.000 gerações, ~2,5 milhões de anos, 1 por 100 km², maturidade 15,5 anos, menos de 100 indivíduos achados: https://www.sciencedaily.com/releases/2021/04/210415142623.htm",
+  "NPR (30/10/2025) — Zanno & Napoli, Nature: Dinossauros Duelistas (Hell Creek, Montana, 2006), ~20 anos, metade do tamanho e 1/10 da massa de um T. rex, braços fortes, Nanotyrannus lethaeus; Holtz: não sabemos como era um T. rex jovem: https://www.npr.org/2025/10/30/nx-s1-5589172/tyrannosaurus-rex-dueling-dinosaurs-fossil-new-species",
+  "EurekAlert/NC State (30/10/2025) — Nature doi:10.1038/s41586-025-09801-6, NCSM 40000, +200 fósseis examinados, 'flips decades of T. rex research on its head': https://www.eurekalert.org/news-releases/1103512"
+ ],
+ "short_isca": {
+  "texto_topo": "O T-REX NÃO CORRIA",
+  "titulo": "O T-Rex do cinema alcança um jipe. O de verdade, não",
+  "hashtags": [
+   "dinossauros",
+   "trex",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 67,
+  "o_que": "O impostor: o Nanotyrannus dos Dinossauros Duelistas era um adulto de ~20 anos, outra espécie; muitos 'T. rex adolescentes' eram outro predador (Zanno & Napoli, Nature, 2025)"
+ }
+}
