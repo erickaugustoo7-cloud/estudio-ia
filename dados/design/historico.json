@@ -304,5 +304,20 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-14T17:34+00:00",
+  "canal": "biblico",
+  "video": "I8Pvnrddipg",
+  "antes": {
+   "titulo": "As Cartas de Paulo — Ep. 4: Quando Todos Te Abandonam, o Senhor Fica (2 Timóteo 4)",
+   "views": 41
+  },
+  "novo_titulo": "Todos Te Abandonaram? Paulo Também, Mas Deus Ficou | Cartas de Paulo Ep. 4 (2 Timóteo 4)",
+  "capa_texto": "TODOS TE|*ABANDONARAM?|DEUS FICOU",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
