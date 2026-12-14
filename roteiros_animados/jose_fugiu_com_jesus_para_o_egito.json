@@ -1,0 +1,115 @@
+{
+  "titulo": "José fugiu com Jesus para o Egito. Por que logo o Egito?",
+  "gancho_tela": "José fugiu justo para o Egito",
+  "referencia": "Mateus 2:13-15; Oseias 11:1",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "Judea in the first century, terraced limestone hills with olive trees, small stone villages with flat mud roofs, desert roads, no domes, no church towers, wood, wool, linen and stone only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "José fugiu com Jesus justo para o Egito. Por quê?",
+      "prompt_imagem": "a long empty desert road winding south across bare moonlit hills under a sky full of stars, two tiny travelers far away in the distance on the road, one brilliant star low on the horizon, seen from high above",
+      "prompt_movimento": "stars twinkle softly, a light wind blows dust across the road, slow aerial camera gliding forward along the road",
+      "vazia": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Os magos tinham acabado de deixar Belém por outro caminho.",
+      "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a terraced hill at night, a small caravan of tiny camels far away in the distance on a winding path leaving the village, silver starlight",
+      "prompt_movimento": "starlight shimmers over the huts, a faint haze drifts in the valley, slow camera pulling back and rising",
+      "vazia": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Um anjo disse a José em sonho: levante-se, tome o menino e sua mãe.",
+      "prompt_imagem": "inside a humble stone house at night, a woven straw sleeping mat and a rumpled wool blanket on the stone floor, a tall beam of pure white light pouring down through a small window, glowing dust in the beam",
+      "prompt_movimento": "the beam of white light slowly brightens, dust swirls gently inside it, very slow camera push in",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Fuja para o Egito. Herodes vai procurar o menino para matá-lo.",
+      "prompt_imagem": "a massive cone-shaped artificial hill crowned by a round stone fortress palace with thick walls, torches burning on the battlements, under a dark stormy night sky, seen from far away across the desert",
+      "prompt_movimento": "torch flames flicker, storm clouds roll slowly over the fortress, slow ominous camera push in",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "José se levantou e partiu com eles durante a noite.",
+      "prompt_imagem": "the open wooden door of a small fieldstone house at night, fresh sandal footprints in the dust leading away from the doorway down a moonlit path toward dark hills",
+      "prompt_movimento": "the wooden door sways slightly in the night wind, dust drifts over the footprints, slow camera gliding along the path",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Por que o Egito? Herodes não mandava lá. Era província romana.",
+      "prompt_imagem": "a bronze Roman eagle standard on a tall pole planted on the sandy bank of the Nile at dawn, ancient Egyptian temple columns and an obelisk behind it, palm trees, golden god rays",
+      "prompt_movimento": "golden light spreads over the river, palm leaves sway in the breeze, slow camera rising",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Roman Egypt in the first century, the Nile river, palm trees, ancient Egyptian temples and obelisks, sand and stone, nothing modern"
+    },
+    {
+      "trecho": "Em Alexandria vivia uma das maiores comunidades judaicas do mundo.",
+      "prompt_imagem": "the ancient harbor of Alexandria seen from high above at dusk, the tall stone Pharos lighthouse tower with a great fire burning on top, flat-roofed white stone houses along the shore, tiny wooden boats",
+      "prompt_movimento": "the great fire on the tower flickers, gentle waves roll in the harbor, slow aerial camera drifting sideways",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Roman Egypt in the first century, Mediterranean coast, ancient Greek and Egyptian stone architecture, nothing modern"
+    },
+    {
+      "trecho": "Ficaram no Egito até a morte de Herodes, o rei que queria matá-lo.",
+      "prompt_imagem": "the round stone fortress on the cone-shaped hill standing silent under a fading blood-red sunset, the torches on its walls burned out, thin smoke rising, seen from far away",
+      "prompt_movimento": "the red sunset slowly fades, thin smoke drifts away from the walls, very slow camera pulling back",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Mateus diz que assim se cumpriu uma frase de setecentos anos antes.",
+      "prompt_imagem": "a sealed ancient leather scroll rolled tight and tied with a cord, resting on a rough stone ledge in a dark room, a single golden beam of light falling on it",
+      "prompt_movimento": "the golden beam slowly brightens, dust floats in the light, very slow camera push in toward the scroll",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Oseias escreveu: quando Israel era menino, eu o amei. Do Egito chamei o meu filho.",
+      "prompt_imagem": "a towering column of fire glowing over a vast dark desert at night beyond the Nile, many tiny tents far away in the distance lit by its light, seen from high above",
+      "prompt_movimento": "the column of fire swirls and glows, sparks rise slowly into the night sky, slow aerial camera gliding forward",
+      "vazia": false,
+      "sem_banco": true,
+      "epoca_imagem": "ancient Egypt and the Sinai desert in the time of Moses, sand, rock and sky, nothing modern"
+    },
+    {
+      "trecho": "Era Israel saindo da escravidão. Jesus refez o caminho do seu povo. Mateus dois, Oseias onze.",
+      "prompt_imagem": "a long desert road leading north out of Egypt at sunrise toward green terraced hills with olive trees, two tiny travelers far away in the distance on the road, golden god rays",
+      "prompt_movimento": "sunrise light spreads across the road, a light breeze lifts the dust, slow camera rising over the road",
+      "vazia": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "A terra da escravidão virou o abrigo do Filho de Deus. Siga o Mensageiro de Fé.",
+      "prompt_imagem": "ancient Egyptian temple columns and an obelisk on the bank of the Nile at golden sunset, palm trees, a single brilliant star appearing in the darkening sky above, warm volumetric light",
+      "prompt_movimento": "the Nile shimmers gently, the star brightens slowly, slow aerial camera pulling back and rising",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Roman Egypt in the first century, the Nile river, palm trees, ancient Egyptian temples and obelisks, sand and stone, nothing modern"
+    }
+  ],
+  "legenda": "Senhor, obrigado porque o Senhor guardou o teu Filho e também me guarda 🙏✨\nMateus 2:13-15 · Oseias 11:1\nComente Amém e envie para alguém neste Natal 🙏",
+  "hashtags": [
+    "#Natal",
+    "#José",
+    "#Jesus",
+    "#Egito",
+    "#Bíblia"
+  ],
+  "fontes": [
+    "Mateus 2:13-15 (bibliaon.com/versiculo/mateus_2_13-15): 'Levante-se, tome o menino e sua mãe, e fuja para o Egito ... pois Herodes vai procurar o menino para matá-lo' ... 'tomou o menino e sua mãe durante a noite e partiu para o Egito, onde ficou até a morte de Herodes' ... 'Do Egito chamei o meu filho.'",
+    "Mateus 2:12 — os magos voltaram para a sua terra por outro caminho, avisados em sonho a não voltar a Herodes",
+    "Oseias 11:1 — NVI (biblestudytools.com/nvip/oseias/11.html): 'Quando Israel era menino, eu o amei, e do Egito chamei o meu filho.' Oseias profetizou no séc. VIII a.C. (~750 a.C.)",
+    "Contexto: o Egito era província romana desde 30 a.C., fora do reino de Herodes; Alexandria tinha uma das maiores comunidades judaicas do mundo antigo (Fílon de Alexandria)"
+  ]
+}
