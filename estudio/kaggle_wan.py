@@ -1395,6 +1395,13 @@ def main():
             img = pasta / f"cena_{i}.jpg"
             shutil.copy(escolhida, img)
             imgs.append(img)
+        # 14/12 (Revisor): a doc "O T-Rex de Verdade" (#505) saiu com 39 de 78 cenas reaproveitadas (ModelScope sem
+        # saldo → reserva): o T-rex virou jacaré, bicho de quatro patas e mamífero, inclusive no gancho e no final.
+        # Com mais de 1/3 das cenas sem imagem própria o vídeo seria vetado: interrompe e guarda a cota para amanhã.
+        _n_reuso = sum(_usos_reuso.values())
+        if len(cenas_img) >= 6 and _n_reuso * 3 > len(cenas_img):
+            raise SystemExit(f"{_n_reuso} de {len(cenas_img)} cenas sem imagem aprovada (reaproveitadas) — "
+                             "produção interrompida para não sair com erros; redisparar quando houver cota")
     else:  # sem GPU: Cloudflare/Pollinations + revisão rigorosa (até 3 tentativas por cena), sem animação
         from estudio.agentes.revisor_visual import _avaliar
         from concurrent.futures import ThreadPoolExecutor
