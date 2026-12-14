@@ -289,5 +289,20 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-12-14T17:27+00:00",
+  "canal": "biblico",
+  "video": "TcYulQw2HWc",
+  "antes": {
+   "titulo": "Se Você Está Esperando um Milagre Neste Fim de Ano, Ouça Isto | Isaías 9",
+   "views": 39
+  },
+  "novo_titulo": "Esperando Um Milagre? Ore Isto Antes do Natal | Isaías 9",
+  "capa_texto": "ESPERANDO|UM *MILAGRE?|ORE ISTO",
+  "feito": {
+   "capa": true,
+   "titulo": true
+  }
  }
 ]
