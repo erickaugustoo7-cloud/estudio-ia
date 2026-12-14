@@ -473,6 +473,9 @@ _SEM_GENTE = re.compile(r",?\s*\b(no people|no humans?|no hands?|nobody[^,.]*|no
                         r"(?:tiny |small )?(?:distant )?(?:dark )?silhouettes? of [^,.]*|seen from behind|no modern objects|no glass)\b", re.I)
 
 
+_NEGACAO_BICHO = re.compile(r",?\s*(?:\bNOT (?:an? )?[^,.:;]+|\bno (?:human )?(?:skulls?|brains?|feathers?|beaks?|teeth|dragons?|birds?|bats?)\b)")
+
+
 _MACHADO_MAO = re.compile(r"\b(?:stone |acheulean |prehistoric )*hand[- ]?axes?\b", re.I)
 
 
@@ -485,7 +488,9 @@ def _prompt_imagem(base: str, estilo: str, vazia: bool = True,
         return f"{base.strip(' ,.')}. {epoca}. {estilo}"
     """O Z-Image não tem prompt negativo: escrever "no people" faz ele DESENHAR gente. Tira essas menções e descreve
     a cena como vazia (natureza-morta/ambiente) quando não há mãos em cena."""
-    limpo = _SEM_GENTE.sub("", base).replace(" ,", ",").strip(" ,.")
+    limpo = _SEM_GENTE.sub("", _NEGACAO_BICHO.sub("", base)).replace(" ,", ",").strip(" ,.")
+    # 14/12 (Revisor, #510): pelo mesmo motivo, "NOT a bird" virou pterossauro com PENAS (cenas 7 e 9) e
+    # "no human skull" desenhou crânio humano (cena 8). Tira essas negações; o resto do prompt já descreve o certo.
     # 2026-11-29 (melhoria contínua): a época também vinha com "no people, no hands" (virava gente/mão na imagem)
     epoca = _SEM_GENTE.sub("", epoca).replace(" ,", ",").replace(";,", ";").strip(" ,.;")
     if animal:  # bicho extinto (Antes de Nós): "tiny arms" do T. rex virava "mãos em close" e o plano aberto

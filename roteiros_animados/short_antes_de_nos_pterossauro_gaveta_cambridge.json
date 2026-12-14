@@ -38,7 +38,7 @@
     },
     {
       "trecho": "Lá apareceram esqueletos inteiros de um parente: o Tapejara.",
-      "prompt_imagem": "museum photo, present day: a flat slab of pale yellow limestone with the complete fossil skeleton of a small pterosaur pressed into it, long thin wing finger bones folded beside the body, short skull with a tall thin crest and toothless downturned beak, soft light, no labels, no text, no people",
+      "prompt_imagem": "museum photo, present day, seen straight from above: a flat slab of pale yellow limestone lying on a table, with the complete fossil skeleton of a small pterosaur flattened into the stone, long thin wing finger bones folded beside the body, short skull with a tall thin crest and toothless downturned beak, soft light, no labels, no text",
       "acervo": "Tapejara wellnhoferi",
       "vazia": true,
       "animar": false
@@ -57,7 +57,7 @@
     },
     {
       "trecho": "Era uma espécie nova: sem dentes, com uma crista enorme na cabeça.",
-      "prompt_imagem": "close-up portrait of the head of one pterosaur, a flying reptile, NOT a bird: short toothless beak curved downward, smooth bare skin, a huge tall thin bony crest rising from the top of the head like a red and orange sail, big dark reptile eye, thin neck, the folded leathery skin wing visible behind, empty wild seashore with only sand and dry conifer scrub behind, no houses, no poles",
+      "prompt_imagem": "side view portrait of the head of a Tapejara pterosaur, a flying reptile: short toothless parrot-like beak curved downward, smooth bare skin, one huge smooth rounded semicircular crest made of thin skin rising tall above the head like a red and orange sail, big dark eye, long thin neck, folded leathery wing visible behind, empty wild seashore with only sand and dry conifer scrub behind, no houses, no poles",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
