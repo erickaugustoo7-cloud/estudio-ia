@@ -1415,6 +1415,7 @@ def main():
                                                  moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")),
                                                  animal=(r.get("canal") == "antes_de_nos" and not cenas_img[i].get("museu")) or bool(cenas_img[i].get("reconstituicao")))}
             motivo = ""
+            sem_revisao = None  # 14/12 (Revisor, #509): imagem gerada mas Gemini em HTTP 429 — melhor que repetir outra cena
             for tent in range(3):
                 bruta = pasta / f"cena_{i}_t{tent}.png"
                 if not visual.gerar_uma(canal_sg, c, bruta, semente + 100 * i + tent):
@@ -1429,13 +1430,18 @@ def main():
                 if res.get("ok"):
                     return i, jpg, ""
                 motivo = res.get("motivo", "")
+                if motivo.startswith("revisão indisponível"):
+                    sem_revisao = sem_revisao or jpg
                 if res.get("novo_prompt"):
                     c["prompt_imagem"] = _prompt_imagem(f"{prefixo_img} {res['novo_prompt']}", "", c.get("vazia", True),
                                                         cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),
                                                         moderno=bool(canal_img.get("moderno") or canal_img.get("documentario")),
                                                         animal=(r.get("canal") == "antes_de_nos" and not cenas_img[i].get("museu")) or bool(cenas_img[i].get("reconstituicao")))
+            if sem_revisao:
+                reserva_sg[i] = sem_revisao
             return i, None, motivo
 
+        reserva_sg = {}
         with ThreadPoolExecutor(max_workers=3) as ex:
             res_cenas = list(ex.map(_cena_sem_gpu, [i for i in range(len(cenas_img)) if i not in stock and i not in acervo_img]))
         res_cenas = sorted(res_cenas + [(i, jpg, "") for i, (_, jpg) in stock.items()] +
@@ -1443,15 +1449,27 @@ def main():
         aprovadas = {i: jpg for i, jpg, _ in res_cenas if jpg}
         if not aprovadas:
             raise SystemExit("nenhuma imagem aprovada (Cloudflare/Pollinations) — veja o log")
+        # 14/12 (Revisor, #509 "José fugiu para o Egito"): sem GPU e com Gemini em HTTP 429, a MESMA imagem da cena 8
+        # foi repetida nas cenas 9-12, inclusive no final (Oseias 11:1). Agora: imagem gerada sem revisão vale mais
+        # que repetir outra cena; nenhuma imagem doa para mais de 2 cenas; >1/3 reaproveitadas interrompe a produção.
+        _usos_sg = {}
         for i, jpg, motivo in res_cenas:
-            if not jpg:
-                j = min(aprovadas, key=lambda k: (abs(k - i), k > i))
+            if not jpg and i in reserva_sg:
+                jpg = reserva_sg[i]
+                avisos.append(f"Cena {i + 1}: imagem sem revisão ({motivo}) — confira antes de aprovar.")
+            elif not jpg:
+                j = min(aprovadas, key=lambda k: (_usos_sg.get(k, 0) >= 2, abs(k - i), k > i))
+                _usos_sg[j] = _usos_sg.get(j, 0) + 1
                 jpg = aprovadas[j]
                 avisos.append(f"Cena {i + 1}: nenhuma imagem passou ({motivo}); usei a imagem da cena {j + 1}.")
             img = pasta / f"cena_{i}.jpg"
             shutil.copy(jpg, img)
             imgs.append(img)
             cenas_img[i]["animar_bloqueado"] = True  # sem GPU: tudo com movimento de câmera
+        _n_sg = sum(_usos_sg.values())
+        if len(cenas_img) >= 6 and _n_sg * 3 > len(cenas_img):
+            raise SystemExit(f"{_n_sg} de {len(cenas_img)} cenas sem imagem própria (reaproveitadas) — "
+                             "produção interrompida para não sair com erros; redisparar quando houver cota")
     for i, (c, img) in enumerate(zip(r["cenas"], imgs)):
         res_v = r.get("resolucao_video", "1280x704" if horiz else os.getenv("WAN_RESOLUCAO", "704x1280"))  # 720p: rostos e mãos mais estáveis
         peq = pasta / f"cena_{i}_wan.jpg"  # manda a imagem já no tamanho do Wan (script menor)
