@@ -1,3 +1,4 @@
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (já vetado 2x: #482 e #497; conferir a causa do #497 antes)
 redisparar amanhã: roteiros_animados/short_antes_de_nos_ouvido_gaveta.json (vetado #501 em 13/12: crânio de réptil saiu como crânio HUMANO no gancho e no final; cota de imagens esgotada; prompts já corrigidos)
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_12_t_rex.json (vetado #505/#506 em 14/12: ModelScope sem saldo → 39/78 cenas reaproveitadas, T-rex virou jacaré/quadrúpede/mamífero no gancho e no final; kaggle_wan agora interrompe com >1/3 de cenas reaproveitadas)
+redisparar amanhã: roteiros_animados/estudo_cartas_paulo_07_amor_igreja_em_guerra.json (vetado #507 em 14/12: HTTP 429 na revisão → 20 cenas reaproveitadas, mesma árvore no gancho e espelho de bronze genérico; o corte de >1/3 já está no código)
