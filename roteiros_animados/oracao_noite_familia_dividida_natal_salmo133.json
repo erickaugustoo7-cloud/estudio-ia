@@ -1,0 +1,502 @@
+{
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+  "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+  "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+  "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+  "fonte_imagem": "cloudflare",
+  "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+  "tipo": "oracao",
+  "fundo_video": "pixabay",
+  "selo_capa": "Oração da noite",
+  "titulo": "Oração para dormir: pela família unida (ou dividida) neste Natal (Salmo 133; Gênesis 33; Lucas 2:16; Efésios 4:32)",
+  "titulo_youtube": "Se Sua Família Está Dividida Neste Natal, Ore Isto | Salmo 133",
+  "gancho_tela": "Sua família está dividida?",
+  "referencia": "Salmo 133:1",
+  "cena_capa": 46,
+  "texto_capa": [
+    "ORE PELA",
+    "*FAMÍLIA",
+    "NESTE NATAL"
+  ],
+  "capa_prompt": "a Brazilian mother in her forties sitting alone at a set Christmas dinner table at night beside one empty chair, hands folded in prayer, eyes closed, warm golden candle-like light and a deep blue starry night through the window, tender and hopeful, cinematic photo",
+  "legenda": "“Oh! Quão bom e quão suave é que os irmãos vivam em união!” (Salmo 133:1). Uma oração para dormir para quem vai passar o Natal com a família dividida. Primeiro, a história de Jacó e Esaú: Jacó “temeu muito e angustiou-se” (Gênesis 32:7), mas “Esaú correu-lhe ao encontro e abraçou-o… e choraram” (Gênesis 33:4). Depois oramos juntos pelos irmãos, pelos pais, pelos filhos, pelo casamento e pelo perdão (Efésios 4:32) — e no final você descobre a palavra que se repete três vezes no Salmo 133 e muda o jeito de esperar a união da sua casa. Escreva nos comentários o nome de quem você quer ver de volta à mesa: eu vou orar por essa pessoa. Deixe seu Amém e inscreva-se para orarmos juntos toda noite. Esta é a versão completa da oração “Se Sua Família Está Dividida Neste Natal, Ore Isto | Salmo 133”.",
+  "hashtags": [
+    "#Salmo133",
+    "#OraçãoParaDormir",
+    "#Família",
+    "#Natal",
+    "#OraçãoDaNoite"
+  ],
+  "fontes": [
+    "Salmo 133:1-3 — Almeida Revista e Corrigida, conferido em bibliaonline.com.br/arc+kjv/sl/133 (o verbo 'desce' aparece três vezes nos vv. 2-3)",
+    "Gênesis 33:1-4, 33:10 — ARC, conferido em bibliaonline.com.br/roth+arc/gn/33",
+    "Gênesis 32:7, 32:11 — ARC, conferido em bibliaonline.com.br/roth+arc/gn/32",
+    "Lucas 2:16 — ARC, conferido em bibliaonline.com.br/kjv+arc/lc/2",
+    "Efésios 4:32 — ARC, conferido em bibliaonline.com.br/arc+kjv/ef/4/32"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "Sua família está dividida?"
+    },
+    {
+      "cena": 4,
+      "titulo": "Jacó e Esaú"
+    },
+    {
+      "cena": 10,
+      "titulo": "O abraço que ninguém esperava"
+    },
+    {
+      "cena": 13,
+      "titulo": "Salmo 133 e o primeiro Natal"
+    },
+    {
+      "cena": 17,
+      "titulo": "Do jeito que a família está"
+    },
+    {
+      "cena": 22,
+      "titulo": "Pelos irmãos e pelos pais"
+    },
+    {
+      "cena": 27,
+      "titulo": "Pelos filhos e pelo casamento"
+    },
+    {
+      "cena": 33,
+      "titulo": "O perdão"
+    },
+    {
+      "cena": 38,
+      "titulo": "A palavra que se repete três vezes"
+    },
+    {
+      "cena": 47,
+      "titulo": "Respire e ouça o salmo"
+    },
+    {
+      "cena": 52,
+      "titulo": "Bênção final"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 1,
+    "entrega_cena": 39,
+    "o_que": "No Salmo 133 (ARC) o verbo 'desce' aparece três vezes: o óleo desce sobre a barba de Arão, desce à orla das vestes, e o orvalho do Hermom desce sobre os montes de Sião — a união da família não é fabricada na força, ela desce de Deus; começa na cabeça (em alguém) e escorre para os outros, e o orvalho do monte do norte alcança Sião, longe: a bênção alcança quem está longe"
+  },
+  "short_isca": {
+    "cenas": [
+      46
+    ],
+    "texto_topo": "FAMÍLIA DIVIDIDA NO NATAL?",
+    "titulo": "Se a sua família está dividida neste Natal, ouça isto antes de dormir 🙏",
+    "hashtags": [
+      "oracao",
+      "salmo133",
+      "natal"
+    ]
+  },
+  "cenas": [
+    {
+      "trecho": "Sua família está dividida neste Natal? Então fica comigo esta noite. Tem uma cadeira vazia na mesa… ou uma mensagem que você escreveu e apagou três vezes.",
+      "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "No fim desta oração, eu vou te mostrar uma palavra que aparece três vezes no Salmo 133. Ela muda o jeito de olhar para a sua família… e para quem dá o primeiro passo.",
+      "prompt_imagem": "golden sunset over a calm sea with soft pink clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Talvez seja um irmão que não fala com você há anos. Um filho que saiu batendo a porta. Pai e mãe separados, e você no meio, dividindo o Natal em dois. Ou uma briga por herança que ninguém esquece.",
+      "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Talvez você só esteja cansado de fingir que está tudo bem na foto de família. Ajeite o travesseiro. Respire fundo. Esta noite, a gente vai entregar a sua família a Deus.",
+      "prompt_imagem": "a quiet river winding through a green valley at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Antes de orar, quero te contar a história de dois irmãos. Jacó e Esaú. Gêmeos. A família mais dividida do livro de Gênesis.",
+      "prompt_imagem": "two rocky desert hills side by side under a dramatic evening sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Jacó enganou o irmão e tomou a bênção que seria de Esaú. Depois fugiu para longe. Passaram-se anos e anos. Jacó casou, teve filhos, prosperou… mas não voltava para casa.",
+      "prompt_imagem": "a long empty desert road of sand stretching to the horizon at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Um dia, Deus mandou Jacó voltar. E o caminho de volta passava pelo irmão. Então chegou a notícia: Esaú vinha ao seu encontro… com quatrocentos homens.",
+      "prompt_imagem": "dark storm clouds gathering over dry rocky hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "A Bíblia diz assim: “Então, Jacó temeu muito e angustiou-se.” Naquela noite ele orou: “Livra-me, peço-te, da mão de meu irmão… porque o temo.”",
+      "prompt_imagem": "a river at night under moonlight with dark rocks",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Você conhece esse medo? O medo de ligar e ouvir silêncio. O medo de chegar na ceia e a briga recomeçar. Jacó atravessou aquela noite assim, sem paz.",
+      "prompt_imagem": "a starry night sky over a dark silent desert",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Quando amanheceu, Jacó levantou os olhos… e viu o irmão chegando. Ele passou na frente da família e se inclinou até o chão sete vezes.",
+      "prompt_imagem": "first light of sunrise over desert hills, warm orange glow",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E aí aconteceu o que ele não esperava. “Então, Esaú correu-lhe ao encontro e abraçou-o; e lançou-se sobre o seu pescoço e beijou-o; e choraram.”",
+      "prompt_imagem": "sun rays breaking through clouds over a wide golden valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Anos de mágoa… e um abraço. Jacó disse ao irmão: “tenho visto o teu rosto, como se tivesse visto o rosto de Deus.” A reconciliação tinha cara de milagre.",
+      "prompt_imagem": "a rainbow over green hills after the rain",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Se você acredita que Deus ainda pode juntar a sua família, inscreva-se no canal. Toda noite a gente ora junto aqui.",
+      "prompt_imagem": "a peaceful lake reflecting mountains at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Séculos depois, Davi escreveu um cântico curto, de só três versículos. O Salmo 133. “Oh! Quão bom e quão suave é que os irmãos vivam em união!”",
+      "prompt_imagem": "snow-capped high mountain peak glowing pink at sunrise",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Repare: Davi não diz que é fácil. Ele diz que é bom e suave. Quem já viveu briga em família sabe o quanto pesa… e o quanto alivia quando acaba.",
+      "prompt_imagem": "a gentle waterfall in a green forest with soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "E lembra do primeiro Natal? Não foi numa casa cheia. Foi longe de casa, numa manjedoura. Os pastores “foram apressadamente e acharam Maria, e José, e o menino”.",
+      "prompt_imagem": "a deep blue starry night sky over quiet desert hills with one bright star",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contador de histórias, tensão crescente"
+    },
+    {
+      "trecho": "Uma família pequena, cansada, longe dos parentes. E foi ali que Deus escolheu chegar. Ele não espera a sua casa ficar perfeita para entrar nela.",
+      "prompt_imagem": "soft dawn light over calm rolling hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora feche os olhos. Coloque a mão no peito. Pense no rosto de cada pessoa da sua família… inclusive de quem te machucou. E repita comigo, no seu coração.",
+      "prompt_imagem": "a calm sea at twilight with gentle waves",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Senhor… eu não vou fingir que a minha família está bem. Tem gente que não se fala. Tem cadeira vazia. Tem palavra dita que ainda dói.",
+      "prompt_imagem": "rain falling softly on a quiet forest lake",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Eu sinto saudade de como era antes. Do riso na mesa. Das crianças correndo pela casa. Do tempo em que ninguém precisava escolher de que lado ficar.",
+      "prompt_imagem": "an autumn forest with golden leaves in soft afternoon light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Eu Te entrego essa saudade agora. Eu não sei consertar o que quebrou. Mas Tu conheces cada coração da minha casa melhor do que eu.",
+      "prompt_imagem": "ocean waves gently rolling onto a sandy beach at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E guarde isto: no versículo dois, o salmo fala de um óleo escorrendo na barba de um sacerdote. Parece estranho… mas tem uma chave ali. Já vamos chegar nela.",
+      "prompt_imagem": "a mountain stream flowing over smooth stones",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Senhor, eu oro pelos meus irmãos. Pelos que estão perto e pelos que se afastaram. Onde houve inveja, comparação, disputa por herança… cura, Pai.",
+      "prompt_imagem": "a field of wildflowers swaying in the wind at golden hour",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Eu oro pelos meus pais. Pelos que ainda estão aqui e pela memória dos que já partiram. Que eu saiba honrar, mesmo quando foi difícil.",
+      "prompt_imagem": "an old lonely tree on a hill at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se o meu pai ou a minha mãe me feriram, Senhor, Tu viste. Eu não preciso fingir que não doeu. Mas eu não quero carregar isso para sempre.",
+      "prompt_imagem": "clouds moving slowly over a quiet mountain valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Assim como Esaú correu e abraçou, coloca em alguém da minha família a coragem de dar o primeiro passo. E se for eu, Senhor… me dá essa coragem.",
+      "prompt_imagem": "sunrise breaking over a misty mountain ridge",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Perceba uma coisa: no salmo, tudo começa pela cabeça e vai descendo. Segura essa imagem. Ela vai fazer sentido no fim desta oração.",
+      "prompt_imagem": "a tall waterfall pouring down a green cliff",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Senhor, eu oro pelos meus filhos. Pelo filho que não liga. Pela filha que mudou de cidade e ficou distante. Pelos que saíram de casa magoados.",
+      "prompt_imagem": "a calm lake at dusk with soft purple sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Onde eles estiverem esta noite, cobre com a Tua mão. Faz o coração deles lembrar o caminho de casa. E faz o meu coração estar aberto quando voltarem.",
+      "prompt_imagem": "a winding country path through green hills at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Eu oro pelo meu casamento. Onde o amor esfriou, aquece. Onde a gente só se fala para brigar, ensina a gente a se ouvir de novo.",
+      "prompt_imagem": "warm golden sunlight over a quiet beach with calm water",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E se eu estou sozinho, Senhor, longe da família de sangue, me dá uma família na fé. Gente que se senta comigo à mesa. Ninguém foi feito para atravessar o Natal sozinho.",
+      "prompt_imagem": "a starry sky over a snowy mountain valley at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se você tem alguém da família por quem quer pedir oração, escreva o nome nos comentários. Eu vou orar por ele. Por ela. Pela sua casa.",
+      "prompt_imagem": "a peaceful river under a pink dawn sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "E fique até o fim. Falta pouco para eu te mostrar a palavra que se repete três vezes. Ela tira um peso das suas costas.",
+      "prompt_imagem": "moonlight shining on a quiet sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Agora vem a parte mais difícil. O perdão. Paulo escreveu: “sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros”.",
+      "prompt_imagem": "a misty forest in early morning with soft light",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E ele completa: Deus também perdoou vocês em Cristo. Eu não perdoo porque a pessoa merece. Eu perdoo porque eu fui perdoado primeiro.",
+      "prompt_imagem": "sunlight streaming through clouds over the ocean",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Senhor, eu solto agora o que me disseram na última briga. Eu solto a mágoa da ceia que deu errado. Eu solto a dívida que eu fiquei esperando alguém pagar.",
+      "prompt_imagem": "a gentle river flowing through an autumn valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "E perdoa também a mim. Pelas palavras duras que eu disse. Pelo orgulho que me impediu de ligar primeiro. Eu também errei, Pai.",
+      "prompt_imagem": "soft rain clouds over green mountains",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Perdoar não quer dizer fingir que nada aconteceu. Quer dizer entregar a ferida a Deus… e deixar que Ele cuide da justiça e da cura.",
+      "prompt_imagem": "a calm lake at sunrise with mist rising from the water",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Agora, eu prometi te mostrar a palavra. Ouça o salmo de novo: “É como o óleo precioso sobre a cabeça, que desce sobre a barba, a barba de Arão…”",
+      "prompt_imagem": "golden morning light pouring down over a mountain valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "“…e que desce à orla das suas vestes. Como o orvalho do Hermom, que desce sobre os montes de Sião.” Você percebeu? Desce. Desce. Desce. Três vezes.",
+      "prompt_imagem": "dew drops on green grass in the early morning sun",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "O óleo não sobe. O orvalho não sobe. Os dois vêm de cima. A união da sua família não é uma coisa que você fabrica na força. Ela desce de Deus.",
+      "prompt_imagem": "sun rays shining down through clouds onto green hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "O Hermom é o monte mais alto da região, lá no norte. Mas Davi diz que o orvalho dele chega até Sião. A bênção de Deus alcança quem está longe.",
+      "prompt_imagem": "a snow-capped mountain above green valleys far below",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E repare onde o óleo começa: na cabeça. Depois desce até a barba, até a barra da roupa. A paz começa em alguém… e escorre para os outros.",
+      "prompt_imagem": "a waterfall cascading down rocky steps into a pool",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Talvez essa pessoa seja você. Não para carregar a família nas costas. Só para ser o primeiro lugar onde a paz de Deus cai… e deixar escorrer.",
+      "prompt_imagem": "a calm sea at golden sunset with soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "E o salmo termina assim: “porque ali o Senhor ordena a bênção e a vida para sempre.” Onde a família se reconcilia, Deus não sugere. Ele ordena a bênção.",
+      "prompt_imagem": "a radiant sunrise over a wide green valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Obrigado, Senhor, pela família que eu tenho. Pelos que estão perto e pelos que estão longe. Eu creio que a Tua bênção ainda vai descer sobre a minha casa.",
+      "prompt_imagem": "a field of flowers under a clear blue morning sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, voz embargada nas dores, frases curtas"
+    },
+    {
+      "trecho": "Se a sua família está dividida neste Natal, ouça isto: a união não depende só de você. Ela desce de Deus. E Ele alcança até quem está mais longe.",
+      "prompt_imagem": "a starry night sky over calm mountains",
+      "vazia": true,
+      "animar": false,
+      "emocao": "emoção forte e esperança, mais firme"
+    },
+    {
+      "trecho": "Agora respire fundo… segure um pouco… e solte devagar. Deixe os ombros caírem. Deixe a mágoa sair junto com o ar.",
+      "prompt_imagem": "gentle ocean waves under the moonlight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Mais uma vez. Inspire a paz de Deus… e solte o peso da última briga. Você não precisa resolver tudo esta noite.",
+      "prompt_imagem": "a quiet forest lake at night with stars reflected",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Ouça o salmo devagar, como uma canção de ninar para a alma. “Oh! Quão bom e quão suave é que os irmãos vivam em união!”",
+      "prompt_imagem": "soft clouds drifting across the moon",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "“É como o óleo precioso sobre a cabeça, que desce sobre a barba, a barba de Arão, e que desce à orla das suas vestes.”",
+      "prompt_imagem": "a slow river under a deep blue night sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "“Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.”",
+      "prompt_imagem": "mist over high mountains in the blue hour before dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "calmo e lento, quase sussurrado"
+    },
+    {
+      "trecho": "Agora eu abençoo você. Que o Deus que fez Esaú correr para abraçar o irmão toque o coração de quem está longe da sua casa.",
+      "prompt_imagem": "a sky full of stars over a calm sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Que neste Natal aconteça pelo menos um abraço que ninguém esperava. E que a cadeira vazia seja ocupada… ou lembrada com saudade em paz.",
+      "prompt_imagem": "a peaceful valley under a starry night sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Se esta oração tocou você, deixe o seu Amém nos comentários, inscreva-se no canal e mande para alguém da sua família.",
+      "prompt_imagem": "the moon over a quiet lake with soft clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    },
+    {
+      "trecho": "Durma em paz. A bênção desce de cima, e ela sabe o caminho da sua casa. Em nome de Jesus. Amém.",
+      "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, voz suave"
+    }
+  ]
+}
