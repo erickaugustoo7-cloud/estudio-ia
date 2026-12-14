@@ -1,5 +1,2 @@
-redisparar amanhã: roteiros_animados/short_antes_de_nos_galinha_do_inferno.json (vetado #485 em 11/12: dinossauro saiu como ave moderna; Cloudflare/Pollinations sem cota; prompts já corrigidos)
-redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json
-disparar após 00h UTC de 14/12 (doc novo, nunca produzido; 13/12 às 13h UTC havia 2 produções em andamento e o log do dia tinha Cloudflare 'Workers Paid plan' + Pollinations 402 + ModelScope sem saldo): roteiros_animados/doc_antes_de_nos_12_t_rex.json
-redisparar amanhã: roteiros_animados/estudo_cartas_paulo_07_amor_igreja_em_guerra.json (vetado #499 em 13/12: cenas do espelho de bronze — revelação — saíram como floresta; cota de imagens esgotada; roteiro ok)
+redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (já vetado 2x: #482 e #497; conferir a causa do #497 antes)
 redisparar amanhã: roteiros_animados/short_antes_de_nos_ouvido_gaveta.json (vetado #501 em 13/12: crânio de réptil saiu como crânio HUMANO no gancho e no final; cota de imagens esgotada; prompts já corrigidos)
