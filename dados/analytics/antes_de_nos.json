@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-14T00:47+00:00",
+ "gerado": "2026-12-14T17:14+00:00",
  "canal": "Antes de Nós",
- "inscritos": 70,
- "views_total": 26568,
- "videos": 43,
+ "inscritos": 71,
+ "views_total": 27072,
+ "videos": 44,
  "periodo_dias": 90,
  "horas_longos": 77.1,
  "views_shorts": 24049,
@@ -174,8 +174,8 @@
  "trafego": [
   [
    "NO_LINK_OTHER",
-   21,
-   265
+   20,
+   247
   ],
   [
    "SUBSCRIBER",
@@ -189,13 +189,13 @@
   ],
   [
    "YT_SEARCH",
-   804,
-   408
+   810,
+   409
   ],
   [
    "RELATED_VIDEO",
-   660,
-   3874
+   661,
+   3893
   ],
   [
    "YT_OTHER_PAGE",
@@ -219,7 +219,7 @@
   ],
   [
    "SHORTS",
-   23055,
+   23049,
    6066
   ],
   [
@@ -235,12 +235,26 @@
  ],
  "lista": [
   {
+   "id": "4F1a8u3Y_1I",
+   "titulo": "Existiu uma \"galinha do inferno\" — e ela comia frutas",
+   "publicado": "2026-12-14T12:21",
+   "dur_s": 68,
+   "views": 46,
+   "likes": 1,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "D7CX-q9AivM",
    "titulo": "Em Madagascar, viveu um dinossauro que comia a própria espécie #shorts",
    "publicado": "2026-12-13T13:33",
    "dur_s": 14,
-   "views": 195,
-   "likes": 3,
+   "views": 232,
+   "likes": 4,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -253,7 +267,7 @@
    "titulo": "Pássaros de 40 mil anos menores que uma unha",
    "publicado": "2026-12-13T00:21",
    "dur_s": 69,
-   "views": 787,
+   "views": 801,
    "likes": 23,
    "coment": 0,
    "min_assistidos": 0,
@@ -267,8 +281,8 @@
    "titulo": "Espinossauros mordiam a cara uns dos outros. Um osso provou",
    "publicado": "2026-12-12T14:19",
    "dur_s": 64,
-   "views": 599,
-   "likes": 10,
+   "views": 637,
+   "likes": 11,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -281,7 +295,7 @@
    "titulo": "A \"arca\" de 157 metros da Turquia. O que acharam?",
    "publicado": "2026-12-11T17:38",
    "dur_s": 62,
-   "views": 671,
+   "views": 674,
    "likes": 21,
    "coment": 0,
    "min_assistidos": 400,
@@ -323,7 +337,7 @@
    "titulo": "Este dinossauro esperou 25 anos num museu para ganhar um nome",
    "publicado": "2026-12-09T14:59",
    "dur_s": 62,
-   "views": 326,
+   "views": 327,
    "likes": 11,
    "coment": 0,
    "min_assistidos": 70,
@@ -407,7 +421,7 @@
    "titulo": "Hipopótamos atravessaram o mar até Madagascar",
    "publicado": "2026-12-06T14:58",
    "dur_s": 49,
-   "views": 1075,
+   "views": 1078,
    "likes": 31,
    "coment": 0,
    "min_assistidos": 189,
@@ -561,7 +575,7 @@
    "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
    "publicado": "2026-11-29T20:49",
    "dur_s": 62,
-   "views": 544,
+   "views": 546,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 132,
@@ -673,7 +687,7 @@
    "titulo": "Uma Cidade Sem Portas, Mais Velha Que as Pirâmides | Documentário",
    "publicado": "2026-11-26T18:04",
    "dur_s": 1134,
-   "views": 62,
+   "views": 63,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 359,
