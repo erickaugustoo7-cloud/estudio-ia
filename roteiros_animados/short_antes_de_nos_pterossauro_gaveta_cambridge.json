@@ -1,0 +1,114 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um réptil voador da época dos dinossauros ficou 150 anos esquecido numa gaveta",
+  "gancho_tela": "ESTE RÉPTIL VOADOR PASSOU 150 ANOS NUMA GAVETA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Middle Cretaceous period, about 100 million years ago, southern England: warm shallow sea with low sandy islands and conifer scrub; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este réptil voador passou cento e cinquenta anos numa gaveta.",
+      "prompt_imagem": "one single pterosaur in flight with ONE head, a flying reptile, NOT a bird, NOT a bat, NOT a dragon: wide wings of thin bare brown leathery skin stretched from one extremely long fourth finger down to the ankles, three small clawed fingers at the front edge of each wing, no feathers, short toothless beak curved downward, a huge tall thin red and orange bony crest rising from the head like a sail, big dark eye, gliding low over an empty wild shallow turquoise sea with low sandy islands, no boats, no buildings, no houses, no poles, seen from slightly below, dramatic light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Em 1870, os pedaços soltos já estavam num museu de Cambridge, na Inglaterra.",
+      "prompt_imagem": "museum collection storage room, present day: an open shallow wooden specimen drawer holding a few small dark brown fossil bone fragments resting in little cardboard trays, rows of closed old wooden cabinets behind, soft light, no people, no labels, no text",
+      "acervo": "Sedgwick Museum of Earth Sciences",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ninguém sabia que bicho era. A resposta veio do Ceará, da Chapada do Araripe.",
+      "prompt_imagem": "present day landscape: the long flat-topped tableland of the Chapada do Araripe in Ceara, Brazil, steep slopes covered in green dry forest, red soil at the foot, wide blue sky, seen from far away, no buildings, no roads, no people, no text",
+      "acervo": "Chapada do Araripe",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Lá apareceram esqueletos inteiros de um parente: o Tapejara.",
+      "prompt_imagem": "museum photo, present day: a flat slab of pale yellow limestone with the complete fossil skeleton of a small pterosaur pressed into it, long thin wing finger bones folded beside the body, short skull with a tall thin crest and toothless downturned beak, soft light, no labels, no text, no people",
+      "acervo": "Tapejara wellnhoferi",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "A brasileira Rubi Pêgas, da UFABC, reexaminou o fóssil inglês.",
+      "prompt_imagem": "present day paleontology laboratory: a small dark brown fossil skull fragment resting on a white foam pad on the sliding tray of a white medical CT scanner ring, close view, cool clean light, no people, no hands, no screens with text, no labels, no text",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Uma tomografia revelou o molde do cérebro. Parecido com o do Tapejara.",
+      "prompt_imagem": "glowing blue transparent 3D digital scan of ONLY a long narrow pterosaur skull seen from the side, toothless pointed beak, big eye socket, small brain cavity inside the back of the skull highlighted in bright orange, black background, no body, no neck, no human skull, no human brain, no text",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Era uma espécie nova: sem dentes, com uma crista enorme na cabeça.",
+      "prompt_imagem": "close-up portrait of the head of one pterosaur, a flying reptile, NOT a bird: short toothless beak curved downward, smooth bare skin, a huge tall thin bony crest rising from the top of the head like a red and orange sail, big dark reptile eye, thin neck, the folded leathery skin wing visible behind, empty wild seashore with only sand and dry conifer scrub behind, no houses, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O nome Hintighernia quer dizer o mesmo que Tapejara: senhor dos caminhos.",
+      "prompt_imagem": "seen from high above: two pterosaurs, flying reptiles with ONE head each, NOT birds, wide bare leathery skin wings stretched from a very long finger to the ankles, tall thin crests on their heads, flying side by side over an empty wild shallow turquoise sea and low sandy islands, their shadows on the water, no boats, no buildings, no houses",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Edingerae homenageia Tilly Edinger, que fugiu do nazismo e estudou cérebros fósseis.",
+      "prompt_imagem": "museum macro photo, present day: a small smooth grey natural stone cast of the inside of a fossil skull, the shape of an ancient animal brain, lying on black velvet, soft spotlight, no human skull, no human brain, no labels, no ruler, no hands, no text",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Para os autores, a Europa pode ter sido um berço dessa família.",
+      "prompt_imagem": "one single pterosaur walking on the ground on all fours, a flying reptile, NOT a bird: wings folded up like walking sticks, leaning on its folded wing hands and its short back legs, short toothless downturned beak, tall thin bony crest on the head, bare brown leathery skin, on an empty wild sandy shore with only dry conifer scrub behind, no river, no houses, no road, no poles, full body, side view",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um parente do bicho do Ceará esperou cento e cinquenta anos numa gaveta.",
+      "prompt_imagem": "low close view from the side of one pterosaur standing on a dark wet rock at the edge of an empty wild sea, a flying reptile, NOT a bird: wings folded tight against its body, leaning on its folded wing hands, short toothless downturned beak, tall thin red and orange crest on the head, big dark reptile eye looking at the camera, bare leathery skin, warm evening light, only sea and sky behind, no boats, no houses, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "one single pterosaur with ONE head soaring high against a huge orange sunset sky, a flying reptile, NOT a bird, NOT a bat: wide thin leathery wings with a very long finger, tall sail-like crest on the head, short pointed toothless beak, above an empty wild calm sea, no boats, no buildings, no land structures, seen from the side",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Hintighernia edingerae é uma nova espécie de pterossauro tapejarídeo descrita em novembro de 2026 a partir de um crânio parcial (CAMSM B54406) achado no Cambridge Greensand, na Inglaterra, e guardado no Sedgwick Museum of Earth Sciences (Universidade de Cambridge) desde o século 19 — o material foi descrito pela primeira vez em 1870. Viveu há cerca de 105 a 100 milhões de anos. Os ossos isolados não permitiam identificar a espécie; esqueletos completos de parentes achados no Cariri cearense (como o Tapejara wellnhoferi, de Santana do Cariri) serviram de comparação. Uma microtomografia reconstruiu o molde do cérebro, parecido com o do Tapejara. O nome Hintighernia tem o mesmo sentido de Tapejara, 'senhor dos caminhos', com base celta; edingerae homenageia Tilly Edinger (1897–1967), paleontóloga judia alemã que fugiu do nazismo e fundou a paleoneurologia. Estudo liderado por Rubi V. Pêgas (UFABC), com Kamila Bandeira, Darren Naish e Borja Holgado: Zoological Journal of the Linnean Society (2026), doi 10.1093/zoolinnean/zlag162. Os autores sugerem que a Europa foi uma região importante, talvez um centro inicial de diversidade, na história dos tapejarídeos — é uma hipótese.\n\nVocê sabia que o Brasil tem alguns dos pterossauros mais bem preservados do mundo? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#pterossauro",
+    "#paleontologia",
+    "#préhistória",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News (09/11/2026) — Hintighernia edingerae, tapejarídeo do Cambridge Greensand, 105–100 milhões de anos, Sedgwick Museum, descrito pela 1ª vez em 1870, endocrânio parecido com o do Tapejara wellnhoferi, Europa como região importante; Pêgas et al., Zool. J. Linn. Soc. 208(3): zlag162, doi 10.1093/zoolinnean/zlag162: https://www.sci.news/paleontology/hintighernia-edingerae-15186.html",
+    "Catraca Livre (04/12/2026) — crânio parcial CAMSM B54406, mais de 150 anos em gaveta de museu, microtomografia, coautores Bandeira, Naish e Holgado, comparação com parentes do Ceará: https://catracalivre.com.br/noticias/fossil-esquecido-em-museu-por-mais-de-um-seculo-revela-nova-especie-de-reptil-voador-descrita-por-pesquisadora-brasileira/",
+    "A Gazeta / BBC News Brasil (02/12/2026) — Rubi Pêgas (UFABC); fóssil 'guardado há 150 anos'; sem dentes, crista craniana exuberante; nome = 'senhor dos caminhos'; homenagem a Tilly Edinger: https://www.agazeta.com.br/mundo/a-nova-especie-de-pterossauro-identificada-por-brasileira-a-partir-de-fossil-guardado-ha-150-anos-1226",
+    "O Povo+ (04/11/2026) — Tilly Edinger fugiu do nazismo; ossos isolados impediam identificar a espécie; esqueletos do Cariri como referência; Tapejara wellnhoferi de Santana do Cariri: https://mais.opovo.com.br/colunistas/catalina-leite/2026/11/04/pterossauro-homenageia-paleontologa-que-fugiu-do-nazismo.html"
+  ]
+}
