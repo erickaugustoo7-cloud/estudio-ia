@@ -31,3 +31,17 @@ crescimento (domingo) e Vera (qualidade). Resultado: manter, ajustar ou desfazer
 | 08/12 | Paulo Ep.5 (2aEt0hYNWFU) | só capa | 1,7/d | 1,1/d | sem ganho |
 
 Conclusões até aqui: (1) trocar **só a capa** no padrão antigo (cena + texto de aula) não mudou nada em 6 de 6 vídeos — evitar; (2) capa de cena sem rosto/assunto claro (criança dormindo, chão com corrente) não funciona; (3) o único sinal bom é um **título com fato surpreendente que contradiz o que a pessoa acha** ("não foi o T-Rex") — vira regra para o Antes de Nós; (4) as 7 trocas do padrão E6 de 10/12 (ACuu5xp4_uQ, p1oaE6Gc4gw, lWLE2uql7mI, IrGdzcMHq3M, YtsFa7pcm4M, FdcrnhjRm1s, Y7w4oyOgP9s) têm só ~1 dia e o analytics atrasa 2–3 dias: medir a partir de 13/12. Obs.: 4 delas tinham sumido do historico.json (commits simultâneos se perderam) — readicionadas hoje.
+
+**14/12** — trocas do padrão E6 de 10/12 com 4,3 dias (analytics de 14/12 17h UTC). "Antes" = views no dia da troca ÷ dias desde a publicação (favorece o "antes" pelo pico de lançamento).
+
+| Troca | Vídeo | Antes | Depois | Leitura |
+|---|---|---|---|---|
+| 10/12 | Isaías 26:3 "Mente acelerada" (ACuu5xp4_uQ) | 15,4/d | 0,7/d | não funcionou |
+| 10/12 | Salmo 56 "Medo à noite" (p1oaE6Gc4gw) | 10,7/d | 0,9/d | não funcionou |
+| 10/12 | 1 Pedro 5:7 "Ansiedade" (lWLE2uql7mI) | 2,4/d | 1,4/d | não funcionou (retenção 3%: o problema é o vídeo, não a capa) |
+| 10/12 | Animais gigantes (IrGdzcMHq3M) | 2,4/d | 1,2/d | não funcionou, apesar de retenção 51% |
+| 10/12 | Frio sem roupas (YtsFa7pcm4M) | 2,3/d | 0,5/d | não funcionou |
+| 10/12 | Pirâmide 2 milhões de blocos (FdcrnhjRm1s) | 1,5/d | 0,0/d | não funcionou (0 views novas) |
+| 10/12 | Arca de Noé (Y7w4oyOgP9s) | — (0 views, troca na estreia) | 11,5/d | **único sinal bom**: nome conhecido + pergunta-polêmica ("ACHARAM A ARCA DE NOÉ?"), retenção 55% |
+
+As 4 trocas de 12/12 (_8HAQPL2InI, RQgcEFMWVOo, 7cQQwVkmq4I, dhoPWTT12eI) têm 2,7 dias: até agora 0, 0, 1 e 12 views novas — medir em 15/12. Leitura até aqui: **refazer capa de vídeo antigo (5+ dias) não ressuscita o vídeo** — 0 de 10 dobrou; o único que cresceu foi trocado **no dia da estreia**. Regras: (a) o esforço maior do design deve ir para a capa/título da **estreia** (primeiras 48 h), não para o resgate; (b) no resgate, priorizar vídeos com < 7 dias; (c) título com **nome conhecido** (Noé, Paulo, Davi) + pergunta funciona melhor que dor genérica ("medo", "ansiedade"). Hoje: 2 resgates do Mensageiro com < 14 dias (Isaías 9 com 5 dias; Paulo Ep. 4). Antes de Nós: os 4 longos elegíveis já foram trocados nos últimos 7 dias → nenhuma troca hoje.
