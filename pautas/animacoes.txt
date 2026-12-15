@@ -20,10 +20,9 @@
 # pulada 13/12 (já há roteiros/simeao_menino.json e a Issue 'Deus prometeu a Simeão...'): Marcante | Ele esperou a vida inteira para segurar um bebê no templo (Lucas 2:25-35)
 # pulada 13/12 (já há roteiros_animados/tiktok_ana_profetisa_no_templo.json): Marcante | Viúva por décadas, ela não saía do templo. Até que viu o menino (Lucas 2:36-38)
 # pulada 13/12 (a viagem dos magos, Mateus 2:1-11, já está em roteiros_animados/belem_sabiam_onde_magos_foram_sozinhos.json): Marcante | A Bíblia não diz que os magos eram três. Diz outra coisa sobre eles (Mateus 2:1-12)
-Marcante | Emanuel: Isaías escreveu o nome de Jesus 700 anos antes. Quer dizer Deus conosco (Isaías 7:14; Mateus 1:21-23)
+# pulada 15/12 (Emanuel/Isaías 7:14 já saiu como oração 'Emanuel — Deus está com você esta noite', Issue #493): Marcante | Emanuel: Isaías escreveu o nome de Jesus 700 anos antes. Quer dizer Deus conosco (Isaías 7:14; Mateus 1:21-23)
 Marcante | data: 24/12 | Na noite do primeiro Natal, Deus chegou do jeito mais simples possível (Lucas 2:1-20)
 Marcante | data: 25/12 | A Bíblia não diz o dia em que Jesus nasceu. Mas diz por que ele veio (João 1:14; João 3:16; Lucas 2:10-11)
 # ===== fim do bloco de Natal
-Marcante | Fugindo do irmão, Jacó dormiu numa pedra e viu uma escada até o céu. Jesus disse a Natanael quem é essa escada (Gênesis 28:10-17; João 1:47-51)
 Marcante | Naquela noite no Egito, o sangue na porta salvou a casa. João Batista apontou: eis o Cordeiro de Deus (Êxodo 12:1-13; João 1:29)
 Marcante | Os irmãos venderam José por vinte moedas de prata. Anos depois ele disse: Deus tornou em bem (Gênesis 37:26-28; 50:19-21)

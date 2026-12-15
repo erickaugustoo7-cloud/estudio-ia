@@ -1,0 +1,114 @@
+{
+  "titulo": "Jacó viu uma escada até o céu. Jesus disse que era ele",
+  "gancho_tela": "Jacó viu a escada do céu",
+  "referencia": "Gênesis 28:10-19; João 1:47-51",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "Canaan around 1900 BC in the age of the patriarchs, bare rocky limestone hill country with thorn bushes and wild olive trees, open wilderness with no buildings, no towns, no paved roads, wood, wool, leather and stone only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Jacó viu uma escada até o céu. Jesus disse quem ela era.",
+      "prompt_imagem": "an immense stairway of glowing golden light rising from a bare rocky hilltop at night straight up into a parted sky of swirling clouds, countless small points of light moving along it, seen from high and far away",
+      "prompt_movimento": "the points of light drift slowly up and down the stairway, clouds swirl around its top, slow aerial camera rising",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Ele tinha enganado o pai cego e roubado a bênção de Esaú.",
+      "prompt_imagem": "inside a dark black goat-hair nomad tent, a hairy brown goatskin and a clay bowl of steaming stew lying alone on a woven reed mat, a single shaft of light through the tent opening, no hands, no people",
+      "prompt_movimento": "steam rises slowly from the bowl, dust floats in the shaft of light, very slow camera push in",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Esaú planejou matá-lo. Jacó fugiu sozinho rumo a Harã.",
+      "prompt_imagem": "a long empty dusty track winding north through bare rocky hills at dusk, one tiny traveler far away in the distance on the track, long dark shadows, a blood-red sky",
+      "prompt_movimento": "wind blows dust across the track, the red sky slowly darkens, slow aerial camera gliding forward",
+      "vazia": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Anoiteceu no caminho. Usou uma pedra como travesseiro.",
+      "prompt_imagem": "a smooth rounded field stone lying alone on bare rocky ground at night beside a rumpled brown wool cloak, a vast starry sky above the dark hills, no hands, no people",
+      "prompt_movimento": "stars twinkle softly, a light breeze moves the edge of the wool cloak, very slow camera push in toward the stone",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Sonhou com uma escada apoiada na terra, o topo alcançando os céus.",
+      "prompt_imagem": "the foot of an immense stairway of glowing stone steps resting on bare rocky ground, rising endlessly upward into an opening night sky full of golden light, seen from below and far away",
+      "prompt_movimento": "golden light pulses gently along the steps, glowing dust drifts upward, slow camera tilting up along the stairway",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Anjos subiam e desciam por ela. O Senhor estava ao lado dele.",
+      "prompt_imagem": "countless tiny winged lights far away in the distance rising and descending along an immense glowing stairway into swirling clouds, a tall column of brilliant white light standing beside its base on the rocky hilltop",
+      "prompt_movimento": "the tiny lights move slowly up and down the stairway, the column of white light shimmers, slow camera pulling back",
+      "vazia": false,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Deus não falou da mentira. Disse: estou com você, aonde quer que vá.",
+      "prompt_imagem": "a vast empty wilderness valley at first light, a faint dusty track stretching north to the far horizon, warm golden god rays breaking through the clouds over the whole valley",
+      "prompt_movimento": "golden rays spread slowly across the valley, morning mist drifts, slow aerial camera gliding along the track",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Jacó acordou: o Senhor está neste lugar, e eu não sabia!",
+      "prompt_imagem": "dawn breaking over a bare rocky hilltop, the smooth rounded field stone and the wool cloak on the ground lit by the first golden ray of sun, morning mist in the valleys below, no hands, no people",
+      "prompt_movimento": "the first sunlight slowly brightens over the stone, mist drifts in the valleys, slow camera rising",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Chamou o lugar de Betel, casa de Deus. Gênesis vinte e oito.",
+      "prompt_imagem": "a single tall rough standing stone set upright like a pillar on a bare rocky hilltop, glistening with poured olive oil, golden sunrise and god rays behind it, seen from a low wide angle",
+      "prompt_movimento": "golden sunrise light grows behind the standing stone, the oil glistens, slow camera orbit around the stone",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Jesus chamou Natanael de israelita sem falsidade. Israel: o novo nome do enganador Jacó.",
+      "prompt_imagem": "a large old fig tree with broad green leaves beside a stone path on a terraced hillside in first century Galilee, the Sea of Galilee shining far below, warm afternoon light",
+      "prompt_movimento": "the broad fig leaves sway gently in the breeze, light flickers through the branches, slow camera push in",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Galilee in the first century, terraced limestone hills with olive and fig trees, small fieldstone villages with flat mud roofs, wood, wool, linen and stone only, nothing modern"
+    },
+    {
+      "trecho": "Jesus prometeu: verão anjos de Deus subindo e descendo sobre o Filho do homem. João um.",
+      "prompt_imagem": "the sky torn open above the green hills and the Sea of Galilee, a wide shaft of brilliant golden light descending to the earth, countless tiny winged lights far away in the distance rising and descending along it",
+      "prompt_movimento": "the clouds part slowly wider, the tiny lights move up and down the shaft of light, slow aerial camera rising",
+      "vazia": false,
+      "sem_banco": true,
+      "epoca_imagem": "Galilee in the first century, terraced limestone hills with olive and fig trees, the Sea of Galilee, wood, wool, linen and stone only, nothing modern"
+    },
+    {
+      "trecho": "A escada de Jacó é Jesus. Ela desce até quem está fugindo. Siga o Mensageiro de Fé.",
+      "prompt_imagem": "the immense glowing golden stairway reaching down from the opened sky to the end of a lonely dusty track in the rocky wilderness at dawn, the bare hills lit by warm volumetric light, seen from high above",
+      "prompt_movimento": "golden light flows down the stairway to the track, dust glows in the air, slow aerial camera pulling back and rising",
+      "vazia": true,
+      "sem_banco": true
+    }
+  ],
+  "legenda": "Senhor Jesus, tu és o caminho entre o céu e a terra 🙏✨\nGênesis 28:10-19 · João 1:47-51\nComente Amém e envie para alguém que está fugindo 🙏",
+  "hashtags": [
+    "#Jacó",
+    "#Jesus",
+    "#Bíblia",
+    "#Betel",
+    "#Natanael"
+  ],
+  "fontes": [
+    "Gênesis 28:10-19 NVI (biblestudytools.com/nvip/genesis/28.html): 'Jacó partiu de Berseba e foi para Harã' ... 'teve um sonho no qual viu uma escada apoiada na terra; o seu topo alcançava os céus' ... 'Ao lado dele estava o SENHOR' ... 'Estou com você e cuidarei de você, aonde quer que vá' ... 'Sem dúvida o SENHOR está neste lugar, mas eu não sabia!' ... 'deu o nome de Betel àquele lugar'",
+    "Gênesis 27:1, 16-19, 41-43 — Isaque já não enxergava; Jacó usou peles de cabrito e enganou o pai para receber a bênção; Esaú planejou matar Jacó, que fugiu para Labão em Harã",
+    "Gênesis 32:28 — o nome de Jacó passa a ser Israel",
+    "João 1:47-51 NVI (bibliaon.com/versiculo/joao_1_47-51): 'Aí está um verdadeiro israelita, em quem não há falsidade' ... 'Vocês verão o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do homem'",
+    "Ligação Jacó/Natanael e escada/Jesus: gotquestions.org/Portugues/eis-um-verdadeiro-israelita.html"
+  ]
+}
