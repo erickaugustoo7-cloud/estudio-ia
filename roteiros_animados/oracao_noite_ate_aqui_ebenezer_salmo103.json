@@ -1,0 +1,480 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: até aqui nos ajudou o Senhor — gratidão pelo ano que termina (Salmo 103; 1 Samuel 7:12)",
+ "titulo_youtube": "Até Aqui o Senhor Te Ajudou: Ore Isto Antes do Ano Acabar | Salmo 103",
+ "gancho_tela": "Até aqui Deus te ajudou",
+ "referencia": "Salmo 103:2",
+ "cena_capa": 38,
+ "texto_capa": [
+  "ATÉ AQUI",
+  "*DEUS",
+  "TE AJUDOU"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties sitting by a window at night with a small notebook on her lap, hands folded in prayer, eyes closed, a deep blue starry sky outside and warm golden light, grateful and peaceful, cinematic photo",
+ "legenda": "“Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum de seus benefícios” (Salmo 103:2). Uma oração para dormir para agradecer pelo ano que termina — mesmo que ele tenha sido pesado. Primeiro, a história de Samuel em Mispá, depois de vinte anos de lamento: o trovão do Senhor sobre os filisteus e a pedra Ebenézer — “Até aqui nos ajudou o Senhor” (1 Samuel 7:12). Depois oramos juntos pelo que o ano levou, pelo perdão, pela família, pela saúde e pelo trabalho — e no final você descobre a única coisa que o Salmo 103 diz que Deus faz questão de lembrar sobre você. Deixe seu pedido nos comentários que eu oro por ele, escreva Amém e inscreva-se para orarmos juntos toda noite. (Pauta da série de Natal; sem Short de origem nesta noite.)",
+ "hashtags": [
+  "#Salmo103",
+  "#OraçãoParaDormir",
+  "#Gratidão",
+  "#AtéAquiNosAjudouOSenhor",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmo 103:2-5, 8, 10, 12-15, 17 — Almeida Revista e Corrigida, conferido em https://bibliaonline.com.br/arc+kjv/sl/103",
+  "1 Samuel 7:1-12 (vv. 2, 6, 8, 10, 12 citados) — ARC, conferido em https://www.bibliaonline.com.br/arc+kjv/1sm/7 (a ARC grafa 'Mispa e Sem')",
+  "Ebenézer = 'pedra de ajuda' (hebraico 'eben' pedra + 'ezer' ajuda)"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Até aqui Deus te ajudou"
+  },
+  {
+   "cena": 4,
+   "titulo": "Vinte anos de lamento"
+  },
+  {
+   "cena": 9,
+   "titulo": "O trovão em Mispá"
+  },
+  {
+   "cena": 11,
+   "titulo": "A pedra Ebenézer"
+  },
+  {
+   "cena": 13,
+   "titulo": "Salmo 103: não te esqueças"
+  },
+  {
+   "cena": 15,
+   "titulo": "Do jeito que eu cheguei"
+  },
+  {
+   "cena": 20,
+   "titulo": "O que este ano levou"
+  },
+  {
+   "cena": 23,
+   "titulo": "O perdão"
+  },
+  {
+   "cena": 27,
+   "titulo": "Pela família"
+  },
+  {
+   "cena": 30,
+   "titulo": "Saúde, mesa e trabalho"
+  },
+  {
+   "cena": 34,
+   "titulo": "O que Deus lembra sobre você"
+  },
+  {
+   "cena": 42,
+   "titulo": "Respire e descanse"
+  },
+  {
+   "cena": 48,
+   "titulo": "Bênção para o ano novo"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 35,
+  "o_que": "Salmo 103:14 (ARC): 'ele conhece a nossa estrutura; lembra-se de que somos pó' — o salmo pede à alma que não esqueça os benefícios, e diz que, dos nossos pecados, Deus os afastou como o Oriente do Ocidente (v.12); a coisa que Ele lembra sobre você é a sua fragilidade, para ter compaixão de pai (v.13)"
+ },
+ "short_isca": {
+  "cenas": [
+   38
+  ],
+  "texto_topo": "ATÉ AQUI DEUS AJUDOU",
+  "titulo": "Se você chegou ao fim deste ano cansado, ouça isto antes de dormir 🙏",
+  "hashtags": [
+   "oracao",
+   "salmo103",
+   "gratidao"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Até aqui o Senhor te ajudou… mesmo neste ano tão pesado. Fica comigo esta noite, porque você chegou até aqui, e isso não foi por acaso.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "No fim desta oração, eu vou te mostrar a única coisa que, segundo o Salmo 103, Deus faz questão de lembrar sobre você. E não são os seus erros.",
+   "prompt_imagem": "golden sunset over a calm sea with soft pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez este ano tenha levado alguém que você amava. Talvez tenha levado o emprego, a saúde, a paz da sua casa. Ou talvez você só esteja cansado de um ano que pareceu não acabar nunca.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Respire fundo. Antes de o ano virar, a gente vai fazer uma coisa que quase ninguém faz: olhar para trás… e contar o que Deus fez.",
+   "prompt_imagem": "a quiet river winding through a green valley at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Mais de mil anos antes de Jesus, Israel viveu um tempo parecido com um ano ruim que não termina. A arca da aliança ficou parada numa cidade chamada Quiriate-Jearim.",
+   "prompt_imagem": "an empty wide valley at dusk with low mist over the grass",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A Bíblia diz que “tantos dias se passaram, que chegaram até vinte anos”. Vinte anos. E o texto acrescenta que todo o Israel lamentava após o Senhor.",
+   "prompt_imagem": "rolling green hills under heavy grey clouds at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então o profeta Samuel juntou o povo em Mispá. Eles derramaram água diante do Senhor, jejuaram aquele dia, e disseram ali: “Pecamos contra o Senhor.”",
+   "prompt_imagem": "clear water flowing over smooth rocks in a mountain stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Foi justamente nessa hora, com o povo de joelhos, que os filisteus ouviram falar da reunião e subiram para atacar. E o povo teve medo.",
+   "prompt_imagem": "dark storm clouds gathering over a wide open plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare no que eles pediram. Não pediram armas. Disseram a Samuel: “Não cesses de clamar ao Senhor, nosso Deus, por nós.” Às vezes, o único que a gente consegue fazer é pedir que alguém não pare de orar.",
+   "prompt_imagem": "lightning far away over a vast plain at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Samuel ofereceu um cordeiro e clamou. E enquanto os filisteus chegavam perto, “trovejou o Senhor aquele dia com grande trovoada sobre os filisteus”. O inimigo fugiu.",
+   "prompt_imagem": "a dramatic thunderstorm over the mountains with rays of light breaking through",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se você está gostando desta oração, inscreva-se no canal para orarmos juntos toda noite. Agora, olha o que Samuel fez depois da vitória.",
+   "prompt_imagem": "a rainbow over green hills after the rain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "“Então, tomou Samuel uma pedra, e a pôs entre Mispa e Sem, e chamou o seu nome Ebenézer.” Ebenézer quer dizer pedra de ajuda. E ele disse: “Até aqui nos ajudou o Senhor.”",
+   "prompt_imagem": "a single large standing rock in a green meadow at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Pensa nisso. Samuel não escreveu na pedra só o dia da vitória. “Até aqui” incluía os vinte anos de choro. Deus estava ajudando até nos anos que pareciam perdidos.",
+   "prompt_imagem": "a lone tree on a hill under the evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Séculos antes, Davi tinha escrito um salmo que é uma pedra de ajuda em forma de canção: “Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum de seus benefícios.”",
+   "prompt_imagem": "soft morning light over a peaceful lake with mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi fala com a própria alma, porque a alma esquece. A gente lembra de cada dor do ano com detalhes… e esquece os livramentos. Esta noite, nós vamos lembrar.",
+   "prompt_imagem": "a field of wildflowers swaying in the breeze at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Feche os olhos. Coloque a mão no peito. Respire fundo… e repita comigo, no seu coração.",
+   "prompt_imagem": "a calm ocean at twilight with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu chego no fim deste ano do jeito que eu estou. Não vou fingir que foi fácil. Teve dia que eu não sabia como ia levantar da cama.",
+   "prompt_imagem": "gentle waves washing over a sandy beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Teve conta que não fechou. Teve notícia que me tirou o chão. Teve noite em que eu chorei escondido para ninguém ver. Tu viste todas elas.",
+   "prompt_imagem": "rain drops falling on a quiet forest pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E mesmo assim, Senhor, eu estou aqui. Respirando. Ouvindo a Tua Palavra. Se eu cheguei até aqui, foi porque Tu me carregaste nos dias em que eu não conseguia andar.",
+   "prompt_imagem": "sunbeams breaking through clouds over green mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu levanto a minha pedra hoje, Senhor. Até aqui me ajudaste. E ainda falta uma parte deste salmo que muda tudo… já vamos chegar nela.",
+   "prompt_imagem": "a stone path through a misty meadow at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu também trago o que este ano levou. Davi escreveu: “o homem, são seus dias como a erva; como a flor do campo, assim floresce.”",
+   "prompt_imagem": "a field of tall grass bending in the wind at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tem gente que eu abracei no começo do ano e não vou abraçar neste Natal. Tem planos que murcharam como flor. Eu não entendo tudo, Senhor. Mas eu confio em Ti.",
+   "prompt_imagem": "autumn leaves floating on a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Porque o mesmo salmo diz: “a misericórdia do Senhor é de eternidade a eternidade sobre aqueles que o temem.” A flor passa. O Teu amor não passa.",
+   "prompt_imagem": "a waterfall in a green forest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora eu Te peço perdão, Senhor. Pelas palavras duras deste ano. Pelas vezes em que desisti de orar. Pelas vezes em que duvidei que Tu estavas comigo.",
+   "prompt_imagem": "a quiet snowy mountain peak glowing at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu agradeço porque o salmo diz: “Não nos tratou segundo os nossos pecados, nem nos retribuiu segundo as nossas iniquidades.” Se fosse pelo que eu mereço… eu não estaria aqui.",
+   "prompt_imagem": "morning fog lifting over a calm river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "“Quanto está longe o Oriente do Ocidente, assim afasta de nós as nossas transgressões.” O Oriente e o Ocidente nunca se encontram. O que Tu perdoaste não volta para me acusar.",
+   "prompt_imagem": "the sun rising over the horizon of a wide ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Guarda esta frase, porque ela é a chave do que eu te prometi lá no começo. Mas antes, vamos orar por quem você ama.",
+   "prompt_imagem": "a peaceful valley with a river at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego a minha família. “Como um pai se compadece de seus filhos, assim o Senhor se compadece daqueles que o temem.”",
+   "prompt_imagem": "a calm lake reflecting pink clouds at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu sabes qual filho me tirou o sono este ano. Sabes qual casamento esfriou, qual irmão se afastou, qual mãe está doente. Cuida deles como Pai, quando eu não consigo cuidar.",
+   "prompt_imagem": "a gentle stream through a sunlit forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se você tem um pedido pela sua família, escreva nos comentários. O nome, a situação. Eu vou orar por ele. Você não precisa carregar isso sozinho.",
+   "prompt_imagem": "stars slowly turning over a quiet desert at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu também lembro dos Teus benefícios no meu corpo e na minha mesa. Tu és Aquele que “perdoa todas as tuas iniquidades e sara todas as tuas enfermidades”.",
+   "prompt_imagem": "green rice terraces in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "É Ele “quem redime a tua vida da perdição e te coroa de benignidade e de misericórdia”. Quantas vezes, neste ano, eu escapei de algo que nem fiquei sabendo?",
+   "prompt_imagem": "a mountain road of clouds seen from high above at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigado pelo pão que não faltou, mesmo quando foi pouco. Pelo trabalho, ou pela força de procurar trabalho. Pela consulta que deu certo. Pelo dia em que alguém me ligou na hora certa.",
+   "prompt_imagem": "a golden wheat field under a blue sky with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu enches a boca de bens, “de sorte que a tua mocidade se renova”. Renova a minha força para o ano que vem, Senhor. Eu estou cansado… e Tu não te cansas.",
+   "prompt_imagem": "an eagle soaring above misty mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E agora, aquela palavra do Salmo 103. Davi pediu à própria alma: não te esqueças. Mas no versículo 14, ele conta o que Deus lembra.",
+   "prompt_imagem": "the full moon rising over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "“Pois ele conhece a nossa estrutura; lembra-se de que somos pó.” Ouviu? De todas as coisas que Deus poderia lembrar sobre você, o salmo diz que Ele lembra que você é frágil.",
+   "prompt_imagem": "soft light breaking through clouds over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Os seus pecados, Ele afastou como o Oriente do Ocidente. Mas a sua fraqueza, Ele lembra. Não para te acusar. Para ter compaixão, como um pai que sabe o tamanho do filho.",
+   "prompt_imagem": "a radiant sunrise over calm water with golden reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Você pode esquecer muita coisa deste ano. Deus esquece os seus pecados perdoados. Mas Ele nunca esquece que você é pó… e é por isso que Ele não te pede o que você não aguenta.",
+   "prompt_imagem": "sunlight streaming through tall trees in a peaceful forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você chegou ao fim deste ano cansado, com menos do que esperava, ouça: até aqui o Senhor te ajudou. Ele lembra que você é pó, e mesmo assim não soltou a sua mão.",
+   "prompt_imagem": "a lone tree on a hill under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Senhor, por isso eu Te agradeço. Pelos dias bons e pelos dias que eu não queria ter vivido. Em todos eles, Tu estavas lá. Até aqui me ajudaste.",
+   "prompt_imagem": "a lavender field at dusk under a pink sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu oro agora por quem está longe de Ti nesta noite. Quem acha que este ano provou que Deus esqueceu. Senhor, mostra a essa pessoa que Tu lembras dela.",
+   "prompt_imagem": "a lighthouse beam over a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Leve com você estas promessas para a noite. “Misericordioso e piedoso é o Senhor; longânimo e grande em benignidade.” Até aqui nos ajudou o Senhor.",
+   "prompt_imagem": "a clear night sky full of stars over a mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora, respire comigo. Inspire devagar… segure um pouco… e solte. Cada coisa deste ano que pesou no seu peito, solte nas mãos de Deus.",
+   "prompt_imagem": "gentle waves at night under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Mais uma vez. Inspire… Ele conhece a sua estrutura. Solte… Ele lembra que você é pó. Inspire… Ele não te tratou segundo os seus pecados. Solte… Até aqui Ele te ajudou.",
+   "prompt_imagem": "a calm lake at blue hour with mountains reflected",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça agora o começo do salmo, bem devagar, como uma pedra que você coloca no fim do ano. “Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum de seus benefícios.”",
+   "prompt_imagem": "a peaceful meadow under the milky way",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "“É ele que perdoa todas as tuas iniquidades e sara todas as tuas enfermidades; quem redime a tua vida da perdição e te coroa de benignidade e de misericórdia.”",
+   "prompt_imagem": "soft clouds drifting over a moonlit valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "“Como um pai se compadece de seus filhos, assim o Senhor se compadece daqueles que o temem. Pois ele conhece a nossa estrutura; lembra-se de que somos pó.”",
+   "prompt_imagem": "a quiet bay at night with reflections of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "“Misericordioso e piedoso é o Senhor; longânimo e grande em benignidade. Não nos tratou segundo os nossos pecados, nem nos retribuiu segundo as nossas iniquidades. Quanto está longe o Oriente do Ocidente, assim afasta de nós as nossas transgressões.”",
+   "prompt_imagem": "a calm river under the stars at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa quem está ouvindo agora. A mãe que segurou a casa sozinha este ano. O pai que trabalhou cansado. Quem está num hospital, quem está desempregado, quem está de luto. Cobre cada um com a Tua misericórdia esta noite.",
+   "prompt_imagem": "a soft glowing sky over quiet hills after sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que o ano que vem comece com a sua pedra de pé: até aqui o Senhor te ajudou. E quem te ajudou até aqui não vai te largar daqui para frente.",
+   "prompt_imagem": "dawn light rising over a peaceful sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração tocou você, deixe o seu Amém nos comentários, inscreva-se no canal e mande para alguém que precisa agradecer antes do ano acabar.",
+   "prompt_imagem": "the moon over a quiet lake with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você é pó, e é amado. Até aqui o Senhor te ajudou. Em nome de Jesus. Amém.",
+   "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
