@@ -29,6 +29,28 @@ def main():
         log("publicar", "issue já publicada ou fechada — nada a fazer (evita post duplicado)")
         return
 
+    # 14/12 (melhoria contínua): o Short isca "Se você está atravessando uma dor que não entende" saiu 2x no YouTube
+    # (#500 em 13/12 e #508 em 14/12, mesmo roteiro redisparado). A fila já pulava títulos repetidos, mas o Revisor
+    # põe "fila" direto e pulava essa checagem. Agora a trava fica aqui, no único caminho de publicação.
+    try:
+        titulo_issue = json.loads(gh("issue", "view", n, "--json", "title"))["title"]
+        ja = [i for i in json.loads(gh("issue", "list", "--state", "closed", "--label", "publicado", "--limit", "500",
+                                        "--json", "number,title"))
+              if i["title"].strip() == titulo_issue.strip() and str(i["number"]) != str(n)]
+    except Exception:  # noqa: BLE001
+        ja = []
+    if ja:
+        gh("issue", "comment", n, "--body",
+           f"⏭️ Não publicado: o mesmo título já foi ao ar na #{ja[0]['number']}. Reenviar o mesmo vídeo marca o "
+           "canal como conteúdo repetido (REGRAS_FIXAS, \"NÃO REENVIAR O MESMO VÍDEO\"). Se for mesmo outro vídeo, "
+           "mude o título da Issue e aprove de novo.")
+        subprocess.run(["gh", "label", "create", "vetado", "--color", "B60205", "--force"], capture_output=True)
+        subprocess.run(["gh", "issue", "edit", n, "--add-label", "vetado"], capture_output=True)
+        for et in ("aprovado", "fila", "fila-erro"):
+            subprocess.run(["gh", "issue", "edit", n, "--remove-label", et], capture_output=True)
+        log("publicar", f"título repetido (já publicado na #{ja[0]['number']}) — não publico de novo")
+        return
+
     trecho = info["body"].split(MARCA_INI, 1)[1].split(MARCA_FIM, 1)[0]
     dados = json.loads(re.search(r"\{.*\}", trecho, re.S).group(0))
     canal = carregar_canal(dados["canal"])

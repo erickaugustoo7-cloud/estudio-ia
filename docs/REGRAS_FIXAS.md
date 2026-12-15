@@ -108,6 +108,16 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     cota) E "Pollinations sem saldo (402)", NÃO redispare no mesmo dia — anote em `pautas/redisparar.txt` para depois
     das 00h UTC, quando a cota renova. ("Kaggle falhou (token vencido?)" aparece em toda produção desde 10/12 e sozinho
     não impede.)
+32. **Short isca só vai para a fila depois que o vídeo longo dele for ao ar (14/12).** O isca "Se você está
+    atravessando uma dor que não entende" (Cartas de Paulo Ep.7) foi publicado 2x (#500 em 13/12 e #508 em 14/12)
+    porque cada redisparo do estudo gera um isca novo com o mesmo título, e o longo foi vetado nas duas vezes (o isca
+    ficou apontando para um vídeo que não existe). Revisor: se o longo foi vetado, o isca recebe "vetado" junto; se o
+    título do isca já saiu, não ponha "fila". O código (`estudio/publicar.py`) agora recusa título já publicado.
+33. **Uma produção de imagens por vez; doc. longo primeiro (14/12).** Às 09h45 UTC o Revisor redisparou 3 roteiros
+    juntos: o Short da galinha gastou o saldo do ModelScope ("insufficient balance") e o doc. do T-Rex, ao mesmo
+    tempo, caiu no Pollinations (39 de 78 cenas repetidas, vetado). Depois da virada (00h UTC): dispare o roteiro mais
+    importante (doc. longo / estudo) sozinho, espere terminar, e só então o próximo. Com 3 ou mais produções vetadas
+    no dia por falta de gerador, pare os redisparos e anote em `pautas/redisparar.txt`.
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:
