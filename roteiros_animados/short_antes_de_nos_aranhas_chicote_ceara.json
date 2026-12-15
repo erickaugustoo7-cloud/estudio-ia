@@ -1,0 +1,113 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Aranhas-chicote que viveram com os dinossauros foram achadas no Ceará",
+  "gancho_tela": "ARANHAS DA ÉPOCA DOS DINOSSAUROS ACHADAS NO CEARÁ",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous period, about 115 million years ago, northeastern Brazil: hot seasonal forest of conifers and ferns around a quiet salty lagoon; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Estas aranhas-chicote viveram com os dinossauros. E estavam no Ceará.",
+      "prompt_imagem": "a whip spider (Amblypygi) filling the frame, a flat dark brown arachnid seen from above on the bark of an old conifer trunk: very flat wide body, two thick grabbing arms folded in front of the head and lined with long sharp spines, six bent walking legs spread wide to the sides, two extremely long hair-thin whip-like front legs stretched far out sideways, warm low light, in an empty wild fern forest, only ferns and dry trees behind it",
+      "acervo": "Amblypygi whip spider",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os fósseis têm uns cento e quinze milhões de anos, da Chapada do Araripe.",
+      "prompt_imagem": "present day landscape: the long flat-topped tableland of the Chapada do Araripe in Ceara, Brazil, steep slopes covered in green dry forest, red soil at the foot, wide blue sky, seen from far away",
+      "acervo": "Chapada do Araripe",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ali, um lago antigo virou pedra e guardou bichos em detalhe.",
+      "prompt_imagem": "close view of a split slab of pale cream finely layered limestone lying alone on bare grey stone, thin flat layers visible on the broken edge, a small dark flattened fossil insect pressed into the smooth surface, soft daylight",
+      "vazia": false,
+      "animar": false
+    },
+    {
+      "trecho": "Cada um mede só uns dois centímetros.",
+      "prompt_imagem": "seen straight from above: a small thumbnail-sized dark brown fossil of a whip spider pressed flat into a smooth slab of pale cream limestone lying alone on bare grey stone, flat wide body, two short spiny grabbing arms folded in front, thin bent legs spread around it like a star, very small, worn, close-up",
+      "vazia": false,
+      "animar": false
+    },
+    {
+      "trecho": "Cientistas da UFC, da Fiocruz e dos Estados Unidos viram ali duas espécies novas.",
+      "prompt_imagem": "two small slabs of pale cream limestone lying side by side alone on bare grey stone, each with one small dark flattened fossil arachnid with a flat wide body and thin legs spread around it, seen from above, soft daylight",
+      "vazia": false,
+      "animar": false
+    },
+    {
+      "trecho": "Os espinhos dos braços de caça mostraram a diferença entre elas.",
+      "prompt_imagem": "extreme close-up, head-on view of a whip spider: two thick dark brown grabbing arms raised and opened wide in front of the head, each arm lined with rows of long sharp pale spines, small dark eyes on top of a flat body, very long hair-thin front legs reaching out to both sides, on dark tree bark in an empty wild fern forest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O nome do gênero é Maara, uma figura da mitologia do povo Kariri.",
+      "prompt_imagem": "present day landscape at sunset: dry tropical forest at the foot of a long flat-topped plateau in northeastern Brazil, orange light on the steep forested slope, wide sky, seen from far away",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E a revelação: são os primeiros fósseis já achados da família dos frinicídeos.",
+      "prompt_imagem": "a whip spider climbing up the trunk of an ancient conifer at night, seen from the side: flat dark brown body pressed against the bark, two spiny grabbing arms held ready in front of the head, two extremely long hair-thin whip-like front legs reaching far ahead, moonlight, in an empty wild fern forest, only ferns and dry trees behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Hoje a família vive na África e na Ásia. No Brasil, sobrou uma espécie.",
+      "prompt_imagem": "a living whip spider (Amblypygi) on the wall of a dark humid rock crevice, flat dark brown body, two spiny grabbing arms, six walking legs spread wide, two extremely long thin whip-like front legs, close view",
+      "acervo": "Phrynichidae",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Apesar do nome, não são aranhas de verdade: não têm veneno e são inofensivas.",
+      "prompt_imagem": "top view of a whip spider resting on a flat mossy stone: very flat wide dark brown body, short spiny grabbing arms folded in, six bent legs spread wide, two extremely long hair-thin whip-like front legs curving out across the moss, soft green light, in an empty wild fern forest",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Já naquela época, elas tateavam o escuro com patas de chicote.",
+      "prompt_imagem": "low close side view of a whip spider at the dark entrance of a narrow rock crevice in an ancient fern forest at dusk, flat dark brown body, one extremely long hair-thin whip-like front leg reaching forward to touch a fern leaf, spiny grabbing arms folded in front of the head, only ferns and dry trees behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário dos insetos gigantes está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "a whip spider filling the frame on a fallen conifer log at sunrise, seen from the front at ground level: flat wide dark brown body, two spiny grabbing arms open wide, two extremely long hair-thin whip-like front legs stretched out to both sides, warm golden light, in an empty wild fern forest, only ferns and dry trees behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Duas espécies novas de amblipígios (as \"aranhas-chicote\"), Maara jaquelineae e Maara armata, foram descritas a partir de fósseis de cerca de 115 milhões de anos (Cretáceo Inferior, andar Aptiano) da Formação Crato, na Chapada do Araripe, Ceará. Os fósseis medem de 16 a 20 mm. As placas da parte de baixo do corpo indicaram a família Phrynichidae — são os primeiros fósseis conhecidos dessa família — e o número e a disposição dos espinhos dos pedipalpos (os braços de captura) separaram as duas espécies. O nome Maara vem de uma figura da mitologia Kariri; jaquelineae homenageia a cientista baiana Jaqueline Góes de Jesus. Hoje os frinicídeos vivem sobretudo na África e na Ásia; no Brasil há uma única espécie viva, Trichodamon princeps. Amblipígios não são aranhas verdadeiras, não têm veneno e são inofensivos ao ser humano. Estudo: Alberto et al., Papers in Palaeontology (2026), doi 10.1002/spp2.70140 — UFC, Fiocruz e Universidade de Oklahoma, entre outras.\n\nVocê já tinha visto uma aranha-chicote? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#préhistória",
+    "#ceará",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Jornal de Brasília (09/12/2026) — Maara jaquelineae e M. armata, ~115 milhões de anos, Formação Crato/Chapada do Araripe; 16–20 mm; espinhos dos pedipalpos separaram as espécies; registro fóssil mais antigo de Phrynichidae; Trichodamon princeps, única espécie viva no Brasil, demais na África e Ásia; sem veneno; UFC, Univ. de Oklahoma, Fiocruz; Maara = mitologia Kariri: https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/fosseis-mais-antigos-de-aranhas-chicote-sao-achados-no-ceara/",
+    "OpiniãoCE (10/12/2026) — família sem representantes fósseis até agora; homenagem a Jaqueline Góes de Jesus; primeiro par de pernas longo e fino, usado como órgão sensorial; não são aranhas verdadeiras, sem veneno: https://www.opiniaoce.com.br/opiniao-tech-2/2026/12/10/duas-novas-especies-de-aranhas-pre-historicas-sao-identificadas-em-fosseis-do-ceara/",
+    "Geology Page (07/12/2026) — Cretáceo Inferior (Aptiano), Formação Crato; placas da face inferior do corpo indicaram Phrynichidae; primeiros fósseis da família; Alberto et al., Papers in Palaeontology 12(6) e70140: https://www.geologypage.com/2026/12/cretaceous-whip-spider-fossils-crato-brazil.html",
+    "Artigo: https://onlinelibrary.wiley.com/doi/10.1002/spp2.70140"
+  ]
+}
