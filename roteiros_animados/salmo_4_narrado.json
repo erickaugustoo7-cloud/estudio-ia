@@ -1,0 +1,73 @@
+{
+  "titulo": "A oração que Davi fazia antes de dormir quando tudo desabava (Salmo 4)",
+  "gancho_tela": "A ORAÇÃO DE DAVI PARA DORMIR",
+  "referencia": "Salmos 4:1-8",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, night and dusk light, soft volumetric moonlight and starlight, peaceful and reverent, deep blue and warm gold colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Judean hills and wilderness around 1000 BC, limestone rocks, wild untouched land, nothing modern",
+  "legenda": "Salmo 4 🙏 Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\nSalmos 4:1-8 (Almeida)\nEscreva \"Amém\" e entregue a Deus hoje o que está tirando o seu sono.",
+  "hashtags": [
+    "#Salmo4",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#OraçãoDaNoite",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 4:1-8 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "Título hebraico: salmo de Davi para o cantor-mor, sobre Neguinote (instrumentos de corda)",
+    "Leitura tradicional do Salmo 4 como oração da noite que acompanha o Salmo 3 (fuga de Davi diante de Absalão, 2 Samuel 15–17) — ex.: comentários de Matthew Henry e C. H. Spurgeon"
+  ],
+  "cenas": [
+    {
+      "trecho": "Esta é a oração que Davi fazia antes de dormir, com tudo desabando. Muitos estudiosos a leem como a oração da noite depois do Salmo três, quando ele fugia do próprio filho, Absalão. Salmo quatro. Ouça com calma.",
+      "prompt_imagem": "a small campfire glowing among dark limestone rocks in the Judean wilderness at night, a vast starry sky above, embers drifting upward",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ouve-me quando eu clamo, ó Deus da minha justiça; na angústia me deste largueza; tem misericórdia de mim e ouve a minha oração.",
+      "prompt_imagem": "a narrow rocky canyon opening into a wide moonlit valley, silver moonlight spilling between the cliffs, deep blue night sky",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Filhos dos homens, até quando convertereis a minha glória em infâmia? Até quando amareis a vaidade e buscareis a mentira? Sabei, pois, que o Senhor separou para si aquele que lhe é querido; o Senhor ouvirá quando eu clamar a ele.",
+      "prompt_imagem": "dark storm clouds over bare Judean hills at dusk, a single beam of golden light breaking through onto one rocky hilltop",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Perturbai-vos e não pequeis; falai com o vosso coração sobre a vossa cama e calai-vos. Oferecei sacrifícios de justiça e confiai no Senhor.",
+      "prompt_imagem": "a folded rough wool blanket lying on the stone floor at the mouth of a quiet limestone cave, looking out at a starry night sky, soft moonlight",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Muitos dizem: Quem nos mostrará o bem? Senhor, exalta sobre nós a luz do teu rosto. Puseste alegria no meu coração, mais do que no tempo em que se multiplicaram o seu trigo e o seu vinho.",
+      "prompt_imagem": "a golden wheat field and rows of grapevines on terraced hillsides at sunset, warm rays of light across the ripe grain, gentle wind",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.",
+      "prompt_imagem": "a flock of sheep sleeping inside a low round fieldstone sheepfold on a quiet hillside under a calm starry night sky, soft moonlight",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Davi não dormiu porque o problema acabou. Dormiu porque sabia quem vigiava a noite por ele. Hoje, antes de deitar, entregue a Deus o que tira o seu sono. Se você crê, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a quiet rocky hilltop under a deep starry night sky, the first soft glow of dawn on the horizon",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "fundo_video": "imagens"
+}
