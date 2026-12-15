@@ -1,0 +1,69 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Megalodonte de Verdade",
+ "titulo_youtube": "O Megalodonte Ainda Existe? O Que os Filmes Erraram Sobre o Maior Tubarão da História | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O MEGALODONTE",
+  "*NÃO ERA ASSIM"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single enormous prehistoric shark, Otodus megalodon, with ONE head, long streamlined grey shark body, pale white belly, tall triangular dorsal fin, crescent-shaped tail fin, huge mouth with rows of large triangular serrated teeth, jaws wide open showing the teeth, swimming toward the camera on the right side of the frame in deep clear blue open ocean, sunlight rays from the surface, empty open sea, dramatic light, the left half of the frame dark blue and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Miocene and Pliocene warm open ocean, clear blue water and wild empty coasts in natural light, untouched ancient wilderness with no boats, no ships, no buildings, no houses, no towns, no power lines, no people, no text, no watermark",
+ "epoca_curta": "Miocene ocean",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O megalodonte dos filmes é um tubarão-branco gigante, vivo no fundo do mar. O de verdade era outra coisa. Neste documentário: as pedras-língua de Steno (1666), os dentes de até 18 cm e os 40 mil dentes de uma vida (Museu de História Natural de Londres), por que ele nunca viu um dinossauro nem um ser humano, o falso documentário de 2013 e a Fossa das Marianas, os filhotes gigantes e o canibalismo no útero (Shimada et al., Historical Biology, 2021), o berçário do Panamá (Pimiento et al., PLoS ONE, 2010), o sangue quente (Griffiths et al., PNAS, 2023), o zinco dos dentes e a disputa com o tubarão-branco (McCormack et al., Nature Communications, 2022) e, no fim, a nova forma do megalodonte: até 24,3 m, esguio como um tubarão-limão (Shimada et al., Palaeontologia Electronica, 2025).\n\nO que mais te surpreendeu sobre o megalodonte de verdade? Escreva nos comentários.",
+ "hashtags": [
+  "#megalodonte",
+  "#megalodon",
+  "#tubarão",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Museu de História Natural da Univ. da Califórnia (Berkeley) — Steno, 1666, tubarão de Livorno, pedras-língua: https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/fossils-and-the-birth-of-paleontology-nicholas-steno",
+  "Natural History Museum (Londres) — dentes até ~18 cm (branco ~5 cm), troca a cada 1–2 semanas, ~40.000 dentes, mandíbula 2,7 x 3,4 m e 276 dentes, mordida 108.514–182.201 N (branco 18.216 N, humano 1.317 N), dieta de golfinhos a jubartes, todos os continentes menos Antártida, ~23 a 3,6 milhões de anos, programa de 2013 com atores: https://www.nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html",
+  "Natural History Museum (Londres) — não está vivo: Challenger Deep 10.984 m, nenhum tubarão muito abaixo de 3.000 m, peixes-caracol ~8.000 m, águas quentes, datação de 1959 dos dentes do Challenger derrubada nos anos 1970: https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html",
+  "National Geographic (08/08/2013) — 'Megalodon: The Monster Shark Lives', Discovery, Semana do Tubarão, 'dramatized', aviso no fim, críticas de cientistas: https://www.nationalgeographic.com/animals/article/130807-discovery-megalodon-shark-week-great-white-sharks-animals",
+  "Florida Museum — Five facts: extinção ~2,6 Ma (estimativa antiga), estimativas de 18 m, presas e possíveis competidores (cachalotes antigos e orcas), parente vivo mais próximo em debate: https://www.floridamuseum.ufl.edu/science/five-facts-megalodon/",
+  "ScienceDaily (11/01/2021) — Shimada et al., Historical Biology: vértebra de Bruxelas, 46 anéis, ~9 m, filhote ~2 m, oofagia, ~16 cm/ano, 88–100 anos: https://www.sciencedaily.com/releases/2021/01/210110192433.htm",
+  "Florida Museum (2010) — Pimiento et al., PLoS ONE: berçário na Formação Gatun, Panamá, ~10 Ma, 400 dentes, 28 de megalodonte, quase todos jovens: https://www.floridamuseum.ufl.edu/science/megalodon-shark-nursery-discovered/",
+  "DePaul (26/06/2023) — Griffiths et al., PNAS (doi:10.1073/pnas.2218153120): corpo a ~27 °C; mako e branco 22–26,6 °C: https://www.depaul.edu/news/shimada-megalodon-june23",
+  "Max Planck (31/05/2022) — McCormack et al., Nature Communications (doi:10.1038/s41467-022-30528-9): isótopos de zinco, superpredador, O. chubutensis ancestral, sobreposição com tubarões-brancos do Plioceno da Carolina do Norte, 'additional research is needed': https://www.mpg.de/18712873/0527-evan-megalodon-extinction-150495-x",
+  "EurekAlert (09/03/2025) — Shimada + 28 autores, Palaeontologia Electronica (doi:10.26879/1502): 145 espécies vivas e 20 extintas, coluna belga ~11 m, cabeça 1,8 m, cauda 3,6 m, ~16,4 m, máximo razoável 24,3 m e ~94 t, forma de tubarão-limão, branco até ~7 m, filhotes 3,6–3,9 m, cruzeiro 2,1–3,5 km/h: https://www.eurekalert.org/news-releases/1075419",
+  "DePaul (10/03/2025) — mesmo estudo, gigantismo e corpo alongado: https://www.depaul.edu/news/megalodon-study-2025",
+  "National Geographic (03/2025) — vértebras dinamarquesas até 23 cm; crítica de Jack Cooper (Swansea): 'tentative at best': https://www.nationalgeographic.com/science/article/megalodon-shark-bigger-size-slim-fossil"
+ ],
+ "short_isca": {
+  "texto_topo": "O MEGALODONTE NÃO ERA ASSIM",
+  "titulo": "O megalodonte dos filmes nunca existiu — nem na época dos dinossauros",
+  "hashtags": [
+   "megalodonte",
+   "tubarao",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 65,
+  "o_que": "A nova forma do megalodonte: pela coluna da Bélgica e proporções de 165 espécies, corpo longo e esguio como o de um tubarão-limão, não um tubarão-branco gigante; até ~24,3 m e ~94 t (Shimada et al., Palaeontologia Electronica, 2025)"
+ }
+}
