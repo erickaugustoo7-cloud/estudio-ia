@@ -17,7 +17,7 @@
   "cenas": [
     {
       "trecho": "Estas aranhas-chicote viveram com os dinossauros. E estavam no Ceará.",
-      "prompt_imagem": "a whip spider (Amblypygi) filling the frame, a flat dark brown arachnid seen from above on the bark of an old conifer trunk: very flat wide body, two thick grabbing arms folded in front of the head and lined with long sharp spines, six bent walking legs spread wide to the sides, two extremely long hair-thin whip-like front legs stretched far out sideways, warm low light, in an empty wild fern forest, only ferns and dry trees behind it",
+      "prompt_imagem": "outdoors in the wild, seen from above on the bark of an old conifer trunk: an amblypygid (tailless whip scorpion), a smooth hairless shiny flat crab-shaped arachnid with a hard glossy reddish-brown kidney-shaped shell, two folding spiny grabbing arms like a praying mantis's arms held in front of the head, six thin smooth walking legs bent out sideways like a crab, and two extremely long thin antenna-like feeler legs as long as three bodies, warm low light, in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles, outdoors in the wild, no museum, no display cases",
       "acervo": "Amblypygi whip spider",
       "vazia": true,
       "animar": false
@@ -31,25 +31,25 @@
     },
     {
       "trecho": "Ali, um lago antigo virou pedra e guardou bichos em detalhe.",
-      "prompt_imagem": "close view of a split slab of pale cream finely layered limestone lying alone on bare grey stone, thin flat layers visible on the broken edge, a small dark flattened fossil insect pressed into the smooth surface, soft daylight",
+      "prompt_imagem": "close view of a split slab of pale cream finely layered limestone lying alone on bare grey stone, thin flat layers visible on the broken edge, a tiny dark flattened fossil imprint of a small fish and a dragonfly wing pressed into the smooth surface, soft daylight, no table, no hands",
       "vazia": false,
       "animar": false
     },
     {
       "trecho": "Cada um mede só uns dois centímetros.",
-      "prompt_imagem": "seen straight from above: a small thumbnail-sized dark brown fossil of a whip spider pressed flat into a smooth slab of pale cream limestone lying alone on bare grey stone, flat wide body, two short spiny grabbing arms folded in front, thin bent legs spread around it like a star, very small, worn, close-up",
+      "prompt_imagem": "seen straight from above: a tiny thumbnail-sized dark brown flat imprint pressed into pale cream limestone, the outline of a crab-shaped arachnid with a round kidney-shaped body, two folded spiny mantis-like grabbing arms in front, thin smooth legs bent sideways like a crab and two very long thread-thin feelers, worn, very small, close-up, lying alone on bare grey stone, no hands",
       "vazia": false,
       "animar": false
     },
     {
       "trecho": "Cientistas da UFC, da Fiocruz e dos Estados Unidos viram ali duas espécies novas.",
-      "prompt_imagem": "two small slabs of pale cream limestone lying side by side alone on bare grey stone, each with one small dark flattened fossil arachnid with a flat wide body and thin legs spread around it, seen from above, soft daylight",
+      "prompt_imagem": "two small slabs of pale cream limestone lying side by side alone on bare grey stone, each with one tiny dark flat crab-shaped arachnid imprint with a round body, folded mantis-like spiny arms and very long thread-thin feelers, seen from above, soft daylight, no table, no hands",
       "vazia": false,
       "animar": false
     },
     {
       "trecho": "Os espinhos dos braços de caça mostraram a diferença entre elas.",
-      "prompt_imagem": "extreme close-up, head-on view of a whip spider: two thick dark brown grabbing arms raised and opened wide in front of the head, each arm lined with rows of long sharp pale spines, small dark eyes on top of a flat body, very long hair-thin front legs reaching out to both sides, on dark tree bark in an empty wild fern forest",
+      "prompt_imagem": "extreme close-up, head-on view of an amblypygid (tailless whip scorpion), a smooth hairless shiny flat crab-shaped arachnid with a hard glossy reddish-brown kidney-shaped shell, two folding spiny grabbing arms like a praying mantis's arms held in front of the head, six thin smooth walking legs bent out sideways like a crab, and two extremely long thin antenna-like feeler legs as long as three bodies: the two spiny grabbing arms raised and opened wide like a praying mantis, each lined with rows of long sharp pale spines, smooth glossy shell, on dark tree bark, in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles, outdoors in the wild, no museum, no display cases",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -62,7 +62,7 @@
     },
     {
       "trecho": "E a revelação: são os primeiros fósseis já achados da família dos frinicídeos.",
-      "prompt_imagem": "a whip spider climbing up the trunk of an ancient conifer at night, seen from the side: flat dark brown body pressed against the bark, two spiny grabbing arms held ready in front of the head, two extremely long hair-thin whip-like front legs reaching far ahead, moonlight, in an empty wild fern forest, only ferns and dry trees behind it",
+      "prompt_imagem": "seen from the side at night, an amblypygid (tailless whip scorpion), a smooth hairless shiny flat crab-shaped arachnid with a hard glossy reddish-brown kidney-shaped shell, two folding spiny grabbing arms like a praying mantis's arms held in front of the head, six thin smooth walking legs bent out sideways like a crab, and two extremely long thin antenna-like feeler legs as long as three bodies, pressed flat against the bark of an ancient conifer trunk, the long feelers reaching far ahead, moonlight, in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles, outdoors in the wild, no museum, no display cases",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -76,21 +76,21 @@
     },
     {
       "trecho": "Apesar do nome, não são aranhas de verdade: não têm veneno e são inofensivas.",
-      "prompt_imagem": "top view of a whip spider resting on a flat mossy stone: very flat wide dark brown body, short spiny grabbing arms folded in, six bent legs spread wide, two extremely long hair-thin whip-like front legs curving out across the moss, soft green light, in an empty wild fern forest",
+      "prompt_imagem": "top view of an amblypygid (tailless whip scorpion), a smooth hairless shiny flat crab-shaped arachnid with a hard glossy reddish-brown kidney-shaped shell, two folding spiny grabbing arms like a praying mantis's arms held in front of the head, six thin smooth walking legs bent out sideways like a crab, and two extremely long thin antenna-like feeler legs as long as three bodies, resting on a flat mossy stone, the feelers curving out across the moss, soft green light, in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles, outdoors in the wild, no museum, no display cases",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Já naquela época, elas tateavam o escuro com patas de chicote.",
-      "prompt_imagem": "low close side view of a whip spider at the dark entrance of a narrow rock crevice in an ancient fern forest at dusk, flat dark brown body, one extremely long hair-thin whip-like front leg reaching forward to touch a fern leaf, spiny grabbing arms folded in front of the head, only ferns and dry trees behind it",
+      "prompt_imagem": "low close side view at dusk of an amblypygid (tailless whip scorpion), a smooth hairless shiny flat crab-shaped arachnid with a hard glossy reddish-brown kidney-shaped shell, two folding spiny grabbing arms like a praying mantis's arms held in front of the head, six thin smooth walking legs bent out sideways like a crab, and two extremely long thin antenna-like feeler legs as long as three bodies, at the dark entrance of a narrow rock crevice, one feeler leg reaching forward to touch a fern leaf, in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles, outdoors in the wild, no museum, no display cases",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "O documentário dos insetos gigantes está no canal. Se inscreva: todo dia um segredo da pré-história.",
-      "prompt_imagem": "a whip spider filling the frame on a fallen conifer log at sunrise, seen from the front at ground level: flat wide dark brown body, two spiny grabbing arms open wide, two extremely long hair-thin whip-like front legs stretched out to both sides, warm golden light, in an empty wild fern forest, only ferns and dry trees behind it",
+      "prompt_imagem": "seen from the front at ground level on a fallen conifer log at sunrise: an amblypygid (tailless whip scorpion), a smooth hairless shiny flat crab-shaped arachnid with a hard glossy reddish-brown kidney-shaped shell, two folding spiny grabbing arms like a praying mantis's arms held in front of the head, six thin smooth walking legs bent out sideways like a crab, and two extremely long thin antenna-like feeler legs as long as three bodies, grabbing arms open wide, feelers stretched out to both sides, warm golden light, in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles, outdoors in the wild, no museum, no display cases",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
