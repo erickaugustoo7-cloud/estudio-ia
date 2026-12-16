@@ -118,6 +118,11 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     tempo, caiu no Pollinations (39 de 78 cenas repetidas, vetado). Depois da virada (00h UTC): dispare o roteiro mais
     importante (doc. longo / estudo) sozinho, espere terminar, e só então o próximo. Com 3 ou mais produções vetadas
     no dia por falta de gerador, pare os redisparos e anote em `pautas/redisparar.txt`.
+34. **Nunca peça animal ASSADO, cozido ou servido; mostre o bicho VIVO e inteiro (16/12).** No #522 ("Jesus na cruz:
+    por que não quebraram as pernas dele?") o "whole roasted lamb" virou um frango/peru assado na cena "não quebrem
+    osso algum do cordeiro" — a ponte do vídeo. O gerador transforma qualquer carne assada em ave. Para cordeiro
+    pascal, sacrifício ou banquete, peça o cordeiro vivo ("a living young white lamb ... its four thin legs clearly
+    visible") ao lado do fogo, do pão ázimo e das ervas; o "assado" fica só na narração.
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:

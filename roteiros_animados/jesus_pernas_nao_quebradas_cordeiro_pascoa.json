@@ -61,8 +61,8 @@
     },
     {
       "trecho": "E uma ordem estranha: não quebrem osso algum do cordeiro.",
-      "prompt_imagem": "a whole roasted lamb lying intact on a flat grey stone beside round flat unleavened bread and green bitter herbs, glowing embers of a small fire beside it, a dark mud-brick wall behind",
-      "prompt_movimento": "the embers glow and thin smoke curls upward, the firelight flickers on the stone, very slow camera orbit",
+      "prompt_imagem": "a living young pure white lamb with small ears and a woolly face standing on straw beside a low fire of glowing embers inside a mud-brick courtyard at night, its four thin straight legs clearly visible, round flat unleavened bread and green bitter herbs on a flat stone next to it",
+      "prompt_movimento": "the embers glow and thin smoke curls upward, the firelight flickers on the white wool, the lamb stands still, very slow camera orbit",
       "vazia": true,
       "sem_banco": true
     },
