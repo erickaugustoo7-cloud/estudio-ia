@@ -1,0 +1,23 @@
+name: SEO do canal (palavras-chave e tags de referência)
+on:
+  workflow_dispatch:
+    inputs:
+      token: {default: YT_REFRESH_TOKEN}
+      buscas: {default: ""}
+      palavras: {default: ""}
+      aplicar: {default: "0"}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python ferramentas/seo_canal.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CURIOSO: ${{ secrets.YT_REFRESH_TOKEN_CURIOSO }}
+          TOKEN_ENV: ${{ inputs.token }}
+          BUSCAS: ${{ inputs.buscas }}
+          PALAVRAS: ${{ inputs.palavras }}
+          APLICAR: ${{ inputs.aplicar }}
