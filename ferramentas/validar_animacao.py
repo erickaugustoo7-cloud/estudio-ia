@@ -83,6 +83,14 @@ elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_L
                      "neste vídeo", "no vídeo de hoje"):
             if ruim in abertura0:
                 erros.append(f"gancho: abertura genérica proibida ('{ruim}') — comece pelo fato/dor específico do título")
+        # 16/12: a maior queda de retenção de 35 longos fica em 0:13–0:47, na frase de ANÚNCIO. Promessa só em meia frase.
+        for i_c, c in enumerate(cenas[:5]):
+            for fr in _re.split(r"(?<=[.!?…])\s+", c["trecho"].strip()):
+                f0 = fr.lower().lstrip("\"'“ ")
+                if f0.startswith(("no fim deste", "no fim desta", "no final deste", "no final desta", "neste documentário",
+                                  "nesta oração", "neste vídeo", "hoje nós vamos", "hoje vamos", "antes de começar")):
+                    erros.append(f"cena {i_c}: frase de anúncio no começo ('{fr[:50]}…') — é onde o público abandona "
+                                 "(REGRAS_FIXAS, primeiros 45 s). Cole a promessa num fato, em meia frase.")
         if any("inscrev" in c["trecho"].lower() for c in cenas[:5]):
             erros.append("inscrição cedo demais: o convite vem DEPOIS da 1ª entrega (entre a cena 6 e a 25), não no gancho")
         if not any("inscrev" in c["trecho"].lower() for c in cenas[5:26]):
