@@ -89,3 +89,6 @@ secret_token_instagram: IG_TOKEN_BIBLICO   # reserva (chave antiga só do Instag
 # Estilo próprio treinado no Civision (25/11) — usado nas imagens do ModelScope (capas e reserva)
 lora_modelscope: EricIA/mensageiro-estilo
 lora_gatilho: mensageiro_fe
+
+# tags padrão de todo upload no YouTube (16/12, pesquisa nos vídeos mais vistos do nicho); as do vídeo vêm antes
+tags_fixas: ["oração para dormir", "oração da noite", "salmos", "oração poderosa", "palavra de Deus", "fé", "Bíblia"]

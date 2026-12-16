@@ -114,7 +114,10 @@ def main():
     if titulo:
         log("publicar", f"título: {titulo}")
     res = publicador.publicar(canal, video, dados["texto_post"], fb_video_id=fb_ant,
-                              titulo=titulo, tags=roteiro.get("hashtags"))
+                              titulo=titulo,
+                              # 16/12: tags padrão do canal (5–7, nicho) + as específicas do vídeo, sem repetir
+                              tags=list(dict.fromkeys([t.lstrip("#") for t in (roteiro.get("hashtags") or [])]
+                                                      + canal.get("tags_fixas", []))))
 
     linhas = ["## 📤 Resultado da publicação"]
     sucesso = True

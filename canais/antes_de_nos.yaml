@@ -44,3 +44,6 @@ legenda_isca: "{titulo}. O documentário completo está no vídeo relacionado. I
 # Estilo próprio treinado no Civision (25/11) — usado nas imagens do ModelScope (cenas dos docs e capas)
 lora_modelscope: EricIA/antes-de-nos-estilo
 lora_gatilho: antesdenos_doc
+
+# tags padrão de todo upload no YouTube (16/12, pesquisa nos vídeos mais vistos do nicho); as do vídeo vêm antes
+tags_fixas: ["dinossauros", "pré-história", "animais pré-históricos", "paleontologia", "documentário", "fósseis", "curiosidades"]
