@@ -60,7 +60,7 @@ Estrutura de TODO vídeo longo (oração, estudo, filme):
 | Tempo | Parte | Regra |
 |---|---|---|
 | 0:00–0:08 | **Gancho** | 1ª frase com o tema do TÍTULO, máx. 12 palavras, fato ou dor específica. Proibido: "Se você está assistindo isso agora", "Olá", "Bem-vindo", nome do canal, "neste vídeo". |
-| 0:08–0:30 | **Promessa** | Confirma o título, nomeia a dor de quem assiste e PROMETE uma revelação para o final ("No final desta oração eu vou te mostrar…"). |
+| 0:08–0:30 | **Promessa** | **Mudou em 16/12, pelos dados de retenção de 35 vídeos:** a maior perda de TODOS os longos acontece entre 0:13 e 0:47, exatamente na frase de anúncio ("No fim desta oração eu vou te mostrar…", "Neste documentário nós vamos…"), em que se perdem 10–28 pontos em ~7 s. Agora a promessa vira MEIA frase, presa a um fato ou imagem concreta, e nunca uma frase sozinha de anúncio. Ex.: "José já tinha decidido ir embora. E o que fez ele ficar é o que eu quero te mostrar hoje." Proibido abrir frase com "No fim/final deste(a)…", "Neste vídeo/documentário/oração vamos…" ou "Antes de começar". Até 0:30 só entram dor concreta + história. Orientações de relaxamento ("ajeite o travesseiro, respire") só depois de 1:30. |
 | 0:30–2:30 | **História / 1ª entrega** | Cena, tensão e um detalhe pouco conhecido. |
 | ~2:00–4:00 | **Inscrição curta** | Uma frase, DEPOIS da 1ª entrega (cena 6–25). Nunca no gancho. |
 | meio | **Oração em blocos** | 4–5 blocos, uma dor cada; **cada bloco termina com um re-gancho** ("tem uma palavra neste salmo que quase ninguém percebe… já vamos chegar nela"), a cada 60–90 s de fala. |
