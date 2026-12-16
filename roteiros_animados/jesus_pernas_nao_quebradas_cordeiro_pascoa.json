@@ -1,0 +1,116 @@
+{
+  "titulo": "Jesus na cruz: por que não quebraram as pernas dele?",
+  "gancho_tela": "Jesus na cruz: nenhum osso quebrado",
+  "referencia": "Êxodo 12:46; João 19:33-36",
+  "duracao_max": 90,
+  "volume_musica": 0.14,
+  "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+  "epoca_imagem": "ancient Egypt in the time of Moses, the flat green Nile delta land of Goshen with date palms, one-story mud-brick houses with flat mud roofs, wood, linen, clay and stone only, nothing modern",
+  "cenas": [
+    {
+      "trecho": "Os soldados quebraram as pernas dos dois crucificados. As de Jesus, não.",
+      "prompt_imagem": "a heavy iron mallet lying alone on bare grey rocks in the foreground, three rough wooden crosses tiny far away on top of a bare rocky hill under a black storm sky, one beam of light breaking through the clouds onto the middle cross",
+      "prompt_movimento": "storm clouds roll slowly, the beam of light trembles on the middle cross, dust blows across the rocks, slow camera push in toward the hill",
+      "vazia": false,
+      "sem_banco": true,
+      "epoca_imagem": "Judea in the first century, bare rocky limestone hills with thorn bushes, a rough stone city wall far away, wood, wool, linen, iron and stone only, nothing modern"
+    },
+    {
+      "trecho": "O motivo foi escrito mais de mil anos antes, numa noite no Egito.",
+      "prompt_imagem": "a handful of one-story mud-brick houses with flat mud roofs among tall date palms beside the wide Nile river at dusk, seen from a low hill nearby, the first stars over a deep blue sky",
+      "prompt_movimento": "palm leaves sway in the evening wind, the river shimmers, stars slowly appear, slow aerial camera gliding forward",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Deus ia ferir o Egito com a última praga: a morte dos primogênitos.",
+      "prompt_imagem": "huge dark storm clouds swirling low over the wide Nile river at night, tall date palms bending in the wind on the banks, a cold pale light glowing inside the clouds",
+      "prompt_movimento": "the clouds swirl slowly, the palms bend in the wind, pale light pulses inside the clouds, slow camera pulling back",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Cada casa separou um cordeiro: macho, de um ano, sem defeito.",
+      "prompt_imagem": "a single young pure white lamb standing alone on straw in a small enclosed mud-brick courtyard at sunset, warm golden light falling over the low wall",
+      "prompt_movimento": "the lamb's white wool stirs softly in the breeze, straw dust floats in the golden light, very slow camera push in",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Ao pôr do sol, molharam um ramo de hissopo no sangue.",
+      "prompt_imagem": "a round clay basin filled with dark red blood standing alone on a stone doorstep, a small bundle of green hyssop sprigs lying across its rim, low red sunset light",
+      "prompt_movimento": "the surface of the blood ripples slightly, the sunset light slowly fades, very slow camera push in toward the basin",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Passaram nas laterais e na viga de cima das portas.",
+      "prompt_imagem": "the wooden doorframe of a one-story mud-brick house at dusk, the top beam and both side posts streaked with dark red blood, the plank door closed, warm firelight glowing through the cracks",
+      "prompt_movimento": "firelight flickers through the cracks of the door, dusk light dims, slow camera tilting up from the side post to the top beam",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Deus disse: quando eu vir o sangue, passarei adiante.",
+      "prompt_imagem": "a narrow dirt lane between one-story mud-brick houses at night seen from high above, every wooden doorframe marked with dark red streaks, a soft mist of pale light drifting over the flat roofs under a full moon",
+      "prompt_movimento": "the pale mist of light drifts slowly along the lane over the roofs, moonlight shimmers, slow aerial camera gliding forward",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "E uma ordem estranha: não quebrem osso algum do cordeiro.",
+      "prompt_imagem": "a whole roasted lamb lying intact on a flat grey stone beside round flat unleavened bread and green bitter herbs, glowing embers of a small fire beside it, a dark mud-brick wall behind",
+      "prompt_movimento": "the embers glow and thin smoke curls upward, the firelight flickers on the stone, very slow camera orbit",
+      "vazia": true,
+      "sem_banco": true
+    },
+    {
+      "trecho": "Séculos depois, João Batista apontou Jesus: eis o Cordeiro de Deus.",
+      "prompt_imagem": "the Jordan river winding through the bare Judean wilderness, tall reeds on the banks, one tiny distant figure in a white robe walking along the bank far away in the distance, golden god rays from the clouds",
+      "prompt_movimento": "the river flows slowly, the reeds sway, golden rays move across the water, slow aerial camera rising",
+      "vazia": false,
+      "sem_banco": true,
+      "epoca_imagem": "Judea in the first century, the Jordan valley with bare rocky hills, reeds and tamarisk bushes, wood, wool, linen and stone only, nothing modern"
+    },
+    {
+      "trecho": "Era a Preparação da Páscoa. Na cruz, ergueram vinagre num hissopo, como no Egito.",
+      "prompt_imagem": "a sponge on the tip of a long thin hyssop stalk held up high against a black storm sky, the rough top of a dark wooden beam at the edge of the frame, seen from below",
+      "prompt_movimento": "storm clouds race slowly across the sky, the thin stalk sways slightly in the wind, slow camera tilting up",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Judea in the first century, bare rocky limestone hill under a storm sky, wood, wool, linen and stone only, nothing modern"
+    },
+    {
+      "trecho": "Jesus já estava morto. Não quebraram suas pernas. João dezenove: nenhum dos seus ossos será quebrado.",
+      "prompt_imagem": "the base of a single rough wooden cross planted in bare rocky ground on a hilltop, the heavy iron mallet lying unused on the rocks beside it, one shaft of light falling through dark clouds",
+      "prompt_movimento": "the shaft of light slowly widens over the rocks, dust floats in the light, very slow camera push in",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Judea in the first century, bare rocky limestone hill with thorn bushes, wood, iron and stone only, nothing modern"
+    },
+    {
+      "trecho": "Nenhum osso quebrado: Jesus era o cordeiro da Páscoa. Siga o Mensageiro de Fé.",
+      "prompt_imagem": "a single young pure white lamb standing alone on a bare rocky hilltop at dawn, three empty rough wooden crosses far away behind it on the next hill, warm golden god rays breaking through the clouds",
+      "prompt_movimento": "golden light spreads slowly over the hill, the wool of the lamb moves in the breeze, slow aerial camera pulling back and rising",
+      "vazia": true,
+      "sem_banco": true,
+      "epoca_imagem": "Judea in the first century, bare rocky limestone hills with olive and thorn bushes, wood, wool and stone only, nothing modern"
+    }
+  ],
+  "legenda": "Jesus, Cordeiro de Deus, obrigado pelo teu sangue 🙏🩸\nÊxodo 12:46 · João 19:33-36\nComente Amém e envie para alguém que precisa conhecer essa história 🙏",
+  "hashtags": [
+    "#Jesus",
+    "#Páscoa",
+    "#CordeiroDeDeus",
+    "#Bíblia",
+    "#Êxodo"
+  ],
+  "fontes": [
+    "Êxodo 12:3, 5-8, 11-13, 22, 46 NVI (bibliaonline.com.br/kjv+nvi/ex/12): 'macho de um ano, sem defeito' ... 'peguem um pouco do sangue e passem nas laterais e nas vigas superiores das portas' ... 'quando eu vir o sangue, passarei adiante' ... 'Peguem um feixe de hissopo e o molhem no sangue' ... 'nem quebrem osso algum dela'",
+    "Êxodo 12:12, 29 — a última praga: a morte dos primogênitos do Egito",
+    "João 1:29 NVI — 'Vejam! É o Cordeiro de Deus, que tira o pecado do mundo!'",
+    "João 19:14, 29, 31-33, 36 NVI (bible.com/bible/129/JHN.19.NVI): 'Era o Dia da Preparação na semana da Páscoa' ... 'colocaram a esponja na ponta de um caniço de hissopo' ... 'quebraram as pernas do primeiro homem que fora crucificado com Jesus e, em seguida, as do outro' ... 'constatando que ele já estava morto, não lhe quebraram as pernas' ... 'Nenhum dos seus ossos será quebrado' (nota da NVI: Êx 12.46)"
+  ]
+}
