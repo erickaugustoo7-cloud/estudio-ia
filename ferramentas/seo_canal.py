@@ -30,8 +30,11 @@ print("\nCANAIS QUE MAIS APARECEM:", canais.most_common(12))
 print("\nTAGS MAIS USADAS PELOS VÍDEOS MAIS VISTOS:")
 for t, n in cont.most_common(60):
     print(f"  {n:>3}  {t}")
-if os.getenv("APLICAR") == "1" and os.getenv("PALAVRAS"):
-    bs.setdefault("channel", {})["keywords"] = os.environ["PALAVRAS"][:500]
+if os.getenv("APLICAR") == "1" and (os.getenv("PALAVRAS") or os.getenv("DESCRICAO")):
+    if os.getenv("PALAVRAS"):
+        bs.setdefault("channel", {})["keywords"] = os.environ["PALAVRAS"][:500]
+    if os.getenv("DESCRICAO"):
+        bs.setdefault("channel", {})["description"] = os.environ["DESCRICAO"].replace("\\n", "\n")[:1000]
     r = requests.put(f"{API}/channels", headers=H, params={"part": "brandingSettings"},
                      json={"id": c["id"], "brandingSettings": {"channel": bs["channel"]}})
     print("\nAPLICAR palavras-chave:", r.status_code, r.text[:300] if not r.ok else "ok")
