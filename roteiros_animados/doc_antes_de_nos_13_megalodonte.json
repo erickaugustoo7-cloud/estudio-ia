@@ -81,9 +81,10 @@
   },
   {
    "trecho": "Neste documentário, vamos colocar cada uma dessas ideias à prova com o que os fósseis realmente dizem. E, no final, eu vou te contar a descoberta de dois mil e vinte e cinco que mudou a forma do megalodonte.",
-   "prompt_imagem": "murky deep blue water, the dim silhouette of one enormous shark far below in the darkness, rays of light fading into the deep",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, deep ocean underwater dark blue, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deep ocean underwater dark blue"
   },
   {
    "trecho": "Ela começou com uma coluna de vértebras guardada num museu da Bélgica, e mostra que o maior tubarão que já existiu talvez nem se parecesse com um tubarão-branco.",
@@ -94,9 +95,10 @@
   },
   {
    "trecho": "Mas antes, vamos voltar ao começo de tudo. A uma época em que ninguém sabia que esse animal tinha existido.",
-   "prompt_imagem": "one single enormous prehistoric shark, Otodus megalodon, with ONE head, filling the frame, long streamlined grey shark body, pale white belly, tall triangular dorsal fin, crescent-shaped tail fin, huge mouth with rows of large triangular serrated teeth, swimming slowly past the camera seen from the side, in clear blue open ocean, sunlight rays from the surface, empty open sea",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, megalodon jaws, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon jaws"
   },
   {
    "trecho": "Durante séculos, pessoas encontraram pedras estranhas no chão, longe do mar. Eram triangulares, lisas, com as bordas serrilhadas. Elas eram conhecidas desde a Antiguidade como pedras-língua.",
@@ -120,21 +122,24 @@
   },
   {
    "trecho": "A conclusão dele foi revolucionária para a época. As pedras-língua tinham vindo da boca de tubarões que um dia estiveram vivos. Essa ideia ajudou a fundar a ciência dos fósseis.",
-   "prompt_imagem": "one single large grey shark lying alone on wet dark sand of an empty beach at dawn, mouth open showing rows of teeth, outdoors, no buildings",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, shark swimming underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "shark swimming underwater"
   },
   {
    "trecho": "E, entre os dentes fósseis de tubarão mais famosos do mundo, estão justamente os do megalodonte. O nome científico de hoje é Otodus megalodon. Megalodonte quer dizer, simplesmente, dente grande.",
-   "prompt_imagem": "close-up of the open mouth of a large shark showing several rows of triangular serrated teeth, detailed, natural light",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, shark jaw teeth, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "shark jaw teeth"
   },
   {
    "trecho": "Se você está gostando de ver os mitos sendo colocados à prova, inscreva-se no Antes de Nós e ative o sininho. Toda semana tem documentário novo sobre o mundo antes de nós.",
-   "prompt_imagem": "a huge triangular grey fossil shark tooth with serrated edges, as big as a palm, lying alone on bare grey stone, close-up, no table",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, Otodus megalodon tooth, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Otodus megalodon tooth"
   },
   {
    "trecho": "E o nome faz sentido, porque quase tudo o que sabemos sobre ele vem dos dentes. O esqueleto dos tubarões não é feito de osso, e sim de cartilagem.",
@@ -145,9 +150,10 @@
   },
   {
    "trecho": "E a cartilagem se desfaz com facilidade depois da morte. Por isso, não existe nenhum esqueleto completo de megalodonte em museu nenhum do mundo. O que existe são dentes, muitos dentes, e algumas vértebras.",
-   "prompt_imagem": "rows of large triangular serrated fossil shark teeth scattered on a pale sandy sea floor in shallow clear water, sunlight ripples",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, fossil shark teeth, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil shark teeth"
   },
   {
    "trecho": "Segundo o Museu de História Natural de Londres, os maiores dentes de megalodonte chegam a quase dezoito centímetros. Um dente de tubarão-branco tem uns cinco. E por que há tantos?",
@@ -171,15 +177,17 @@
   },
   {
    "trecho": "E esses dentes aparecem em quase todo o planeta. Foram encontrados em todos os continentes, menos na Antártida.",
-   "prompt_imagem": "hundreds of dark fossil shark teeth of many sizes lying on a gravel riverbank, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, fossil shark teeth collection, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil shark teeth collection"
   },
   {
    "trecho": "Agora, o primeiro mito. O megalodonte viveu na época dos dinossauros? Não. Os dinossauros gigantes desapareceram há cerca de sessenta e seis milhões de anos, depois do impacto do asteroide.",
-   "prompt_imagem": "a vast warm prehistoric ocean seen from just above the surface at sunset, gentle waves, empty horizon",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, ocean sunset waves, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean sunset waves"
   },
   {
    "trecho": "Os fósseis mais antigos de megalodonte têm cerca de vinte e três milhões de anos. Ou seja, quando ele surgiu, o último tiranossauro já estava morto havia mais de quarenta milhões de anos.",
@@ -189,21 +197,24 @@
   },
   {
    "trecho": "Ele também nunca encontrou um ser humano. O megalodonte desapareceu há cerca de três milhões e seiscentos mil anos, segundo o Museu de História Natural de Londres.",
-   "prompt_imagem": "a pod of three small prehistoric baleen whales swimming together in clear blue ocean, sunlight rays from the surface",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, humpback whale underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "humpback whale underwater"
   },
   {
    "trecho": "Estimativas mais antigas falavam em dois milhões e seiscentos mil. De um jeito ou de outro, foi muito antes de existir qualquer pessoa da nossa espécie.",
-   "prompt_imagem": "a group of three dolphins swimming fast in clear blue ocean, sunlight rays from the surface",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, dolphins swimming underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dolphins swimming underwater"
   },
   {
    "trecho": "O mundo do megalodonte era o dos mares quentes do Mioceno e do Plioceno. Mares cheios de baleias, golfinhos, focas e tartarugas marinhas. Ele também não surgiu do nada.",
-   "prompt_imagem": "one large green sea turtle swimming in clear blue ocean over a coral reef, sunlight rays",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, sea turtle swimming underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sea turtle swimming underwater"
   },
   {
    "trecho": "Antes dele existiu um parente direto, o Otodus chubutensis, um tubarão de dentes grandes do começo do Mioceno. Os dois faziam parte de uma linhagem de tubarões de dentes enormes que foi ficando cada vez maior ao longo de milhões de anos.",
@@ -240,15 +251,17 @@
   },
   {
    "trecho": "No século dezenove, o navio britânico Challenger explorou os oceanos e recolheu dentes de megalodonte no fundo do mar. Em mil novecentos e cinquenta e nove, um estudo sugeriu que alguns desses dentes teriam só dezenas de milhares de anos.",
-   "prompt_imagem": "one large triangular grey fossil shark tooth with serrated edges half buried in pale sand on an empty beach at low tide, close-up, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, Carcharodon megalodon tooth, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Carcharodon megalodon tooth"
   },
   {
    "trecho": "Se fosse verdade, o megalodonte teria sobrevivido até quase os nossos dias. Mas, segundo o Museu de História Natural de Londres, essa datação foi derrubada nos anos setenta.",
-   "prompt_imagem": "pitch-black deep ocean water above a flat grey muddy sea floor, faint blue light, completely empty",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, deep sea dark water, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deep sea dark water"
   },
   {
    "trecho": "Os dentes eram muito mais antigos. Mesmo assim, o oceano profundo não poderia esconder um megalodonte? O ponto mais fundo dos oceanos fica na Fossa das Marianas, a quase onze mil metros de profundidade.",
@@ -258,9 +271,10 @@
   },
   {
    "trecho": "Só que lá embaixo quase não existe comida. Segundo o Museu de História Natural de Londres, nenhum tubarão vive muito abaixo de três mil metros. Os peixes que chegam mais fundo, por volta de oito mil metros, são pequenos peixes-caracol, pálidos e moles.",
-   "prompt_imagem": "warm sunlit shallow turquoise sea over white sand, clear water, empty",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, tropical shallow turquoise sea, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "tropical shallow turquoise sea"
   },
   {
    "trecho": "E tem mais. Os dentes de megalodonte aparecem em rochas formadas em águas quentes. Era um animal de mares quentes, e não do frio escuro das profundezas.",
@@ -270,9 +284,10 @@
   },
   {
    "trecho": "Um tubarão desse tamanho precisaria comer muito. E deixaria rastros. Marcas de mordida em baleias, carcaças, e, principalmente, dentes novos, frescos, sem fossilizar. Nada disso jamais apareceu. Os dentes mais recentes de megalodonte têm milhões de anos.",
-   "prompt_imagem": "murky deep blue water, the dim silhouette of one enormous shark far below in the darkness, rays of light fading into the deep",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, deep blue sea, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deep blue sea"
   },
   {
    "trecho": "Terceiro mito. O tamanho. Como não existe esqueleto completo, todo número sobre o tamanho do megalodonte é uma estimativa. E as estimativas sempre partiram de uma comparação.",
@@ -289,9 +304,10 @@
   },
   {
    "trecho": "Até hoje, muitos museus ainda citam esses números. O problema é que nem se sabe com certeza qual é o parente vivo mais próximo do megalodonte.",
-   "prompt_imagem": "one single gigantic filter-feeding shark, Rhincodon typus, broad flat wide head, wide straight mouth at the front of the head, dark grey skin covered in small white spots, tall shark dorsal fin, swimming in clear blue ocean, sunlight rays",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, whale shark, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "whale shark"
   },
   {
    "trecho": "Por muito tempo ele foi colocado no mesmo gênero do tubarão-branco. Hoje, essa ligação é discutida. Para comparar, o maior peixe vivo de hoje, o tubarão-baleia, chega a uns dezoito metros e oitenta.",
@@ -302,15 +318,17 @@
   },
   {
    "trecho": "Mas existe uma pista melhor do que os dentes. Uma coluna de vértebras, encontrada na Bélgica e guardada no Instituto Real Belga de Ciências Naturais, em Bruxelas.",
-   "prompt_imagem": "a long row of large round fossil shark vertebrae, disc-shaped, laid out in a line on bare grey stone, no table",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, megalodon vertebrae, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon vertebrae"
   },
   {
    "trecho": "Ela tem cerca de onze metros só de tronco. E a maior vértebra mede uns quinze centímetros e meio de diâmetro. Na Dinamarca também foram encontradas vértebras de megalodonte.",
-   "prompt_imagem": "one round disc-shaped fossil shark vertebra lying alone on bare grey stone, concentric rings on its surface",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, shark vertebra fossil, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "shark vertebra fossil"
   },
   {
    "trecho": "Algumas chegam a vinte e três centímetros. Ou seja, havia animais ainda maiores que o da Bélgica. Guarde essa coluna da Bélgica. Ela vai voltar no final, porque foi ela que mudou a forma do megalodonte.",
@@ -320,9 +338,10 @@
   },
   {
    "trecho": "Antes disso, a mesma coluna contou outra história. A da infância do megalodonte. Em janeiro de dois mil e vinte e um, uma equipe liderada pelo paleontólogo Kenshu Shimada, da Universidade DePaul, nos Estados Unidos, publicou um estudo na revista Historical Biology.",
-   "prompt_imagem": "one round disc-shaped fossil shark vertebra lying alone on bare grey stone, clear concentric growth rings like the rings of a tree trunk, close-up",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, fossil shark vertebrae, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil shark vertebrae"
   },
   {
    "trecho": "Eles examinaram as vértebras da Bélgica com tomografia. E encontraram anéis de crescimento, parecidos com os anéis de um tronco de árvore. Eram quarenta e seis anéis, interpretados como anuais.",
@@ -339,21 +358,24 @@
   },
   {
    "trecho": "E que a espécie podia viver pelo menos oitenta e oito a cem anos. E o mais surpreendente: os filhotes já nasciam enormes. Naquele estudo, com cerca de dois metros.",
-   "prompt_imagem": "three young grey sharks swimming in single file in a warm shallow lagoon over sandy bottom, seen from the side, clear water",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, blacktip reef shark, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "blacktip reef shark"
   },
   {
    "trecho": "Na revisão de dois mil e vinte e cinco, a estimativa subiu para uns três metros e meio. Como um filhote fica tão grande dentro da mãe?",
-   "prompt_imagem": "a calm warm shallow tropical sea with mangrove roots and clear water over sand, sunlight, untouched coastline",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, mangrove underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "mangrove underwater"
   },
   {
    "trecho": "Os autores sugerem um comportamento que existe em tubarões de hoje. Os embriões se alimentavam dos ovos que não chegavam a se desenvolver, ainda dentro do útero.",
-   "prompt_imagem": "one large triangular grey fossil shark tooth with serrated edges half buried in pale sand on an empty beach at low tide, close-up, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, megalodon teeth, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon teeth"
   },
   {
    "trecho": "Os cientistas chamam isso de oofagia. Uma forma de canibalismo antes mesmo de nascer. Depois de nascer, os filhotes precisavam de um lugar seguro. Em dois mil e dez, uma equipe liderada pela paleontóloga Catalina Pimiento, do Museu de História Natural da Flórida, descreveu um desses lugares, na revista PLoS ONE.",
@@ -363,15 +385,17 @@
   },
   {
    "trecho": "Fica no Panamá, na Formação Gatun, um antigo mar raso de uns dez milhões de anos. Entre quatrocentos dentes de tubarão recolhidos ali, vinte e oito eram de megalodonte, quase todos de animais jovens.",
-   "prompt_imagem": "small fossil shark teeth scattered on pale sand and shells on an empty tropical beach, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, fossil shark teeth Panama, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil shark teeth Panama"
   },
   {
    "trecho": "Era um berçário. Águas rasas e quentes, cheias de comida, onde os jovens cresciam longe dos adultos.",
-   "prompt_imagem": "one round disc-shaped fossil shark vertebra lying alone on bare grey stone, clear concentric growth rings like the rings of a tree trunk, close-up",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, shallow tropical lagoon, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "shallow tropical lagoon"
   },
   {
    "trecho": "Agora, um segredo que ninguém via nos filmes. O megalodonte era um tubarão de corpo quente. Em junho de dois mil e vinte e três, uma equipe liderada pelo geoquímico Michael Griffiths, da Universidade William Paterson, publicou um estudo na revista PNAS.",
@@ -381,21 +405,24 @@
   },
   {
    "trecho": "Eles analisaram a química dos dentes fossilizados. Certos tipos de átomos se arranjam de um jeito diferente conforme a temperatura do corpo em que o dente se formou.",
-   "prompt_imagem": "one large triangular grey fossil shark tooth with serrated edges half buried in pale sand on an empty beach at low tide, close-up, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, megalodon tooth fossil, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon tooth fossil"
   },
   {
    "trecho": "O resultado: a temperatura média do corpo do megalodonte era de cerca de vinte e sete graus. Alguns tubarões de hoje, como o tubarão-mako e o tubarão-branco, também conseguem manter partes do corpo mais quentes que a água ao redor.",
-   "prompt_imagem": "one single mako shark, slim metallic blue body, pointed snout, swimming fast in clear blue ocean, sunlight rays",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, shark swimming blue ocean, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "shark swimming blue ocean"
   },
   {
    "trecho": "Um corpo quente ajuda a nadar com força e a caçar em águas mais frias. Mas tem um preço alto. Um animal assim precisa comer muito, o tempo todo. E isso vai ser importante para entender por que ele desapareceu.",
-   "prompt_imagem": "one single great white shark, torpedo-shaped grey body, white belly, swimming in clear blue-green ocean, sunlight rays",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, great white shark, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "great white shark"
   },
   {
    "trecho": "O que comia um tubarão desse tamanho? Segundo o Museu de História Natural de Londres, o cardápio ia de golfinhos a baleias jubarte, além de peixes grandes e, provavelmente, outros tubarões.",
@@ -405,21 +432,24 @@
   },
   {
    "trecho": "Focas e tartarugas marinhas também estavam na lista. Em dois mil e vinte e dois, uma equipe liderada por Jeremy McCormack, do Instituto Max Planck, na Alemanha, publicou na revista Nature Communications uma forma nova de medir isso.",
-   "prompt_imagem": "one single humpback whale with long white pectoral fins swimming in clear blue ocean, sunlight rays from the surface",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, humpback whale, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "humpback whale"
   },
   {
    "trecho": "Eles analisaram o zinco guardado no esmalte dos dentes. A proporção entre tipos de zinco muda conforme a posição do animal na cadeia alimentar. O resultado confirmou o que se imaginava.",
-   "prompt_imagem": "a group of three dolphins swimming fast in clear blue ocean, sunlight rays from the surface",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, dolphins underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dolphins underwater"
   },
   {
    "trecho": "O megalodonte estava no topo. Era um superpredador, que comia outros predadores. E a mordida? Estimativas citadas pelo museu de Londres vão de cento e oito mil a cento e oitenta e dois mil newtons.",
-   "prompt_imagem": "one large triangular grey fossil shark tooth with serrated edges half buried in pale sand on an empty beach at low tide, close-up, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, Carcharocles megalodon, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Carcharocles megalodon"
   },
   {
    "trecho": "Para comparar, a mordida de um tubarão-branco grande fica em torno de dezoito mil newtons. A de um ser humano, uns mil e trezentos. Ou seja, a mordida do megalodonte seria de seis a dez vezes mais forte que a de um tubarão-branco.",
@@ -436,21 +466,24 @@
   },
   {
    "trecho": "O topo da cadeia alimentar era disputado. E isso também ajuda a explicar o que aconteceu depois.",
-   "prompt_imagem": "one single great white shark, torpedo-shaped grey body, white belly, jaws open, swimming in clear blue-green ocean",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, great white shark underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "great white shark underwater"
   },
   {
    "trecho": "Se ele era o maior predador do mar, por que desapareceu? A resposta mais aceita junta várias causas. Os oceanos foram esfriando. Os mares rasos e quentes, onde ficavam os berçários, encolheram.",
-   "prompt_imagem": "a cold grey-green ocean under a heavy overcast sky, rough waves, icy wind, empty horizon",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, stormy ocean waves, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "stormy ocean waves"
   },
   {
    "trecho": "As presas também diminuíram. E um tubarão que dependia de mares quentes passou a ter cada vez menos lugares para caçar e criar os filhotes. E havia um concorrente novo.",
-   "prompt_imagem": "a shallow warm sea slowly turning into dry land, exposed sand flats and tide pools at low tide, untouched coastline",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, tide pools low tide, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "tide pools low tide"
   },
   {
    "trecho": "O estudo do zinco, de dois mil e vinte e dois, comparou dentes de megalodonte com dentes antigos de tubarão-branco, da Carolina do Norte, nos Estados Unidos.",
@@ -467,9 +500,10 @@
   },
   {
    "trecho": "Mas a imagem é forte. Um gigante de corpo quente, que precisava comer o tempo todo, num mar mais frio, com menos presas e com um rival menor, mais ágil e que precisava de bem menos comida. O tubarão-branco continua aqui. O megalodonte, não.",
-   "prompt_imagem": "one single great white shark, torpedo-shaped grey body, white belly, swimming in clear blue-green ocean, sunlight rays",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, great white shark swimming, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "great white shark swimming"
   },
   {
    "trecho": "E agora, a descoberta que eu prometi no começo. Em março de dois mil e vinte e cinco, Kenshu Shimada e mais vinte e oito especialistas publicaram uma nova análise do corpo do megalodonte, na revista Palaeontologia Electronica.",
@@ -480,9 +514,10 @@
   },
   {
    "trecho": "Em vez de comparar o megalodonte só com o tubarão-branco, eles mediram a cabeça, o corpo e a cauda de cento e quarenta e cinco espécies de tubarões vivos e vinte espécies extintas.",
-   "prompt_imagem": "a long row of large round fossil shark vertebrae, disc-shaped, laid out in a line on bare grey stone, no table",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, megalodon vertebral column, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon vertebral column"
   },
   {
    "trecho": "Depois, aplicaram essas proporções à coluna de onze metros da Bélgica. Pelo cálculo, a cabeça corresponderia a uns dezessete por cento do comprimento total. E a cauda, a quase um terço.",
@@ -492,9 +527,10 @@
   },
   {
    "trecho": "O resultado: uma cabeça de cerca de um metro e oitenta e uma cauda de uns três metros e sessenta. O animal da Bélgica teria uns dezesseis metros e meio no total.",
-   "prompt_imagem": "one single lemon shark, slender yellowish-brown body, short blunt snout, two dorsal fins of similar size, swimming over shallow sand in clear water",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, lemon shark, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "lemon shark"
   },
   {
    "trecho": "E as vértebras maiores, da Dinamarca, permitiram calcular o maior tamanho razoável para a espécie. Cerca de vinte e quatro metros e trinta. E, com esse tamanho, umas noventa e quatro toneladas.",
@@ -504,9 +540,10 @@
   },
   {
    "trecho": "Mas a parte mais surpreendente não é o tamanho. É a forma. Segundo o estudo, o megalodonte não era um tubarão-branco gigante, gordo e atarracado como nos filmes.",
-   "prompt_imagem": "one single great white shark, torpedo-shaped grey body, white belly, swimming in clear blue-green ocean, sunlight rays",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, great white shark ocean, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "great white shark ocean"
   },
   {
    "trecho": "O corpo seria bem mais comprido e mais fino. O tubarão de hoje que mais se parece com essa nova forma é o tubarão-limão, um tubarão de corpo alongado e focinho curto.",
@@ -542,15 +579,17 @@
   },
   {
    "trecho": "Surgiu mais de quarenta milhões de anos depois deles, e desapareceu antes de existir qualquer ser humano. Ele não está escondido na Fossa das Marianas. O programa que disse isso usava atores, e nenhum dente fresco jamais foi encontrado.",
-   "prompt_imagem": "murky deep blue water, the dim silhouette of one enormous shark far below in the darkness, rays of light fading into the deep",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, deep blue ocean underwater, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deep blue ocean underwater"
   },
   {
    "trecho": "Ele era um gigante de verdade, talvez com mais de vinte metros, com filhotes de três metros e meio, sangue quente e uma das mordidas mais fortes que já existiram.",
-   "prompt_imagem": "one large triangular grey fossil shark tooth with serrated edges half buried in pale sand on an empty beach at low tide, close-up, outdoors, no museum",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, megalodon tooth, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "megalodon tooth"
   },
   {
    "trecho": "E, talvez, ele nem tivesse a cara de um tubarão-branco. Pode ter sido um gigante longo e esguio, mais parecido com um tubarão-limão. Tudo isso a partir de dentes espalhados pelo mundo e de uma coluna de vértebras guardada num museu da Bélgica.",
@@ -566,9 +605,10 @@
   },
   {
    "trecho": "Se você gosta de descobrir como o mundo antes de nós realmente era, inscreva-se no Antes de Nós. Toda semana tem um documentário novo por aqui.",
-   "prompt_imagem": "a vast warm prehistoric ocean seen from just above the surface at sunset, gentle waves, empty horizon",
-   "vazia": false,
-   "animar": false
+   "prompt_imagem": "documentary reconstruction, ocean sunset, Miocene ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean sunset"
   },
   {
    "trecho": "E me conta nos comentários: o que mais te surpreendeu sobre o megalodonte de verdade?",
