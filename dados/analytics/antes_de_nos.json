@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-15T11:12+00:00",
+ "gerado": "2026-12-16T04:17+00:00",
  "canal": "Antes de Nós",
  "inscritos": 71,
- "views_total": 27190,
+ "views_total": 28008,
  "videos": 44,
  "periodo_dias": 90,
- "horas_longos": 77.9,
- "views_shorts": 25312,
- "views_longos": 1248,
+ "horas_longos": 78.9,
+ "views_shorts": 25823,
+ "views_longos": 1254,
  "por_dia": [
   [
    "2026-11-19",
@@ -165,7 +165,7 @@
   ],
   [
    "2026-12-11",
-   733,
+   730,
    411,
    0,
    0
@@ -176,6 +176,13 @@
    385,
    6,
    1
+  ],
+  [
+   "2026-12-13",
+   517,
+   128,
+   2,
+   0
   ]
  ],
  "trafego": [
@@ -186,8 +193,8 @@
   ],
   [
    "SUBSCRIBER",
-   520,
-   431
+   524,
+   432
   ],
   [
    "YT_CHANNEL",
@@ -196,13 +203,13 @@
   ],
   [
    "YT_SEARCH",
-   863,
-   417
+   945,
+   429
   ],
   [
    "RELATED_VIDEO",
-   679,
-   3942
+   686,
+   4000
   ],
   [
    "YT_OTHER_PAGE",
@@ -226,8 +233,8 @@
   ],
   [
    "SHORTS",
-   24249,
-   6385
+   24673,
+   6443
   ],
   [
    "HASHTAGS",
@@ -246,7 +253,7 @@
    "titulo": "Existiu uma \"galinha do inferno\" — e ela comia frutas",
    "publicado": "2026-12-14T12:21",
    "dur_s": 68,
-   "views": 62,
+   "views": 65,
    "likes": 2,
    "coment": 0,
    "min_assistidos": 0,
@@ -260,13 +267,13 @@
    "titulo": "Em Madagascar, viveu um dinossauro que comia a própria espécie #shorts",
    "publicado": "2026-12-13T13:33",
    "dur_s": 14,
-   "views": 1004,
-   "likes": 19,
+   "views": 1029,
+   "likes": 20,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
+   "min_assistidos": 19,
+   "media_s": 10,
+   "retencao_pct": 74.2,
+   "inscritos": 1,
    "shares": 0
   },
   {
@@ -274,12 +281,12 @@
    "titulo": "Pássaros de 40 mil anos menores que uma unha",
    "publicado": "2026-12-13T00:21",
    "dur_s": 69,
-   "views": 814,
+   "views": 817,
    "likes": 24,
    "coment": 0,
-   "min_assistidos": 255,
-   "media_s": 35,
-   "retencao_pct": 50.8,
+   "min_assistidos": 264,
+   "media_s": 34,
+   "retencao_pct": 50.6,
    "inscritos": 5,
    "shares": 0
   },
@@ -288,13 +295,13 @@
    "titulo": "Espinossauros mordiam a cara uns dos outros. Um osso provou",
    "publicado": "2026-12-12T14:19",
    "dur_s": 64,
-   "views": 637,
+   "views": 638,
    "likes": 10,
    "coment": 0,
-   "min_assistidos": 49,
-   "media_s": 13,
-   "retencao_pct": 21.7,
-   "inscritos": 1,
+   "min_assistidos": 83,
+   "media_s": 14,
+   "retencao_pct": 22.5,
+   "inscritos": 2,
    "shares": 0
   },
   {
@@ -302,12 +309,12 @@
    "titulo": "A \"arca\" de 157 metros da Turquia. O que acharam?",
    "publicado": "2026-12-11T17:38",
    "dur_s": 62,
-   "views": 678,
+   "views": 684,
    "likes": 21,
    "coment": 0,
-   "min_assistidos": 425,
+   "min_assistidos": 430,
    "media_s": 60,
-   "retencao_pct": 97.6,
+   "retencao_pct": 96.9,
    "inscritos": 0,
    "shares": 0
   },
@@ -321,7 +328,7 @@
    "coment": 0,
    "min_assistidos": 114,
    "media_s": 17,
-   "retencao_pct": 131.8,
+   "retencao_pct": 131.6,
    "inscritos": 1,
    "shares": 0
   },
@@ -330,7 +337,7 @@
    "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
    "publicado": "2026-12-09T19:23",
    "dur_s": 1170,
-   "views": 48,
+   "views": 49,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 86,
@@ -348,8 +355,8 @@
    "likes": 11,
    "coment": 0,
    "min_assistidos": 71,
-   "media_s": 20,
-   "retencao_pct": 32.4,
+   "media_s": 19,
+   "retencao_pct": 32.2,
    "inscritos": 2,
    "shares": 0
   },
@@ -431,9 +438,9 @@
    "views": 1078,
    "likes": 31,
    "coment": 0,
-   "min_assistidos": 190,
+   "min_assistidos": 193,
    "media_s": 24,
-   "retencao_pct": 50.1,
+   "retencao_pct": 50.4,
    "inscritos": 0,
    "shares": 0
   },
@@ -515,9 +522,9 @@
    "views": 82,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 197,
-   "media_s": 185,
-   "retencao_pct": 16.7,
+   "min_assistidos": 234,
+   "media_s": 218,
+   "retencao_pct": 19.7,
    "inscritos": 0,
    "shares": 0
   },
@@ -526,7 +533,7 @@
    "titulo": "Um caçador de 227 milhões de anos foi achado em Portugal",
    "publicado": "2026-12-03T14:59",
    "dur_s": 65,
-   "views": 1046,
+   "views": 1048,
    "likes": 23,
    "coment": 0,
    "min_assistidos": 396,
@@ -585,9 +592,9 @@
    "views": 546,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 132,
+   "min_assistidos": 133,
    "media_s": 25,
-   "retencao_pct": 41.3,
+   "retencao_pct": 40.9,
    "inscritos": 2,
    "shares": 0
   },
@@ -627,9 +634,9 @@
    "views": 517,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 2086,
-   "media_s": 359,
-   "retencao_pct": 30.8,
+   "min_assistidos": 2108,
+   "media_s": 361,
+   "retencao_pct": 31,
    "inscritos": 3,
    "shares": 2
   },
@@ -666,12 +673,12 @@
    "titulo": "Um satélite achou um prédio egípcio enterrado na lama",
    "publicado": "2026-11-27T14:50",
    "dur_s": 65,
-   "views": 1241,
+   "views": 1242,
    "likes": 39,
    "coment": 0,
    "min_assistidos": 675,
    "media_s": 54,
-   "retencao_pct": 83.4,
+   "retencao_pct": 83.3,
    "inscritos": 4,
    "shares": 0
   },
