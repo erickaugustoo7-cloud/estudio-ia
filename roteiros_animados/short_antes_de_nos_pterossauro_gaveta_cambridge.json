@@ -17,7 +17,7 @@
   "cenas": [
     {
       "trecho": "Este réptil voador passou cento e cinquenta anos numa gaveta.",
-      "prompt_imagem": "one single pterosaur in flight with ONE head, a flying reptile, NOT a bird, NOT a bat, NOT a dragon: wide wings of thin bare brown leathery skin stretched from one extremely long fourth finger down to the ankles, three small clawed fingers at the front edge of each wing, no feathers, short toothless beak curved downward, a huge tall thin red and orange bony crest rising from the head like a sail, big dark eye, gliding low over an empty wild shallow turquoise sea with low sandy islands, no boats, no buildings, no houses, no poles, seen from slightly below, dramatic light",
+      "prompt_imagem": "one single pterosaur in flight with ONE head, a flying reptile: wide wings of thin bare brown leathery skin stretched from one extremely long fourth finger down to the ankles, three small clawed fingers at the front edge of each wing, short toothless beak curved downward, a huge tall thin red and orange bony crest rising from the head like a sail, big dark eye, gliding low over the open ocean far from any land, only waves and sky around it, empty horizon, seen from slightly below, dramatic light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
@@ -51,7 +51,7 @@
     },
     {
       "trecho": "Uma tomografia revelou o molde do cérebro. Parecido com o do Tapejara.",
-      "prompt_imagem": "glowing blue transparent 3D digital scan of ONLY a long narrow pterosaur skull seen from the side, toothless pointed beak, big eye socket, small brain cavity inside the back of the skull highlighted in bright orange, black background, no body, no neck, no human skull, no human brain, no text",
+      "prompt_imagem": "present day paleontology laboratory close view: a small dark brown fossil skull fragment inside the white ring of a micro CT scanner, thin blue scanning laser light sweeping over it, dark background, no people, no hands, no screens, no text",
       "vazia": true,
       "animar": false
     },
@@ -77,14 +77,14 @@
     },
     {
       "trecho": "Para os autores, a Europa pode ter sido um berço dessa família.",
-      "prompt_imagem": "one single pterosaur walking on the ground on all fours, a flying reptile, NOT a bird: wings folded up like walking sticks, leaning on its folded wing hands and its short back legs, short toothless downturned beak, tall thin bony crest on the head, bare brown leathery skin, on an empty wild sandy shore with only dry conifer scrub behind, no river, no houses, no road, no poles, full body, side view",
+      "prompt_imagem": "seen from below: one single pterosaur with ONE head flying overhead with wide outstretched wings of thin bare brown leathery skin, light shining through the wing membrane showing the very long finger bone, short toothless downturned beak, tall thin crest on the head, only clear blue sky around it",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Um parente do bicho do Ceará esperou cento e cinquenta anos numa gaveta.",
-      "prompt_imagem": "low close view from the side of one pterosaur standing on a dark wet rock at the edge of an empty wild sea, a flying reptile, NOT a bird: wings folded tight against its body, leaning on its folded wing hands, short toothless downturned beak, tall thin red and orange crest on the head, big dark reptile eye looking at the camera, bare leathery skin, warm evening light, only sea and sky behind, no boats, no houses, no poles",
+      "prompt_imagem": "close side view of the head and neck of one gliding pterosaur in flight, a flying reptile with ONE head: short toothless downturned beak, tall thin red and orange crest on the head, big dark reptile eye looking at the camera, bare leathery skin, the edge of one wide leathery wing visible behind, warm evening light, only sea and sky behind",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
