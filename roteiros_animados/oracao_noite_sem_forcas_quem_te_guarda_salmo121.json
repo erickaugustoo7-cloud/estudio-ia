@@ -1,0 +1,466 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: de onde me virá o socorro? — para quem chegou ao fim do dia sem forças (Salmo 121; Isaías 40:28-31)",
+ "titulo_youtube": "Se Você Está Sem Forças Esta Noite, Ore Isto | Salmo 121",
+ "gancho_tela": "Sem forças no fim do dia?",
+ "referencia": "Salmo 121:1-2",
+ "cena_capa": 38,
+ "texto_capa": [
+  "SEM",
+  "*FORÇAS?",
+  "DEUS TE GUARDA"
+ ],
+ "capa_prompt": "a tired Brazilian mother in her forties sitting on the edge of her bed at night, shoulders low, hands folded in prayer, eyes closed, soft warm light on her face, deep blue night sky with stars through the window, cinematic photo",
+ "legenda": "“Elevo os olhos para os montes: de onde me virá o socorro? O meu socorro vem do Senhor, que fez o céu e a terra” (Salmo 121:1-2). Uma oração para dormir para quem chegou ao fim do dia sem forças. Primeiro, a história do “Cântico dos degraus”, cantado por quem subia a Jerusalém, e a promessa de Isaías 40: Ele “dá vigor ao cansado”. Depois oramos juntos pela mente que não para, pela família, pelo corpo cansado e pelo trabalho — e no final você descobre a palavra que se repete seis vezes nos oito versículos do Salmo 121. Deixe seu pedido de oração nos comentários e escreva “Amém”. Se quiser orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo121",
+  "#OraçãoParaDormir",
+  "#SemForças",
+  "#DeusTeGuarda",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmo 121:1-8 — Almeida Revista e Corrigida, conferido em https://www.bibliaonline.com.br/roth+arc/sl/121 (título: 'Cântico dos degraus')",
+  "Isaías 40:26, 28-31 — ARC, conferido em https://www.bibliaonline.com.br/roth+arc/is/40",
+  "Hebraico shamar ('guardar') seis vezes no Salmo 121: David Guzik, Enduring Word, https://enduringword.com/bible-commentary/psalm-121",
+  "Cânticos dos degraus (Salmos 120–134) e a subida dos peregrinos a Jerusalém — tradição de interpretação citada como 'muitos estudiosos entendem'"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Sem forças no fim do dia"
+  },
+  {
+   "cena": 4,
+   "titulo": "O cântico de quem subia"
+  },
+  {
+   "cena": 10,
+   "titulo": "Isaías: Ele não se cansa"
+  },
+  {
+   "cena": 13,
+   "titulo": "Do jeito que eu estou"
+  },
+  {
+   "cena": 19,
+   "titulo": "Pela mente que não para"
+  },
+  {
+   "cena": 24,
+   "titulo": "Pela família"
+  },
+  {
+   "cena": 28,
+   "titulo": "Corpo, trabalho e contas"
+  },
+  {
+   "cena": 34,
+   "titulo": "A palavra que aparece seis vezes"
+  },
+  {
+   "cena": 42,
+   "titulo": "Respire e descanse"
+  },
+  {
+   "cena": 44,
+   "titulo": "Salmo 121 devagar"
+  },
+  {
+   "cena": 48,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 34,
+  "o_que": "a palavra hebraica shamar ('guardar') aparece seis vezes nos oito versículos do Salmo 121 (ARC: 'aquele que te guarda', 'o guarda de Israel', 'o Senhor é quem te guarda', 'te guardará', 'guardará a tua alma', 'guardará a tua entrada e a tua saída') — e em todas quem guarda é Deus, nunca a pessoa"
+ },
+ "short_isca": {
+  "cenas": [
+   38
+  ],
+  "texto_topo": "SEM FORÇAS HOJE?",
+  "titulo": "Se você está sem forças esta noite, ouça isto antes de dormir 🙏",
+  "hashtags": [
+   "salmo121",
+   "oracao",
+   "consolo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Sem forças no fim do dia? O Salmo 121 foi escrito para você. Para quem chega à noite carregando mais do que aguenta.",
+   "prompt_imagem": "a calm mountain lake at night under a sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "E tem uma palavra neste salmo que aparece seis vezes em apenas oito versículos. No fim desta oração, eu vou te mostrar qual é… e por que ela muda o jeito de você dormir hoje.",
+   "prompt_imagem": "a misty pine forest at dawn with golden light between the trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você tenha passado o dia inteiro segurando tudo. O trabalho, a casa, os filhos, a conta que não fecha. E agora, deitado, você percebe que não sobrou nada. Fica comigo esta noite.",
+   "prompt_imagem": "gentle waves washing over a sandy beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Deixe o celular de lado, se puder. Respire devagar. Você não precisa ter força para ouvir. Só precisa ficar.",
+   "prompt_imagem": "a quiet river winding through a green valley at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O Salmo 121 tem um título pequeno, que quase ninguém lê: \"Cântico dos degraus\". Ele faz parte de quinze salmos, do 120 ao 134, que levam esse mesmo nome.",
+   "prompt_imagem": "terraced rocky green hillside at sunrise with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Muitos estudiosos entendem que eram cânticos de quem subia a Jerusalém para as festas. A cidade fica no alto, entre montes. Por isso a Bíblia fala sempre em \"subir\" a Jerusalém.",
+   "prompt_imagem": "rolling green hills under a soft pink dawn sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Imagine essas famílias na estrada. Dias de caminhada a pé, crianças no colo, a poeira grudando nos pés. Sol forte de dia. Frio e escuro à noite. E o caminho subindo sem parar.",
+   "prompt_imagem": "a long dirt path through dry golden hills at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "No fim de um desses dias, alguém para, cansado, e olha para frente. E o que vê? Montes. Mais subida. E é aí que começa o salmo: \"Elevo os olhos para os montes: de onde me virá o socorro?\"",
+   "prompt_imagem": "rocky desert canyon at sunset with warm orange light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare que ele não começa com uma certeza. Começa com uma pergunta. De onde vem a ajuda? Quem nunca fez essa pergunta no fim de um dia difícil, olhando para tudo o que ainda falta?",
+   "prompt_imagem": "a lone tree on a hill under the evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E a resposta vem logo no verso seguinte: \"O meu socorro vem do Senhor, que fez o céu e a terra.\" Os montes eram grandes. Mas quem fez os montes era maior.",
+   "prompt_imagem": "sunbeams breaking through clouds over green mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Séculos depois, o profeta Isaías falou ao povo cansado com quase as mesmas palavras: \"Levantai ao alto os olhos e vede quem criou estas coisas.\"",
+   "prompt_imagem": "a clear night sky full of stars over a mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E continuou: o Senhor, o Criador dos confins da terra, \"nem se cansa, nem se fatiga\". Você se cansa. Eu me canso. Ele não.",
+   "prompt_imagem": "an eagle soaring above misty mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal para orarmos juntos toda noite. Agora, feche os olhos. Vamos subir esse caminho juntos.",
+   "prompt_imagem": "a field of wildflowers swaying in the breeze at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Coloque a mão no peito. Respire fundo… e solte devagar. E repita comigo, no seu coração.",
+   "prompt_imagem": "a calm ocean at twilight with gentle waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu chego aqui do jeito que eu estou. Sem forças. Não vou fingir que estou bem. Hoje eu dei tudo o que eu tinha, e mesmo assim parece que não foi suficiente.",
+   "prompt_imagem": "rain drops falling on a quiet forest pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu olhei para os meus montes hoje, Senhor. A pilha de coisas para resolver. A notícia que eu não queria receber. O cansaço que já nem passa com uma noite de sono.",
+   "prompt_imagem": "snowy mountain peaks reflected in a still lake at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu pergunto como aquele peregrino: de onde virá o meu socorro? Não vem da minha força, porque ela acabou. Vem de Ti, que fizeste o céu e a terra.",
+   "prompt_imagem": "a peaceful valley with a river at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu disseste por Isaías: \"Dá vigor ao cansado e multiplica as forças ao que não tem nenhum vigor.\" Senhor, eu sou esse que não tem nenhum vigor. Esta promessa é minha.",
+   "prompt_imagem": "soft morning light over a peaceful lake with mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Guarda bem esta frase de Isaías. Ela é a ponte para a palavra escondida no salmo… já vamos chegar lá. Agora, vamos orar pela sua mente.",
+   "prompt_imagem": "a stone path through a misty meadow at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, a minha cabeça não para. Eu deito, e os pensamentos continuam correndo. O que eu esqueci de fazer, o que pode dar errado amanhã, o que eu deveria ter dito.",
+   "prompt_imagem": "a waterfall in a green forest with soft mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O salmo diz: \"Não deixará vacilar o teu pé.\" Então eu Te peço: firma os meus pensamentos. Onde o medo quer me fazer escorregar, segura o meu pé.",
+   "prompt_imagem": "clear water flowing over smooth rocks in a mountain stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não preciso resolver o amanhã esta noite. Tu já estás lá. Eu solto agora, nas Tuas mãos, cada pensamento que está me roubando o sono.",
+   "prompt_imagem": "autumn leaves floating on a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E ouça isto: \"Eis que não tosquenejará nem dormirá o guarda de Israel.\" Tosquenejar é cochilar. Deus nem cochila. Quando você fecha os olhos, Ele continua acordado.",
+   "prompt_imagem": "the full moon rising over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mas ainda falta a palavra que eu te prometi. Ela já apareceu aqui, sem você perceber. Antes, vamos orar por quem você ama.",
+   "prompt_imagem": "a calm lake reflecting pink clouds at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego a minha família. Tu sabes quem está dormindo agora no quarto ao lado. E sabes quem está longe, e eu nem sei se está bem.",
+   "prompt_imagem": "a gentle stream through a sunlit forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Cuida do filho que se afastou. Do casamento que esfriou. Da mãe que está doente. Do irmão que parou de falar comigo. Eu não consigo carregar todos eles, Senhor. Tu consegues.",
+   "prompt_imagem": "green rice terraces in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "\"O Senhor é quem te guarda; o Senhor é a tua sombra à tua direita.\" Na estrada, a sombra era proteção contra o sol. Seja sombra sobre a minha casa esta noite.",
+   "prompt_imagem": "sunlight streaming through tall trees in a peaceful forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se você tem um pedido pela sua família, escreva nos comentários. O nome, a situação. Eu vou orar por ele. Você não precisa subir esse monte sozinho.",
+   "prompt_imagem": "stars slowly turning over a quiet desert at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora, Senhor, eu oro pelo meu corpo cansado. Pelas costas que doem, pelos pés que andaram demais, pela saúde que preocupa. Pelo exame que ainda não saiu.",
+   "prompt_imagem": "a lavender field at dusk under a pink sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "\"O sol não te molestará de dia, nem a lua, de noite.\" De dia e de noite, Senhor. Nas horas de trabalho e nas horas de insônia. Guarda o meu corpo e renova a minha força.",
+   "prompt_imagem": "a quiet bay at night with reflections of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu Te entrego o meu trabalho e as minhas contas. O emprego que eu tenho e o que eu procuro. O dinheiro que não deu este mês. Tu és o meu socorro também nisso.",
+   "prompt_imagem": "a golden wheat field under a blue sky with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Isaías diz: \"Os jovens se cansarão e se fatigarão, e os jovens certamente cairão.\" Até os mais fortes caem. Então não é vergonha estar cansado. É só ser humano.",
+   "prompt_imagem": "dark storm clouds gathering over a wide open plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "\"Mas os que esperam no Senhor renovarão as suas forças e subirão com asas como águias; correrão e não se cansarão; caminharão e não se fatigarão.\"",
+   "prompt_imagem": "a mountain sea of clouds seen from high above at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Repare: esperar vem antes de voar. Esta noite, descansar também é esperar no Senhor. E agora, finalmente, vamos à palavra que eu te prometi.",
+   "prompt_imagem": "a calm lake at blue hour with mountains reflected",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "No hebraico, há uma palavra que se repete seis vezes nesses oito versículos: shamar. Quer dizer guardar. Vigiar. Proteger, como o vigia que fica acordado enquanto a cidade dorme.",
+   "prompt_imagem": "a lighthouse beam over a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Conte comigo. \"Aquele que te guarda.\" \"O guarda de Israel.\" \"O Senhor é quem te guarda.\" \"O Senhor te guardará de todo mal.\" \"Ele guardará a tua alma.\" \"O Senhor guardará a tua entrada e a tua saída.\"",
+   "prompt_imagem": "a radiant sunrise over calm water with golden reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Seis vezes. E perceba quem faz a ação em todas elas. Nenhuma vez o salmo diz que você precisa se guardar. Em todas, quem guarda é Deus.",
+   "prompt_imagem": "soft light breaking through clouds over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O peregrino começou o salmo sem forças, perguntando de onde viria a ajuda. E terminou ouvindo seis vezes a mesma resposta: você está guardado.",
+   "prompt_imagem": "a lone tree on a hill under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você está sem forças esta noite, ouça: você não precisa se guardar sozinho. Quem te guarda não cochila nem dorme. Pode fechar os olhos. Ele fica acordado por você.",
+   "prompt_imagem": "a peaceful meadow under the milky way",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E o último verso diz: \"desde agora e para sempre\". Não só nos dias bons. Não só quando você tem fé forte. Desde agora. Desde esta noite cansada.",
+   "prompt_imagem": "dawn light rising over a peaceful sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Obrigado, Senhor, porque Tu me guardaste hoje, mesmo nas horas em que eu achei que ia cair. Obrigado porque amanhã Tu continuarás guardando a minha entrada e a minha saída.",
+   "prompt_imagem": "a rainbow over green hills after the rain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu oro agora por quem está longe de Ti esta noite. Quem acha que ninguém olha por ele. Senhor, mostra a essa pessoa que Tu és o guarda que nunca dorme.",
+   "prompt_imagem": "a quiet snowy mountain peak glowing at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora, respire comigo. Inspire devagar… segure um pouco… e solte. Cada peso do dia, solte nas mãos de Deus.",
+   "prompt_imagem": "gentle waves at night under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Mais uma vez. Inspire… o meu socorro vem do Senhor. Solte… Ele não cochila. Inspire… Ele guarda a minha alma. Solte… desde agora e para sempre.",
+   "prompt_imagem": "soft clouds drifting over a moonlit valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça agora o salmo inteiro, bem devagar, como quem sobe o último degrau antes de descansar. \"Elevo os olhos para os montes: de onde me virá o socorro? O meu socorro vem do Senhor, que fez o céu e a terra.\"",
+   "prompt_imagem": "a calm river under the stars at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Não deixará vacilar o teu pé; aquele que te guarda não tosquenejará. Eis que não tosquenejará nem dormirá o guarda de Israel.\"",
+   "prompt_imagem": "a misty forest lake at night under the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"O Senhor é quem te guarda; o Senhor é a tua sombra à tua direita. O sol não te molestará de dia, nem a lua, de noite.\"",
+   "prompt_imagem": "a quiet beach under a starry sky with soft waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"O Senhor te guardará de todo mal; ele guardará a tua alma. O Senhor guardará a tua entrada e a tua saída, desde agora e para sempre.\"",
+   "prompt_imagem": "northern lights glowing softly over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa quem está ouvindo agora. A mãe que segurou a casa sozinha. O pai que trabalhou cansado. Quem está num hospital, quem está desempregado, quem está chorando em silêncio. Guarda cada um esta noite.",
+   "prompt_imagem": "a soft glowing sky over quiet hills after sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, deixe o seu Amém nos comentários, inscreva-se no canal e mande para alguém que chegou ao fim do dia sem forças.",
+   "prompt_imagem": "the moon over a quiet lake with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você está guardado. Quem te guarda não dorme. Em nome de Jesus. Amém.",
+   "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
