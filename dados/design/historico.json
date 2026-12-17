@@ -319,5 +319,19 @@
    "capa": true,
    "titulo": true
   }
+ },
+ {
+  "quando": "2026-12-17T01:00+00:00",
+  "canal": "biblico",
+  "video": "2ukwLoBO-Lo",
+  "antes": {
+   "titulo": "O Texto Mais Lido em Casamentos Foi Escrito Para Uma Igreja em Guerra | As Cartas de Paulo, Ep. 7",
+   "views": 15
+  },
+  "novo_titulo": "",
+  "capa_texto": "NÃO FOI|ESCRITO PARA|*CASAMENTOS",
+  "feito": {
+   "capa": true
+  }
  }
 ]
