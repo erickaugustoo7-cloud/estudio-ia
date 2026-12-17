@@ -650,7 +650,10 @@ def _pixabay_video(prompt: str, seg: float, destino: Path, usados: set, horizont
                      "computer", "laptop", "television", "tv", "interior", "room", "bed", "bedroom", "kitchen",
                      # 2026-11-29 (melhoria contínua): trator no 1º quadro do TikTok "perfume de alabastro" ('wheat field')
                      "tractor", "harvester", "combine", "truck", "vehicle", "jeep", "machine", "machinery", "motorcycle",
-                     "bicycle", "airplane", "aircraft", "railway", "wind turbine", "windmill", "power line", "pylon")
+                     "bicycle", "airplane", "aircraft", "railway", "wind turbine", "windmill", "power line", "pylon",
+                     # 2026-12-17 (Revisor, #526): surfista sem camisa com prancha no Short isca "não consegue dormir"
+                     "surf", "surfer", "surfing", "surfboard", "swim", "swimmer", "bikini", "tourist", "hiker",
+                     "silhouette", "child", "family", "couple", "kite", "sport", "beach volleyball")
         natureza = ("nature", "landscape", "water", "sea", "ocean", "forest", "tree", "mountain", "lake", "river",
                     "waterfall", "sky", "cloud", "sunset", "sunrise", "beach", "wave", "field", "flower", "grass",
                     "star", "night", "moon", "desert", "meadow", "hill", "rain", "valley", "aurora", "fog", "mist")
@@ -661,7 +664,8 @@ def _pixabay_video(prompt: str, seg: float, destino: Path, usados: set, horizont
                          "metropolis", "building", "hotel", "construction", "hand", "hands", "finger", "scientist",
                          "researcher", "doctor", "student", "reading", "tourist", "hiker", "walking", "vehicle", "jeep",
                          "truck", "laundry", "clothesline", "vinyl", "record", "music", "volcano", "lava", "eruption",
-                         "horse", "farrier", "worker", "child", "family", "couple",
+                         "horse", "farrier", "worker", "child", "family", "couple", "surf", "surfer", "surfing",
+                         "surfboard", "swim", "swimmer", "bikini", "silhouette", "sport",
                          # nada feito pelo homem moderno num documentário de outras épocas
                          "umbrella", "living room", "interior", "sofa", "couch", "furniture", "pillow", "cushion",
                          "home", "house", "apartment", "room", "shop", "store", "records", "torii", "shrine", "temple",
