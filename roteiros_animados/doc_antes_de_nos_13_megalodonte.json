@@ -549,7 +549,7 @@
    "trecho": "O corpo seria bem mais comprido e mais fino. O tubarão de hoje que mais se parece com essa nova forma é o tubarão-limão, um tubarão de corpo alongado e focinho curto.",
    "prompt_imagem": "close-up of the head of one single enormous prehistoric shark, Otodus megalodon, with ONE head, filling the frame, very long and slender elongated grey shark body, short blunt rounded snout, two tall dorsal fins of similar size, long crescent-shaped tail fin, pale belly, in clear blue open ocean, sunlight rays from the surface, empty open sea, outdoors in the wild, no museum, no display cases, no pedestal",
    "vazia": false,
-   "animar": false
+   "busca_video": "lemon shark underwater"
   },
   {
    "trecho": "E existe uma razão para isso. Os autores lembram que o tubarão-branco não consegue ficar gigante. Ele não passa de uns sete metros. Para eles, é o corpo longo e fino que ajuda a explicar como alguns animais aquáticos chegam a tamanhos gigantescos.",
@@ -595,7 +595,7 @@
    "trecho": "E, talvez, ele nem tivesse a cara de um tubarão-branco. Pode ter sido um gigante longo e esguio, mais parecido com um tubarão-limão. Tudo isso a partir de dentes espalhados pelo mundo e de uma coluna de vértebras guardada num museu da Bélgica.",
    "prompt_imagem": "one single enormous prehistoric shark, Otodus megalodon, with ONE head, filling the frame, long streamlined grey shark body, pale white belly, tall triangular dorsal fin, crescent-shaped tail fin, huge mouth with rows of large triangular serrated teeth, swimming over a sunlit shallow sea, in clear blue open ocean, sunlight rays from the surface, empty open sea",
    "vazia": false,
-   "animar": false
+   "busca_video": "lemon shark swimming"
   },
   {
    "trecho": "É pouco, para um animal que reinou nos mares por uns vinte milhões de anos. E é justamente por isso que cada fóssil novo ainda pode mudar a história.",
@@ -666,5 +666,6 @@
    "cena": 74,
    "titulo": "O que sobra do filme"
   }
- ]
+ ],
+ "isca_ja_feita": "#529 (aprovado em 17/12)"
 }

@@ -3,3 +3,4 @@ Pendentes, UM por vez e só depois do megalodonte terminar (sem "ModelScope sem 
 redisparar amanhã: roteiros_animados/short_antes_de_nos_ouvido_gaveta.json (vetado #501 em 13/12: crânio de réptil virou crânio HUMANO; prompts já corrigidos)
 redisparar amanhã: roteiros_animados/jose_fugiu_com_jesus_para_o_egito.json (vetado #509 em 14/12: mesma imagem nas cenas 8-12 por falta de GPU/429)
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (já vetado 2x: #482 e #497; conferir a causa do #497 antes e reduzir para ≤35 cenas geradas como o T-Rex)
+17/12 ~11h (Revisor): megalodonte #528 VETADO (1ª reprovação; revelação errada: pássaro chapim no lugar do tubarão-branco em 3 cenas via Pixabay "great white shark", tubarão-branco legendado "tubarão-limão", esqueletos ósseos inteiros em museu contra a narração). Causas corrigidas e REDISPARADO agora, sozinho, com isca_ja_feita (Short #529 aprovado). Os 3 pendentes acima esperam ele terminar.

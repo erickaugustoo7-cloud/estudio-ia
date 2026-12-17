@@ -683,7 +683,14 @@ def _pixabay_video(prompt: str, seg: float, destino: Path, usados: set, horizont
             def _ader(h):
                 tg = h.get("tags", "").lower()
                 return sum(w.rstrip("s") in tg for w in pal) / max(len(pal), 1)
-            hits = sorted([h for h in hits if _ader(h) >= 0.5], key=lambda h: -_ader(h))
+            # 17/12 (Revisor, #528): "great white shark" trazia o pássaro chapim (great tit): só "great" e "white"
+            # batiam. Agora o substantivo da busca (palavra que não é adjetivo genérico) tem de estar nas etiquetas.
+            _adj = {"great", "white", "big", "large", "small", "old", "ancient", "deep", "dark", "blue", "red", "green",
+                    "golden", "calm", "wild", "beautiful", "swimming", "underwater", "ocean", "sea", "close", "slow"}
+            nucleo = [w for w in pal if w not in _adj]
+            hits = sorted([h for h in hits if _ader(h) >= 0.5
+                           and (not nucleo or any(w.rstrip("s") in h.get("tags", "").lower() for w in nucleo))],
+                          key=lambda h: -_ader(h))
         if busca and not hits:  # nada bom para a busca: volta para paisagem de paz
             if os.getenv("SEM_PAISAGEM_RESERVA"):  # documentário: melhor imagem de IA/museu do que paisagem aleatória
                 log("wan", f"Pixabay sem clipe para '{busca}' — cena vai para imagem gerada")
@@ -1316,6 +1323,11 @@ def main():
             if c.get("acervo") and i not in acervo_img and i not in stock:
                 cenas_img[i]["epoca_imagem"] = MUSEU_EPOCA
                 cenas_img[i]["museu"] = True
+                # 17/12 (Revisor, #528): sem peça no acervo, "megalodon vertebra/tooth" virou tubarão inteiro empalhado
+                # ou esqueleto ósseo com cabeça de crocodilo (e a narração dizia que não existe esqueleto em museu).
+                cenas_img[i]["prompt_imagem"] = (
+                    f"close-up of one single real {c['acervo']} specimen alone on a museum display base, "
+                    "only this isolated piece, never a complete animal, never a whole body, never a full skeleton")
         if creditos:
             r["fontes"] = list(r.get("fontes", [])) + ["Imagens de acervo: " + "; ".join(dict.fromkeys(creditos))]
     n_ep = _separar_epocas(cenas_img, r)
@@ -1806,7 +1818,7 @@ def main():
             ("YouTube" if total > 180 else "Instagram, Facebook e YouTube")
         publicador.telegram_mensagem(f"✅ Aprovar ({destino}): {link}")
     log("wan", f"concluído: {video} · {link}")
-    if r.get("short_isca") and mp3:
+    if r.get("short_isca") and mp3 and not r.get("isca_ja_feita"):  # refação do vídeo longo: o Short já saiu
         try:
             _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta)
         except Exception as e:  # noqa: BLE001 — o Short é um extra: nunca derruba a oração já entregue
