@@ -1,0 +1,646 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Espinossauro de Verdade",
+ "titulo_youtube": "O Espinossauro Nadava? O Que os Filmes Erraram e a Descoberta de 2026 | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O ESPINOSSAURO",
+  "*NADAVA?"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, standing in a wide brown river up to its knees, mouth slightly open showing conical teeth, on the right side of the frame, wild riverbank with ferns and palms, golden morning light, mist over the water, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Cretaceous North Africa about 95 million years ago, wide rivers and lagoons with ferns, palms and conifers, pristine uninhabited land, natural light, no text, no watermark",
+ "epoca_curta": "Cretaceous North Africa",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O primeiro espinossauro do mundo foi destruído por uma bomba, em Munique, em abril de 1944. Neste documentário: Ernst Stromer e os ossos do oásis de Bahariya (1912–1915), a noite em que o fóssil virou cinza, o espinossauro do cinema que nunca poderia ter lutado com o T. rex, os primos brasileiros (Irritator, o crânio 'esticado' com massa de carro, e Oxalaia), o reencontro no Kem Kem do Marrocos (Ibrahim et al., Science, 2014), a cauda em forma de remo (Ibrahim et al., Nature, 2020), os ossos densos como os de pinguins (Fabbri et al., Nature, 2022), o contra-ataque de Sereno (eLife, 2022) e, no fim, o Spinosaurus mirabilis: a crista em forma de cimitarra achada a quase mil quilômetros do mar, no Níger (Sereno et al., Science, 2026).\n\nVocê acha que o espinossauro nadava como um crocodilo ou pescava como uma garça? Escreva nos comentários.",
+ "hashtags": [
+  "#espinossauro",
+  "#spinosaurus",
+  "#dinossauros",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Linda Hall Library — Ernst Stromer: Bahariya (~200 milhas do Cairo), 1911 primeiros ossos de dinossauro do Egito, caixas 8 anos no Cairo, aposentadoria forçada em 1937, pedido ao diretor recusado, bombardeio de 25/04/1944, 3 filhos (2 mortos, 1 volta em 1951), morte em 1952 aos 81: https://www.lindahall.org/about/news/scientist-of-the-day/ernst-stromer/",
+  "Scientific American (Tetrapod Zoology) — Markgraf 1912, descrição de 1915, espinhos de até ~2 m, reconstrução de 1936, foto doada em 1995 e Smith et al. 2006: https://www.scientificamerican.com/blog/tetrapod-zoology/the-discovery-and-early-interpretation-of-spinosaurus/",
+  "National Geographic — diretor nazista recusou e ameaçou denunciar Stromer; bombardeio de abril de 1944; 'The bones burned into nothingness' (Lamanna): https://www.nationalgeographic.com/newsletters/article/stones-bones-dinosaurs-extinct-twice-world-war-ii",
+  "Big Think (Spinosaur Tales) — Markgraf, 'réptil espinhoso do Egito' e a justificativa do nome: https://bigthink.com/books/spinosaur-tales/",
+  "National Geographic (11/09/2014) — Ibrahim et al., Science: ~15,2 m, pernas curtas, pés chatos como remos, ossos densos, Kem Kem: https://www.nationalgeographic.com/animals/article/140911-spinosaurus-fossil-discovery-dinosaur-science",
+  "National Geographic (29/04/2020) — Ibrahim et al., Nature: vila perto de Erfoud (2008), Museu de Milão, britadeira quebrada em 2018, mais de 30 vértebras da cauda, cauda em forma de remo, robô 'Flapper' de Harvard: mais de 8x o empurrão de Coelophysis e Allosaurus, 2x a eficiência: https://www.nationalgeographic.com/science/article/first-spinosaurus-tail-found-confirms-dinosaur-was-swimming",
+  "Harvard Gazette (04/2020) — cauda com espinhos longos, modelo robótico: https://news.harvard.edu/gazette/story/2020/04/new-paper-suggests-spinosaurus-may-have-been-aquatic/",
+  "Universidade de Cambridge (23/03/2022) — Fabbri et al., Nature: 250 espécies, ossos densos em Spinosaurus e Baryonyx, Suchomimus mais leve, comparação com pinguins e hipopótamos: https://www.cam.ac.uk/research/news/dense-bones-allowed-spinosaurus-to-hunt-underwater",
+  "UChicago News (14/12/2022) — Sereno et al., eLife (30/11/2022) 'Spinosaurus is not an aquatic dinosaur': erro dos pulmões no modelo de 2014, centro de massa no quadril, 15 a 25x a potência da cauda para submergir, potência uma ordem de grandeza menor que a de um jacaré, vela instável, predador de tocaia semiaquático bípede: https://news.uchicago.edu/story/mega-predator-likely-wasnt-underwater-hunter-researchers-argue",
+  "Smithsonian — Irritator: focinho alongado por comerciantes com 'Isopon car body filler', nome pela irritação dos autores, Formação Santana ~110 Ma, Stuttgart: https://www.smithsonianmag.com/science-nature/i-is-for-irritator-156521685/",
+  "Eos (14/09/2023) — Irritator comprado em 1991 pelo museu de Stuttgart, tomografia de 1995, lei de 1942, carta de mais de 2.000 pesquisadores, Ubirajara repatriado em 2023: https://eos.org/articles/illegal-fossil-export-is-more-than-an-irritator-to-the-global-south",
+  "Natural History Museum (Londres) — Irritator ~6,5 m, Professor Challenger de O Mundo Perdido (1912), Martill et al. 1996: https://nhm.ac.uk/discover/dino-directory/irritator.html",
+  "Scientific American (Tetrapod Zoology) — Oxalaia quilombensis (Kellner et al. 2011), Ilha do Cajual, 12–14 m: https://www.scientificamerican.com/blog/tetrapod-zoology/brilliant-brazilian-spinosaurids/",
+  "UChicago News (19/02/2026) — Sereno et al., Science (doi:10.1126/science.adx5486), Spinosaurus mirabilis: Níger, ~620 milhas do mar, guia tuaregue de moto, osso recolhido em 11/2019, 2 cristas a mais em 2022, crânio digital com painéis solares, 'hell heron', até 2 m de água, dentes que se encaixam (armadilha de peixes), dente do geólogo francês dos anos 1950, 'No one had been back to that tooth site in over 70 years': https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara",
+  "National Geographic (19/02/2026) — Sirig Taghat ('sem água, sem cabra'), Hugues Faure, Abdul Nasser, crista coberta de queratina, ~95 Ma, carcarodontossauro, crocodilos, tartarugas e peixe de ~12 pés, dieta de peixes e dinossauros, Vidal ('like a unicorn'), Sereno ('needle in the haystack'), Ibrahim (garças de pernas longas, ossos densos 'the dinosaur in the room', dados novos não publicados), Lamanna ('What if it's doing both?', 'ambush'): https://www.nationalgeographic.com/science/article/spinosaurus-scimitar-head-crest",
+  "Paul Sereno Lab (23/02/2026) — crista mais alta de qualquer terópode, função de exibição: https://paulsereno.uchicago.edu/news/new_scimitar_crested_spinosaurus_species_discovered_in_the_central_sahara/"
+ ],
+ "short_isca": {
+  "texto_topo": "DESTRUÍDO POR UMA BOMBA",
+  "titulo": "O primeiro fóssil deste dinossauro foi destruído por uma bomba",
+  "hashtags": [
+   "espinossauro",
+   "dinossauros",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 67,
+  "o_que": "Spinosaurus mirabilis (Sereno et al., Science, 2026): crista em forma de cimitarra, achado a quase mil quilômetros do mar, em rios de floresta no Níger — o espinossauro como 'garça do inferno' que entrava em até 2 m de água, com dentes que se encaixam como armadilha de peixes"
+ },
+ "cenas": [
+  {
+   "trecho": "O primeiro espinossauro do mundo foi destruído por uma bomba. Não foi um tremor de terra, nem o tempo, nem a erosão. Foi uma bomba de avião, numa noite de guerra, que atravessou o telhado de um museu na Alemanha.",
+   "prompt_imagem": "a row of huge dark fossil dinosaur vertebrae with very long tall bony spines standing in a dark old stone museum hall, smoke filling the air, orange fire glow from behind, falling dust and broken stone rubble on the floor",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Dentro do prédio estavam os únicos ossos conhecidos de um dos maiores predadores que já andaram pela Terra. Uma mandíbula cheia de dentes cônicos. Vértebras com espinhos de osso da altura de um homem.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, wading knee-deep through a wide brown river, in an empty wild river with only ferns, palms and dry trees on the banks, morning light, mist over the water",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em poucas horas, tudo virou cinza e entulho. Um paleontólogo descreveu assim: os ossos queimaram até virar nada. Durante décadas, o espinossauro foi um fantasma, conhecido só por desenhos.",
+   "prompt_imagem": "documentary reconstruction, burning embers fire, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "burning embers fire"
+  },
+  {
+   "trecho": "E, quando ele finalmente voltou a aparecer, começou uma das maiores brigas da paleontologia moderna: afinal, esse dinossauro nadava ou não nadava? A resposta mais recente chegou há menos de um ano, de um deserto a quase mil quilômetros do mar mais próximo. E ela tem a forma de uma espada.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, standing chest-deep in a river so that only the long head and the tall sail rise above the water, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Essa história começa no deserto do Egito, no oásis de Bahariya, a uns trezentos quilômetros do Cairo. Para chegar lá, no começo do século vinte, eram dias de viagem em lombo de camelo.",
+   "prompt_imagem": "documentary reconstruction, desert oasis palm trees, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "desert oasis palm trees"
+  },
+  {
+   "trecho": "O cientista alemão Ernst Stromer foi até esse oásis em mil novecentos e onze. E encontrou ali os primeiros ossos de dinossauro já achados no Egito.",
+   "prompt_imagem": "documentary reconstruction, Bahariya Oasis, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Bahariya Oasis"
+  },
+  {
+   "trecho": "No ano seguinte, um coletor de fósseis que trabalhava para ele, Richard Markgraf, desenterrou no mesmo lugar uma mandíbula com dentes, costelas e várias vértebras muito estranhas.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus aegyptiacus, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus aegyptiacus"
+  },
+  {
+   "trecho": "Das vértebras saíam espinhos de osso enormes. Os maiores passavam de um metro e meio de altura. Os ossos foram encaixotados e enviados para Munique, onde Stromer trabalhava.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus neural spines, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus neural spines"
+  },
+  {
+   "trecho": "E nem tudo chegou inteiro: uma parte das caixas ficou oito anos parada no Cairo, foi aberta e fechada várias vezes, e chegou à Alemanha em pedaços.",
+   "prompt_imagem": "several old wooden crates packed with straw and broken grey fossil bones, lying on a dusty stone floor in dim light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e quinze, Stromer deu um nome ao animal: Spinosaurus aegyptiacus. O réptil espinhoso do Egito. Ele explicou a escolha assim: o nome vinha da característica mais chamativa, os espinhos das vértebras, e do país onde o animal foi encontrado.",
+   "prompt_imagem": "documentary reconstruction, Stromer 1915 Spinosaurus plate, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stromer 1915 Spinosaurus plate"
+  },
+  {
+   "trecho": "Se você gosta de ver como a ciência descobre o mundo antes de nós, inscreva-se no Antes de Nós e ative o sininho.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, walking slowly along a sandy riverbank, seen from the side, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nos anos trinta, a Alemanha mudou. Stromer era um crítico do regime nazista, e em mil novecentos e trinta e sete foi forçado a se aposentar.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus Stromer 1936 reconstruction, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus Stromer 1936 reconstruction"
+  },
+  {
+   "trecho": "Quando a Segunda Guerra começou, ele percebeu o perigo. Munique seria bombardeada, e a coleção de fósseis estava no centro da cidade. Stromer implorou ao diretor do museu que tirasse os fósseis de lá.",
+   "prompt_imagem": "a grand old stone museum hall at night, tall arched windows, long wooden shelves holding large brown fossil bones, dim cold moonlight",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O diretor, um nazista convicto, recusou. E ainda ameaçou denunciar Stromer. Algumas peças pequenas foram salvas. Mas vértebras com espinhos daquele tamanho não cabiam numa mala.",
+   "prompt_imagem": "huge brown fossil dinosaur vertebrae with very long tall bony spines lying on old wooden museum shelves, dust in the air, dim light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Elas ficaram onde estavam, nas vitrines e nas prateleiras do museu. No fim de abril de mil novecentos e quarenta e quatro, um bombardeio aliado atingiu em cheio o prédio da Academia.",
+   "prompt_imagem": "documentary reconstruction, fire flames night, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "fire flames night"
+  },
+  {
+   "trecho": "A coleção inteira foi destruída, e o espinossauro desapareceu junto. A guerra tirou de Stromer muito mais do que fósseis. Os três filhos dele foram mandados para a frente russa.",
+   "prompt_imagem": "documentary reconstruction, thick grey smoke, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "thick grey smoke"
+  },
+  {
+   "trecho": "Dois morreram, e o terceiro desapareceu. Esse filho só voltou em mil novecentos e cinquenta e um, depois de anos num campo de trabalho soviético. Stromer morreu no ano seguinte, aos oitenta e um anos.",
+   "prompt_imagem": "documentary reconstruction, birch forest winter snow, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "birch forest winter snow"
+  },
+  {
+   "trecho": "O que sobrou do espinossauro foram as descrições publicadas, os desenhos, uma reconstrução que Stromer fez em mil novecentos e trinta e seis, e uma fotografia antiga dos ossos no museu.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus aegyptiacus holotype, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus aegyptiacus holotype"
+  },
+  {
+   "trecho": "Por mais de cinquenta anos, quem quisesse estudar o espinossauro tinha que confiar em papel. Não havia um único osso para conferir. Essa foto foi doada ao museu em mil novecentos e noventa e cinco, e estudada por paleontólogos em dois mil e seis. Ela mostrou uma coisa importante: os desenhos de Stromer eram fiéis aos ossos.",
+   "prompt_imagem": "documentary reconstruction, Stromer Spinosaurus vertebrae plate, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stromer Spinosaurus vertebrae plate"
+  },
+  {
+   "trecho": "Durante mais de meio século, ninguém sabia direito como era o corpo do espinossauro. Com só uma mandíbula e algumas vértebras para trabalhar, os artistas desenhavam o que conheciam: um predador parecido com o tiranossauro, com uma vela nas costas.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus skeleton, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus skeleton"
+  },
+  {
+   "trecho": "Foi essa a versão que chegou ao cinema. Um monstro de pé, que enfrenta o tiranossauro e vence. Só que essa luta nunca poderia ter acontecido.",
+   "prompt_imagem": "documentary reconstruction, Tyrannosaurus rex skeleton, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tyrannosaurus rex skeleton"
+  },
+  {
+   "trecho": "O espinossauro viveu no norte da África, há algo entre cem e noventa e cinco milhões de anos. O tiranossauro viveu na América do Norte, entre sessenta e oito e sessenta e seis milhões de anos atrás.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, hunting in a wide shallow river delta in North Africa, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os dois estavam separados por um oceano e por quase trinta milhões de anos. E o tamanho? Pelas estimativas de dois mil e catorze, o espinossauro chegava a uns quinze metros de comprimento.",
+   "prompt_imagem": "documentary reconstruction, ocean waves aerial, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean waves aerial"
+  },
+  {
+   "trecho": "Mais comprido que o maior tiranossauro conhecido. Mas o detalhe mais importante não estava no tamanho. Estava na boca. O focinho era longo e estreito, e os dentes não eram facas serrilhadas como as do tiranossauro. Eram cônicos, sem serrilha, parecidos com pregos. Dentes feitos para segurar presas escorregadias.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus tooth, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus tooth"
+  },
+  {
+   "trecho": "E aqui a história passa pelo Brasil. Na Chapada do Araripe, no Nordeste, existem rochas de cerca de cento e dez milhões de anos famosas no mundo inteiro pelos fósseis perfeitos.",
+   "prompt_imagem": "documentary reconstruction, Chapada do Araripe, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Chapada do Araripe"
+  },
+  {
+   "trecho": "Desse lugar saiu o crânio de um parente do espinossauro. Ele foi parar na Alemanha, comprado em mil novecentos e noventa e um por um museu de Stuttgart, de um comerciante de fósseis.",
+   "prompt_imagem": "documentary reconstruction, Irritator challengeri, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Irritator challengeri"
+  },
+  {
+   "trecho": "Quando os paleontólogos examinaram o crânio, tiveram uma surpresa desagradável. A ponta do focinho tinha sido aumentada pelos comerciantes, provavelmente para o fóssil valer mais. O alongamento foi feito com pedaços de outros ossos, blocos de rocha e uma camada grossa de massa plástica de carro.",
+   "prompt_imagem": "documentary reconstruction, Irritator skull, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Irritator skull"
+  },
+  {
+   "trecho": "A fraude só foi percebida com uma tomografia, que mostrou o que estava escondido por baixo da massa. Os pesquisadores ficaram tão irritados que deram ao animal o nome de Irritator.",
+   "prompt_imagem": "documentary reconstruction, Santana Formation fossil fish, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Santana Formation fossil fish"
+  },
+  {
+   "trecho": "O irritador. Segundo o Museu de História Natural de Londres, o Irritator media uns seis metros e meio. Bem menor que o espinossauro, mas com o mesmo focinho comprido e os mesmos dentes cônicos de pescador.",
+   "prompt_imagem": "one single medium-sized spinosaurid dinosaur, Irritator, with ONE head, standing on two strong hind legs, body leaning forward, long low narrow skull with straight conical teeth, a low ridge along the back, catching a fish at the edge of a shallow green lagoon, only ferns and white sand around",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O segundo nome, challengeri, é uma homenagem ao Professor Challenger, o personagem do livro O Mundo Perdido, de Arthur Conan Doyle. Mas o Irritator acabou virando um símbolo de outra coisa.",
+   "prompt_imagem": "documentary reconstruction, The Lost World Conan Doyle 1912, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "The Lost World Conan Doyle 1912"
+  },
+  {
+   "trecho": "Pela lei brasileira, desde mil novecentos e quarenta e dois, fósseis pertencem ao país e não podem ser vendidos nem exportados sem autorização. Em dois mil e vinte e três, mais de dois mil pesquisadores assinaram uma carta pedindo que o crânio volte para o Brasil.",
+   "prompt_imagem": "documentary reconstruction, Santana Formation fossil, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Santana Formation fossil"
+  },
+  {
+   "trecho": "No mesmo ano, outro dinossauro do Araripe, o Ubirajara, foi devolvido pela Alemanha. O Brasil tem ainda outro espinossaurídeo: o Oxalaia, da Ilha do Cajual, no Maranhão.",
+   "prompt_imagem": "documentary reconstruction, Ubirajara jubatus, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Ubirajara jubatus"
+  },
+  {
+   "trecho": "Pelo tamanho do crânio, os cientistas estimam que ele tinha de doze a catorze metros, quase como o espinossauro africano.",
+   "prompt_imagem": "one single huge spinosaurid dinosaur, Oxalaia, with ONE head, standing on two strong hind legs, body leaning far forward, long low narrow skull with straight conical teeth, a low sail along the back, walking along an empty wild sandy shore lined with mangroves, only sand, water and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O espinossauro só voltou de verdade no século vinte e um, graças a um paleontólogo chamado Nizar Ibrahim. Ibrahim pesquisava os penhascos do Kem Kem, no deserto do Marrocos, perto da fronteira com a Argélia.",
+   "prompt_imagem": "documentary reconstruction, sandstone desert cliffs, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sandstone desert cliffs"
+  },
+  {
+   "trecho": "É uma região onde moradores escavam fósseis e vendem para comerciantes. Em dois mil e oito, numa vila perto da cidade de Erfoud, ele conheceu um homem que dizia ter encontrado ossos grandes.",
+   "prompt_imagem": "documentary reconstruction, Kem Kem beds, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Kem Kem beds"
+  },
+  {
+   "trecho": "Pouco tempo depois, colegas do Museu de História Natural de Milão avisaram Ibrahim de que tinham recebido parte de um esqueleto de espinossauro, vindo do Marrocos.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus Milan museum, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus Milan museum"
+  },
+  {
+   "trecho": "Os ossos levavam de volta ao mesmo caçador de fósseis. E, a partir dele, ao lugar exato da escavação. Em dois mil e catorze, a equipe publicou o estudo na revista Science.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus FSAC-KK 11888, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus FSAC-KK 11888"
+  },
+  {
+   "trecho": "O retrato era de um animal muito diferente do monstro do cinema. As pernas de trás eram curtas e fortes, e os pés eram chatos, como remos, talvez com membranas entre os dedos.",
+   "prompt_imagem": "low view of the short strong hind legs and wide flat feet of one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, walking through shallow clear water over a muddy riverbed, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os ossos eram densos, maciços, e as narinas ficavam recuadas no focinho, longe da ponta. A conclusão da equipe foi ousada: o espinossauro seria o primeiro dinossauro semiaquático conhecido. Um caçador de peixes que passava boa parte da vida dentro da água.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, swimming in a green river with only its long head, back and tall sail above the surface, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas ainda faltava uma peça. Ninguém conhecia a cauda do espinossauro. Ibrahim voltou ao mesmo penhasco várias vezes. Em dois mil e dezoito, mesmo com a britadeira da equipe quebrada, a escavação continuou.",
+   "prompt_imagem": "documentary reconstruction, sandstone cliff desert, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sandstone cliff desert"
+  },
+  {
+   "trecho": "E então, uma vértebra da cauda apareceu. Depois outra. E outra. Só naquele ano, foram mais de trinta. Era a primeira cauda de espinossauro quase completa já encontrada.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus tail vertebra, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus tail vertebra"
+  },
+  {
+   "trecho": "E ela não se parecia com a de nenhum outro predador. Das vértebras saíam espinhos finos e longos, para cima e para baixo. Alguns desses espinhos tinham quase sessenta centímetros.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus tail, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus tail"
+  },
+  {
+   "trecho": "Juntos, eles formavam uma grande barbatana achatada, com o perfil de um remo. Ibrahim resumiu assim: era basicamente um dinossauro tentando construir uma cauda de peixe.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head swimming underwater in a clear green river, long deep flat paddle-like tail sweeping side to side, tall sail of skin along the back, long low narrow skull with straight conical teeth, sunlight rays from the surface",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para testar a ideia, pesquisadores de Harvard construíram um modelo robótico da cauda e o colocaram para nadar num tanque de água. O resultado foi impressionante.",
+   "prompt_imagem": "documentary reconstruction, underwater bubbles, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater bubbles"
+  },
+  {
+   "trecho": "A cauda do espinossauro produzia mais de oito vezes o empurrão para a frente das caudas de outros predadores, como o alossauro. E fazia isso com o dobro de eficiência.",
+   "prompt_imagem": "side view of one single huge Spinosaurus dinosaur with ONE head swimming underwater, body stretched out, short hind legs trailing, long deep flat paddle-like tail bending, tall sail of skin along the back, clear green water, sunlight rays",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O estudo saiu em abril de dois mil e vinte, na revista Nature. As manchetes anunciaram o primeiro dinossauro nadador da história.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus aegyptiacus, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus aegyptiacus"
+  },
+  {
+   "trecho": "Dois anos depois, veio mais um argumento a favor da água. Uma equipe liderada pelo pesquisador Matteo Fabbri cortou e comparou ossos da perna e das costelas de duzentas e cinquenta espécies, vivas e extintas.",
+   "prompt_imagem": "documentary reconstruction, bone cross section, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "bone cross section"
+  },
+  {
+   "trecho": "Havia focas, baleias, elefantes, beija-flores, répteis marinhos e dinossauros. A ideia era simples. Animais que mergulham para caçar costumam ter ossos mais densos, que funcionam como um lastro e ajudam a afundar.",
+   "prompt_imagem": "documentary reconstruction, seal swimming underwater, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "seal swimming underwater"
+  },
+  {
+   "trecho": "É o caso dos pinguins e dos hipopótamos. E o espinossauro tinha justamente esses ossos densos. O seu primo europeu, o barionix, também. Já outro parente africano, o suchomimus, tinha ossos mais leves.",
+   "prompt_imagem": "documentary reconstruction, penguin swimming underwater, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "penguin swimming underwater"
+  },
+  {
+   "trecho": "Ele provavelmente só andava pela água rasa. Para a equipe de Fabbri, o espinossauro e o barionix mergulhavam atrás de presas. A balança parecia pender de vez para o espinossauro nadador.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head diving underwater toward a large fish, long deep flat paddle-like tail, tall sail of skin along the back, long low narrow skull with straight conical teeth, murky green river water, sunlight rays",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, no fim de dois mil e vinte e dois, o paleontólogo americano Paul Sereno publicou um estudo com um título que não deixava dúvidas: o espinossauro não é um dinossauro aquático.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus model, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus model"
+  },
+  {
+   "trecho": "A equipe dele montou um modelo digital novo do animal, a partir de tomografias do esqueleto, com músculos e peso calculados como em répteis de hoje.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus skeleton, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus skeleton"
+  },
+  {
+   "trecho": "E encontrou um erro no modelo de dois mil e catorze. O programa antigo não tinha descontado o volume de ar dos pulmões, e isso jogava o peso do corpo para a frente.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus reconstruction, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus reconstruction"
+  },
+  {
+   "trecho": "Corrigido o erro, o centro de gravidade ficava em cima do quadril. Ou seja, o espinossauro conseguia andar sobre duas pernas, como os outros predadores. Depois vieram os testes na água.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, walking on two legs along a muddy riverbank, seen from the side, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O modelo era leve demais para afundar. Para mergulhar por completo, ele precisaria de quinze a vinte e cinco vezes a força que a cauda podia fazer.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, floating high at the surface of a deep river, body bobbing like a log, tall sail sticking far out of the water, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A vela pesada nas costas deixava o animal instável. Na água funda, ele teria dificuldade para se endireitar. E, como nadador, a potência dele ficava cerca de dez vezes abaixo da de um jacaré.",
+   "prompt_imagem": "documentary reconstruction, alligator swimming, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "alligator swimming"
+  },
+  {
+   "trecho": "A conclusão de Sereno foi outra: o espinossauro era um caçador de tocaia, que andava sobre duas pernas pelas margens de rios e lagos. Ele entrava na água, sim, mas não era um bom nadador.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, standing perfectly still at the edge of a river, head low, staring into the water, waiting for fish, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ibrahim e a sua equipe não aceitaram. Para eles, os ossos densos continuam sendo um problema que essa explicação não resolve. E a briga ficou assim, empatada. Até que um novo fóssil apareceu no lugar mais improvável.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus aegyptiacus skull, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus aegyptiacus skull"
+  },
+  {
+   "trecho": "No meio do deserto do Saara, no Níger, existe um lugar que os tuaregues chamam de Sirig Taghat. O nome quer dizer, mais ou menos: sem água, sem cabra.",
+   "prompt_imagem": "documentary reconstruction, Sahara desert dunes, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Sahara desert dunes"
+  },
+  {
+   "trecho": "Nos anos cinquenta, um geólogo francês, Hugues Faure, registrou ali um único dente de dinossauro em forma de sabre. E, por mais de setenta anos, ninguém voltou àquele lugar.",
+   "prompt_imagem": "documentary reconstruction, Carcharodontosaurus tooth, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Carcharodontosaurus tooth"
+  },
+  {
+   "trecho": "Paul Sereno decidiu voltar. Ele passou mais de trinta anos escavando o Saara, e já tirou de lá mais de cem toneladas de fósseis. Um guia tuaregue, Abdul Nasser, que tinha visto ossos enormes na areia, levou a equipe de moto, numa viagem de quase um dia inteiro.",
+   "prompt_imagem": "documentary reconstruction, rocky desert Sahara, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "rocky desert Sahara"
+  },
+  {
+   "trecho": "Em novembro de dois mil e dezenove, a equipe recolheu do chão um osso estranho, curvo e achatado, sem entender o que era. Em dois mil e vinte e dois, voltaram com um grupo maior.",
+   "prompt_imagem": "one single long curved flat blade-shaped grey fossil bone lying alone on bare orange desert sand, outdoors, bright sunlight",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E encontraram mais duas peças iguais, além de dentes e ossos das mandíbulas. Quando montaram o crânio no computador, no acampamento, num computador alimentado por painéis solares no meio do deserto, a peça misteriosa finalmente fez sentido.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus mirabilis, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus mirabilis"
+  },
+  {
+   "trecho": "Sereno contou depois que a descoberta foi tão repentina e incrível que deixou a equipe inteira emocionada. Um dos pesquisadores, Daniel Vidal, comparou a peça a um chifre de unicórnio.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus mirabilis skull, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus mirabilis skull"
+  },
+  {
+   "trecho": "Sereno disse que sabia ter achado a agulha no palheiro. Era uma crista. Uma crista enorme e curva, em forma de cimitarra, a espada curva do Oriente, que saía do alto da cabeça.",
+   "prompt_imagem": "close-up of the head of one single huge Spinosaurus dinosaur with ONE head, long low narrow skull with straight conical teeth, a tall curved scimitar-shaped bony crest rising from the top of the skull, bright red and orange crest, tall sail of skin along the back, standing on two short strong hind legs, body leaning far forward, in a green forest river, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É a crista mais alta já encontrada na cabeça de um dinossauro predador. Em vida, ela provavelmente era coberta de queratina, o mesmo material das nossas unhas, e devia ser bem colorida.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, long low narrow skull with straight conical teeth, a tall curved scimitar-shaped bony crest rising from the top of the skull, bright red and orange crest, tall sail of skin along the back, standing on two short strong hind legs, body leaning far forward, wading through a river in a dense green forest, tall trees on both banks",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Provavelmente servia para se exibir. A nova espécie foi publicada em fevereiro de dois mil e vinte e seis, na revista Science, com o nome de Spinosaurus mirabilis.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, long low narrow skull with straight conical teeth, a tall curved scimitar-shaped bony crest rising from the top of the skull, bright red and orange crest, tall sail of skin along the back, standing on two short strong hind legs, body leaning far forward, head raised high to show off its crest, standing at the edge of a forest river in bright sunlight",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O espinossauro admirável. E aqui está a revelação que eu prometi no começo. Esse espinossauro foi encontrado a quase mil quilômetros do mar mais próximo. Ele vivia em rios no meio de uma floresta, ao lado de dinossauros de pescoço longo.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, long low narrow skull with straight conical teeth, a tall curved scimitar-shaped bony crest rising from the top of the skull, bright red and orange crest, tall sail of skin along the back, standing on two short strong hind legs, body leaning far forward, standing in a forest river, a long-necked sauropod dinosaur far in the background among tall trees",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No mesmo lugar, a equipe encontrou restos do carcarodontossauro, um dos maiores predadores da África, além de crocodilos, tartarugas e um peixe de água doce que podia passar de três metros e meio.",
+   "prompt_imagem": "documentary reconstruction, Carcharodontosaurus skull, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Carcharodontosaurus skull"
+  },
+  {
+   "trecho": "Longe do mar aberto. Para Sereno, o espinossauro era uma espécie de garça do inferno: um gigante que entrava em até dois metros de água sobre pernas fortes e ficava parado, à espreita, esperando o peixe passar.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, long low narrow skull with straight conical teeth, a tall curved scimitar-shaped bony crest rising from the top of the skull, bright red and orange crest, tall sail of skin along the back, standing on two short strong hind legs, body leaning far forward, standing still in water up to its thighs like a giant heron, head low over the surface, forest river, misty morning",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a boca confirma a pescaria. Os dentes de baixo se encaixavam entre os de cima, formando uma armadilha para peixes escorregadios. Entre os dinossauros, só o espinossauro tinha isso.",
+   "prompt_imagem": "close-up of the long narrow jaws of one single huge Spinosaurus dinosaur with ONE head, long low narrow skull with straight conical teeth, a tall curved scimitar-shaped bony crest rising from the top of the skull, bright red and orange crest, tall sail of skin along the back, standing on two short strong hind legs, body leaning far forward, snapping shut on a large silver fish, interlocking conical teeth, water splashing",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a briga acabou? Não exatamente. Ibrahim respondeu que as garças têm pernas compridíssimas, e o espinossauro tinha pernas curtas. E disse que os ossos densos continuam sendo, nas palavras dele, o dinossauro na sala.",
+   "prompt_imagem": "documentary reconstruction, grey heron hunting shallow water, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "grey heron hunting shallow water"
+  },
+  {
+   "trecho": "Segundo ele, novos fósseis analisados pela sua equipe sugerem que o animal era até mais aquático do que se pensava. Esses dados ainda não foram publicados.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, swimming in a deep river with only its long head and tall sail above the surface, golden afternoon light, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Outro paleontólogo, Matthew Lamanna, que não participou do estudo, fez a pergunta que talvez seja a mais sensata: e se ele fazia as duas coisas? Lamanna resumiu o que une os dois lados: nós sabemos que esse animal amava a água, e sabemos que ele gostava de comer peixe.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus model museum, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus model museum"
+  },
+  {
+   "trecho": "O ponto em comum, para ele, é a tocaia. O que todo mundo aceita hoje é isto. O espinossauro amava a água. Comia principalmente peixes, mas também caçava outros dinossauros.",
+   "prompt_imagem": "documentary reconstruction, Spinosaurus tooth, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Spinosaurus tooth"
+  },
+  {
+   "trecho": "E dependia de rios, lagos e margens alagadas para viver. Se ele mergulhava como um pinguim ou esperava como uma garça, ainda é uma das perguntas mais quentes da paleontologia.",
+   "prompt_imagem": "one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, lifting a large fish out of the water in its long narrow jaws, water splashing, in an empty wild river with only ferns, palms and dry trees on the banks, morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pense na viagem desse animal. Ele foi encontrado no deserto do Egito, destruído por uma bomba, esquecido por meio século, desenhado errado pelo cinema, reencontrado no Marrocos, transformado em nadador por uma cauda de remo e de novo em pescador de margem por uma crista em forma de espada.",
+   "prompt_imagem": "documentary reconstruction, river sunset, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "river sunset"
+  },
+  {
+   "trecho": "Cada fóssil novo muda o retrato. E o próximo pode estar agora mesmo na areia do Saara, esperando alguém voltar depois de setenta anos. E você?",
+   "prompt_imagem": "documentary reconstruction, Sahara desert sand wind, Cretaceous North Africa, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Sahara desert sand wind"
+  },
+  {
+   "trecho": "Acha que o espinossauro nadava como um crocodilo ou pescava como uma garça? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
+   "prompt_imagem": "close-up of the head of one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, rising out of a misty river at dawn, water dripping from the conical teeth",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "A bomba"
+  },
+  {
+   "cena": 4,
+   "titulo": "O homem dos camelos"
+  },
+  {
+   "cena": 11,
+   "titulo": "A noite em que o espinossauro morreu de novo"
+  },
+  {
+   "cena": 19,
+   "titulo": "O espinossauro do cinema"
+  },
+  {
+   "cena": 24,
+   "titulo": "Os primos brasileiros"
+  },
+  {
+   "cena": 33,
+   "titulo": "O homem que tinha os ossos"
+  },
+  {
+   "cena": 39,
+   "titulo": "A cauda que parecia um remo"
+  },
+  {
+   "cena": 46,
+   "titulo": "Ossos de pinguim"
+  },
+  {
+   "cena": 50,
+   "titulo": "O contra-ataque"
+  },
+  {
+   "cena": 58,
+   "titulo": "A garça do inferno"
+  },
+  {
+   "cena": 71,
+   "titulo": "Então, ele nadava?"
+  }
+ ]
+}

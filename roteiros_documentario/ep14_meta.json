@@ -1,0 +1,73 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "O Espinossauro de Verdade",
+ "titulo_youtube": "O Espinossauro Nadava? O Que os Filmes Erraram e a Descoberta de 2026 | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O ESPINOSSAURO",
+  "*NADAVA?"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single huge Spinosaurus dinosaur with ONE head, standing on two short strong hind legs, body leaning far forward, head low, tail straight back, small arms with big hooked thumb claws, long low narrow skull with straight conical teeth, tall sail of skin along the back, long deep paddle-like tail, standing in a wide brown river up to its knees, mouth slightly open showing conical teeth, on the right side of the frame, wild riverbank with ferns and palms, golden morning light, mist over the water, the left half of the frame dark and empty for text, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Cretaceous North Africa about 95 million years ago, wide rivers and lagoons with ferns, palms and conifers, pristine uninhabited land, natural light, no text, no watermark",
+ "epoca_curta": "Cretaceous North Africa",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "O primeiro espinossauro do mundo foi destruído por uma bomba, em Munique, em abril de 1944. Neste documentário: Ernst Stromer e os ossos do oásis de Bahariya (1912–1915), a noite em que o fóssil virou cinza, o espinossauro do cinema que nunca poderia ter lutado com o T. rex, os primos brasileiros (Irritator, o crânio 'esticado' com massa de carro, e Oxalaia), o reencontro no Kem Kem do Marrocos (Ibrahim et al., Science, 2014), a cauda em forma de remo (Ibrahim et al., Nature, 2020), os ossos densos como os de pinguins (Fabbri et al., Nature, 2022), o contra-ataque de Sereno (eLife, 2022) e, no fim, o Spinosaurus mirabilis: a crista em forma de cimitarra achada a quase mil quilômetros do mar, no Níger (Sereno et al., Science, 2026).\n\nVocê acha que o espinossauro nadava como um crocodilo ou pescava como uma garça? Escreva nos comentários.",
+ "hashtags": [
+  "#espinossauro",
+  "#spinosaurus",
+  "#dinossauros",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Linda Hall Library — Ernst Stromer: Bahariya (~200 milhas do Cairo), 1911 primeiros ossos de dinossauro do Egito, caixas 8 anos no Cairo, aposentadoria forçada em 1937, pedido ao diretor recusado, bombardeio de 25/04/1944, 3 filhos (2 mortos, 1 volta em 1951), morte em 1952 aos 81: https://www.lindahall.org/about/news/scientist-of-the-day/ernst-stromer/",
+  "Scientific American (Tetrapod Zoology) — Markgraf 1912, descrição de 1915, espinhos de até ~2 m, reconstrução de 1936, foto doada em 1995 e Smith et al. 2006: https://www.scientificamerican.com/blog/tetrapod-zoology/the-discovery-and-early-interpretation-of-spinosaurus/",
+  "National Geographic — diretor nazista recusou e ameaçou denunciar Stromer; bombardeio de abril de 1944; 'The bones burned into nothingness' (Lamanna): https://www.nationalgeographic.com/newsletters/article/stones-bones-dinosaurs-extinct-twice-world-war-ii",
+  "Big Think (Spinosaur Tales) — Markgraf, 'réptil espinhoso do Egito' e a justificativa do nome: https://bigthink.com/books/spinosaur-tales/",
+  "National Geographic (11/09/2014) — Ibrahim et al., Science: ~15,2 m, pernas curtas, pés chatos como remos, ossos densos, Kem Kem: https://www.nationalgeographic.com/animals/article/140911-spinosaurus-fossil-discovery-dinosaur-science",
+  "National Geographic (29/04/2020) — Ibrahim et al., Nature: vila perto de Erfoud (2008), Museu de Milão, britadeira quebrada em 2018, mais de 30 vértebras da cauda, cauda em forma de remo, robô 'Flapper' de Harvard: mais de 8x o empurrão de Coelophysis e Allosaurus, 2x a eficiência: https://www.nationalgeographic.com/science/article/first-spinosaurus-tail-found-confirms-dinosaur-was-swimming",
+  "Harvard Gazette (04/2020) — cauda com espinhos longos, modelo robótico: https://news.harvard.edu/gazette/story/2020/04/new-paper-suggests-spinosaurus-may-have-been-aquatic/",
+  "Universidade de Cambridge (23/03/2022) — Fabbri et al., Nature: 250 espécies, ossos densos em Spinosaurus e Baryonyx, Suchomimus mais leve, comparação com pinguins e hipopótamos: https://www.cam.ac.uk/research/news/dense-bones-allowed-spinosaurus-to-hunt-underwater",
+  "UChicago News (14/12/2022) — Sereno et al., eLife (30/11/2022) 'Spinosaurus is not an aquatic dinosaur': erro dos pulmões no modelo de 2014, centro de massa no quadril, 15 a 25x a potência da cauda para submergir, potência uma ordem de grandeza menor que a de um jacaré, vela instável, predador de tocaia semiaquático bípede: https://news.uchicago.edu/story/mega-predator-likely-wasnt-underwater-hunter-researchers-argue",
+  "Smithsonian — Irritator: focinho alongado por comerciantes com 'Isopon car body filler', nome pela irritação dos autores, Formação Santana ~110 Ma, Stuttgart: https://www.smithsonianmag.com/science-nature/i-is-for-irritator-156521685/",
+  "Eos (14/09/2023) — Irritator comprado em 1991 pelo museu de Stuttgart, tomografia de 1995, lei de 1942, carta de mais de 2.000 pesquisadores, Ubirajara repatriado em 2023: https://eos.org/articles/illegal-fossil-export-is-more-than-an-irritator-to-the-global-south",
+  "Natural History Museum (Londres) — Irritator ~6,5 m, Professor Challenger de O Mundo Perdido (1912), Martill et al. 1996: https://nhm.ac.uk/discover/dino-directory/irritator.html",
+  "Scientific American (Tetrapod Zoology) — Oxalaia quilombensis (Kellner et al. 2011), Ilha do Cajual, 12–14 m: https://www.scientificamerican.com/blog/tetrapod-zoology/brilliant-brazilian-spinosaurids/",
+  "UChicago News (19/02/2026) — Sereno et al., Science (doi:10.1126/science.adx5486), Spinosaurus mirabilis: Níger, ~620 milhas do mar, guia tuaregue de moto, osso recolhido em 11/2019, 2 cristas a mais em 2022, crânio digital com painéis solares, 'hell heron', até 2 m de água, dentes que se encaixam (armadilha de peixes), dente do geólogo francês dos anos 1950, 'No one had been back to that tooth site in over 70 years': https://news.uchicago.edu/story/hell-heron-dinosaur-discovered-central-sahara",
+  "National Geographic (19/02/2026) — Sirig Taghat ('sem água, sem cabra'), Hugues Faure, Abdul Nasser, crista coberta de queratina, ~95 Ma, carcarodontossauro, crocodilos, tartarugas e peixe de ~12 pés, dieta de peixes e dinossauros, Vidal ('like a unicorn'), Sereno ('needle in the haystack'), Ibrahim (garças de pernas longas, ossos densos 'the dinosaur in the room', dados novos não publicados), Lamanna ('What if it's doing both?', 'ambush'): https://www.nationalgeographic.com/science/article/spinosaurus-scimitar-head-crest",
+  "Paul Sereno Lab (23/02/2026) — crista mais alta de qualquer terópode, função de exibição: https://paulsereno.uchicago.edu/news/new_scimitar_crested_spinosaurus_species_discovered_in_the_central_sahara/"
+ ],
+ "short_isca": {
+  "texto_topo": "DESTRUÍDO POR UMA BOMBA",
+  "titulo": "O primeiro fóssil deste dinossauro foi destruído por uma bomba",
+  "hashtags": [
+   "espinossauro",
+   "dinossauros",
+   "documentario"
+  ],
+  "cenas": [
+   0
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 3,
+  "entrega_cena": 67,
+  "o_que": "Spinosaurus mirabilis (Sereno et al., Science, 2026): crista em forma de cimitarra, achado a quase mil quilômetros do mar, em rios de floresta no Níger — o espinossauro como 'garça do inferno' que entrava em até 2 m de água, com dentes que se encaixam como armadilha de peixes"
+ }
+}
