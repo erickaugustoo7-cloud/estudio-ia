@@ -1,0 +1,73 @@
+{
+  "titulo": "O salmo que Pedro usou para provar que Jesus ressuscitou (Salmo 16)",
+  "gancho_tela": "PEDRO USOU ESTE SALMO",
+  "referencia": "Salmos 16:1-11",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, dawn and golden hour light, soft volumetric rays, peaceful and reverent, warm gold and deep blue colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Judean hills and wilderness in biblical times, limestone rocks, wild untouched land, nothing modern",
+  "legenda": "Salmo 16 🙏 Pois não deixarás a minha alma no inferno, nem permitirás que o teu Santo veja corrupção.\nSalmos 16:1-11 (Almeida)\nEscreva \"Amém\" se você crê que o túmulo de Jesus está vazio.",
+  "hashtags": [
+    "#Salmo16",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#Ressurreição",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 16:1-11 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "Atos 2:25-32 — no dia de Pentecostes, Pedro cita o Salmo 16:8-11 e diz que Davi, que morreu e foi sepultado, falou da ressurreição de Cristo",
+    "Atos 13:35-37 — Paulo cita o Salmo 16:10 em Antioquia da Pisídia"
+  ],
+  "cenas": [
+    {
+      "trecho": "Mil anos antes da cruz, Davi escreveu uma frase que Pedro usou para provar que Jesus ressuscitou. Salmo dezesseis. Ouça com calma.",
+      "prompt_imagem": "a dark square doorway cut into a flat vertical rock cliff face, a huge round flat stone disc like a millstone leaning beside it, first golden sunrise rays shining into the open doorway",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Guarda-me, ó Deus, porque em ti confio. A minha alma disse ao Senhor: Tu és o meu Senhor; não tenho outro bem além de ti. Digo aos santos que estão na terra e aos ilustres em quem está todo o meu prazer: As dores se multiplicarão àqueles que fazem oferendas a outro deus; eu não oferecerei as suas libações de sangue, nem tomarei o seu nome nos meus lábios.",
+      "prompt_imagem": "a high limestone cliff with a sheltered cave ledge above a deep desert valley at dawn, soft golden light on the rock walls, a vast quiet sky",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O Senhor é a porção da minha herança e o meu cálice; tu sustentas a minha sorte. As linhas caem-me em lugares deliciosos; sim, coube-me uma formosa herança.",
+      "prompt_imagem": "green terraced fields on rolling Judean hills divided by low rough fieldstone boundary walls, olive trees, warm golden afternoon light across the land",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Louvarei ao Senhor que me aconselhou; até o meu coração me ensina de noite. Tenho posto o Senhor continuamente diante de mim; por isso que ele está à minha mão direita, nunca vacilarei.",
+      "prompt_imagem": "a deep starry night sky over quiet bare limestone hills, the Milky Way bright above, a faint glow of dawn on the horizon",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Portanto, está alegre o meu coração e se regozija a minha glória; também a minha carne repousará segura. Pois não deixarás a minha alma no inferno, nem permitirás que o teu Santo veja corrupção.",
+      "prompt_imagem": "the first rays of sunrise pouring over the rim of a dark deep rocky gorge in the Judean wilderness, golden light reaching the shadowed valley floor",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Far-me-ás ver a vereda da vida; na tua presença há abundância de alegrias; à tua mão direita há delícias perpetuamente.",
+      "prompt_imagem": "a narrow stone footpath winding up a green hillside with wildflowers toward a bright golden sunrise, rays of light across the grass",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Pedro lembrou: Davi morreu, e o seu túmulo estava ali. Então ele falava de outro, do Santo que não viu corrupção. O túmulo de Jesus ficou vazio. Se você crê, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "the open dark square doorway of a rock-cut tomb in a cliff face, a huge round flat stone disc rolled aside, bright golden morning light flooding the empty entrance, a wooden cross far away on a hilltop",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "fundo_video": "imagens"
+}
