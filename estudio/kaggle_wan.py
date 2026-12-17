@@ -476,6 +476,24 @@ _SEM_GENTE = re.compile(r",?\s*\b(no people|no humans?|no hands?|nobody[^,.]*|no
 _NEGACAO_BICHO = re.compile(r",?\s*(?:\bNOT (?:an? )?[^,.:;]+|\bno (?:human )?(?:skulls?|brains?|feathers?|beaks?|teeth|dragons?|birds?|bats?)\b)")
 
 
+# 16/12 (melhoria contínua): "no houses, no towns, no roads, no power lines" (na época do Antes de Nós) e "no museum
+# display base, no pedestal" (no prompt do T. rex vivo) faziam o Z-Image DESENHAR casas, postes e pedestais de museu:
+# Short do pterossauro (cenas 7 e 8 reprovadas em todas as rodadas) e doc. ep.12 do T. rex (14 cenas repetidas).
+_NEGACAO_OBRA = re.compile(
+    r",?\s*\b(?:with\s+)?(?:no|without)\s+(?:modern\s+|human\s+)?(?:buildings?|houses?|huts?|towns?|villages?|cities|city|roads?|"
+    r"vehicles?|cars?|power lines?|poles?|towers?|boats?|ships?|fences?|farms?|fields? of crops|museum|pedestals?|"
+    r"display|exhibit|vitrines?|glass cases?|signs?|labels?|plaques?)\b[^,.;]*", re.I)
+_OBRA_HUMANA = re.compile(r"building|house|hut|town|village|cit|road|vehicle|car|power|pole|tower|boat|ship|fence|farm|crop",
+                          re.I)
+
+
+def _tirar_obras(txt: str) -> tuple[str, bool]:
+    """Tira as negações de construções/objetos de museu. Devolve (texto, tirou_construção_humana)."""
+    tiradas = _NEGACAO_OBRA.findall(txt or "")
+    limpo = _NEGACAO_OBRA.sub("", txt or "").replace(" ,", ",").replace(";,", ";").replace(",,", ",").strip(" ,;")
+    return limpo, any(_OBRA_HUMANA.search(t) for t in tiradas)
+
+
 _MACHADO_MAO = re.compile(r"\b(?:stone |acheulean |prehistoric )*hand[- ]?axes?\b", re.I)
 
 
@@ -484,6 +502,10 @@ def _prompt_imagem(base: str, estilo: str, vazia: bool = True,
                    animal: bool = False) -> str:
     # 04/12 (melhoria contínua): "hand axe" virava machadinha de cabo em T (Short dos machados do Kalahari)
     base = _MACHADO_MAO.sub("almond-shaped palm-sized flaked stone biface tool with no handle", base)
+    base, sem_obra_b = _tirar_obras(base)
+    epoca, sem_obra_e = _tirar_obras(epoca)
+    if (sem_obra_b or sem_obra_e) and "uninhabited" not in epoca:
+        epoca = f"{epoca}, pristine uninhabited land untouched by humans".strip(" ,")
     if moderno:  # novela: a descrição já traz os personagens; só junta lugar/época e estilo
         return f"{base.strip(' ,.')}. {epoca}. {estilo}"
     """O Z-Image não tem prompt negativo: escrever "no people" faz ele DESENHAR gente. Tira essas menções e descreve
@@ -1019,8 +1041,14 @@ def _separar_epocas(cenas_img: list, r: dict) -> int:
     for c in cenas_img:
         if c.get("museu") or c.get("epoca_imagem"):
             continue
-        p = c.get("prompt_imagem", "")
-        if _CENA_FOSSIL.search(p):
+        # 16/12: "massive deep skull" (anatomia do bicho vivo) e "no museum display base" (negação) faziam o doc. ep.12
+        # do T. rex mandar 41 cenas de bicho VIVO para a época de museu → pedestal e placa ao lado do dinossauro.
+        p = _NEGACAO_OBRA.sub("", c.get("prompt_imagem", ""))
+        p = re.sub(r"\b(?:no|not|never|without)\s+[^,.;]*", "", p, flags=re.I)
+        achados = {m.lower().rstrip("s") for m in _CENA_FOSSIL.findall(p)}
+        vivo = re.search(r"\b(alive|living|walking|running|hunting|roaring|chasing|stalking|striding|charging|"
+                         r"filling the frame|leaning|swimming|flying|eating|drinking|feathers?|scaly|skin|eyes?)\b", p, re.I)
+        if achados and not (achados <= {"skull"} and vivo):
             c["epoca_imagem"], c["museu"] = FOSSIL_EPOCA, True
             c["vazia"] = True  # sem isso o plano aberto pedia "figuras minúsculas ao longe" (gente no museu)
         elif _BICHO_DE_HOJE.search(p) and not _BICHO_EXTINTO.search(p):

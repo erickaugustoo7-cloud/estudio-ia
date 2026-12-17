@@ -125,3 +125,13 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Rotinas do dia incompletas: estudo bíblico e 2º vídeo do Antes de Nós não saíram (vetados) | os dois | mesma causa | 6 roteiros na fila de redisparo de amanhã | observação |
 | Instagram 2207076 (#492, #496) e erro 500 da Meta (#467) | Mensageiro | lado da Meta (16º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
 | Capas conferidas: oração "Ore pela família neste Natal" (#502, na fila), "Ele não foi embora" (Emanuel, no ar) e "Mãe, descansa" — ok; oração das mães com 7 views em 18 h | Mensageiro | ainda cedo; capa boa | observar | observação |
+
+## 2026-12-16
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Doc. ep.12 "O T-Rex de Verdade" (youtu.be/MZ_XzbFjDd0, no ar) com 14 cenas repetidas; reprovações: pedestal/placa de museu ao lado do T. rex vivo, casas e postes ao fundo | Antes de Nós | **voltou** (nº 29 de 07/12 não bastou): `_separar_epocas` mandava 41 cenas de bicho VIVO para a época de museu porque o prompt dizia "massive deep skull" (anatomia) e "no museum display base" (negação); e "no houses, no roads, no power lines" da `epoca_imagem` virava casa/poste (o Z-Image não entende negação) | kaggle_wan: ignora negações e "skull" de bicho vivo ao separar épocas (41→24 cenas de fóssil no T. rex; o doc. 13 do megalodonte teria 4 tubarões vivos no museu); `_tirar_obras` tira "no houses/roads/museum/pedestal…" de prompt e época e põe "pristine uninhabited land"; REGRAS_FIXAS nº 35 | corrigido (causa) / refazer o doc = decisão do Eric |
+| Short do pterossauro (#519) vetado: cenas 7 e 8 reprovadas em todas as rodadas (vilarejo ao fundo), estrada asfaltada, pterossauro virou dinossauro | Antes de Nós | mesma causa ("no houses, no towns" na época) + reserva Cloudflare | mesma correção; Revisor já vetou | corrigido (causa) |
+| Capa do estudo Cartas de Paulo Ep.7 (youtu.be/2ukwLoBO-Lo): só um espelho e um pergaminho na mesa; 9 views em 9 h | Mensageiro | **voltou** (Ep.4 e Ep.5 já trocados pelo mesmo motivo): o roteirista escreve `capa_prompt` de objeto | REGRAS_FIXAS nº 36 (estudo = gente com a emoção do tema); prévia de capa nova (casal de costas, 1º século) | corrigido (instrução) / capa: ver abaixo |
+| Instagram 2207076 em todos os envios (#515, #523; 18º dia) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Conferidos sem defeito: capas da oração "Sem forças? Deus te guarda" e do T. rex; prévias de "Jesus na cruz: pernas" (#523, no ar) | os dois | — | — | observação |

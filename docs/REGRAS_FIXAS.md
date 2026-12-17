@@ -123,6 +123,17 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     osso algum do cordeiro" — a ponte do vídeo. O gerador transforma qualquer carne assada em ave. Para cordeiro
     pascal, sacrifício ou banquete, peça o cordeiro vivo ("a living young white lamb ... its four thin legs clearly
     visible") ao lado do fogo, do pão ázimo e das ervas; o "assado" fica só na narração.
+35. **Não escreva "no houses / no roads / no museum / no pedestal" nos prompts nem na `epoca_imagem` (16/12, melhoria
+    contínua).** O gerador (Z-Image) não entende negação: a palavra vira o objeto. O Short do pterossauro (#519) teve as
+    cenas 7 e 8 reprovadas em todas as rodadas por casas e vilarejos ao fundo, e o doc. ep.12 do T. rex teve 14 cenas
+    repetidas com pedestal/placa de museu ao lado do bicho vivo. Descreva só o que DEVE aparecer ("empty wild shore,
+    only sand and conifer scrub"). O código agora tira essas negações e manda "pristine uninhabited land" no lugar;
+    para bicho vivo não use a palavra "skull" sem dizer o que ele faz ("walking", "hunting").
+36. **Estudo bíblico (Cartas de Paulo etc.): a capa mostra GENTE com a emoção do tema, nunca só um objeto (16/12).**
+    Ep.4, Ep.5 e Ep.7 saíram com corrente, pergaminho e espelho sobre a mesa e ficaram abaixo de 10 views nas primeiras
+    horas (Ep.4 e Ep.5 precisaram de capa nova). Preencha `capa_prompt` (inglês) com uma pessoa do 1º século vivendo o
+    conflito do episódio (ex.: "a lonely old prisoner writing by lamp light in a stone cell"), sem nomes próprios,
+    terminando com "no signs, no writing, no logos". Jesus nunca com rosto.
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:
