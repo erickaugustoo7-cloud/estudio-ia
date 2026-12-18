@@ -1511,7 +1511,15 @@ def main():
                 jpg = reserva_sg[i]
                 avisos.append(f"Cena {i + 1}: imagem sem revisão ({motivo}) — confira antes de aprovar.")
             elif not jpg:
-                j = min(aprovadas, key=lambda k: (_usos_sg.get(k, 0) >= 2, abs(k - i), k > i))
+                # 18/12 (Revisor, #535): a fortaleza de Herodes cobriu 3 cenas seguidas (o sonho de José e a fuga), com a
+                # estrada à noite disponível. Como no modo com GPU, prefere a cena aprovada de assunto mais parecido.
+                def _pal_sg(t):
+                    return {w for w in re.findall(r"[a-zà-ú]{5,}", (t or "").lower())
+                            if w not in {"stone", "small", "ancient", "single", "behind", "toward", "golden", "light"}}
+                alvo_sg = _pal_sg(cenas_img[i].get("prompt_imagem"))
+                j = min(aprovadas, key=lambda k: (_usos_sg.get(k, 0) >= 2,
+                                                  -len(alvo_sg & _pal_sg(cenas_img[k].get("prompt_imagem"))),
+                                                  abs(k - i), k > i))
                 _usos_sg[j] = _usos_sg.get(j, 0) + 1
                 jpg = aprovadas[j]
                 avisos.append(f"Cena {i + 1}: nenhuma imagem passou ({motivo}); usei a imagem da cena {j + 1}.")

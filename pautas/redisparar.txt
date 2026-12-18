@@ -1,4 +1,4 @@
-18/12 06h45 (Revisor, 1º do dia): lista limpa. Megalodonte (#530, publicado) e espinossauro (#531, revisado) já saíram → removidos. Disparado agora, SOZINHO (REGRAS 33): roteiros_animados/jose_fugiu_com_jesus_para_o_egito.json (12 imagens, tema de Natal; vetado 1x, #509). NÃO redisparar de novo hoje. Os abaixo esperam ele terminar.
-Pendentes, UM por vez e só depois do megalodonte terminar (sem "ModelScope sem saldo"/Pollinations 402 no log dele):
+18/12 07h45 (Revisor): José no Egito saiu (#535, revisado) → removido; NÃO redisparar. O log dele acusou Cloudflare 429 e Pollinations 402, então os abaixo ficam para a 1ª rodada de 19/12.
+Pendentes, UM por vez e só com cota (sem "ModelScope sem saldo"/Pollinations 402 no log da última produção):
 redisparar amanhã: roteiros_animados/short_antes_de_nos_ouvido_gaveta.json (vetado #501 em 13/12: crânio de réptil virou crânio HUMANO; prompts já corrigidos)
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (já vetado 2x: #482 e #497; conferir a causa do #497 antes e reduzir para ≤35 cenas geradas como o T-Rex)
