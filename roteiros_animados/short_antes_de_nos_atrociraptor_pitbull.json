@@ -1,0 +1,117 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro era o \"pit bull\" dos raptores — e dois ossos podem ter revelado a cara dele",
+  "gancho_tela": "ESTE DINOSSAURO ERA O PIT BULL DOS RAPTORES",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 70 million years ago, western North America: wild forest of tall conifers and ferns, warm misty air; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro era o pit bull dos raptores.",
+      "prompt_imagem": "extreme close-up of the head and thick neck of one muscular predatory dinosaur facing the camera at a slight angle, wide heavy head, short deep powerful jaws open and full of backward-curved sharp teeth, two big amber eyes looking straight forward, small pebbly dark brown and rust striped lizard-like scales, smooth top of the head, dark conifer forest blurred behind, dramatic low golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É o Atrociraptor, aquele da perseguição no filme Jurassic World Domínio.",
+      "prompt_imagem": "one stocky predatory dinosaur running fast straight through tall ferns on two strong legs, body held horizontal, leaning far forward with the head low and the long stiff tail straight back like a seesaw, short deep toothy jaws, small pebbly dark brown and rust striped lizard-like scales, two very short forearms with three hooked claws, one big raised curved claw on each foot, torn fern leaves flying, side view, whole animal visible, conifer trunks blurred by speed",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Desde 1995, a ciência só conhecia pedaços da mandíbula dele.",
+      "prompt_imagem": "present day, close-up from above: one single small curved fossil tooth of a predatory dinosaur, shaped like a hooked thorn, dark brown enamel with fine serrated edge, lying alone on pale grey sandstone, warm side light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "present day, bare rock at a dig site in western Canada"
+    },
+    {
+      "trecho": "Em 2013, outro osso apareceu no oeste do Canadá, solto no chão.",
+      "prompt_imagem": "present day landscape: the striped badlands of Alberta in Canada, bare rounded hills with grey, brown and rust layers of rock, dry cracked clay slopes in front, big blue sky, warm late light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "present day, dry badlands of Alberta, Canada, wild empty landscape",
+      "acervo": "Horseshoe Canyon Drumheller"
+    },
+    {
+      "trecho": "Vinha do alto da cabeça. Ele e outro osso parecido contaram muita coisa.",
+      "prompt_imagem": "view from above and slightly behind of the top of the head of one predatory dinosaur, broad flat forehead between two big amber eyes, short thick snout pointing away, small pebbly dark brown and rust striped lizard-like scales, ferns on the forest floor below, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A cabeça era larga, com o focinho mais grosso e curto que o do Velociraptor.",
+      "prompt_imagem": "exact side profile portrait of one predatory dinosaur, only head and neck, deep short thick snout with closed heavy jaws and tips of sharp teeth showing, strong jaw muscles, big amber eye, small pebbly dark brown and rust striped lizard-like scales, misty green forest blurred far behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os olhos, grandes, apontavam para a frente: bons para medir a distância da presa.",
+      "prompt_imagem": "front view of one predatory dinosaur crouching low among green ferns, staring straight ahead, two large round amber eyes with vertical pupils both facing forward, wide short snout, small pebbly dark brown and rust striped lizard-like scales, sharp focus on the eyes, dim light under the trees",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O faro era forte. E a mordida, provavelmente, também.",
+      "prompt_imagem": "one stocky predatory dinosaur with its snout close to the ground, following a trail of three-toed footprints in dark wet mud, nostrils wide, body horizontal, tail straight back, small pebbly dark brown and rust striped lizard-like scales, two very short forearms with three hooked claws, one big raised curved claw on each foot, side view, ferns around, morning mist",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A autora do estudo compara: o Velociraptor seria um collie. Este, um pit bull.",
+      "prompt_imagem": "present day: two living dogs standing side by side on short green grass, on the left a slim long-nosed rough collie with long sable and white fur, on the right a stocky muscular short-haired brown pit bull with a wide head, both whole bodies visible, side by side, plain green field behind, soft daylight",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, two living dogs in an open green field"
+    },
+    {
+      "trecho": "Tinha até três metros e uns trinta quilos. Pequeno, mas todo reforçado.",
+      "prompt_imagem": "low angle wide shot of one stocky muscular predatory dinosaur standing on a fallen mossy log, body horizontal, thick neck, strong thighs, long stiff tail straight back, short deep toothy jaws, small pebbly dark brown and rust striped lizard-like scales, two very short forearms with three hooked claws, one big raised curved claw on each foot, tall conifer trunks rising behind, shafts of light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ainda falta a certeza total: os ossos estavam a quilômetros da mandíbula.",
+      "prompt_imagem": "one stocky predatory dinosaur walking away into thick white mist between dark conifer trunks, seen from behind and from the side, body horizontal, long stiff tail in front of the camera, small pebbly dark brown and rust striped lizard-like scales, half hidden by the fog, mysterious blue dawn light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário do espinossauro está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of one predatory dinosaur bursting out of green ferns toward the camera, wide heavy head, short deep jaws open with sharp backward-curved teeth, two amber eyes facing forward, small pebbly dark brown and rust striped lizard-like scales, leaves flying, warm golden backlight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Atrociraptor marshalli viveu no que hoje é Alberta, no Canadá, há cerca de 70 milhões de anos. Descrito em 2004 a partir de partes da mandíbula achadas em 1995, ele ficou famoso na perseguição de Jurassic World Domínio (2022). Em 16 de dezembro de 2026, um estudo liderado por Darla Zelenitsky (Universidade de Calgary), no Canadian Journal of Earth Sciences, descreveu dois ossos do teto do crânio que provavelmente são dele: indicam cabeça larga, olhos grandes voltados para a frente e bom olfato. O primeiro foi achado em 2013 pelo caçador de fósseis Frank Hadfield, na mesma formação rochosa, a alguns quilômetros da mandíbula. Os autores dizem que não há 100% de certeza de que os ossos são da mesma espécie. Tamanho estimado: 2,5 a 3 metros e 25 a 30 quilos (há estimativas menores). doi 10.1139/cjes-2026-0029. As imagens do animal são reconstituições.\n\nAtrociraptor ou Velociraptor: quem venceria? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#atrociraptor",
+    "#velociraptor",
+    "#paleontologia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "CBC via Yahoo (16/12/2026) — mandíbula 1995, osso de 2013 (Frank Hadfield), cabeça larga, olfato, olhos para a frente, 2,5–3 m e 25–30 kg, comparação pit bull/collie, ressalva de certeza, filme: https://ca.news.yahoo.com/atrociraptor-velociraptors-beefy-canadian-cousin-110000219.html",
+    "Sci.News (16/12/2026) — dois ossos frontais, formação Horseshoe Canyon, ~70 milhões de anos, 'may belong to' Atrociraptor, mordida possivelmente mais forte: https://www.sci.news/paleontology/atrociraptor-marshalli-face-15270.html",
+    "Wikipedia — descrição de 2004 (Currie e Varricchio), holótipo de 1995, estimativa menor de tamanho: https://en.wikipedia.org/wiki/Atrociraptor"
+  ]
+}
