@@ -547,7 +547,11 @@ def _norm(w: str) -> str:
     return re.sub(r"[^\wà-ú]", "", w.lower())
 
 
-PEXELS_TEMAS = [("waterfall", "waterfall nature"), ("cachoeira", "waterfall nature"), ("sea", "ocean waves sunset"),
+# 18/12 (Revisor, #525 e #533): o primeiro tema que casa vence; "soft rain over dry golden hills" virava folha molhada
+# na fala "sequei", e "northern lights over a calm lake" virava lago de dia. Terra seca e céu raro vêm antes.
+PEXELS_TEMAS = [("cracked", "desert dunes sunset"), (" dry ", "desert dunes sunset"),
+                ("milky way", "milky way night sky"), ("northern lights", "northern lights"),
+                ("waterfall", "waterfall nature"), ("cachoeira", "waterfall nature"), ("sea", "ocean waves sunset"),
                 ("ocean", "ocean waves"), ("beach", "beach waves sunset"), ("forest", "forest sunlight"),
                 ("lake", "calm lake mountains"), ("river", "river forest"), ("stream", "forest stream"),
                 ("mountain", "mountains clouds nature"), ("star", "starry night sky"), ("milky way", "milky way night sky"),
