@@ -1036,7 +1036,9 @@ _CENA_FOSSIL = re.compile(r"\b(museum|fossil(?:ized|s)?|skeletons?|skulls?|speci
 _BICHO_DE_HOJE = re.compile(r"\b(komodo|lizards?|iguanas?|crocodiles?|alligators?|birds?|doves?|pigeons?|hawks?|"
                             r"sparrows?|chickens?|ostrich(?:es)?|emus?|parrots?|eagles?|owls?)\b", re.I)
 _BICHO_EXTINTO = re.compile(r"saur|raptor|archaeopteryx|dinosaur|mesozoic|cretaceous|jurassic|triassic|mammoth", re.I)
-FOSSIL_EPOCA = ("today: the real fossil, skeleton, skull or old scientific illustration is the only subject, in rock at a "
+# 18/12 (Revisor, #537): esta época dizia "skeleton, skull" e TODA cena de fóssil ganhava um crânio humano ao lado da
+# garra/osso pedido (e o bloco de gesso também). A época não nomeia osso nenhum: quem diz qual é o fóssil é o prompt.
+FOSSIL_EPOCA = ("today: the single object described above is the only subject, in rock at a "
                 "dig site, on a plain table or on a dark museum display base; a museum or lab setting is expected here")
 HOJE_EPOCA = "today, a living modern animal in its natural habitat, untouched nature, no buildings"
 

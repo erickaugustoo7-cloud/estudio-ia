@@ -68,6 +68,13 @@ estrada, cerca ou poste ao longe. Reprove no item 1 só o que contradiz a descri
 no lugar da paisagem pedida). Letras legíveis continuam proibidas (item 5) e gente continua proibida (itens 2 e 3)."""
 
 
+# 18/12 (Revisor, #537): passou um CRÂNIO HUMANO ao lado do fóssil e uma "garra" que era uma lâmina solta no chão;
+# e um dinossauro certo foi reprovado por "não ser filme bíblico".
+PRE_HISTORIA_ITEM6 = """
+ATENÇÃO: este canal é um documentário de PRÉ-HISTÓRIA, não um filme bíblico: dinossauros, fósseis e bichos extintos são
+o assunto normal. Reprove no item 6 se aparecer crânio ou esqueleto HUMANO que a descrição não pediu, ou se a parte do
+bicho descrita (garra, dente, chifre) aparecer solta, como faca, lâmina ou ferramenta, em vez de presa ao corpo."""
+
 PERGUNTA_STOCK = """Este é um quadro de um vídeo de banco de imagens (Pixabay) usado como fundo num vídeo do canal {canal}
 ({regras}). Trecho narrado: "{trecho}". Examine a imagem inteira, inclusive fundo e cantos.
 Reprove SÓ se houver algo destes: pessoa (mesmo pequena ao fundo) ou parte do corpo; prédio, casa, igreja, castelo ou
@@ -134,6 +141,8 @@ def _avaliar(chave, canal, cena, img, rigoroso=False) -> dict:
                             regras=canal.get("regra_visual_pessoas", "nenhuma"))
     if modelo_pergunta is PERGUNTA_RIGOROSA and (cena.get("museu") or EPOCA_HOJE.search(epoca)):
         texto += HOJE_ITEM1  # 11/12 (Revisor, #479/#480): cena de hoje reprovada por mesa, saco, poste, vitrine
+    if modelo_pergunta is PERGUNTA_RIGOROSA and canal["nome"] == "Antes de Nós":
+        texto += PRE_HISTORIA_ITEM6
     corpo = {"contents": [{"parts": [{"inline_data": {"mime_type": "image/jpeg", "data": _miniatura(img, 896 if rigoroso else 432)}},
                                      {"text": texto}]}],
              "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
