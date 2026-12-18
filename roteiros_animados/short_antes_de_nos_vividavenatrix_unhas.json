@@ -1,0 +1,113 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro morreu há mais de 80 milhões de anos — e ainda tem as unhas",
+  "gancho_tela": "ESTE DINOSSAURO AINDA TEM AS UNHAS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 90 million years ago, Gobi region of Mongolia: red sand and bare red sandstone, sparse dry shrubs, clear sky; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro ainda tem as unhas. Mais de oitenta milhões de anos depois.",
+      "prompt_imagem": "extreme close-up from ground level of the foot of a predatory dinosaur stepping on red sand, three scaly toes, the inner toe raised high with one huge glossy black curved sickle claw shining in low golden sun, the slim scaly leg rising out of frame, sand grains flying, dramatic light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele foi achado em 2002, no deserto de Gobi, na Mongólia.",
+      "prompt_imagem": "present day landscape: the red and orange sandstone cliffs of the Gobi desert in Mongolia, flat gravel plain in front, wide blue sky, warm late light",
+      "vazia": true,
+      "animar": false,
+      "acervo": "Flaming Cliffs Mongolia"
+    },
+    {
+      "trecho": "E ficou uns quinze anos fechado num bloco de gesso, esperando.",
+      "prompt_imagem": "present day museum storage room: one big rough white plaster block wrapped in strips of burlap, shaped like a long rounded boulder, resting alone on a wooden pallet, plain metal shelves with closed cardboard boxes behind, soft light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Só para tirar a areia dos ossos, foram mais três anos.",
+      "prompt_imagem": "present day, extreme close-up seen from above: a small soft paintbrush lying on red sandstone beside one long curved dark brown fossil claw half buried in the red sand, fine loose sand grains, warm side light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Estava quase inteiro, do pescoço à cauda. Só faltava o crânio.",
+      "prompt_imagem": "a slim predatory dinosaur on two long legs, body held horizontal, leaning far forward with the head low and the long stiff tail straight back like a seesaw, long flat narrow jaws lined with many small sharp teeth, big forward-looking yellow eye, small pebbly brown and grey lizard-like scales, a thin line of short stiff quills along the back, two very short forearms with hooked claws, one big raised sickle claw on each foot, sleeping curled on its belly on rippled red sand, legs folded under the body, long tail wrapped around it, the whole animal seen from above, long soft shadows",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Nos pés, a surpresa: a capa dura das garras, de queratina, como a nossa unha.",
+      "prompt_imagem": "present day studio macro photo on black background: one single long curved sickle-shaped fossil claw, dark brown bone at the base and a thin glossy black horn sheath covering the sharp tip, side view, soft light",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "No segundo dedo, ela deixava a garra até cinquenta por cento mais comprida.",
+      "prompt_imagem": "close side view of the two scaly feet of a predatory dinosaur standing on cracked red earth, on each foot the second toe is lifted and carries one very long thin glossy black sickle claw, the other toes flat on the ground, only dry red sand dunes behind, sharp morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O nome dele é Vividavenatrix. Pesava uns quarenta e cinco quilos.",
+      "prompt_imagem": "a slim predatory dinosaur on two long legs, body held horizontal, leaning far forward with the head low and the long stiff tail straight back like a seesaw, long flat narrow jaws lined with many small sharp teeth, big forward-looking yellow eye, small pebbly sandy brown and dark striped lizard-like scales, a thin line of short stiff quills along the back, two very short forearms with hooked claws, one big raised sickle claw on each foot, running across red sand dunes, dust flying, whole animal visible, side view, low golden sun",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E tinha braços bem curtos: pouco mais de um terço do tamanho da perna.",
+      "prompt_imagem": "medium side view of the chest of a slim predatory dinosaur with small pebbly brown lizard-like scales, two tiny very short forearms with three hooked claws tucked against the chest, two long powerful legs below, long narrow toothy jaws above, body held horizontal, empty red desert behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Talvez caçasse mais com a boca. Sem o crânio, ninguém sabe.",
+      "prompt_imagem": "extreme close-up of the head of a predatory dinosaur in profile, long flat narrow jaws wide open with many small sharp teeth, small pebbly brown lizard-like scales, big yellow eye, smooth flat top of the head, red desert blurred behind, warm light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O autor do estudo diz que já viu frango de mercado mais desmontado.",
+      "prompt_imagem": "a slim predatory dinosaur on two long legs, body held horizontal, leaning far forward with the head low and the long stiff tail straight back like a seesaw, long flat narrow jaws lined with many small sharp teeth, big forward-looking yellow eye, small pebbly dark brown lizard-like scales, a thin line of short stiff quills along the back, two very short forearms with hooked claws, one big raised sickle claw on each foot, lying on its side resting at the foot of a steep red sand dune, loose red sand sliding down and covering its tail and legs, wide shot, windblown dust, dusk light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário do espinossauro está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "a slim predatory dinosaur on two long legs, body held horizontal, leaning far forward with the head low and the long stiff tail straight back like a seesaw, long flat narrow jaws lined with many small sharp teeth, big forward-looking yellow eye, small pebbly brown and grey lizard-like scales, a thin line of short stiff quills along the back, two very short forearms with hooked claws, one big raised sickle claw on each foot, standing on top of a red sand dune at sunset, whole animal visible in side view, the long sickle claws catching the orange light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Vividavenatrix pandonyx é um novo dinossauro predador da Mongólia, do grupo dos troodontídeos (parentes próximos das aves), publicado em dezembro de 2026 na revista PNAS. O esqueleto foi coletado em 2002 numa expedição do Museu Americano de História Natural com a Academia de Ciências da Mongólia, passou cerca de 15 anos no gesso e mais uns 3 anos de limpeza. Viveu entre 85 e 100 milhões de anos atrás. Está quase completo do pescoço à cauda, mas sem o crânio, e as garras dos pés ainda têm a capa de queratina — no segundo dedo, ela aumentava o comprimento da garra em até cerca de 50%. Os braços tinham cerca de 36% do comprimento das pernas; a ideia de que ele dependia mais da boca para caçar é uma hipótese. Estudo liderado por Matteo Fabbri e Sergio Martínez Nebreda (Johns Hopkins), doi 10.1073/pnas.2614965123. As imagens do animal são reconstituições.\n\nSe esse dinossauro tivesse o crânio, o que você queria descobrir nele? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#fósseis",
+    "#préhistória",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Olhar Digital (16/12/2026) — garras com queratina (até ~50% mais longas no 2º dedo), 45,5 kg, braços com 36% da perna, Gobi 2002, frase de Fabbri sobre os frangos: https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/nova-especie-de-dinossauro-e-descoberta-com-garras-extremamente-preservadas",
+    "Estado de Minas (16/12/2026) — 85 a 100 milhões de anos, 15 anos no gesso, 3 anos de preparação, esqueleto sem crânio: https://www.em.com.br/ciencia/2026/12/7555305-descoberta-de-novo-dinossauro-predador-muda-teoria-sobre-origem-das-aves.html",
+    "O Tempo (16/12/2026) — crânio não encontrado, expedição de 2002, PNAS doi 10.1073/pnas.2614965123: https://www.otempo.com.br/ciencia/2026/12/16/nova-especie-de-dinossauro-tinha-bracos-curtos-e-garras-preservadas-veja-descoberta"
+  ]
+}
