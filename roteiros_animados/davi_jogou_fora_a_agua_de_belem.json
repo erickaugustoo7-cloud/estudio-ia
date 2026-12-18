@@ -1,0 +1,118 @@
+{
+ "titulo": "Davi jogou fora a água que mais queria beber. Por quê?",
+ "gancho_tela": "Davi jogou fora a água",
+ "referencia": "2 Samuel 23:13-17; Mateus 26:27-28",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the dry limestone hill country of Judah around 1000 BC, terebinth and olive trees, rough fieldstone, wood and leather only, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Davi jogou fora a água que mais queria beber.",
+   "prompt_imagem": "clear water spilling from a tipped plain clay jug onto dry cracked earth, the water splashing and spreading in a shining pool, low golden light, dust in the air, dark cave entrance behind",
+   "prompt_movimento": "water pours and splashes in slow motion, droplets glitter, dust drifts in the light, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ele estava escondido na caverna de Adulão, no tempo da colheita.",
+   "prompt_imagem": "a wide dark cave mouth high in a rugged limestone cliff, golden ripe barley fields in the valley below, seen from high above, hot hazy light with god rays",
+   "prompt_movimento": "barley ripples in the wind, haze drifts across the valley, slow aerial camera gliding toward the cave",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E Belém, a cidade dele, estava tomada pelo exército filisteu.",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a rocky hill behind a low fieldstone wall, many dark goat-hair war tents and tall bronze-tipped spears planted in the ground before the wall, smoke rising, heavy clouds",
+   "prompt_movimento": "smoke rises from the campfires, tent cloth flaps in the wind, clouds move slowly, slow aerial camera drifting forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Davi suspirou: quem me dera me trouxessem água da cisterna da porta de Belém!",
+   "prompt_imagem": "an old round stone well beside an open gateway in a low rough fieldstone wall, a plain clay jug on its rim, clear water gleaming inside the well, warm golden sunset light, an olive tree behind",
+   "prompt_movimento": "light shimmers on the water inside the well, olive leaves sway, dust floats in the golden light, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Não foi uma ordem. Foi um suspiro. Mas três guerreiros partiram.",
+   "prompt_imagem": "three tiny distant figures with long spears crossing a vast dry moonlit valley between dark limestone hills, seen from very high above, deep blue night, one shaft of moonlight",
+   "prompt_movimento": "moonlight moves slowly over the valley, thin mist drifts between the hills, slow aerial camera gliding forward",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Eles atravessaram o acampamento inimigo, tiraram água da cisterna e voltaram com vida.",
+   "prompt_imagem": "night, a round stone well in the foreground with a wet clay jug hanging on a rope above the opening, water dripping from it, enemy campfires and dark goat-hair tents glowing in the background",
+   "prompt_movimento": "water drips from the jug, the rope sways slightly, campfires flicker in the background, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas Davi se recusou a beber. Derramou tudo, como oferta ao Senhor.",
+   "prompt_imagem": "a thin stream of clear water falling from above onto a bare flat rock at the mouth of a limestone cave, splashing and running down the stone, a strong beam of morning light from the sky on the water",
+   "prompt_movimento": "the stream of water falls and splashes in slow motion, spray sparkles in the beam of light, slow camera moving down",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E explicou: seria como beber o sangue dos que arriscaram a vida!",
+   "prompt_imagem": "three battered round leather shields and three bronze-tipped spears leaning against a limestone cave wall, a dark wet patch of water soaking into the dusty ground before them, deep red sunset light",
+   "prompt_movimento": "the red light slowly deepens, the wet ground glistens, dust floats, slow camera push in toward the shields",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Pela Lei, sangue não se consumia. Era a vida, derramada na terra. Levítico dezessete.",
+   "prompt_imagem": "a living young white lamb standing beside a rough altar of unhewn stones in the desert at dusk, a small wood fire burning on the altar, smoke rising into a beam of light",
+   "prompt_movimento": "fire flickers, smoke rises slowly through the beam of light, the lamb breathes calmly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "the desert wilderness of Sinai in the time of Moses, bare red granite mountains, sand and stone only, nothing modern"
+  },
+  {
+   "trecho": "Uns mil anos depois, naquela mesma Belém, nasceu Jesus.",
+   "prompt_imagem": "an old round stone well at night in front of a limestone cave stable, a simple stone manger full of straw glowing in warm golden light inside the cave, one bright star above in a deep blue starry sky",
+   "prompt_movimento": "the star twinkles, the golden light in the cave pulses softly, straw moves slightly in the breeze, slow camera push in",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "Bethlehem and Judea in the first century, dry rocky limestone hills, rough fieldstone and wood only, nothing modern"
+  },
+  {
+   "trecho": "Na última ceia, ele deu o cálice: bebam, isto é o meu sangue. Mateus vinte e seis.",
+   "prompt_imagem": "a plain clay cup filled with dark red wine beside a torn flat bread on a low rough wooden table, dim ancient stone room, one shaft of warm golden light falling on the cup",
+   "prompt_movimento": "the surface of the wine trembles gently, dust floats in the shaft of light, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "Judea in the first century, plain limestone interior, stone and wood only, nothing modern"
+  },
+  {
+   "trecho": "Davi derramou a água. Jesus derramou o próprio sangue por você. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "a single rough wooden cross on a bare rocky limestone hill at sunrise, a tipped plain clay jug lying on the stones at its foot with clear water running out over the rock, golden god rays through dark clouds",
+   "prompt_movimento": "water runs over the rock and glitters, golden rays slowly widen, clouds drift, slow camera rising",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "Bethlehem and Judea in the first century, dry rocky limestone hills, rough fieldstone and wood only, nothing modern"
+  }
+ ],
+ "legenda": "Senhor Jesus, obrigado pelo sangue que derramaste por mim 🙏💧\n2 Samuel 23:13-17 · Mateus 26:27-28\nComente Amém e envie para alguém que precisa conhecer essa história 🙏",
+ "hashtags": [
+  "#Davi",
+  "#Jesus",
+  "#Bíblia",
+  "#Belém",
+  "#Fé"
+ ],
+ "fontes": [
+  "2 Samuel 23:13-17 NVI (biblestudytools.com/nvip/2-samuel/23.html; bibliaon.com/versiculo/2_samuel_23_13-17): caverna de Adulão, época da colheita, destacamento filisteu em Belém; 'Quem me dera me trouxessem água da cisterna da porta de Belém!'; 'Seria como beber o sangue dos que arriscaram a vida para trazê-la!'",
+  "1 Crônicas 11:15-19 — relato paralelo",
+  "1 Samuel 17:12; 20:6 — Belém, a cidade de Davi",
+  "Levítico 17:10-14 — proibição de comer sangue; a vida está no sangue; o sangue da caça é derramado e coberto com terra (v.13)",
+  "Lucas 2:4-11 — Jesus nasce em Belém, cidade de Davi",
+  "Mateus 26:27-28 NVI — 'Bebam dele todos vocês. Isto é o meu sangue da aliança, que é derramado em favor de muitos'"
+ ]
+}
