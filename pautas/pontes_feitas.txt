@@ -26,3 +26,5 @@ Ele fugiu de Deus. No fundo do mar, Deus ainda ouviu | Jonas 1:1–2:10 — Shor
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 103 — Bendize, ó minha alma, e não te esqueças de nenhum dos seus benefícios: gratidão pelo ano que termina (com 1 Samuel 7:12)  → roteiros_animados/oracao_noite_ate_aqui_ebenezer_salmo103.json (15/12/2026)
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 121 — De onde virá o meu socorro?: para quem chegou ao fim do dia sem forças (com Isaías 40:29-31)  → roteiros_animados/oracao_noite_sem_forcas_quem_te_guarda_salmo121.json (16/12/2026)
 (sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt) Salmo 63 — De madrugada te buscarei: insônia  → roteiros_animados/oracao_noite_sono_nao_vem_salmo63.json (17/12/2026)
+
+(sem ponte — pontes.txt vazia; pauta de oracoes_longas.txt; ponte do salmo narrado "O pecado escondido que secava os ossos de Davi (Salmo 32)") Salmo 32 — Bem-aventurado aquele cuja transgressão é perdoada: culpa e perdão  → roteiros_animados/oracao_noite_culpa_coberta_salmo32.json (18/12/2026)

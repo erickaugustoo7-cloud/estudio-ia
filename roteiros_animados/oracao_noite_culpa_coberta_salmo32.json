@@ -1,0 +1,487 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen, no people, no text",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes of today (sea, forest, waterfalls, mountains, lakes, sky); no people, no buildings, no text",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: pecado coberto, peso levantado — para quem carrega culpa (Salmo 32)",
+ "titulo_youtube": "Se a Culpa Não Te Deixa Dormir, Ore Isto Esta Noite | Salmo 32",
+ "gancho_tela": "A culpa não te deixa dormir?",
+ "referencia": "Salmo 32:1,5",
+ "cena_capa": 42,
+ "texto_capa": [
+  "A CULPA",
+  "*PESA?",
+  "DEUS PERDOA"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties sitting on her bedroom floor leaning against the bed at night, one hand on her chest, eyes closed, face lifted with visible relief, a tear on her cheek, soft golden light falling on her face, deep blue night, cinematic photo, no signs, no writing, no logos",
+ "legenda": "“Bem-aventurado aquele cuja transgressão é perdoada, e cujo pecado é coberto” (Salmo 32:1). Uma oração para dormir para quem se deita com um peso que não contou a ninguém. Primeiro, a história de Davi, que se calou até sentir a culpa nos ossos. Depois oramos juntos pela mente que acusa, por quem carrega uma culpa que não é sua, pela família, pelo corpo e pelas contas. No fim, o verbo hebraico que liga o verso 1 ao verso 5: quando Davi parou de encobrir, foi Deus quem cobriu. Esta é a versão completa, em oração, do nosso salmo narrado “O pecado escondido que secava os ossos de Davi (Salmo 32)”. Deixe seu pedido de oração nos comentários e escreva “Amém”. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo32",
+  "#OraçãoParaDormir",
+  "#PerdãoDeDeus",
+  "#Culpa",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmo 32:1-8 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+niv/sl/32 e https://www.bible.com/pt/bible/compare/PSA.32.1-7",
+  "Mesmo verbo hebraico kasah ('cobrir') nos versos 1 e 5: Working Preacher, https://www.workingpreacher.org/commentaries/revised-common-lectionary/fourth-sunday-in-lent-3/commentary-on-psalm-32-14",
+  "'Perdoada' (nasa) = levantar e levar embora: Keil & Delitzsch, https://biblehub.com/commentaries/kad/psalms/32.htm; Expositor's Bible, https://biblehub.com/commentaries/expositors/psalms/32.htm",
+  "Ligação com Bate-Seba e Urias (o salmo não diz a ocasião): David Guzik, https://enduringword.com/bible-commentary/psalm-32; 2 Samuel 11:27–12:14. Citação por Paulo: Romanos 4:5-8"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Quando a culpa tira o sono"
+  },
+  {
+   "cena": 4,
+   "titulo": "O silêncio de Davi"
+  },
+  {
+   "cena": 12,
+   "titulo": "O dia em que ele falou"
+  },
+  {
+   "cena": 16,
+   "titulo": "Sem máscara diante de Deus"
+  },
+  {
+   "cena": 21,
+   "titulo": "Pela mente que acusa"
+  },
+  {
+   "cena": 27,
+   "titulo": "Pela família"
+  },
+  {
+   "cena": 32,
+   "titulo": "Corpo, contas e fim de ano"
+  },
+  {
+   "cena": 35,
+   "titulo": "Quem cobre é Deus"
+  },
+  {
+   "cena": 46,
+   "titulo": "Respire e descanse"
+  },
+  {
+   "cena": 47,
+   "titulo": "Salmo 32 devagar"
+  },
+  {
+   "cena": 51,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 36,
+  "o_que": "'coberto' (Salmo 32:1) e 'não encobri' (32:5) são o mesmo verbo hebraico, kasah: enquanto Davi cobria o próprio pecado, secava; quando parou de encobrir, foi Deus quem cobriu"
+ },
+ "short_isca": {
+  "cenas": [
+   42
+  ],
+  "texto_topo": "PARA QUEM CARREGA CULPA",
+  "titulo": "Se você está com um peso que ninguém conhece, ouça isto antes de dormir 🙏",
+  "hashtags": [
+   "salmo32",
+   "oracao",
+   "perdao"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "A culpa não te deixa dormir? Davi sentiu isso até nos ossos. De dia e de noite. E ficou calado, carregando tudo sem contar a ninguém.",
+   "prompt_imagem": "dark storm clouds over a lonely sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Até que ele parou de esconder. E o que Deus fez com aquilo que Davi descobriu está numa palavra que aparece duas vezes no Salmo trinta e dois.",
+   "prompt_imagem": "moonlight breaking through clouds over quiet hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você também conheça essa hora. A luz apaga, a casa fica quieta, e a cena volta. O que você disse. O que você fez. O que ninguém sabe.",
+   "prompt_imagem": "rain falling on a dark forest pond at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Você vira de lado e pensa: se soubessem, ninguém me olharia do mesmo jeito. Fica comigo. Deus já sabe. E não foi embora.",
+   "prompt_imagem": "a full moon over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Davi era rei. Tinha palácio, guarda na porta, gente para servir. Nenhum muro protegia Davi dele mesmo.",
+   "prompt_imagem": "massive stone cliffs at sunset under heavy clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A Bíblia não diz em que dia ele escreveu este salmo. Muitos estudiosos o ligam ao episódio de Bate-Seba e Urias, quando Davi fez o mal e tentou apagar as pistas.",
+   "prompt_imagem": "dry rocky hills at dusk under a purple sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Meses se passaram. Uma criança nasceu. O povo via o rei no trono e achava que estava tudo bem. Por fora, silêncio. Por dentro, um barulho que não parava.",
+   "prompt_imagem": "strong wind over a field of tall grass at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele conta assim: \"Enquanto eu me calei, envelheceram os meus ossos pelo meu bramido em todo o dia.\" Repare que estranho. Ele estava calado… e estava gritando.",
+   "prompt_imagem": "big ocean waves crashing on dark rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Calado com os outros. Calado com Deus. E gritando por dentro o dia inteiro. Quem já sorriu no almoço de família com um peso no peito sabe o que é isso.",
+   "prompt_imagem": "a thick fog covering a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E à noite não melhorava. \"Porque de dia e de noite a tua mão pesava sobre mim; o meu humor se tornou em sequidão de estio.\"",
+   "prompt_imagem": "cracked dry earth in golden evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Estio é o verão de Israel. Meses sem chuva, a terra aberta em rachaduras. Davi está dizendo: eu sequei. A alegria foi embora, a força foi embora, a vontade de orar também.",
+   "prompt_imagem": "desert dunes under a hot hazy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas preste atenção: a mão que pesava era a mão de Deus. Não era a mão de quem empurra para longe. Era a mão de quem não deixa um filho se perder em silêncio.",
+   "prompt_imagem": "sunbeams breaking through clouds over a wide valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Até que, um dia, ele abriu a boca. \"Confessei-te o meu pecado e a minha maldade não encobri.\" Nenhuma desculpa. Nenhum culpado no lugar dele. Só a verdade.",
+   "prompt_imagem": "first light of dawn over a quiet mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E na mesma frase, sem pausa, sem castigo no meio, vem a resposta: \"e tu perdoaste a maldade do meu pecado.\" Meses de silêncio. E o perdão coube numa linha.",
+   "prompt_imagem": "fresh rain falling over a green meadow with soft sunlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você quer companhia para entregar a Deus o que pesa, inscreva-se no canal. Toda noite tem uma oração aqui. Agora ajeite o travesseiro e deixe o corpo afundar um pouco.",
+   "prompt_imagem": "a field of wildflowers under a soft twilight sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Coloque a mão no peito. Puxe o ar devagar… e solte. Você não precisa achar palavras bonitas. Eu vou orando, e você acompanha no seu coração.",
+   "prompt_imagem": "gentle waves on a quiet beach under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu cheguei até aqui sem máscara. De dia eu disfarço bem. Mas agora é noite, e Tu me conheces por inteiro.",
+   "prompt_imagem": "stars over a silent pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu Te conto o que eu não contei a ninguém. Fale com Ele agora, por dentro. Dê nome ao que aconteceu. Uma frase basta… Deus está ouvindo.",
+   "prompt_imagem": "a still pond with water lilies at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu fiz, Senhor. Eu disse. Eu escolhi. Não vou mais gastar força me explicando. Eu errei, e isso doeu em mim e em outras pessoas.",
+   "prompt_imagem": "autumn leaves floating on a slow river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Estou sem forças de tanto esconder. Sequei, como Davi secou. Manda a Tua chuva sobre esta terra rachada que é o meu coração.",
+   "prompt_imagem": "soft rain over dry golden hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi parou de encobrir. Guarde esse verbo, encobrir, porque Deus ainda vai responder a ele neste salmo. Antes, vamos entregar a acusação que não deixa a sua cabeça descansar.",
+   "prompt_imagem": "a misty path through a forest at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, a minha mente virou um tribunal. Toda noite o processo abre de novo. As mesmas provas, a mesma vergonha, a mesma sentença. E quem me condena sou eu.",
+   "prompt_imagem": "lightning far away over a dark plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas Davi escreveu: \"Bem-aventurado o homem a quem o Senhor não imputa maldade.\" Imputar é pôr na conta. Feliz é quem abre a conta diante de Deus e não encontra mais a dívida.",
+   "prompt_imagem": "a clear blue lake between snowy mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então, quando a lembrança voltar às três da manhã, eu vou responder: isso já foi confessado. Isso já está nas mãos do meu Pai.",
+   "prompt_imagem": "milky way above a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu oro por quem carrega uma culpa que não é sua. Quem foi ferido e acha que provocou. Quem perdeu alguém e repete: eu devia ter feito mais. Senhor, tira esse peso de ombros inocentes.",
+   "prompt_imagem": "a lone tree in a misty field at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se esse é você, fale também com alguém de confiança. Ninguém precisa carregar isso em silêncio. Foi o silêncio que secou os ossos de Davi.",
+   "prompt_imagem": "two birds flying over a calm sea at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E daqui a pouco você vai ver o que Deus põe no lugar desse silêncio. Agora, respire… e traga para esta oração as pessoas da sua casa.",
+   "prompt_imagem": "a calm river winding through green hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego quem eu machuquei. O filho com quem eu gritei porque eu não aguentava mais de cansaço. A esposa, o marido, que ouviu o que não merecia. A mãe para quem eu não liguei.",
+   "prompt_imagem": "a small waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não consigo desfazer o dia de hoje. Mas Tu podes me dar coragem para amanhã. Coragem de bater na porta do quarto e dizer três palavras difíceis: me perdoa, filho.",
+   "prompt_imagem": "sunrise over a green valley with light fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E onde houver algo para consertar, me ajuda a consertar. Uma dívida. Uma mentira. Um pedido de desculpas atrasado há anos. Que o Teu perdão me faça andar, e não fugir.",
+   "prompt_imagem": "a stone path through a green meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu também solto quem me feriu. Não digo que foi certo. Digo que não quero mais dormir com isso fechado na mão. Faz justiça do Teu jeito, e cuida de mim.",
+   "prompt_imagem": "dandelion seeds floating in golden sunset light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se existe um nome pesando no seu coração, escreva nos comentários só o primeiro nome, ou só a palavra perdão. Eu vou orar por você. E guarde: a resposta de Deus ao que Davi descobriu está chegando.",
+   "prompt_imagem": "warm orange clouds over the ocean at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, cuida do meu corpo. Davi sentiu a culpa nos ossos, e eu sinto no estômago, na nuca, no peito apertado. Cuida também do exame que eu espero e de quem eu amo que está doente.",
+   "prompt_imagem": "clear water flowing over smooth rocks in a mountain stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Cuida das contas e do trabalho. Algumas dívidas nasceram de escolhas minhas, e eu tenho vergonha disso. Dá-me sabedoria para dar um passo amanhã. Só um. E depois o outro.",
+   "prompt_imagem": "a golden wheat field at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E cuida deste fim de ano. Do que eu prometi em janeiro e não cumpri. Eu não quero atravessar mais uma virada arrastando o mesmo peso.",
+   "prompt_imagem": "snowy peaks glowing at first light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora ouça com calma, porque é aqui que o salmo se abre. Primeiro verso: \"Bem-aventurado aquele cuja transgressão é perdoada, e cujo pecado é coberto.\" Coberto. Guarde essa palavra.",
+   "prompt_imagem": "dawn light spreading over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora o verso cinco, quando Davi confessa: \"a minha maldade não encobri.\" Não encobri. Em português, parecem palavras diferentes. No hebraico, é o mesmo verbo: kasah. Cobrir.",
+   "prompt_imagem": "morning mist lifting from a mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Percebe o que aconteceu? Enquanto Davi cobria o próprio pecado, ele secava. No dia em que Davi tirou a mão e deixou Deus ver… foi Deus quem cobriu.",
+   "prompt_imagem": "a rainbow over green hills after the rain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Davi cobria com mentira, com silêncio, com aparência. Cobertura curta, que nunca chega até os pés. Deus cobriu com perdão. E o que Deus cobre não fica exposto à noite para te acusar.",
+   "prompt_imagem": "fresh snow covering a quiet pine forest at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E tem mais. A palavra \"perdoada\", ali no primeiro verso, vem de um verbo que quer dizer levantar e levar embora. Como quem tira um peso das costas de alguém cansado.",
+   "prompt_imagem": "an eagle soaring above misty mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Séculos depois, o apóstolo Paulo citou justamente estes versos na carta aos Romanos, para mostrar que esse perdão é recebido pela fé, e não comprado com boas obras.",
+   "prompt_imagem": "a radiant sunrise over calm water with golden reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Por isso, em Jesus, a sua parte esta noite não é pagar. É parar de esconder. O cobertor curto pode cair da sua mão. Existe um maior.",
+   "prompt_imagem": "a wide starry sky over a peaceful meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você está com um peso que ninguém conhece, ouça isto: Deus já viu tudo, e continua aqui. Entregue a Ele. O que você confessa, Ele perdoa. Você pode descansar esta noite.",
+   "prompt_imagem": "soft light breaking through clouds over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E olhe como a história vira. O homem que se escondia de Deus agora diz a Deus: \"Tu és o lugar em que me escondo.\" Antes, ele fugia dEle. Agora, ele corre para Ele.",
+   "prompt_imagem": "a sheltered bay with calm turquoise water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Obrigado, Senhor. Porque Tu sabias de tudo e me chamaste mesmo assim. Porque a Tua mão, que pesava, agora me segura. Eu recebo o Teu perdão. Eu recebo, mesmo sem sentir ainda.",
+   "prompt_imagem": "a lavender field at dusk under a pink sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E alcança quem está longe de Ti, achando que não tem mais volta. Que esta noite essa pessoa diga só uma frase: Pai, eu não quero mais me esconder.",
+   "prompt_imagem": "a lighthouse beam over a calm sea at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora respire comigo. Puxe o ar… eu não escondo mais. Solte… Tu me cobres. Puxe o ar… eu confessei. Solte… Tu perdoaste. Mais uma vez, bem devagar.",
+   "prompt_imagem": "northern lights glowing softly over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça o salmo como quem se deita. \"Bem-aventurado aquele cuja transgressão é perdoada, e cujo pecado é coberto. Bem-aventurado o homem a quem o Senhor não imputa maldade, e em cujo espírito não há engano.\"",
+   "prompt_imagem": "a calm river under the stars at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Confessei-te o meu pecado e a minha maldade não encobri; dizia eu: Confessarei ao Senhor as minhas transgressões; e tu perdoaste a maldade do meu pecado.\"",
+   "prompt_imagem": "soft clouds drifting over a moonlit valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Tu és o lugar em que me escondo; tu me preservas da angústia; tu me cinges de alegres cantos de livramento.\"",
+   "prompt_imagem": "gentle waves at night under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Instruir-te-ei e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos.\" Os olhos de Deus, que viram tudo, são os mesmos que vão guiar você amanhã.",
+   "prompt_imagem": "the moon over a quiet lake with soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor cubra você esta noite com o perdão dEle. Que os seus ossos descansem. Que a lembrança perca a voz, e que amanhã você acorde mais leve.",
+   "prompt_imagem": "a peaceful meadow under the milky way",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, escreva nos comentários: eu não escondo mais. Inscreva-se no canal e mande para alguém que anda carregando um peso em silêncio.",
+   "prompt_imagem": "a starry sky over quiet desert hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Está confessado. Está perdoado. Está coberto. Em nome de Jesus. Amém.",
+   "prompt_imagem": "dawn light slowly rising over a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
