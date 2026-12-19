@@ -333,5 +333,19 @@
   "feito": {
    "capa": true
   }
+ },
+ {
+  "quando": "2026-12-19T01:02+00:00",
+  "canal": "antes_de_nos",
+  "video": "dwikBjzXbac",
+  "antes": {
+   "titulo": "O Espinossauro Nadava? O Que os Filmes Erraram e a Descoberta de 2026 | Documentário",
+   "views": 24
+  },
+  "novo_titulo": "",
+  "capa_texto": "NADAVA?",
+  "feito": {
+   "capa": true
+  }
  }
 ]
