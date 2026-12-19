@@ -536,6 +536,12 @@ _LUGAR_CONSTRUIDO = re.compile(
     r"market|tables?|altar|stairs?|window|tent|inn|stable|throne|jerusalem|ruins?)\b", re.I)
 
 
+# 19/12 (Revisor, #541): "old olive branches", "olive branches full of fruit" e "vineyard" caíam em "forest", "field" ou
+# "tree" (o 1º tema que casa) e a revelação dos brotos de oliveira saiu com pinheiro e neve. Planta que a fala NOMEIA
+# vem da imagem gerada, que desenhou as oliveiras certas nas outras cenas do mesmo vídeo.
+_PLANTA_NOMEADA = re.compile(r"\b(olives?|vineyards?|grapevines?|fig trees?|fireflies)\b", re.I)
+
+
 def _quadros(seg: float) -> int:
     """Wan 2.2 5B gera a 24 fps, com 4k+1 quadros; teto de 145 (~6 s)."""
     n = int(seg * 24) + 1
@@ -1269,6 +1275,9 @@ def main():
                 # 04/12 (melhoria contínua): Short de Pedro na prisão — porta, cela, correntes, rua, cenáculo viraram
                 # lua/nuvens/céu do Pixabay em 9 de 12 cenas (a regra nº 24 pedia "sem_banco", o roteiro não marcou)
                 log("wan", f"cena {i + 1}: lugar/objeto feito pelo homem sem busca_video → imagem gerada (sem banco)")
+                continue
+            if not c.get("busca_video") and _PLANTA_NOMEADA.search(c["prompt_imagem"]):
+                log("wan", f"cena {i + 1}: planta nomeada na fala → imagem gerada (sem banco)")
                 continue
             v = _pixabay_video(c["prompt_imagem"], min(tempos[i], 10), pasta / f"stock_{i}.mp4", usados_st, horizontal=horiz,
                                busca=c.get("busca_video"))

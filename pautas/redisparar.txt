@@ -1,5 +1,3 @@
-18/12 07h45 (Revisor): José no Egito saiu (#535, revisado) → removido; NÃO redisparar. O log dele acusou Cloudflare 429 e Pollinations 402, então os abaixo ficam para a 1ª rodada de 19/12.
-Pendentes, UM por vez e só com cota (sem "ModelScope sem saldo"/Pollinations 402 no log da última produção):
-redisparar amanhã: roteiros_animados/short_antes_de_nos_ouvido_gaveta.json (vetado #501 em 13/12: crânio de réptil virou crânio HUMANO; prompts já corrigidos)
-redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (já vetado 2x: #482 e #497; conferir a causa do #497 antes e reduzir para ≤35 cenas geradas como o T-Rex)
-redisparar amanhã: roteiros_animados/short_antes_de_nos_vividavenatrix_unhas.json (vetado #537 em 18/12, 1ª vez: crânio HUMANO junto do fóssil e garra virou lâmina; causa e prompts já corrigidos; assunto quente, rodar PRIMEIRO)
+19/12 06h43 (Revisor): Vividavenatrix e ouvido na gaveta redisparados (2 Shorts de 12 imagens, em sequência: a própria produção espera a anterior). Log das 2 últimas produções sem erro de cota.
+Pendente, só com cota e SOZINHO (regra 33):
+redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
