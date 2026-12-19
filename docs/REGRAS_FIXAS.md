@@ -134,6 +134,9 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     horas (Ep.4 e Ep.5 precisaram de capa nova). Preencha `capa_prompt` (inglês) com uma pessoa do 1º século vivendo o
     conflito do episódio (ex.: "a lonely old prisoner writing by lamp light in a stone cell"), sem nomes próprios,
     terminando com "no signs, no writing, no logos". Jesus nunca com rosto.
+37. **Capa com bicho: a CABEÇA fica à direita e aponta para a direita, longe do texto (18/12, melhoria contínua).** Na
+   capa do espinossauro, o bicho olhava para a esquerda e o "NADAVA?" cobriu pescoço e cabeça. No `capa_prompt` escreva
+   "placed entirely at the far right side of the frame, head pointing to the right, the whole left half empty".
 
 ## CAPRICHO (pedido do Eric, 03/12) — vale para TODOS os roteiristas e produtores
 O que vocês produzem vai ao ar sozinho, sem revisão humana. Antes de validar qualquer roteiro, releia tudo como um espectador exigente:

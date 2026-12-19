@@ -213,7 +213,11 @@ FONTES = {"nasa": _nasa, "modelscope": _modelscope, "cloudflare": _cloudflare, "
 
 def gerar_uma(canal: dict, cena: dict, destino: Path, semente: int) -> bool:
     """Gera uma única imagem por IA (usado pelo revisor visual para refazer uma cena)."""
-    for nome in ("cloudflare", "pollinations", "modelscope"):
+    # 18/12 (melhoria contínua, #535/#536): com a Cloudflare sem cota, o Pollinations anônimo (fraco: desenhou só
+    # paisagem no lugar de escudos, cruz e tendas) vinha ANTES do ModelScope, que tinha saldo. Agora ele é o último.
+    for nome in ("cloudflare", "modelscope", "pollinations"):
+        if nome == "modelscope" and os.getenv("MODELSCOPE_SEM_SALDO"):
+            continue
         if nome in FONTES and FONTES[nome](cena=cena, destino=destino, usados=set(), canal=canal, seed=semente):
             log("visual", f"imagem gerada ({nome})")
             return True

@@ -29,6 +29,13 @@ def main():
         log("publicar", "issue já publicada ou fechada — nada a fazer (evita post duplicado)")
         return
 
+    # 18/12 (melhoria contínua): o reenvio automático do Instagram pôs no ar a #467, que o Revisor tinha vetado.
+    # Vetado/rejeitado nunca é publicado, venha o pedido de onde vier (tirar a etiqueta libera de novo).
+    if etiquetas & {"vetado", "rejeitado"}:
+        subprocess.run(["gh", "issue", "edit", n, "--remove-label", "publicando"], capture_output=True)
+        log("publicar", "issue vetada/rejeitada — não publico")
+        return
+
     # 14/12 (melhoria contínua): o Short isca "Se você está atravessando uma dor que não entende" saiu 2x no YouTube
     # (#500 em 13/12 e #508 em 14/12, mesmo roteiro redisparado). A fila já pulava títulos repetidos, mas o Revisor
     # põe "fila" direto e pulava essa checagem. Agora a trava fica aqui, no único caminho de publicação.

@@ -58,8 +58,11 @@ jobs:
             for n in $ISSUES; do echo "== Issue #$n"; python -m estudio.publicar --issue $n || true; sleep 90; done
             exit 0
           fi
-          for n in $(gh issue list --label aprovacao --state open --limit 50 --json number,comments \
-              -q '.[] | select([.comments[].body] | join(" ") | (contains("❌ **instagram**") and contains("✅ **facebook**"))) | .number'); do
+          # 18/12: vetados ficam fora (a #467, vetada, foi ao ar no Instagram) e também os com mais de 14 dias (o vídeo
+          # já expirou). Sem eles a fila cabe nos 40 min; antes a execução era sempre cancelada por tempo.
+          for n in $(gh issue list --label aprovacao --state open --limit 50 --json number,comments,labels,createdAt \
+              -q '.[] | select(([.labels[].name] | any(. == "vetado" or . == "rejeitado") | not) and ((now - (.createdAt | fromdate)) < 14*86400))
+                  | select([.comments[].body] | join(" ") | (contains("❌ **instagram**") and contains("✅ **facebook**"))) | .number'); do
             echo "== Issue #$n"
             python -m estudio.publicar --issue $n || true
             sleep 60

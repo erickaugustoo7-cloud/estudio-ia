@@ -3,6 +3,7 @@ import asyncio
 import json
 import random
 import subprocess
+import time
 from pathlib import Path
 
 import edge_tts
@@ -61,13 +62,22 @@ def narrar(canal: dict, texto: str, pasta: Path) -> tuple[Path, list[dict], floa
     for voz in vozes:
         # cada voz tem seu ritmo base (o Antonio é naturalmente mais lento que a Thalita)
         ritmo = _variacao(por_voz.get(voz, canal.get("ritmo_voz", "+0%")), "%", 2)
-        try:
-            palavras = asyncio.run(_sintetizar(texto, voz, ritmo, mp3, tom))
-            if palavras:
-                break
-            erros.append(f"{voz}: sem marcações de palavra")
-        except Exception as e:  # noqa: BLE001 — voz indisponível: tenta a próxima
-            erros.append(f"{voz}: {e}")
+        # 18/12 (melhoria contínua): o serviço do Edge cortou a conexão no meio (close code 1006) e o Short do
+        # Atrociraptor (canal de uma voz só) não saiu. Queda de conexão é passageira: tenta de novo com espera.
+        palavras = []
+        for tentativa, espera in enumerate((0, 15, 45, 90), 1):
+            time.sleep(espera)
+            try:
+                palavras = asyncio.run(_sintetizar(texto, voz, ritmo, mp3, tom))
+                if palavras:
+                    break
+                erro = "sem marcações de palavra"
+            except Exception as e:  # noqa: BLE001 — voz indisponível: tenta de novo e depois a próxima
+                palavras, erro = [], str(e)[:200]
+            erros.append(f"{voz}: {erro}")
+            log("narrador", f"voz {voz} tentativa {tentativa}/4 falhou ({erro})")
+        if palavras:
+            break
     else:
         raise RuntimeError("Nenhuma voz funcionou: " + " | ".join(erros))
     dur = duracao(mp3)
