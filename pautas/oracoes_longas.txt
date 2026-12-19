@@ -7,5 +7,4 @@ data: 24/12 | Salmo 96 — Cantai ao Senhor um cântico novo: oração da noite 
 data: 25/12 | Salmo 98 — Todos os confins da terra viram a salvação do nosso Deus: gratidão no dia de Natal (com João 1:14; Lucas 2:20)
 data: 31/12 | Salmo 90 — Ensina-nos a contar os nossos dias: oração da última noite do ano (com Isaías 43:18-19; Lamentações 3:22-23)
 # ===== fim do bloco de Natal
-Salmo 128 — Tua mulher será como a videira frutífera: oração pela família antes de dormir (com Josué 24:15)
 Salmo 127 — Os filhos são herança do Senhor: oração pelos filhos (com Isaías 54:13)

@@ -1,0 +1,481 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem carrega a família nas costas (Salmo 128)",
+ "titulo_youtube": "Se Você Carrega a Família nas Costas, Ore Isto Antes de Dormir | Salmo 128",
+ "gancho_tela": "Você carrega a família nas costas?",
+ "referencia": "Salmo 128:2-3",
+ "cena_capa": 42,
+ "texto_capa": [
+  "CUIDA DE",
+  "*TODOS?",
+  "DESCANSE HOJE"
+ ],
+ "capa_prompt": "a tired Brazilian mother in her late forties sitting alone at a wooden kitchen table at night, eyes closed, hands open and resting on the table, face softening with relief, one tear on her cheek, warm golden light on her face, deep blue night behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "“Pois comerás do trabalho das tuas mãos, feliz serás, e te irá bem” (Salmo 128:2). Uma oração para dormir para quem cuida de todo mundo e deita por último. Primeiro, o cântico que as famílias de Israel cantavam na subida para Jerusalém, e a decisão de Josué: “eu e a minha casa serviremos ao Senhor” (Josué 24:15). Depois oramos juntos pelos filhos, pelo casamento, por quem cria sozinho, por quem tem uma cadeira vazia na mesa, pelas contas e pelo corpo cansado. E, perto do fim, por que o salmo compara os filhos a brotos de oliveira, e o que isso diz a quem está cansado de segurar a casa. Escreva nos comentários o primeiro nome de quem precisa de oração e “Amém”. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo128",
+  "#OraçãoParaDormir",
+  "#OraçãoPelaFamília",
+  "#OraçãoDaNoite",
+  "#Família"
+ ],
+ "fontes": [
+  "Salmo 128:1-6 — Almeida Revista e Corrigida, https://www.bibliaon.com/versiculo/salmos_128_1-6/ (v. 1-4 conferidos também em https://www.bible.com/pt/bible/compare/PSA.128.1-4)",
+  "Josué 24:1,15 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/kjv+arc/js/24; Josué já velho: Josué 23:1-2",
+  "Brotos que nascem da raiz da oliveira velha e carregam o fruto que seria exigido dela: Albert Barnes (citando The Land and the Book), Pulpit Commentary e Cambridge Bible, https://biblehub.com/commentaries/psalms/128-3.htm. Outros comentaristas leem mudas plantadas; por isso o roteiro diz 'vários estudiosos'",
+  "Cântico dos peregrinos, trabalho das mãos x Deuteronômio 28:30-33 e oliveira que demora a frutificar: David Guzik, https://enduringword.com/bible-commentary/pt/psalm-128/",
+  "Viagem anual de Maria e José na Páscoa: Lucas 2:41. Família em Jesus: Marcos 3:35"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Para quem carrega a família"
+  },
+  {
+   "cena": 4,
+   "titulo": "O cântico da estrada"
+  },
+  {
+   "cena": 12,
+   "titulo": "A decisão de Josué"
+  },
+  {
+   "cena": 16,
+   "titulo": "Abra as mãos"
+  },
+  {
+   "cena": 22,
+   "titulo": "De quarto em quarto, pelos filhos"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pelo casamento e por quem cria sozinho"
+  },
+  {
+   "cena": 30,
+   "titulo": "Contas, Natal e corpo cansado"
+  },
+  {
+   "cena": 35,
+   "titulo": "A raiz da oliveira"
+  },
+  {
+   "cena": 46,
+   "titulo": "Respire e descanse"
+  },
+  {
+   "cena": 47,
+   "titulo": "Salmo 128 devagar"
+  },
+  {
+   "cena": 50,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 38,
+  "o_que": "os filhos são como 'plantas de oliveira' (Salmo 128:3): brotos que nascem da raiz da árvore velha e passam a carregar o fruto que seria pedido dela; quem carrega a casa não vai carregá-la sozinho para sempre"
+ },
+ "short_isca": {
+  "cenas": [
+   42
+  ],
+  "texto_topo": "VOCÊ CUIDA DE TODOS",
+  "titulo": "Se você cuida de todo mundo e ninguém vê, ouça isto antes de dormir 🙏",
+  "hashtags": [
+   "salmo128",
+   "oracao",
+   "familia"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Você carrega a sua família nas costas. Cuida de um, resolve o problema do outro, e deita por último. E quase ninguém pergunta: e você, como está?",
+   "prompt_imagem": "a lone old olive tree at dusk under heavy clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Existe um salmo para quem vive assim. Ele coloca os filhos em volta da mesa como brotos de oliveira. E é na raiz dessa oliveira que está o descanso que eu quero te entregar hoje.",
+   "prompt_imagem": "olive grove in golden evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez agora a casa esteja quieta. A louça ficou para amanhã. E a sua cabeça ainda está de pé: a conta, o remédio, o filho que não chegou, a conversa que azedou.",
+   "prompt_imagem": "full moon behind slow clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Você cuida de tanta gente que nem lembra quando foi a última vez que alguém cuidou de você. Fica comigo. Esta noite, quem vai ser carregado é você.",
+   "prompt_imagem": "gentle ocean waves under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Imagine uma estrada de terra, subindo a serra em direção a Jerusalém. Famílias inteiras a pé. Pó nos pés, criança no colo, avô andando devagar.",
+   "prompt_imagem": "a dirt path climbing dry rocky hills at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Iam para as grandes festas de Israel. E, pelo caminho, cantavam. O Salmo cento e vinte e oito tem este título: cântico dos degraus. Um cântico de quem está subindo.",
+   "prompt_imagem": "wide mountain valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Lucas conta que Maria e José faziam essa viagem todos os anos, na Páscoa. É bem possível que o menino Jesus tenha crescido ouvindo este salmo na estrada.",
+   "prompt_imagem": "milky way above a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o que cantavam aquelas pessoas cansadas? Não cantavam sobre palácio, nem sobre ouro. Cantavam sobre uma casa comum. Trabalho, pão, e gente em volta da mesa.",
+   "prompt_imagem": "golden wheat field moving in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Porque pão na mesa não era coisa garantida. Na lei de Moisés havia um aviso terrível: plantar, suar, e ver outro comer a colheita. Muita gente conheceu essa dor.",
+   "prompt_imagem": "dry desert with cracked earth",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Trabalhar o mês inteiro e não ver para onde foi. Quem já fez conta em pé, na fila do mercado, devolvendo um item, entende esse medo sem precisar de explicação.",
+   "prompt_imagem": "dark storm clouds over an open plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então ouça o que o salmo responde: \"Pois comerás do trabalho das tuas mãos, feliz serás, e te irá bem.\" Das tuas mãos. Deus olhou para as mãos de quem trabalha.",
+   "prompt_imagem": "sunbeams breaking through clouds over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Essas mãos que cozinham, dirigem, limpam, assinam, seguram testa com febre de madrugada. Ninguém bate palma para elas. Mas elas entraram num cântico da Bíblia.",
+   "prompt_imagem": "clear water flowing over smooth stones in a stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Há outra cena, muito antes. Josué, já velho, reúne todas as tribos em Siquém. Ele atravessou deserto, guerra e perda. E sabe que não pode decidir a vida de ninguém ali.",
+   "prompt_imagem": "big old oak tree in a field at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele diz ao povo: escolham hoje a quem vocês vão servir. E completa: \"porém eu e a minha casa serviremos ao Senhor.\" Repare na ordem. Primeiro eu. Depois a minha casa.",
+   "prompt_imagem": "strong river running between mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Josué não prometeu controlar a família. Ele prometeu onde ele mesmo ia ficar de pé. Isso tira um peso enorme dos seus ombros: você responde pela sua fé, não pelo coração de todo mundo.",
+   "prompt_imagem": "sunrise over a quiet mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você quer companhia para orar pela sua casa, inscreva-se no canal. Toda noite tem uma oração aqui. Agora ajeite o travesseiro, e solte os ombros. Eles trabalharam demais hoje.",
+   "prompt_imagem": "calm lake reflecting a twilight sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Abra as mãos sobre a cama. Essas mãos que não pararam. Puxe o ar devagar… e solte. Eu vou orando, e você acompanha no seu coração.",
+   "prompt_imagem": "soft clouds drifting across the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu cheguei ao fim do dia. Não vou fingir que estou bem. Eu estou cansada, estou cansado, de ser a pessoa que não pode cair.",
+   "prompt_imagem": "gentle rain falling on green leaves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Todo mundo me procura quando dá errado. E eu dou um jeito. Mas quando sou eu que preciso, eu não sei nem para quem ligar. Então eu chamo por Ti.",
+   "prompt_imagem": "a single star shining in a deep blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Recebe as minhas mãos, Senhor. Elas estão abertas. Hoje elas não vão segurar mais nada. Nem chave, nem conta, nem problema dos outros. Segura Tu.",
+   "prompt_imagem": "a feather floating on still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E me perdoa pelas vezes em que o cansaço falou por mim. A resposta atravessada. O grito por causa de um copo no chão. Eu amo essa gente, Pai. Eu só estava no limite.",
+   "prompt_imagem": "waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O salmo fala de oliveira, e oliveira tem um jeito próprio de envelhecer. Guarde isso, que já vamos chegar lá. Antes, vamos passar pela sua casa, de quarto em quarto.",
+   "prompt_imagem": "close view of olive branches moving in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, entra comigo em cada quarto. Onde dorme uma criança, cobre essa criança de paz. Onde dorme um adolescente de porta fechada, entra Tu, porque a mim ele não deixa entrar.",
+   "prompt_imagem": "fireflies glowing in a meadow at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelo filho que cresceu e foi embora. Que liga pouco. Que anda com gente que me tira o sono. Eu não alcanço onde ele está agora. Tu alcanças. Vai até ele, Senhor.",
+   "prompt_imagem": "a bird flying alone over the ocean at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Diga agora, por dentro, o nome de cada um. Devagar. Um nome de cada vez… Deus conhece todos eles melhor do que você.",
+   "prompt_imagem": "stars slowly moving across the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu oro também pelo casamento. Pela mesa onde duas pessoas comem em silêncio. Onde o assunto virou só boleto e horário. Senhor, devolve a conversa. Devolve um riso, nem que seja um só.",
+   "prompt_imagem": "two swans on a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E por quem sustenta a casa sem ninguém do lado. A mãe que é pai também. O pai que cria sozinho. A avó que recomeçou tudo com os netos. Pai, sê Tu o amparo que falta nessa casa.",
+   "prompt_imagem": "strong cliffs standing against the sea waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Talvez você tenha ouvido este salmo com um aperto, porque a sua mesa tem uma cadeira vazia. Ou porque os filhos que você pediu não vieram. Você não ficou de fora desta bênção.",
+   "prompt_imagem": "autumn leaves falling in soft light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Veja como ele começa: \"Bem-aventurado aquele que teme ao Senhor e anda nos seus caminhos!\" Aquele. Qualquer um. Antes de falar de esposa ou de filho, o salmo já chamou você de feliz.",
+   "prompt_imagem": "field of wildflowers in the morning sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Fique mais um pouco. A oliveira ainda vai falar com quem está cansado de segurar tudo. Antes, vamos entregar o que aperta no bolso e no corpo.",
+   "prompt_imagem": "olive tree on a hill at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, Tu conheces as contas que estão na gaveta. Sabes o que vence esta semana. Dá trabalho a quem procura. Dá saúde a quem trabalha. E que o pão desta casa chegue com paz.",
+   "prompt_imagem": "ripe wheat field at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O Natal está chegando, e eu me cobro. Queria dar mais, queria a mesa mais cheia. Lembra-me, Pai, que o Teu Filho nasceu onde quase tudo faltava, e mesmo assim não faltou amor.",
+   "prompt_imagem": "bright stars over a dry desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Cuida do meu corpo. Das costas que doem. Do exame que eu venho adiando porque sempre tem alguém na minha frente. Dá-me coragem de cuidar de mim também, sem culpa.",
+   "prompt_imagem": "warm sunlight through tall trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E ensina-me a pedir ajuda. A dizer: hoje eu não consigo. A deixar outra pessoa fazer, mesmo que não fique do meu jeito. Isso é tão difícil para mim, Senhor.",
+   "prompt_imagem": "small stream joining a wide river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se alguém da sua casa precisa de oração, escreva nos comentários o primeiro nome. Eu vou orar por ele. E agora, sim, venha comigo até a oliveira.",
+   "prompt_imagem": "morning fog lifting over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O salmo diz: \"os teus filhos, como plantas de oliveira, à roda da tua mesa.\" Por que oliveira? Por que não flor, que é bonita, ou trigo, que cresce depressa?",
+   "prompt_imagem": "old olive tree with a thick twisted trunk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Quem viveu naquela terra conhecia a cena. A oliveira velha, de tronco torto e gasto. E em volta dela, saindo da raiz, brotos novos, verdes, formando uma roda.",
+   "prompt_imagem": "young green olive shoots growing from the ground",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Vários estudiosos da Bíblia entendem que é essa a imagem do salmo. Os filhos em volta da mesa como os brotos em volta da árvore antiga. A mesma raiz. A mesma vida.",
+   "prompt_imagem": "sunlight passing through olive leaves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E um deles conta um detalhe que me emociona. Quando a árvore velha enfraquece, os brotos passam a carregar o fruto que seria pedido dela. A árvore cansada não precisa mais dar conta de tudo.",
+   "prompt_imagem": "olive branches full of fruit",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Você percebe? A oliveira do salmo não carrega a casa sozinha para sempre. O que ela guardou na raiz, um dia, cresce em volta dela e a sustenta.",
+   "prompt_imagem": "radiant sunrise over calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Raiz é o que ninguém vê. É a oração baixinha na porta do quarto. É o prato guardado no forno. É o perdão que você deu sem contar a ninguém. Você achou que não deu em nada.",
+   "prompt_imagem": "deep green forest with mossy roots",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mas oliveira é árvore demorada. Leva anos para dar fruto. Se você olha para a sua família hoje e só vê galho seco, talvez ainda não seja o fim. Talvez ainda seja cedo.",
+   "prompt_imagem": "first light of dawn over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você cuida de todo mundo e ninguém vê, ouça isto: Deus viu cada coisa que as suas mãos fizeram hoje. Você não precisa segurar a casa esta noite. Ele segura. Pode descansar.",
+   "prompt_imagem": "soft light breaking through clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E se não há filhos na sua mesa, Deus também sabe cercar você de gente. Um sobrinho, uma amiga, um irmão da igreja. Em Jesus, quem faz a vontade do Pai é família.",
+   "prompt_imagem": "flock of birds flying at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Obrigado, Senhor. Pela minha casa imperfeita. Pelas mãos que Tu me deste. Pelo pão de hoje. Eu entrego a raiz em Tuas mãos, e o tempo do fruto também.",
+   "prompt_imagem": "golden sunset over a lavender field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E alcança quem saiu de casa brigado, e quem saiu de perto de Ti. Que esta noite bata saudade da mesa do Pai. Lá ainda tem lugar guardado.",
+   "prompt_imagem": "a grassy path through green hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire comigo. Puxe o ar… eu cuidei do que pude. Solte… agora Deus cuida. Puxe o ar… eu abro as mãos. Solte… Ele segura. Mais uma vez, bem devagar.",
+   "prompt_imagem": "northern lights over a quiet landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora ouça o salmo, de olhos fechados. \"Bem-aventurado aquele que teme ao Senhor e anda nos seus caminhos! Pois comerás do trabalho das tuas mãos, feliz serás, e te irá bem.\"",
+   "prompt_imagem": "calm river under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"A tua mulher será como a videira frutífera aos lados da tua casa; os teus filhos, como plantas de oliveira, à roda da tua mesa. Eis que assim será abençoado o homem que teme ao Senhor!\"",
+   "prompt_imagem": "vineyard leaves in soft evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"O Senhor te abençoará desde Sião, e tu verás o bem de Jerusalém em todos os dias da tua vida. E verás os filhos de teus filhos e a paz sobre Israel.\"",
+   "prompt_imagem": "milky way over a mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor abençoe a sua casa esta noite. Cada quarto, cada nome, cada cadeira. Que Ele abençoe as suas mãos cansadas, e que amanhã alguém cuide de você também.",
+   "prompt_imagem": "slow clouds over a moonlit valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, escreva nos comentários: eu e a minha casa serviremos ao Senhor. Inscreva-se no canal e mande para alguém que cuida de todo mundo e quase não descansa.",
+   "prompt_imagem": "quiet beach at night with small waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. A casa está nas mãos de Deus. E você também está. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a peaceful meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
