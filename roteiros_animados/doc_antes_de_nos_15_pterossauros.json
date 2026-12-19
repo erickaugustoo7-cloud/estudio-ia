@@ -1,0 +1,668 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Gigantes do Céu",
+ "titulo_youtube": "O Maior Animal que Já Voou Não Era um Dinossauro | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "NÃO ERA",
+  "*DINOSSAURO"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single gigantic Quetzalcoatlus pterosaur with ONE head, flying, huge wings of skin fully spread, very long stiff neck, very long slender toothless beak, short bony crest on the head, body covered in short grey-brown fuzz, placed entirely at the far right side of the frame, head pointing to the right, the whole left half empty dark stormy sky, golden sunset light on the wings, clouds below, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Late Cretaceous world about 70 million years ago, vast open sky and pristine uninhabited land, natural light, no text, no watermark",
+ "epoca_curta": "Late Cretaceous",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Ele tinha a altura de uma girafa, mais de dez metros de asa a asa e mais de duzentos quilos. Como o Quetzalcoatlus saía do chão? Neste documentário: o osso que um estudante de 22 anos achou no Texas em 1971, por que pterossauro não é dinossauro, o fóssil que já foi chamado de bicho do mar, morcego e marsupial, os filhotes derrubados por uma tempestade (Current Biology, 2025), os pterossauros do Brasil (Tropeognathus, Tupandactylus, Bakiribu e a colônia de Cruzeiro do Oeste), o Hatzegopteryx da Transilvânia, a réplica mecânica que perdeu a cabeça em 1986 e, no fim, o salto que tirava um gigante do chão em menos de um segundo (Habib, 2008; Witton e Habib, 2010).\n\nO que você faria se visse um bicho desses levantar voo? Escreva nos comentários.",
+ "hashtags": [
+  "#pterossauros",
+  "#quetzalcoatlus",
+  "#dinossauros",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Universidade do Texas, Jackson School (08/12/2021) — Lawson, 22 anos, Big Bend, 1971; ~40 pés; salto de pelo menos 8 pés; garça, caranguejos, vermes e mariscos; Q. lawsoni 18–20 pés, 30 indivíduos; floresta sempre verde ~70 Ma: https://www.jsg.utexas.edu/news/2021/12/worlds-largest-pterosaur-leaped-aloft-to-fly/",
+  "Wikipedia, Quetzalcoatlus — estimativas de 1975 (11, 15,5 ou 21 m) e atuais (10–11 m), nome asteca: https://en.wikipedia.org/wiki/Quetzalcoatlus",
+  "Witton & Habib 2010, PLoS ONE — 10–11 m, 200–250 kg, decolagem de quatro apoios: https://pmc.ncbi.nlm.nih.gov/articles/PMC2981443",
+  "ScienceDaily/Universidade de Portsmouth (15/11/2010) — 5 m de altura, 'salto com vara', até 50 kg de músculo, cruzar continentes: https://www.sciencedaily.com/releases/2010/11/101115074047.htm",
+  "NBC News — Habib: menos de um segundo, chão plano, sem vento, sem penhasco: https://www.nbcnews.com/science/cosmic-log/how-flying-reptiles-rose-flna6c10404572",
+  "Scientific American — Habib: salto com os quatro membros, morcego-vampiro; discordância de Unwin e Padian: https://www.scientificamerican.com/article/how-pterosaurs-first-took-flight/",
+  "Smithsonian — réplica de MacCready: 18 pés, US$ 700 mil, queda em 17/05/1986 na base Andrews, mais de 300 mil pessoas: https://www.smithsonianmag.com/science-nature/how-pterosaurs-might-inform-the-next-generation-of-flight-180982880/",
+  "RC Soaring Digest — testes de dez/1985 ('um desastre'), mais de 20 voos no Vale da Morte, filme IMAX: https://www.rcsoaringdigest.com/TWITT/QNStory.html",
+  "Biodiversity Heritage Library — Collini 1784, Hermann 1800, Cuvier, Sömmerring (morcego), Wagler 1830: https://blog.biodiversitylibrary.org/2015/10/identifying-first-flying-reptile",
+  "Wikipedia, Pterosaur — parentesco, 228–66 Ma, quarto dedo, picnofibras, Newman 1843 (marsupiais): https://en.wikipedia.org/wiki/Pterosaur",
+  "LiveScience — Nemicolopterus, 25 cm, 120 Ma: https://www.livescience.com/2288-tiny-pterodactyl-fossil.html ; reinterpretação como filhote: https://en.wikipedia.org/wiki/Nemicolopterus",
+  "National Geographic (30/11/2017) — 215 ovos, 16 embriões de Hamipterus: https://www.nationalgeographic.com/science/article/largest-pterosaurs-eggs-discovered-embryos-fossils-paleontology-science",
+  "Universidade de Leicester (09/2025) — Lucky I e II, Current Biology: https://le.ac.uk/news/2025/september/150-million-year-post-mortem-baby-pterosaurs-storm",
+  "Kellner et al. 2013, An. Acad. Bras. Ciênc. — Tropeognathus, Museu Nacional, 8,26–8,70 m: https://www.scielo.br/j/aabc/a/C8NCT8wPQ7jTrbD4mPx5CZg/?lang=en",
+  "Pesquisa FAPESP — crista do Tupandactylus imperator, filamentos, melanossomos, repatriação em 06/02/2022, ressalva de Kellner: https://revistapesquisa.fapesp.br/en/study-of-repatriated-brazilian-fossil-suggests-pterosaurs-had-colorful-feathers/",
+  "National Geographic (25/08/2021) e ScienceDaily/PLOS — Tupandactylus navigans, porto de Santos, seis placas: https://www.nationalgeographic.com/science/article/stunning-fossil-seized-in-police-raid-reveals-prehistoric-flying-reptiles-secrets ; https://www.sciencedaily.com/releases/2021/08/210825143117.htm",
+  "Agência FAPESP (12/12/2025) — Bakiribu waridza, regurgito, Museu Câmara Cascudo: https://agencia.fapesp.br/vomito-fossilizado-revela-primeiro-pterossauro-filtrador-dos-tropicos/56773",
+  "Manzig et al. 2014, PLoS ONE — Caiuajara dobruskii, 47 indivíduos, Cruzeiro do Oeste: https://pmc.ncbi.nlm.nih.gov/articles/PMC4131874 ; Smithsonian: https://www.smithsonianmag.com/science-nature/new-desert-dwellinging-pterosaur-unearthed-brazil-180952334/",
+  "Hatzegopteryx — Witton & Naish 2017, PeerJ: https://www.sciencedaily.com/releases/2017/02/170210131348.htm ; https://en.wikipedia.org/wiki/Hatzegopteryx",
+  "Longrich, Martill & Andres 2018, PLoS Biology — sete espécies no Marrocos: https://phys.org/news440144378.html ; https://www.smithsonianmag.com/science-nature/what-doomed-pterosaurs-180968462/"
+ ],
+ "short_isca": {
+  "texto_topo": "NÃO ERA DINOSSAURO",
+  "titulo": "O maior animal que já voou não era um dinossauro",
+  "hashtags": [
+   "pterossauro",
+   "dinossauros",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 68,
+  "o_que": "O gigante decolava pulando com os braços: salto de quatro apoios, em menos de um segundo, sem vento nem penhasco (Habib 2008; Witton & Habib 2010), com a versão rival de Padian (2021)"
+ },
+ "cenas": [
+  {
+   "trecho": "O maior animal que já voou não era um dinossauro. Também não era uma ave. Em pé, ele teria mais ou menos a altura de uma girafa.",
+   "prompt_imagem": "one single gigantic Quetzalcoatlus pterosaur with ONE head, flying low toward the viewer, filling the frame, enormous long stiff neck, very long slender toothless beak, wings of skin fully spread, short grey-brown fuzz on the body, golden sunrise sky, only clouds behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com as asas abertas, passava de dez metros, quase o comprimento de um ônibus. E pesava mais de duzentos quilos, o peso de três homens. Como uma coisa dessas saía do chão?",
+   "prompt_imagem": "seen from directly below, one gigantic pterosaur with ONE head gliding overhead, enormous thin wings of skin glowing in the sunlight, long stiff neck, very long toothless beak, only bright blue sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Quando os ossos desse gigante apareceram, essa pergunta dividiu os cientistas por décadas. Alguns chegaram a achar que ela nunca voou. Um grupo de engenheiros construiu uma réplica com asas que batiam.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus skeleton, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatlus skeleton"
+  },
+  {
+   "trecho": "Ela voou no deserto. E depois, na frente de uma multidão, perdeu a cabeça e caiu. A resposta estava num lugar onde ninguém tinha procurado direito: nos braços do animal.",
+   "prompt_imagem": "documentary reconstruction, dry lake bed desert, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dry lake bed desert"
+  },
+  {
+   "trecho": "A história do gigante começa com um estudante. Em mil novecentos e setenta e um, Douglas Lawson tinha vinte e dois anos e estudava geologia na Universidade do Texas.",
+   "prompt_imagem": "documentary reconstruction, rocky desert canyon, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "rocky desert canyon"
+  },
+  {
+   "trecho": "Ele procurava fósseis no Parque Nacional de Big Bend, um deserto de pedra na fronteira com o México. Ali, saindo da rocha, ele encontrou um osso comprido e oco.",
+   "prompt_imagem": "documentary reconstruction, Big Bend National Park, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Big Bend National Park"
+  },
+  {
+   "trecho": "Era o úmero, o osso de cima do braço. Só que era grande demais para qualquer asa conhecida. Quatro anos depois, Lawson anunciou a descoberta ao mundo.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus northropi bone, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatlus northropi bone"
+  },
+  {
+   "trecho": "E fez uma conta que parecia absurda. Pelo tamanho do osso, o animal poderia ter onze, quinze ou até vinte e um metros de uma ponta da asa à outra.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus size comparison, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatlus size comparison"
+  },
+  {
+   "trecho": "Vinte e um metros é asa de avião. Os números caíram com o tempo, conforme apareceram mais ossos para comparar. Hoje, os cientistas estimam de dez a onze metros.",
+   "prompt_imagem": "side view of one gigantic pterosaur with ONE head soaring, long stiff neck, very long slender toothless beak, wings of skin fully spread, short grey-brown fuzz on the body, high above a wide green river plain, only forest and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mesmo assim, nenhum animal conhecido jamais abriu asas maiores do que essas. Lawson deu a ele o nome de um deus asteca, a serpente emplumada: Quetzalcoatlus.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatl feathered serpent, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatl feathered serpent"
+  },
+  {
+   "trecho": "Se você gosta de conhecer o mundo como ele era antes de nós, inscreva-se no Antes de Nós e ative o sininho.",
+   "prompt_imagem": "documentary reconstruction, sunrise above clouds, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sunrise above clouds"
+  },
+  {
+   "trecho": "O Quetzalcoatlus era um pterossauro. E aqui está um erro que quase todo mundo comete. O pterossauro aparece em todo filme de dinossauro, em todo livro de dinossauro, em toda caixa de brinquedo.",
+   "prompt_imagem": "documentary reconstruction, Pteranodon skeleton, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pteranodon skeleton"
+  },
+  {
+   "trecho": "Mas ele não é um dinossauro. Os dois grupos são primos. Eles vieram de um ancestral comum e seguiram caminhos separados. Um ficou no chão. O outro foi para o céu.",
+   "prompt_imagem": "one large Pteranodon pterosaur with ONE head, long pointed crest at the back of the head, toothless beak, wings of skin fully spread, short grey-brown fuzz on the body, flying above open ocean, only waves and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E tem mais uma surpresa. As aves de hoje não descendem dos pterossauros. Elas descendem dos dinossauros. Ou seja: o pardal na sua janela é parente mais próximo do tiranossauro do que o pterossauro era.",
+   "prompt_imagem": "documentary reconstruction, house sparrow bird, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "house sparrow bird"
+  },
+  {
+   "trecho": "Os pterossauros aparecem nas rochas há cerca de duzentos e vinte e oito milhões de anos. Foram os primeiros animais com coluna vertebral a voar batendo as asas.",
+   "prompt_imagem": "one small early pterosaur, Eudimorphodon, with ONE head, short toothed jaws, long thin tail ending in a small diamond-shaped vane, wings of skin fully spread, short grey-brown fuzz on the body, flying, only clear blue sky behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As aves só chegariam ao céu dezenas de milhões de anos depois. E os morcegos, muito mais tarde ainda. E a asa deles era diferente de tudo o que existe hoje.",
+   "prompt_imagem": "documentary reconstruction, Archaeopteryx fossil, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Archaeopteryx fossil"
+  },
+  {
+   "trecho": "Na ave, a asa é feita de penas. No morcego, a pele se estica entre vários dedos. No pterossauro, quase toda a asa pendia de um dedo só.",
+   "prompt_imagem": "documentary reconstruction, bat skeleton, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "bat skeleton"
+  },
+  {
+   "trecho": "O quarto dedo da mão, o nosso anelar, esticado até ficar muitas vezes maior do que os outros. Imagine o seu dedo anelar com vários metros, segurando uma vela de pele que desce até a perna. Era assim que eles voavam.",
+   "prompt_imagem": "documentary reconstruction, Pterodactylus wing fossil, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pterodactylus wing fossil"
+  },
+  {
+   "trecho": "Quem viu o primeiro pterossauro não fazia ideia do que estava olhando. Em mil setecentos e oitenta e quatro, o italiano Cosimo Collini descreveu um fóssil estranho, guardado numa coleção em Mannheim, na Alemanha.",
+   "prompt_imagem": "documentary reconstruction, Pterodactylus antiquus holotype, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pterodactylus antiquus holotype"
+  },
+  {
+   "trecho": "O animal era pequeno, tinha bico comprido cheio de dentes e um dedo enorme em cada mão. Collini descartou a ave. Descartou o morcego. E chegou a uma conclusão curiosa: devia ser um bicho do mar.",
+   "prompt_imagem": "documentary reconstruction, Collini pterodactyl 1784, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Collini pterodactyl 1784"
+  },
+  {
+   "trecho": "Afinal, o fundo do oceano era o lugar onde ainda podiam se esconder animais desconhecidos. Em mil e oitocentos, um naturalista chamado Jean Hermann escreveu uma carta ao francês Georges Cuvier.",
+   "prompt_imagem": "documentary reconstruction, underwater sun rays, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater sun rays"
+  },
+  {
+   "trecho": "Na carta havia um desenho. Hermann imaginou o animal coberto de pelos, com uma asa de pele presa no dedo comprido. Ele achava que era um mamífero.",
+   "prompt_imagem": "documentary reconstruction, Hermann pterosaur 1800, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Hermann pterosaur 1800"
+  },
+  {
+   "trecho": "Cuvier olhou para os mesmos ossos e viu outra coisa: um réptil. Um réptil voador, de um tipo que não existia mais. Ele chamou o animal de ptero-dáctilo, que em grego quer dizer dedo alado.",
+   "prompt_imagem": "documentary reconstruction, Georges Cuvier, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Georges Cuvier"
+  },
+  {
+   "trecho": "A discussão não terminou ali. Um cientista alemão insistiu que era um tipo de morcego. Outro, em mil oitocentos e trinta, desenhou o pterossauro nadando, com as asas servindo de nadadeiras.",
+   "prompt_imagem": "documentary reconstruction, Pterodactylus Wagler 1830, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pterodactylus Wagler 1830"
+  },
+  {
+   "trecho": "E, em mil oitocentos e quarenta e três, um autor chegou a propor que eram marsupiais voadores. Parentes do canguru, com asas. Cuvier estava certo sobre o réptil.",
+   "prompt_imagem": "documentary reconstruction, Newman pterodactyle 1843, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Newman pterodactyle 1843"
+  },
+  {
+   "trecho": "Mas Hermann também acertou um detalhe que muita gente esqueceu: o pterossauro tinha mesmo uma cobertura de fios, parecida com pelo.",
+   "prompt_imagem": "close-up of the head and neck of one small flying pterosaur with ONE head, dense short brown fuzz covering the neck, long narrow toothed beak, part of one wing of skin visible, only clear blue sky behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nem todo pterossauro era gigante. Longe disso. Em dois mil e oito, cientistas da China e do Brasil apresentaram um esqueleto quase completo achado no nordeste da China, com cerca de cento e vinte milhões de anos.",
+   "prompt_imagem": "documentary reconstruction, Nemicolopterus, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Nemicolopterus"
+  },
+  {
+   "trecho": "De asas abertas, ele não chegava a vinte e cinco centímetros. Cabia na palma da mão. Foi anunciado como o menor pterossauro já encontrado. Ele recebeu o nome de Nemicolopterus.",
+   "prompt_imagem": "one tiny pterosaur with ONE head, short toothless beak, wings of skin fully spread, short grey-brown fuzz on the body, flying between green fern leaves, the ferns much larger than the animal",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas a história mudou: estudos mais recentes indicam que esse bichinho era, provavelmente, um filhote de outra espécie. E os filhotes trazem outro mistério. Um pterossauro recém-nascido já sabia voar?",
+   "prompt_imagem": "one very small baby pterosaur with ONE head, big eye, short beak, soft fuzz, small wings of skin fully spread, fluttering in the air above a calm lagoon, only water and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "No noroeste da China, uma equipe encontrou um tesouro: pelo menos duzentos e quinze ovos de pterossauro num mesmo lugar, dezesseis deles com embriões dentro. Nesses embriões, os ossos das pernas pareciam mais prontos do que os das asas.",
+   "prompt_imagem": "documentary reconstruction, Hamipterus eggs, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Hamipterus eggs"
+  },
+  {
+   "trecho": "Os autores concluíram que o filhote nascia andando, e só depois aprendia a voar. Mas, em setembro de dois mil e vinte e cinco, dois fósseis da Alemanha contaram outra história.",
+   "prompt_imagem": "documentary reconstruction, Hamipterus, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Hamipterus"
+  },
+  {
+   "trecho": "São dois filhotes com poucos dias ou semanas de vida e menos de vinte centímetros de asa a asa. Os cientistas deram a eles o apelido de Lucky um e Lucky dois.",
+   "prompt_imagem": "documentary reconstruction, Pterodactylus juvenile fossil, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pterodactylus juvenile fossil"
+  },
+  {
+   "trecho": "Os sortudos. Sorte, só depois de mortos. Cada um tinha uma asa quebrada, com o mesmo corte inclinado no osso. Um, na asa esquerda. O outro, na direita.",
+   "prompt_imagem": "documentary reconstruction, Pterodactylus Solnhofen, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pterodactylus Solnhofen"
+  },
+  {
+   "trecho": "Para a equipe da Universidade de Leicester, a explicação mais provável para uma fratura assim é uma rajada de vento, durante uma tempestade, há cento e cinquenta milhões de anos.",
+   "prompt_imagem": "two small baby pterosaurs, each with ONE head, tossed in the air by strong wind, small wings of skin fully spread, heavy rain, dark storm clouds above a rough lagoon",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O vento torceu as asas. Os filhotes caíram na lagoa, se afogaram, e foram cobertos depressa pela lama fina do fundo. Se a tempestade pegou os dois no ar, então eles já voavam com poucos dias de vida. Essa discussão continua aberta.",
+   "prompt_imagem": "documentary reconstruction, stormy sea waves, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "stormy sea waves"
+  },
+  {
+   "trecho": "E um dos melhores lugares do mundo para estudar esses animais fica no Nordeste do Brasil. A Chapada do Araripe, entre o Ceará, Pernambuco e o Piauí, guarda pterossauros de mais de cem milhões de anos.",
+   "prompt_imagem": "documentary reconstruction, Chapada do Araripe, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Chapada do Araripe"
+  },
+  {
+   "trecho": "Um deles é o Tropeognathus. Um exemplar guardado no Museu Nacional, no Rio de Janeiro, tinha mais de oito metros de asa a asa. Quando foi publicado, era o maior já achado nos continentes do sul.",
+   "prompt_imagem": "one huge Tropeognathus pterosaur with ONE head, long jaws full of conical teeth, rounded keel-shaped crest at the tip of the beak, very long narrow wings of skin fully spread, short grey-brown fuzz on the body, soaring above open ocean, only waves and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Outro é o Tupandactylus, dono de uma das cabeças mais estranhas que já existiram: uma crista enorme, erguida como a vela de um barco. Numa dessas cristas, estudada por uma equipe internacional, apareceram dois tipos de filamento.",
+   "prompt_imagem": "one Tupandactylus pterosaur with ONE head, giant tall sail-shaped crest of red and yellow skin rising from the head, short toothless beak, wings of skin fully spread, short grey-brown fuzz on the body, flying, only clear blue sky behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um simples, parecido com um pelo. E outro ramificado, parecido com uma pena. Dentro deles havia restos das estruturas que guardam a cor. E elas tinham formas diferentes, o que sugere tons diferentes na cabeça do animal.",
+   "prompt_imagem": "documentary reconstruction, Tupandactylus imperator, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tupandactylus imperator"
+  },
+  {
+   "trecho": "Quais cores, ninguém sabe dizer. Nem todos concordam. Alexander Kellner, o brasileiro que batizou essa espécie, não ficou convencido de que aquilo fossem penas. Esse fóssil tinha saído do Brasil de forma ilegal.",
+   "prompt_imagem": "extreme close-up of the head of one flying Tupandactylus pterosaur, giant tall sail-shaped crest of orange and black skin, short toothless beak, only sky behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Estava na Bélgica. Em fevereiro de dois mil e vinte e dois, ele voltou para casa. Outro quase se perdeu do mesmo jeito. No porto de Santos, a polícia apreendeu seis placas de calcário, cortadas em quadrados, que iam sair do país.",
+   "prompt_imagem": "documentary reconstruction, Tupandactylus navigans, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tupandactylus navigans"
+  },
+  {
+   "trecho": "Juntas, as placas formavam um quebra-cabeça: o esqueleto mais completo já encontrado desse grupo de pterossauros. A crista ocupava quase três quartos da cabeça. E o corpo trouxe uma surpresa.",
+   "prompt_imagem": "documentary reconstruction, Tapejaridae skeleton, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tapejaridae skeleton"
+  },
+  {
+   "trecho": "Pescoço longo, pernas compridas, asas relativamente curtas. Esse pterossauro provavelmente andava melhor do que voava.",
+   "prompt_imagem": "from above, one tapejarid pterosaur with ONE head and a tall rounded crest, short wings of skin fully spread, flying low over a green lagoon shore with ferns",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Às vezes, a descoberta está guardada há décadas, sem ninguém perceber. Em Natal, no Rio Grande do Norte, um estudante chamado William Almeida examinava peixes fósseis na coleção do Museu Câmara Cascudo.",
+   "prompt_imagem": "documentary reconstruction, Santana Formation fossil fish, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Santana Formation fossil fish"
+  },
+  {
+   "trecho": "No meio dos peixes, ele viu algo que não devia estar ali. Dentes finos como cerdas de escova, bem juntinhos. A rocha era um vômito fossilizado.",
+   "prompt_imagem": "macro view of one broken slab of pale limestone with rows of very thin dark needle-like fossil bristles packed close together like a comb, lying on bare stone",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um predador, provavelmente um dinossauro da família do espinossauro, tinha engolido quatro peixes e dois pterossauros. E devolveu o que não conseguiu digerir. Os pterossauros eram do tamanho de uma gaivota, e usavam os dentes como peneira, para filtrar bichinhos da água.",
+   "prompt_imagem": "one gull-sized pterosaur with ONE head, very long thin jaws lined with fine bristle teeth like a comb, wings of skin fully spread, short grey-brown fuzz on the body, skimming just above a shallow green lagoon, only water and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Anunciada em novembro de dois mil e vinte e cinco, a espécie ganhou um nome na língua do povo Kariri: Bakiribu. Boca de pente. E no Paraná existe algo ainda mais raro.",
+   "prompt_imagem": "documentary reconstruction, Pterodaustro, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Pterodaustro"
+  },
+  {
+   "trecho": "Em mil novecentos e setenta e um, um homem chamado Alexandre Dobruski e o filho dele, João, cavavam uma vala em Cruzeiro do Oeste. Eles encontraram ossos.",
+   "prompt_imagem": "documentary reconstruction, dry red soil, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dry red soil"
+  },
+  {
+   "trecho": "Muitos ossos. Mas o material ficou esquecido por quatro décadas, até dois pesquisadores redescobrirem o achado em dois mil e onze. Numa área de uns seis metros quadrados, menor do que um quarto, havia pelo menos quarenta e sete pterossauros da mesma espécie.",
+   "prompt_imagem": "documentary reconstruction, Caiuajara dobruskii, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Caiuajara dobruskii"
+  },
+  {
+   "trecho": "Quase todos jovens. Naquele tempo, o interior do Paraná era um deserto de dunas. E os pterossauros viviam em volta de um lago, como num oásis.",
+   "prompt_imagem": "a flock of small pterosaurs with tall rounded head crests, wings of skin fully spread, flying above a blue oasis lake between orange sand dunes, only dunes, water and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para os autores do estudo, aquilo era uma colônia. Centenas de animais podem ter vivido e morrido ali, talvez em secas, talvez em tempestades de areia.",
+   "prompt_imagem": "documentary reconstruction, sand dunes wind, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sand dunes wind"
+  },
+  {
+   "trecho": "Agora, de volta aos gigantes. Porque nem todos eram iguais. Há cerca de setenta e dois milhões de anos, a região da Transilvânia, na Romênia, era uma ilha.",
+   "prompt_imagem": "aerial view of a wild island covered in dense green forest and mountains, surrounded by blue tropical sea, mist over the trees",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E nela viviam dinossauros pequenos, versões reduzidas dos parentes do continente. Faltava uma coisa naquela ilha: nenhum dinossauro carnívoro grande foi encontrado ali até hoje. Quem ocupava esse lugar?",
+   "prompt_imagem": "one single small long-necked sauropod dinosaur with ONE head walking through a dense fern forest, morning mist",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A pista apareceu em pedaços de um crânio tão grosso e tão forte que, no começo, foram confundidos com os de um dinossauro predador. Era um pterossauro: o Hatzegopteryx.",
+   "prompt_imagem": "documentary reconstruction, Hatzegopteryx, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Hatzegopteryx"
+  },
+  {
+   "trecho": "Cerca de dez metros de asa a asa. Os parentes dele tinham um pescoço fino, que podia passar de dois metros e meio. O dele era curto, largo e musculoso, com cerca de um metro e meio.",
+   "prompt_imagem": "one gigantic Hatzegopteryx pterosaur with ONE head, short thick muscular neck, massive broad toothless beak, enormous wings of skin fully spread, short grey-brown fuzz on the body, flying low above a dense forest, only treetops and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pelos cálculos dos paleontólogos Mark Witton e Darren Naish, era um pescoço feito para aguentar força. Para agarrar presas grandes, talvez até dinossauros. Imagine a cena: um animal da altura de uma girafa, caminhando de quatro pela floresta, com uma cabeça que podia ser maior do que uma pessoa. Nessa ilha, quem dava medo não era o dinossauro.",
+   "prompt_imagem": "front view, one gigantic pterosaur with ONE head swooping down toward the viewer, massive broad open toothless beak, thick neck, enormous wings of skin fully spread, dark forest below, misty light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas faltava responder à pergunta do começo. Um bicho desses voava mesmo? Nos anos oitenta, o engenheiro americano Paul MacCready resolveu testar. Ele já era famoso por ter criado um avião movido só pela força das pernas do piloto.",
+   "prompt_imagem": "documentary reconstruction, Gossamer Albatross, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Gossamer Albatross"
+  },
+  {
+   "trecho": "A equipe dele construiu um Quetzalcoatlus mecânico, com metade do tamanho do original: cinco metros e meio de asa a asa e asas que batiam de verdade.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus model, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatlus model"
+  },
+  {
+   "trecho": "Custou setecentos mil dólares. O primeiro teste foi um desastre. Mas, depois de ajustes, o pterossauro mecânico voou mais de vinte vezes sobre um lago seco no Vale da Morte, para um filme de cinema gigante.",
+   "prompt_imagem": "documentary reconstruction, Death Valley desert, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Death Valley desert"
+  },
+  {
+   "trecho": "Aí veio o grande dia. Dezessete de maio de mil novecentos e oitenta e seis, numa base aérea perto de Washington. Mais de trezentas mil pessoas olhando para o alto.",
+   "prompt_imagem": "documentary reconstruction, blue sky white clouds, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "blue sky white clouds"
+  },
+  {
+   "trecho": "O pterossauro foi rebocado até o céu e solto. Ele começou a girar. Girou tão forte que o pescoço quebrou. E a máquina caiu no chão, sem cabeça.",
+   "prompt_imagem": "one gigantic pterosaur with ONE head spinning in the sky, one wing pointing down and one wing pointing up, long neck, very long beak, wings of skin fully spread, dramatic clouds",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O acidente foi constrangedor. Mas os voos no deserto já tinham provado o principal: aquela forma, com aquele pescoço e aquela asa, podia voar. Só que a réplica tinha ajuda.",
+   "prompt_imagem": "one gigantic pterosaur with ONE head gliding above an empty desert of cracked earth, its shadow on the ground, long stiff neck, very long slender toothless beak, wings of skin fully spread, short grey-brown fuzz on the body",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Alguém puxava a máquina para o alto com um cabo. Na vida real, ninguém rebocava um Quetzalcoatlus.",
+   "prompt_imagem": "distant side view of one gigantic pterosaur with ONE head flying past tall desert cliffs at sunset, long stiff neck, very long slender toothless beak, wings of skin fully spread, short grey-brown fuzz on the body",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante muito tempo, os cientistas imaginaram o pterossauro decolando como uma ave. E, para um bicho de mais de duzentos quilos, a conta não fechava. Pense em como uma ave decola.",
+   "prompt_imagem": "documentary reconstruction, swan taking off from water, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "swan taking off from water"
+  },
+  {
+   "trecho": "As pernas dão o impulso, e as asas só entram depois. Quanto mais pesada a ave, mais perna ela precisa. E o pterossauro gigante tinha pernas finas.",
+   "prompt_imagem": "documentary reconstruction, heron taking off, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "heron taking off"
+  },
+  {
+   "trecho": "Por isso, alguns pesquisadores concluíram que ele precisava correr ladeira abaixo, esperar o vento ou se jogar de um penhasco. Ou que simplesmente não voava. Em dois mil e oito, o pesquisador americano Michael Habib olhou para os ossos e percebeu que a pergunta estava errada.",
+   "prompt_imagem": "documentary reconstruction, high cliff ocean, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "high cliff ocean"
+  },
+  {
+   "trecho": "Nas aves, o osso forte é o da perna. No pterossauro gigante, era o contrário. O osso absurdamente forte era o do braço. E os pterossauros andavam de quatro, apoiados nas mãos, com as asas dobradas para cima.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus skeleton mount, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatlus skeleton mount"
+  },
+  {
+   "trecho": "As mãos já estavam no chão. Então Habib propôs outra coisa. O gigante não pulava com as pernas. Ele pulava com os braços. Primeiro, ele se agachava.",
+   "prompt_imagem": "documentary reconstruction, pterosaur trackway footprints, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "pterosaur trackway footprints"
+  },
+  {
+   "trecho": "As pernas de trás empurravam o corpo para a frente. E então os braços, com os músculos mais fortes do corpo, catapultavam o animal para cima, como um atleta no salto com vara.",
+   "prompt_imagem": "one gigantic pterosaur with ONE head just after takeoff, a few meters above an empty dusty plain, both enormous wings of skin fully spread and pushing down, dust cloud on the ground below, long neck, very long toothless beak",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os mesmos músculos que batiam a asa davam o salto. Cerca de cinquenta quilos de músculo, só para o voo. E tudo isso, segundo Habib, levava menos de um segundo.",
+   "prompt_imagem": "close view from the side of one gigantic flying pterosaur, powerful thick shoulders and chest, enormous wings of skin fully spread on the downstroke, long neck with ONE head, only clear blue sky behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em terreno plano. Sem vento. Sem penhasco. Parece estranho, mas existe um animal que faz isso hoje. O morcego-vampiro salta do chão empurrando com os braços.",
+   "prompt_imagem": "documentary reconstruction, vampire bat, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "vampire bat"
+  },
+  {
+   "trecho": "Em dois mil e dez, Habib e Witton refizeram as contas do gigante: uns cinco metros de altura, dez metros de asa e de duzentos a duzentos e cinquenta quilos.",
+   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus giraffe, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Quetzalcoatlus giraffe"
+  },
+  {
+   "trecho": "E, com esse salto, ele podia voar. Segundo os autores, lá em cima ele cobria distâncias enormes. Podia até cruzar continentes. Isso é consenso? Quase. Em dois mil e vinte e um, num grande estudo sobre o Quetzalcoatlus, o paleontólogo Kevin Padian e colegas defenderam outra versão: um salto de mais de dois metros e meio, dado com as pernas, e só então a batida das asas.",
+   "prompt_imagem": "from high above, one gigantic pterosaur with ONE head soaring over a vast landscape of rivers, forests and mountains, long stiff neck, very long slender toothless beak, wings of skin fully spread, short grey-brown fuzz on the body",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Braço ou perna, os dois lados concordam no que importa. O gigante não precisava de ladeira nem de penhasco. Ele se agachava, saltava e ia embora.",
+   "prompt_imagem": "one gigantic pterosaur with ONE head climbing steeply into the sky above an empty fern plain, enormous wings of skin fully spread, long neck, very long toothless beak, sunrise light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o que fazia esse gigante quando não estava no ar? O estudo de dois mil e vinte e um imagina um animal parecido com uma garça.",
+   "prompt_imagem": "documentary reconstruction, grey heron hunting shallow water, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "grey heron hunting shallow water"
+  },
+  {
+   "trecho": "O Texas, há cerca de setenta milhões de anos, era uma floresta sempre verde, cortada por rios. Ali ele andava sozinho pela beira da água, enfiando o bico comprido e sem dentes no fundo, atrás de caranguejos, vermes e mariscos.",
+   "prompt_imagem": "one gigantic pterosaur with ONE head flying low over a calm river in an evergreen forest, its reflection on the water, long stiff neck, very long slender toothless beak, wings of skin fully spread, short grey-brown fuzz on the body",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um parente menor, com cerca de cinco a seis metros de asa a asa, vivia em bando. Num único lugar foram achados pelo menos trinta. Ele ganhou o nome de Quetzalcoatlus lawsoni, em homenagem a Lawson, o estudante de vinte e dois anos.",
+   "prompt_imagem": "three pterosaurs flying in single file above a misty lake at dawn, each with ONE head, long neck, long toothless beak, wings of skin fully spread, only water, mist and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E então, há sessenta e seis milhões de anos, um asteroide caiu onde hoje é o México. Por muito tempo se pensou que os pterossauros já estavam no fim, derrotados pelas aves.",
+   "prompt_imagem": "one huge asteroid burning with a long bright trail of fire across a dark blue sky above an empty ocean",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, em dois mil e dezoito, fósseis do Marrocos mostraram outra coisa. Havia ali pelo menos sete espécies, de três famílias diferentes, vivendo pouco antes do impacto.",
+   "prompt_imagem": "documentary reconstruction, Arambourgiania, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Arambourgiania"
+  },
+  {
+   "trecho": "Eles não estavam desaparecendo. E alguns dos maiores de todos os tempos viveram justamente ali, no fim. Depois do asteroide, nenhum sobrou. Mais de cento e cinquenta milhões de anos de voo terminaram ali.",
+   "prompt_imagem": "dark orange sky full of ash and smoke above burned leafless tree trunks, falling ash, grey empty land",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E, desde então, nada tão grande voltou a voar com as próprias asas. As aves passaram por pouco, e ficaram com o céu. O pardal na sua janela é dono de um lugar que já foi dos gigantes.",
+   "prompt_imagem": "documentary reconstruction, small bird flying sky, Late Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "small bird flying sky"
+  },
+  {
+   "trecho": "E você, o que faria se visse um bicho da altura de uma girafa se agachar, saltar e sair voando? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
+   "prompt_imagem": "silhouette of one gigantic pterosaur with ONE head against a huge setting sun, enormous wings fully spread, long neck, very long beak, orange clouds",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O maior animal que já voou"
+  },
+  {
+   "cena": 4,
+   "titulo": "O osso no Texas"
+  },
+  {
+   "cena": 11,
+   "titulo": "Nem dinossauro, nem ave"
+  },
+  {
+   "cena": 18,
+   "titulo": "O bicho que ninguém entendia"
+  },
+  {
+   "cena": 26,
+   "titulo": "Da palma da mão ao ônibus"
+  },
+  {
+   "cena": 35,
+   "titulo": "O céu do Brasil"
+  },
+  {
+   "cena": 43,
+   "titulo": "O vômito e o oásis"
+  },
+  {
+   "cena": 51,
+   "titulo": "O terror da ilha"
+  },
+  {
+   "cena": 56,
+   "titulo": "A máquina que perdeu a cabeça"
+  },
+  {
+   "cena": 63,
+   "titulo": "O salto"
+  },
+  {
+   "cena": 74,
+   "titulo": "O último voo"
+  }
+ ]
+}

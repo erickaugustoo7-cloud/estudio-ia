@@ -1,0 +1,78 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Gigantes do Céu",
+ "titulo_youtube": "O Maior Animal que Já Voou Não Era um Dinossauro | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "NÃO ERA",
+  "*DINOSSAURO"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single gigantic Quetzalcoatlus pterosaur with ONE head, flying, huge wings of skin fully spread, very long stiff neck, very long slender toothless beak, short bony crest on the head, body covered in short grey-brown fuzz, placed entirely at the far right side of the frame, head pointing to the right, the whole left half empty dark stormy sky, golden sunset light on the wings, clouds below, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Late Cretaceous world about 70 million years ago, vast open sky and pristine uninhabited land, natural light, no text, no watermark",
+ "epoca_curta": "Late Cretaceous",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Ele tinha a altura de uma girafa, mais de dez metros de asa a asa e mais de duzentos quilos. Como o Quetzalcoatlus saía do chão? Neste documentário: o osso que um estudante de 22 anos achou no Texas em 1971, por que pterossauro não é dinossauro, o fóssil que já foi chamado de bicho do mar, morcego e marsupial, os filhotes derrubados por uma tempestade (Current Biology, 2025), os pterossauros do Brasil (Tropeognathus, Tupandactylus, Bakiribu e a colônia de Cruzeiro do Oeste), o Hatzegopteryx da Transilvânia, a réplica mecânica que perdeu a cabeça em 1986 e, no fim, o salto que tirava um gigante do chão em menos de um segundo (Habib, 2008; Witton e Habib, 2010).\n\nO que você faria se visse um bicho desses levantar voo? Escreva nos comentários.",
+ "hashtags": [
+  "#pterossauros",
+  "#quetzalcoatlus",
+  "#dinossauros",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Universidade do Texas, Jackson School (08/12/2021) — Lawson, 22 anos, Big Bend, 1971; ~40 pés; salto de pelo menos 8 pés; garça, caranguejos, vermes e mariscos; Q. lawsoni 18–20 pés, 30 indivíduos; floresta sempre verde ~70 Ma: https://www.jsg.utexas.edu/news/2021/12/worlds-largest-pterosaur-leaped-aloft-to-fly/",
+  "Wikipedia, Quetzalcoatlus — estimativas de 1975 (11, 15,5 ou 21 m) e atuais (10–11 m), nome asteca: https://en.wikipedia.org/wiki/Quetzalcoatlus",
+  "Witton & Habib 2010, PLoS ONE — 10–11 m, 200–250 kg, decolagem de quatro apoios: https://pmc.ncbi.nlm.nih.gov/articles/PMC2981443",
+  "ScienceDaily/Universidade de Portsmouth (15/11/2010) — 5 m de altura, 'salto com vara', até 50 kg de músculo, cruzar continentes: https://www.sciencedaily.com/releases/2010/11/101115074047.htm",
+  "NBC News — Habib: menos de um segundo, chão plano, sem vento, sem penhasco: https://www.nbcnews.com/science/cosmic-log/how-flying-reptiles-rose-flna6c10404572",
+  "Scientific American — Habib: salto com os quatro membros, morcego-vampiro; discordância de Unwin e Padian: https://www.scientificamerican.com/article/how-pterosaurs-first-took-flight/",
+  "Smithsonian — réplica de MacCready: 18 pés, US$ 700 mil, queda em 17/05/1986 na base Andrews, mais de 300 mil pessoas: https://www.smithsonianmag.com/science-nature/how-pterosaurs-might-inform-the-next-generation-of-flight-180982880/",
+  "RC Soaring Digest — testes de dez/1985 ('um desastre'), mais de 20 voos no Vale da Morte, filme IMAX: https://www.rcsoaringdigest.com/TWITT/QNStory.html",
+  "Biodiversity Heritage Library — Collini 1784, Hermann 1800, Cuvier, Sömmerring (morcego), Wagler 1830: https://blog.biodiversitylibrary.org/2015/10/identifying-first-flying-reptile",
+  "Wikipedia, Pterosaur — parentesco, 228–66 Ma, quarto dedo, picnofibras, Newman 1843 (marsupiais): https://en.wikipedia.org/wiki/Pterosaur",
+  "LiveScience — Nemicolopterus, 25 cm, 120 Ma: https://www.livescience.com/2288-tiny-pterodactyl-fossil.html ; reinterpretação como filhote: https://en.wikipedia.org/wiki/Nemicolopterus",
+  "National Geographic (30/11/2017) — 215 ovos, 16 embriões de Hamipterus: https://www.nationalgeographic.com/science/article/largest-pterosaurs-eggs-discovered-embryos-fossils-paleontology-science",
+  "Universidade de Leicester (09/2025) — Lucky I e II, Current Biology: https://le.ac.uk/news/2025/september/150-million-year-post-mortem-baby-pterosaurs-storm",
+  "Kellner et al. 2013, An. Acad. Bras. Ciênc. — Tropeognathus, Museu Nacional, 8,26–8,70 m: https://www.scielo.br/j/aabc/a/C8NCT8wPQ7jTrbD4mPx5CZg/?lang=en",
+  "Pesquisa FAPESP — crista do Tupandactylus imperator, filamentos, melanossomos, repatriação em 06/02/2022, ressalva de Kellner: https://revistapesquisa.fapesp.br/en/study-of-repatriated-brazilian-fossil-suggests-pterosaurs-had-colorful-feathers/",
+  "National Geographic (25/08/2021) e ScienceDaily/PLOS — Tupandactylus navigans, porto de Santos, seis placas: https://www.nationalgeographic.com/science/article/stunning-fossil-seized-in-police-raid-reveals-prehistoric-flying-reptiles-secrets ; https://www.sciencedaily.com/releases/2021/08/210825143117.htm",
+  "Agência FAPESP (12/12/2025) — Bakiribu waridza, regurgito, Museu Câmara Cascudo: https://agencia.fapesp.br/vomito-fossilizado-revela-primeiro-pterossauro-filtrador-dos-tropicos/56773",
+  "Manzig et al. 2014, PLoS ONE — Caiuajara dobruskii, 47 indivíduos, Cruzeiro do Oeste: https://pmc.ncbi.nlm.nih.gov/articles/PMC4131874 ; Smithsonian: https://www.smithsonianmag.com/science-nature/new-desert-dwellinging-pterosaur-unearthed-brazil-180952334/",
+  "Hatzegopteryx — Witton & Naish 2017, PeerJ: https://www.sciencedaily.com/releases/2017/02/170210131348.htm ; https://en.wikipedia.org/wiki/Hatzegopteryx",
+  "Longrich, Martill & Andres 2018, PLoS Biology — sete espécies no Marrocos: https://phys.org/news440144378.html ; https://www.smithsonianmag.com/science-nature/what-doomed-pterosaurs-180968462/"
+ ],
+ "short_isca": {
+  "texto_topo": "NÃO ERA DINOSSAURO",
+  "titulo": "O maior animal que já voou não era um dinossauro",
+  "hashtags": [
+   "pterossauro",
+   "dinossauros",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 68,
+  "o_que": "O gigante decolava pulando com os braços: salto de quatro apoios, em menos de um segundo, sem vento nem penhasco (Habib 2008; Witton & Habib 2010), com a versão rival de Padian (2021)"
+ }
+}
