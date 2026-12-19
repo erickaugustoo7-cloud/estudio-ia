@@ -273,7 +273,8 @@ def capa_youtube(origem: Path, linhas: list[str], destino: Path, segundo: float 
                        check=True)
         img = Image.open(destino).convert("RGB")
         # faixa escura à esquerda (some até o meio) + vinheta leve
-        grad = Image.linear_gradient("L").rotate(90).resize((1280, 720)).point(lambda v: int(max(0, v - 40) * 1.05))
+        # 18/12 (melhoria contínua): era rotate(90), que escurecia a DIREITA — o rosto/bicho — e deixava o texto no claro
+        grad = Image.linear_gradient("L").rotate(-90).resize((1280, 720)).point(lambda v: int(max(0, v - 40) * 1.05))
         img = Image.composite(Image.new("RGB", img.size, (8, 6, 4)), img, grad)
         linhas = [" ".join(x.replace("*", " ").split()).upper() for x in linhas if x.strip("*").strip()][:3]
         larg_max, x0 = 700, 56
@@ -331,7 +332,7 @@ def capa_emocional(origem: Path, linhas: list[str], destino: Path, subtitulo: st
                         "eq=contrast=1.12:saturation=1.25:gamma=1.04,unsharp=5:5:0.7", "-q:v", "2", str(destino)], check=True)
         img = Image.open(destino).convert("RGB")
         # véu azul-noite à esquerda (onde fica o texto), sumindo até ~60% da largura
-        grad = Image.linear_gradient("L").rotate(90).resize((1280, 720))
+        grad = Image.linear_gradient("L").rotate(-90).resize((1280, 720))
         grad = grad.point(lambda v: int(max(0, min(255, (v - 70) * 1.6))))
         img = Image.composite(Image.new("RGB", img.size, cor_veu or COR_AZUL), img, grad.point(lambda v: int(v * 0.8)))
         linhas = [x.upper().strip() for x in linhas if x and x.strip()][:3]
