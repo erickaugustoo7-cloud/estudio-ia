@@ -26,11 +26,19 @@ def telegram_ativo() -> bool:
 def telegram_mensagem(texto: str) -> None:
     if not telegram_ativo():
         return
-    requests.post(
-        f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage",
-        data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": texto, "disable_web_page_preview": True},
-        timeout=30,
-    )
+    # 18/12 (melhoria contínua): a animação "Moisés bateu na rocha" (17/12) ficou pronta e foi perdida porque a conexão
+    # caiu ao mandar a legenda. Um aviso que não chega nunca derruba a produção nem a publicação.
+    for _ in range(3):
+        try:
+            requests.post(
+                f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage",
+                data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": texto, "disable_web_page_preview": True},
+                timeout=30,
+            )
+            return
+        except requests.RequestException as e:
+            log("publicador", f"mensagem do Telegram falhou ({type(e).__name__}); tentando de novo")  # sem a URL (tem o token)
+            time.sleep(5)
 
 
 def telegram_video(video: Path, legenda_curta: str, texto_post: str) -> bool:

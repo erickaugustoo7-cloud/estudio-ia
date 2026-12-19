@@ -135,3 +135,20 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Capa do estudo Cartas de Paulo Ep.7 (youtu.be/2ukwLoBO-Lo): só um espelho e um pergaminho na mesa; 9 views em 9 h | Mensageiro | **voltou** (Ep.4 e Ep.5 já trocados pelo mesmo motivo): o roteirista escreve `capa_prompt` de objeto | REGRAS_FIXAS nº 36 (estudo = gente com a emoção do tema); capa nova aplicada (casal do 1º século no chão de pedra com a carta, seed 7; a 1ª prévia com "oil lamp light" desenhou lampião moderno de vidro — luz de porta resolveu) | corrigido |
 | Instagram 2207076 em todos os envios (#515, #523; 18º dia) | Mensageiro | lado da Meta | conferir a conta no Meta Business Suite | proposta (repetida) |
 | Conferidos sem defeito: capas da oração "Sem forças? Deus te guarda" e do T. rex; prévias de "Jesus na cruz: pernas" (#523, no ar) | os dois | — | — | observação |
+
+## 2026-12-18
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Animação "Moisés bateu na rocha duas vezes" (17/12) pronta e perdida; ninguém refez | Mensageiro | a conexão caiu ao mandar a legenda ao Telegram e derrubou a produção (a correção de 30/11 só protegia o envio do vídeo) | `publicador.telegram_mensagem` tenta 3x e nunca derruba nada; redisparada em 18/12 | corrigido (causa) / vídeo em produção |
+| Short do Atrociraptor falhou na narração | Antes de Nós | a voz do Edge cortou a conexão (close code 1006) e o canal só tem uma voz, sem nova tentativa | `narrador.py`: 4 tentativas por voz, com espera; refeito (#538), espera o Revisor | corrigido (causa) |
+| No #538, a cena 4 ("solto no chão", Canadá) saiu como um osso em base de museu | Antes de Nós | `acervo` com nome de LUGAR sem foto virava "peça de museu" | `kaggle_wan.py`: paisagem sem foto no acervo usa o prompt do roteiro | corrigido (causa) / ressalva para o Revisor |
+| Capas escurecidas em cima do rosto/bicho e claras atrás do texto | os dois | véu girado para o lado errado em `capa_youtube` e `capa_emocional` desde novembro (`rotate(90)`) | `rotate(-90)`: escuro atrás do texto, assunto iluminado; vale para as próximas capas | corrigido (causa) |
+| Capa do doc. "O Espinossauro Nadava?" (youtu.be/dwikBjzXbac): texto por cima da cabeça do bicho | Antes de Nós | bicho virado para a esquerda | capa nova (nadando, cabeça à direita, seed 42); REGRAS_FIXAS nº 37. Prévia de frente recusada: focinho de T-Rex | corrigido |
+| Cenas repetidas/genéricas em "José fugiu para o Egito" (#535: Herodes 3x, estrada 2x) e "Davi e a água" (#536: colina 2x, água no lugar da cruz), ambos no ar | Mensageiro | Cloudflare sem cota → Pollinations anônimo (fraco) vinha ANTES do ModelScope, que voltou a ter saldo | `visual.gerar_uma`: Cloudflare → ModelScope → Pollinations | corrigido (causa) |
+| Vídeo VETADO (#467, "Um bebê já pulou por ele", cidade moderna na cena 2) foi ao ar no Instagram em 18/12 (instagram.com/reel/DhFKp6et7Gd) | Mensageiro | o reenvio automático do Instagram ignorava a etiqueta "vetado" | `publicar.py` recusa vetado/rejeitado; o reenvio também os pula | corrigido (causa) / apagar o Reel = decisão do Eric |
+| Reenvio do Instagram sempre cancelado por tempo (40 min) | Mensageiro | a lista tinha vetados e vídeos com mais de 14 dias (artefato expirado) | filtro por etiqueta e idade: de ~18 para 7 vídeos | corrigido |
+| Instagram 2207076 continua, mas agora parte passa na repetição (#467, #515, #535 saíram em 18/12) | Mensageiro | lado da Meta | manter o reenvio; conferir a conta no Meta Business Suite | proposta (repetida) |
+| Short do Vividavenatrix (#537): crânio humano e garra solta | Antes de Nós | já tratada pelo Revisor em 18/12 | 1º da fila de redisparo de 19/12 (pautas/redisparar.txt) | observação |
+| Não há registro da auditoria de 17/12 neste arquivo (por isso o Moisés passou batido) | — | a execução de 17/12 não deixou seção aqui | a auditoria passa a conferir também as falhas desde a última seção registrada, e não só 24 h | observação |
+| Conferidas sem defeito grave: capas das orações dos Salmos 121, 63 e 32; títulos e horários do dia; sem duplicados | Mensageiro | — | — | observação |
