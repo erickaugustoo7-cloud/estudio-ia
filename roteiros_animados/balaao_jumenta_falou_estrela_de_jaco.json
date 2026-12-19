@@ -1,0 +1,115 @@
+{
+ "titulo": "Balaão ouviu a jumenta falar. Depois anunciou uma estrela",
+ "gancho_tela": "A jumenta de Balaão falou",
+ "referencia": "Números 22:21-35; 24:17; Apocalipse 22:16",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the dry hill country of Moab above the Jordan valley in the time of Moses, bare brown rocky hills, dry grass and thorn bushes, rough stone, wood, wool and goat hair only, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "A jumenta de Balaão falou. E salvou a vida dele.",
+   "prompt_imagem": "one single grey-brown donkey with a simple woven wool saddle blanket standing frozen in the middle of a narrow rocky path, seen from the side, ears up, a blazing upright sword of golden light floating in the air in front of it, dust and god rays",
+   "prompt_movimento": "the sword of light glows and flickers, golden dust swirls around the donkey, its ears twitch, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O rei de Moabe prometeu pagar bem para Balaão amaldiçoar Israel.",
+   "prompt_imagem": "an open rough wooden chest full of silver pieces and gold rings on a woven wool rug inside a dark stone hall, one shaft of sunlight from a small high opening falling on the gold",
+   "prompt_movimento": "dust floats through the shaft of light, the gold glints softly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No caminho, um anjo com espada na mão. Só a jumenta viu.",
+   "prompt_imagem": "a blazing sword of white-gold light standing upright across a lonely dirt road between dry hills, one single grey-brown donkey with a simple woven wool saddle blanket stopped small on the road before it, seen from high above, long shadows",
+   "prompt_movimento": "the sword of light shimmers and pulses, dust blows across the road, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ela desviou pelo campo. Depois, apertou o pé dele contra o muro.",
+   "prompt_imagem": "one single grey-brown donkey with a simple woven wool saddle blanket pressed tightly sideways against a rough fieldstone wall in a very narrow lane between two walled green vineyards, small stones falling from the wall, harsh sunlight",
+   "prompt_movimento": "small stones and dust fall from the wall, vine leaves tremble in the wind, slow camera push in along the lane",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Na terceira vez, ela se deitou. Furioso, Balaão bateu nela com a vara.",
+   "prompt_imagem": "one single grey-brown donkey with a simple woven wool saddle blanket lying down on the dirt in a tight rocky gorge, legs folded under its body, a long rough wooden staff lying on the ground beside it, one beam of light from above",
+   "prompt_movimento": "dust settles slowly around the resting donkey, its ears move gently, the beam of light brightens, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ela falou: que foi que eu fiz, para você me bater três vezes?",
+   "prompt_imagem": "close-up side view of the head of one grey-brown donkey with large dark gentle eyes and long ears, golden light on its fur, dark rocky gorge behind, dust in the air",
+   "prompt_movimento": "the donkey blinks slowly, its ears tilt, warm light grows on its fur, dust drifts, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus abriu os olhos dele. E o anjo: sem ela, você estaria morto.",
+   "prompt_imagem": "an immense blazing sword of white light filling a narrow rocky gorge from the ground to the sky, brilliant golden rays bursting around it between the cliffs, a long rough wooden staff dropped on the stones below",
+   "prompt_movimento": "the light bursts and pulses, golden rays sweep slowly across the cliffs, dust rises, slow camera tilting up",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Do alto, Balaão viu as tendas de Israel. E só conseguiu abençoar.",
+   "prompt_imagem": "hundreds of dark goat-hair tents in orderly groups spread across a wide desert plain beside a green river, seen from the edge of a high bare rocky mountain, golden sunrise, thin smoke rising",
+   "prompt_movimento": "thin smoke rises from the camp, golden light spreads over the tents, slow aerial camera gliding out over the cliff edge",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E anunciou: eu o vejo, mas não agora. Uma estrela surgirá de Jacó.",
+   "prompt_imagem": "one single brilliant white star with long soft rays shining alone above dark desert mountains at night, deep blue sky, pale light on the rocky summit in the foreground",
+   "prompt_movimento": "the star slowly grows brighter, its rays shimmer, thin clouds drift below it, very slow camera rising toward the sky",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mais de mil anos depois, magos chegaram do Oriente: vimos a estrela dele.",
+   "prompt_imagem": "three laden camels with woven saddlebags walking in single file across a vast moonlit desert, seen from the side far away, one brilliant star low over the horizon ahead of them",
+   "prompt_movimento": "the camels move slowly forward, sand blows over the dunes, the star twinkles, slow aerial camera following",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "the desert east of Judea in the first century, sand, rock and wool only, nothing modern"
+  },
+  {
+   "trecho": "E Jesus disse: eu sou a estrela da manhã. Apocalipse vinte e dois.",
+   "prompt_imagem": "one brilliant morning star shining in a glowing orange and deep blue dawn sky above bare rocky limestone hills, first golden light touching one old olive tree",
+   "prompt_movimento": "the dawn light slowly spreads over the hills, the star shines steadily, olive leaves sway, slow camera rising",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "Judea in the first century, bare rocky limestone hills with olive and thorn bushes, rough fieldstone only, nothing modern"
+  },
+  {
+   "trecho": "A jumenta viu o anjo. Balaão, a estrela. E você? Siga o Mensageiro de Fé.",
+   "prompt_imagem": "one single grey-brown donkey with a simple woven wool saddle blanket standing calmly on a rocky mountain ridge at night, seen from the side, one brilliant star with long golden rays in the sky above it, soft golden light on the path",
+   "prompt_movimento": "the star glows brighter and golden light flows down the path, the donkey's ears twitch, wind moves the dry grass, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, abre os meus olhos para ver o que eu não vejo 🙏⭐\nNúmeros 22:21-35 · Números 24:17\nComente Amém e envie para alguém que precisa conhecer essa história 🙏",
+ "hashtags": [
+  "#Balaão",
+  "#Jesus",
+  "#Bíblia",
+  "#Natal",
+  "#Fé"
+ ],
+ "fontes": [
+  "Números 22 NVI (bibleserver.com/NVIP/Números22): v.2-6,17 Balaque contrata Balaão com promessa de recompensa; v.23-27 a jumenta desvia pelo campo, aperta o pé dele no muro e se deita; v.28 'Que foi que eu fiz a você, para você bater em mim três vezes?'; v.31-33 o Anjo: se ela não se afastasse, já o teria matado",
+  "Números 23:8,20 e 24:1-2,10 NVI (bibleserver.com/NVIP/Números24): Balaão vê Israel acampado tribo por tribo e abençoa em vez de amaldiçoar",
+  "Números 24:17 NVI: 'Eu o vejo, mas não agora... Uma estrela surgirá de Jacó' — a leitura messiânica é tradicional entre cristãos; o texto também é aplicado ao rei Davi",
+  "Mateus 2:1-2 — magos do Oriente: 'Vimos a sua estrela'",
+  "Apocalipse 22:16 — 'a resplandecente Estrela da Manhã'"
+ ]
+}
