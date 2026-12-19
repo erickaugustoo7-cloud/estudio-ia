@@ -4,7 +4,7 @@
 O maior animal que já voou não era um dinossauro.
 Também não era uma ave. Em pé, ele teria mais ou menos a altura de uma girafa. Com as asas abertas, passava de dez metros, quase o comprimento de um ônibus.
 E pesava mais de duzentos quilos, o peso de três homens. Como uma coisa dessas saía do chão?
-Quando os ossos desse gigante apareceram, essa pergunta dividiu os cientistas por décadas. Alguns chegaram a achar que ela nunca voou.
+Quando os ossos desse gigante apareceram, essa pergunta dividiu os cientistas por décadas. Alguns chegaram a achar que ele nunca voou.
 Um grupo de engenheiros construiu uma réplica com asas que batiam. Ela voou no deserto. E depois, na frente de uma multidão, perdeu a cabeça e caiu.
 A resposta estava num lugar onde ninguém tinha procurado direito: nos braços do animal.
 

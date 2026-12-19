@@ -72,7 +72,7 @@
  },
  "revelacao": {
   "promessa_cena": 1,
-  "entrega_cena": 68,
+  "entrega_cena": 67,
   "o_que": "O gigante decolava pulando com os braços: salto de quatro apoios, em menos de um segundo, sem vento nem penhasco (Habib 2008; Witton & Habib 2010), com a versão rival de Padian (2021)"
  },
  "cenas": [
@@ -89,7 +89,7 @@
    "animar": false
   },
   {
-   "trecho": "Quando os ossos desse gigante apareceram, essa pergunta dividiu os cientistas por décadas. Alguns chegaram a achar que ela nunca voou. Um grupo de engenheiros construiu uma réplica com asas que batiam.",
+   "trecho": "Quando os ossos desse gigante apareceram, essa pergunta dividiu os cientistas por décadas. Alguns chegaram a achar que ele nunca voou. Um grupo de engenheiros construiu uma réplica com asas que batiam.",
    "prompt_imagem": "documentary reconstruction, Quetzalcoatlus skeleton, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
