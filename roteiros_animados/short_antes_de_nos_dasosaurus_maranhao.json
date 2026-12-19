@@ -1,0 +1,119 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Acharam um dinossauro de 20 metros numa obra no Maranhão — e o parente dele é espanhol",
+  "gancho_tela": "ACHARAM UM DINOSSAURO DE 20 METROS NUMA OBRA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous period, about 120 million years ago, South America: wild forest of conifers and ferns, warm humid air; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Cavaram uma obra no Maranhão e acharam um dinossauro de vinte metros.",
+      "prompt_imagem": "one colossal long-necked sauropod dinosaur towering over the camera, seen from very low near its front feet, thick pillar-like legs, immense neck rising to the top of the frame, small head high above the treetops looking down, wrinkled grey-brown scaly skin, dramatic golden backlight, only giant ferns and conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "No começo, os arqueólogos acharam que eram ossos de mamíferos gigantes da Era do Gelo.",
+      "prompt_imagem": "one single giant ground sloth, Megatherium, shaggy brown fur, huge curved claws, standing on its hind legs and pulling down a leafy branch, whole animal visible, dry savanna with scattered trees behind it, warm light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "Ice Age South America, about 20 thousand years ago, wild dry savanna"
+    },
+    {
+      "trecho": "Só que da terra saiu um fêmur de um metro e meio.",
+      "prompt_imagem": "one single enormous fossil thigh bone, a thick straight column-shaped bone as wide as a tree trunk with rounded ends, dark brown stone texture, lying alone half buried in reddish earth, seen from above at a slight angle, filling the frame, low side light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, bare reddish earth excavation in northern Brazil, open sky"
+    },
+    {
+      "trecho": "Um osso que, em pé, chega perto do ombro de um adulto.",
+      "prompt_imagem": "extreme close-up of ONLY the massive hind leg and thigh of one sauropod dinosaur, pillar-like leg with rounded dark grey wrinkled scaly skin and short blunt toenails, pressing into soft ground among small ferns, the belly above, seen from ground level",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Era um pescoçudo desconhecido da ciência. Viveu há uns cento e vinte milhões de anos.",
+      "prompt_imagem": "photorealistic, one colossal long-necked sauropod dinosaur, four thick pillar-like legs, very long neck, small head, long tapering tail, wrinkled grey-brown scaly skin, walking in full side view through a wild fern forest, whole animal visible from head to tail, wide shot, conifer trunks and morning mist behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ganhou o nome de Dasosaurus: o lagarto da floresta.",
+      "prompt_imagem": "close-up of the small head and upper neck of one long-necked sauropod dinosaur among the high branches of a conifer tree, blunt rounded snout, calm dark eye, chewing green needles, grey-brown scaly skin, soft green light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E aqui vem o mistério: o parente mais próximo conhecido dele não é brasileiro.",
+      "prompt_imagem": "front view of one long-necked sauropod dinosaur emerging from thick white mist between dark conifer trunks, neck stretched toward the camera, small head, body half hidden by the fog, mysterious blue dawn light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É da Espanha, do outro lado do Atlântico.",
+      "prompt_imagem": "one long-necked sauropod dinosaur standing on a high pale limestone cliff, seen from the side, dark against an orange sunset sky, long neck raised, endless open ocean far below",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true,
+      "epoca_imagem": "Early Cretaceous period, dry limestone coast, wild ancient landscape"
+    },
+    {
+      "trecho": "Como a família dele cruzou o oceano? Provavelmente, nem precisou.",
+      "prompt_imagem": "seen from high above: an endless dark blue open ocean meeting a wild empty sandy coast, one long-necked sauropod dinosaur walking along the sand, long shadow, a single line of huge round footprints behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true,
+      "epoca_imagem": "Early Cretaceous period, wild ancient coast"
+    },
+    {
+      "trecho": "Foram a pé, pelo norte da África, quando os continentes ainda se tocavam.",
+      "prompt_imagem": "three long-necked sauropod dinosaurs walking in single file across a vast dry sandy plain, seen from the side, long necks held forward, long tails raised off the ground, dust around their pillar-like feet, low red sun",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true,
+      "epoca_imagem": "Early Cretaceous period, northern Africa, vast dry wild plain"
+    },
+    {
+      "trecho": "E ainda pode haver pedaços dele enterrados ali, esperando.",
+      "prompt_imagem": "the rounded end of one huge dark brown fossil bone sticking out of a tall wall of reddish layered earth, loose soil crumbling around it, close view, warm late light, deep shadows",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, bare reddish earth excavation in northern Brazil, open sky"
+    },
+    {
+      "trecho": "O documentário do espinossauro está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "looking straight up along the immense neck of one long-necked sauropod dinosaur, small head far above against a bright golden sky, scaly throat and chest filling the lower part of the frame, fern leaves at the edges",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Dasosaurus tocantinensis foi achado em Davinópolis, no Maranhão, durante a construção de um terminal rodoferroviário, perto do rio Tocantins. Os arqueólogos que acompanhavam a obra pensaram primeiro em mamíferos da Era do Gelo. O fêmur tem cerca de 1,5 metro e o animal teria uns 20 metros de comprimento (estimativa feita a partir de um esqueleto incompleto). Ele viveu há cerca de 120 milhões de anos. O estudo, liderado por Elver Mayer (Univasf) e publicado no Journal of Systematic Palaeontology em 2026, aponta como parente mais próximo conhecido o Garumbatitan, da Espanha. Os ancestrais do grupo provavelmente passaram pelo norte da África, entre 140 e 120 milhões de anos atrás, antes de o Atlântico se abrir por completo. doi 10.1080/14772019.2025.2601579. As imagens do animal são reconstituições.\n\nJá acharam algum fóssil na sua região? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#maranhão",
+    "#dasosaurus",
+    "#paleontologia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Agência FAPESP (20/03/2026) — obra do terminal rodoferroviário, confusão com megafauna, fêmur 1,5 m, 20 m, 120 milhões de anos, rota pelo norte da África, nome, ossos que podem restar no local: https://agencia.fapesp.br/novo-dinossauro-pescocudo-encontrado-no-maranhao-era-parente-proximo-de-especie-europeia/57516",
+    "CNN Brasil/Reuters (13/03/2026) — Garumbatitan morellensis como parente mais próximo conhecido: https://www.cnnbrasil.com.br/ciencia/dinossauro-pescocudo-de-120-milhoes-de-anos-e-descoberto-no-maranhao/",
+    "O Povo (20/09/2026) — grupos-irmãos, formação Itapecuru, esqueleto incompleto: https://www.opovo.com.br/trends/?p=25462"
+  ]
+}
