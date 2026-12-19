@@ -761,7 +761,9 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
     def _vertical(i):
         c = r["cenas"][i]
         estilo = r.get("estilo_imagem", "").replace("horizontal 16:9 widescreen", "vertical 9:16 portrait")
-        cena_v = {"prompt_imagem": f"{r.get('prefixo_imagem', '')} {c['prompt_imagem']}. {estilo}, vertical 9:16",
+        # 19/12 (Revisor, #548): "visto de baixo" na vertical virou um pinguim; o roteiro pode dar um prompt só para o Short
+        pv = (cfg.get("prompts") or {}).get(str(i)) or c["prompt_imagem"]
+        cena_v = {"prompt_imagem": f"{r.get('prefixo_imagem', '')} {pv}. {estilo}, vertical 9:16",
                   "largura": 768, "altura": 1344, "trecho": c.get("trecho", "")}
         dest = out / f"vert_{i}.png"
         try:

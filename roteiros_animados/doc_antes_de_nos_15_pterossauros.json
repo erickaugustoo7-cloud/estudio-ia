@@ -68,7 +68,10 @@
   "cenas": [
    0,
    1
-  ]
+  ],
+  "prompts": {
+   "1": "one gigantic pterosaur with ONE head gliding, seen from the side, whole body inside the frame, very long slender toothless beak, long neck, two enormous wings of skin fully spread, only clear blue sky behind it"
+  }
  },
  "revelacao": {
   "promessa_cena": 1,
@@ -104,10 +107,10 @@
   },
   {
    "trecho": "A história do gigante começa com um estudante. Em mil novecentos e setenta e um, Douglas Lawson tinha vinte e dois anos e estudava geologia na Universidade do Texas.",
-   "prompt_imagem": "documentary reconstruction, rocky desert canyon, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "one young geology student with a backpack and a small rock hammer walking alone through a rocky desert canyon, seen from behind",
+   "vazia": false,
    "animar": false,
-   "busca_video": "rocky desert canyon"
+   "epoca_imagem": "Texas desert in 1971, natural light, realistic period clothing"
   },
   {
    "trecho": "Ele procurava fósseis no Parque Nacional de Big Bend, um deserto de pedra na fronteira com o México. Ali, saindo da rocha, ele encontrou um osso comprido e oco.",
@@ -206,45 +209,45 @@
   },
   {
    "trecho": "O animal era pequeno, tinha bico comprido cheio de dentes e um dedo enorme em cada mão. Collini descartou a ave. Descartou o morcego. E chegou a uma conclusão curiosa: devia ser um bicho do mar.",
-   "prompt_imagem": "documentary reconstruction, Collini pterodactyl 1784, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "one 18th century naturalist in a powdered wig leaning over a flat limestone slab with the small flattened skeleton of a winged reptile with a long beak, candlelight",
+   "vazia": false,
    "animar": false,
-   "acervo": "Collini pterodactyl 1784"
+   "epoca_imagem": "Europe around the year 1800, candlelit study of a naturalist, wood, paper, ink and stone"
   },
   {
    "trecho": "Afinal, o fundo do oceano era o lugar onde ainda podiam se esconder animais desconhecidos. Em mil e oitocentos, um naturalista chamado Jean Hermann escreveu uma carta ao francês Georges Cuvier.",
    "prompt_imagem": "documentary reconstruction, underwater sun rays, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "busca_video": "underwater sun rays"
+   "busca_video": "underwater ocean blue"
   },
   {
    "trecho": "Na carta havia um desenho. Hermann imaginou o animal coberto de pelos, com uma asa de pele presa no dedo comprido. Ele achava que era um mamífero.",
-   "prompt_imagem": "documentary reconstruction, Hermann pterosaur 1800, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "close-up of an old ink drawing on yellowed paper of a small furry winged animal with a long beak, a quill pen and a candle beside it",
+   "vazia": false,
    "animar": false,
-   "acervo": "Hermann pterosaur 1800"
+   "epoca_imagem": "Europe around the year 1800, candlelit study of a naturalist, wood, paper, ink and stone"
   },
   {
    "trecho": "Cuvier olhou para os mesmos ossos e viu outra coisa: um réptil. Um réptil voador, de um tipo que não existia mais. Ele chamou o animal de ptero-dáctilo, que em grego quer dizer dedo alado.",
-   "prompt_imagem": "documentary reconstruction, Georges Cuvier, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "one French naturalist in a dark coat holding a magnifying glass over a flat limestone slab with the small flattened skeleton of a winged reptile, candlelight",
+   "vazia": false,
    "animar": false,
-   "acervo": "Georges Cuvier"
+   "epoca_imagem": "Europe around the year 1800, candlelit study of a naturalist, wood, paper, ink and stone"
   },
   {
    "trecho": "A discussão não terminou ali. Um cientista alemão insistiu que era um tipo de morcego. Outro, em mil oitocentos e trinta, desenhou o pterossauro nadando, com as asas servindo de nadadeiras.",
-   "prompt_imagem": "documentary reconstruction, Pterodactylus Wagler 1830, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "close-up of an old engraving on yellowed paper of a long-beaked reptile swimming with two long flippers, open antique book on a wooden desk",
+   "vazia": false,
    "animar": false,
-   "acervo": "Pterodactylus Wagler 1830"
+   "epoca_imagem": "Europe around the year 1800, candlelit study of a naturalist, wood, paper, ink and stone"
   },
   {
    "trecho": "E, em mil oitocentos e quarenta e três, um autor chegou a propor que eram marsupiais voadores. Parentes do canguru, com asas. Cuvier estava certo sobre o réptil.",
-   "prompt_imagem": "documentary reconstruction, Newman pterodactyle 1843, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "close-up of an old engraving on yellowed paper of two small furry bat-winged animals flying, open antique book on a wooden desk, candlelight",
+   "vazia": false,
    "animar": false,
-   "acervo": "Newman pterodactyle 1843"
+   "epoca_imagem": "Europe around the year 1800, candlelit study of a naturalist, wood, paper, ink and stone"
   },
   {
    "trecho": "Mas Hermann também acertou um detalhe que muita gente esqueceu: o pterossauro tinha mesmo uma cobertura de fios, parecida com pelo.",
@@ -392,10 +395,10 @@
   },
   {
    "trecho": "Em mil novecentos e setenta e um, um homem chamado Alexandre Dobruski e o filho dele, João, cavavam uma vala em Cruzeiro do Oeste. Eles encontraram ossos.",
-   "prompt_imagem": "documentary reconstruction, dry red soil, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "two farm workers, a father and his adult son, digging a long trench in deep red soil with shovels, seen from a distance",
+   "vazia": false,
    "animar": false,
-   "busca_video": "dry red soil"
+   "epoca_imagem": "rural southern Brazil in 1971, red earth, simple work clothes, natural light"
   },
   {
    "trecho": "Muitos ossos. Mas o material ficou esquecido por quatro décadas, até dois pesquisadores redescobrirem o achado em dois mil e onze. Numa área de uns seis metros quadrados, menor do que um quarto, havia pelo menos quarenta e sete pterossauros da mesma espécie.",
@@ -450,17 +453,17 @@
   },
   {
    "trecho": "Mas faltava responder à pergunta do começo. Um bicho desses voava mesmo? Nos anos oitenta, o engenheiro americano Paul MacCready resolveu testar. Ele já era famoso por ter criado um avião movido só pela força das pernas do piloto.",
-   "prompt_imagem": "documentary reconstruction, Gossamer Albatross, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "one fragile human-powered airplane with extremely long thin transparent wings flying very low above a calm sea",
+   "vazia": false,
    "animar": false,
-   "acervo": "Gossamer Albatross"
+   "epoca_imagem": "1979, open sea, early morning light"
   },
   {
    "trecho": "A equipe dele construiu um Quetzalcoatlus mecânico, com metade do tamanho do original: cinco metros e meio de asa a asa e asas que batiam de verdade.",
-   "prompt_imagem": "documentary reconstruction, Quetzalcoatlus model, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "one large mechanical flying model of a pterosaur with wide fabric wings resting on a workbench, an engineer adjusting its wing",
+   "vazia": false,
    "animar": false,
-   "acervo": "Quetzalcoatlus model"
+   "epoca_imagem": "engineering workshop in the United States in 1985"
   },
   {
    "trecho": "Custou setecentos mil dólares. O primeiro teste foi um desastre. Mas, depois de ajustes, o pterossauro mecânico voou mais de vinte vezes sobre um lago seco no Vale da Morte, para um filme de cinema gigante.",
@@ -524,14 +527,13 @@
   },
   {
    "trecho": "As mãos já estavam no chão. Então Habib propôs outra coisa. O gigante não pulava com as pernas. Ele pulava com os braços. Primeiro, ele se agachava.",
-   "prompt_imagem": "documentary reconstruction, pterosaur trackway footprints, Late Cretaceous, natural light",
-   "vazia": true,
-   "animar": false,
-   "acervo": "pterosaur trackway footprints"
+   "prompt_imagem": "close view of the powerful shoulder and thick muscular wing arm of one gigantic flying pterosaur with ONE head, wing of skin stretched wide behind the arm, short grey-brown fuzz, only clear blue sky behind it",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "As pernas de trás empurravam o corpo para a frente. E então os braços, com os músculos mais fortes do corpo, catapultavam o animal para cima, como um atleta no salto com vara.",
-   "prompt_imagem": "one gigantic pterosaur with ONE head just after takeoff, a few meters above an empty dusty plain, both enormous wings of skin fully spread and pushing down, dust cloud on the ground below, long neck, very long toothless beak",
+   "prompt_imagem": "seen from high above, one gigantic pterosaur with ONE head flying low over an empty dusty plain, both enormous wings of skin fully spread, very long toothless beak, its huge shadow and a ring of dust on the ground below",
    "vazia": false,
    "animar": false
   },

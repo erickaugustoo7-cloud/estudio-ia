@@ -4,12 +4,33 @@ Nunca usa Google Imagens nem acervos "só não comercial" (ex.: British Museum).
 from __future__ import annotations
 
 import random
+import time
 from pathlib import Path
 
 import requests
 
 UA = {"User-Agent": "estudio-ia/1.0 (documentarios educativos; contato via GitHub)"}
 _USADOS: set[str] = set()
+
+
+_ULTIMO = [0.0]
+
+
+def _get_calmo(url: str, **kw) -> requests.Response:
+    """GET que respeita o limite do Wikimedia: 1,5 s entre pedidos e nova tentativa em 429/503.
+    19/12 (Revisor, #547): depois de ~10 buscas seguidas o Commons respondia 429 e 29 das 35 cenas de museu viraram
+    pedra genérica em pedestal (e a pegada de pterossauro, sola de sapato)."""
+    wiki = "wikimedia.org" in url
+    for k in range(4):
+        if wiki:
+            time.sleep(max(0.0, _ULTIMO[0] + 1.5 - time.monotonic()))
+        r = requests.get(url, headers=UA, **kw)
+        _ULTIMO[0] = time.monotonic()
+        if not wiki or r.status_code not in (429, 503) or k == 3:
+            return r
+        espera = r.headers.get("Retry-After", "")
+        time.sleep(min(60, int(espera) if espera.isdigit() else 10 * (k + 1)))
+    return r
 
 
 def _met(q: str, n: int = 12) -> list[dict]:
@@ -61,7 +82,7 @@ def _cleveland(q: str, n: int = 12) -> list[dict]:
 def _wikimedia(q: str, n: int = 12) -> list[dict]:
     """Wikimedia Commons: só domínio público, CC0 e CC BY / CC BY-SA (com crédito). Nada de NC (não comercial) ou ND."""
     import re
-    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+    r = _get_calmo("https://commons.wikimedia.org/w/api.php", timeout=30, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filetype:bitmap",
         "gsrlimit": n * 2, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}).json()
     out = []
@@ -126,7 +147,7 @@ def baixar(q: str, destino: Path, min_lado: int = 900) -> dict | None:
             if not url:
                 continue
             try:
-                r = requests.get(url, headers=UA, timeout=60)
+                r = _get_calmo(url, timeout=60)
                 if not r.ok or len(r.content) < 30000:
                     print(f"acervo: download {r.status_code} {len(r.content)}B {url[:80]}")
                     continue
