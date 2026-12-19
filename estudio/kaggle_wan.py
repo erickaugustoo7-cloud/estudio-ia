@@ -1346,6 +1346,10 @@ def main():
                 cenas_img[i]["museu"] = True
                 # 17/12 (Revisor, #528): sem peça no acervo, "megalodon vertebra/tooth" virou tubarão inteiro empalhado
                 # ou esqueleto ósseo com cabeça de crocodilo (e a narração dizia que não existe esqueleto em museu).
+                # 19/12 (Revisor, #544): "Araeoscelis skull" (nome que o gerador não conhece) virou crânio de MAMÍFERO no
+                # gancho e no final. Cena de crânio fica com o prompt do roteiro, que descreve a forma do bicho.
+                if re.search(r"\bskull\b", c.get("prompt_imagem", ""), re.I):
+                    continue
                 cenas_img[i]["prompt_imagem"] = (
                     f"close-up of one single real {c['acervo']} specimen alone on a museum display base, "
                     "only this isolated piece, never a complete animal, never a whole body, never a full skeleton")

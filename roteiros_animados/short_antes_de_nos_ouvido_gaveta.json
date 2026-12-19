@@ -17,8 +17,7 @@
   "cenas": [
     {
       "trecho": "Este crânio do tamanho de um morango mudou a história da audição.",
-      "prompt_imagem": "museum macro photo, present day, side view: a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, rust-red fossil bone the size of a strawberry, tip of the snout broken off, lying on black velvet, soft spotlight, no labels, no ruler, no hands, no text",
-      "acervo": "Araeoscelis skull fossil",
+      "prompt_imagem": "macro photo, present day: one small monitor lizard skull, seen exactly from the side, long and very low like a flat arrowhead, pointed snout, thin delicate jaws with a row of tiny equal needle teeth, one large round eye opening, rust-red fossil bone half embedded in a flat slab of brick-red sandstone, filling the frame, warm side light, dark background",
       "vazia": true,
       "animar": false
     },
@@ -58,15 +57,16 @@
     },
     {
       "trecho": "Uma tomografia de quase duas mil e trezentas imagens abriu o crânio osso por osso.",
-      "prompt_imagem": "present day, side view: a glowing translucent blue X-ray style 3D scan of ONLY a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, no body, no neck, no ribs, no skeleton, floating on a pure black background, no text, no labels, no screens, no people",
+      "prompt_imagem": "present day: glowing translucent blue 3D scan of one small monitor lizard skull, seen exactly from the side, long and very low like a flat arrowhead, pointed snout, thin delicate jaws with a row of tiny equal needle teeth, one large round eye opening, only the skull, large in the center of the frame, plain pure black background",
       "vazia": true,
       "animar": false
     },
     {
       "trecho": "O osso do ouvido dele já não era todo grudado. Mexia um pouquinho.",
-      "prompt_imagem": "present day, side view close-up: a glowing translucent blue X-ray style 3D scan of the back half of a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, one small thin rod-shaped ear bone behind the eye socket highlighted in bright orange, no body, no skeleton, pure black background, no text, no labels, no arrows, no people",
-      "vazia": true,
-      "animar": false
+      "prompt_imagem": "extreme close-up from the side of the head of a small slender brown lizard, the round ear opening behind the eye in the center of the frame, smooth small scales, big round dark eye, only the head and neck visible, blurred red earth behind, warm low light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
     },
     {
       "trecho": "Ele ouvia uma ou duas oitavas mais agudo que qualquer bicho antes dele.",
@@ -84,8 +84,7 @@
     },
     {
       "trecho": "Tudo isso num crânio do tamanho de um morango.",
-      "prompt_imagem": "museum macro photo, present day, side view: a long, low, narrow LIZARD skull shaped like a small arrowhead, long pointed snout, one big round eye socket seen from the side, rows of tiny needle teeth along the jaw, flat top, no forehead, NOT a human skull, no human face, no cranium dome, rust-red fossil bone the size of a strawberry, on black velvet, dramatic soft spotlight from above, no labels, no hands, no text",
-      "acervo": "Araeoscelis fossil",
+      "prompt_imagem": "macro photo, present day: one small monitor lizard skull, seen exactly from the side, long and very low like a flat arrowhead, pointed snout, thin delicate jaws with a row of tiny equal needle teeth, one large round eye opening, rust-red fossil bone resting on black velvet, dramatic soft spotlight from above, plain black background",
       "vazia": true,
       "animar": false
     },
