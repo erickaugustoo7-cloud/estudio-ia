@@ -140,7 +140,7 @@ Se um problema registrado voltar, a correção anterior não bastou.
 
 | problema | canal | causa | correção | status |
 | --- | --- | --- | --- | --- |
-| Animação "Moisés bateu na rocha duas vezes" (17/12) pronta e perdida; ninguém refez | Mensageiro | a conexão caiu ao mandar a legenda ao Telegram e derrubou a produção (a correção de 30/11 só protegia o envio do vídeo) | `publicador.telegram_mensagem` tenta 3x e nunca derruba nada; redisparada em 18/12 | corrigido (causa) / vídeo em produção |
+| Animação "Moisés bateu na rocha duas vezes" (17/12) pronta e perdida; ninguém refez | Mensageiro | a conexão caiu ao mandar a legenda ao Telegram e derrubou a produção (a correção de 30/11 só protegia o envio do vídeo) | `publicador.telegram_mensagem` tenta 3x e nunca derruba nada; refeita em 18/12 (#539, 12 cenas próprias, sem repetição), espera o Revisor | corrigido (causa) |
 | Short do Atrociraptor falhou na narração | Antes de Nós | a voz do Edge cortou a conexão (close code 1006) e o canal só tem uma voz, sem nova tentativa | `narrador.py`: 4 tentativas por voz, com espera; refeito (#538), espera o Revisor | corrigido (causa) |
 | No #538, a cena 4 ("solto no chão", Canadá) saiu como um osso em base de museu | Antes de Nós | `acervo` com nome de LUGAR sem foto virava "peça de museu" | `kaggle_wan.py`: paisagem sem foto no acervo usa o prompt do roteiro | corrigido (causa) / ressalva para o Revisor |
 | Capas escurecidas em cima do rosto/bicho e claras atrás do texto | os dois | véu girado para o lado errado em `capa_youtube` e `capa_emocional` desde novembro (`rotate(90)`) | `rotate(-90)`: escuro atrás do texto, assunto iluminado; vale para as próximas capas | corrigido (causa) |
