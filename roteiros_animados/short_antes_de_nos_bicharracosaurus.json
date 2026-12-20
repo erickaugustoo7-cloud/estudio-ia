@@ -1,0 +1,117 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um pastor disse \"achei um bicharraco\". Era um dinossauro de 20 toneladas",
+  "gancho_tela": "ELE DISSE \"ACHEI UM BICHARRACO\". ERA UM DINOSSAURO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Jurassic period, about 155 million years ago, South America: wild dry plain with scattered conifers and ferns; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Um pastor disse \"achei um bicharraco\". Era um dinossauro de vinte toneladas.",
+      "prompt_imagem": "one colossal long-necked sauropod dinosaur walking straight toward the camera, seen from ground level, massive pillar-like front legs, enormous chest, long neck rising to the top of the frame, small head looking down, wrinkled grey-brown scaly skin, dust around its feet, dramatic golden backlight, only dry plain and conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Dionide Mesa vive sozinho na Patagônia e anda a cavalo pelos morros.",
+      "prompt_imagem": "one brown saddled horse standing on top of a dry rocky hill, side view, mane blowing in the wind, wide yellow grass steppe below, dramatic clouds, warm evening light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, dry windy Patagonian steppe, bare rocky hills, open sky"
+    },
+    {
+      "trecho": "Um dia, ele viu uma coluna de ossos saindo da rocha.",
+      "prompt_imagem": "a long curved row of big rounded dark brown stone blocks in a single line like the links of a giant chain, half buried in a pale sandstone slope, seen from above at a slight angle, low side light, deep shadows",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, dry windy Patagonian steppe, bare rocky hills, open sky"
+    },
+    {
+      "trecho": "Para ele, todo osso grande era um \"bicharraco\": um bicho grande.",
+      "prompt_imagem": "one thick straight column-shaped dark brown fossil bone as wide as a tree trunk, partly buried in pale sandstone, only the upper half visible, cracked stone surface, close view, warm low light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, dry windy Patagonian steppe, bare rocky hills, open sky"
+    },
+    {
+      "trecho": "Os paleontólogos foram lá. Era pescoço, costas, costelas e cauda.",
+      "prompt_imagem": "one colossal long-necked sauropod dinosaur in full side view, whole animal visible from head to tail, four thick pillar-like legs, very long neck, small head, long tapering tail, wrinkled grey-brown scaly skin, walking across a dry plain, morning mist and conifer trunks behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um pescoçudo adulto, de quinze a vinte metros, com mais de cento e cinquenta milhões de anos.",
+      "prompt_imagem": "seen from high above: one long-necked sauropod dinosaur crossing a wide sandy plain, long neck and long tail stretched out, very long shadow, a line of huge round footprints behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E era estranho: parte do esqueleto lembrava um gigante da África.",
+      "prompt_imagem": "one giant sauropod dinosaur with front legs longer than hind legs, sloping back, neck raised almost vertical, small head eating from the top of a tall conifer tree, side view, wrinkled grey-brown scaly skin, blue dawn light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "As costas lembravam o Diplodoco, da América do Norte.",
+      "prompt_imagem": "close view along the back of one long-necked sauropod dinosaur, a row of short pointed skin spines along the spine, wrinkled grey-brown scaly skin, long thin tail curving away into the distance, low warm sun",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Só limpar os ossos no laboratório levou um ano e meio.",
+      "prompt_imagem": "one huge rounded bundle wrapped in rough white plaster, as big as a barrel, resting on a sturdy wooden workbench, small brushes and fine chisels beside it, dust in a beam of light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, fossil preparation laboratory, plain workshop"
+    },
+    {
+      "trecho": "Aí veio a hora do nome científico. Adivinha qual foi?",
+      "prompt_imagem": "extreme close-up of the small head of one long-necked sauropod dinosaur in side view, blunt rounded snout, calm dark eye, wrinkled grey-brown scaly skin, soft golden light, blurred conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Bicharracosaurus dionidei: o bicharraco do Dionide.",
+      "prompt_imagem": "two long-necked sauropod dinosaurs side by side on a ridge, seen from the side, long necks raised high, dark against a huge red sunset sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário do espinossauro está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "looking straight up along the immense neck of one long-necked sauropod dinosaur, small head far above against a bright golden sky, scaly throat and chest filling the lower part of the frame, dust floating in the light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Dionide Mesa, trabalhador rural que vive sozinho no centro de Chubut, na Patagônia argentina, avisava os paleontólogos sempre do mesmo jeito: \"¡Encontré un bicharraco!\". Um desses achados virou o Bicharracosaurus dionidei, um dinossauro pescoçudo do Jurássico Superior, com cerca de 155 milhões de anos. As estimativas vão de 15 a 20 metros de comprimento e cerca de 20 toneladas. Foram achadas mais de 30 vértebras, costelas e parte do quadril de um único animal adulto. Alguns ossos lembram o Giraffatitan, da Tanzânia; as vértebras das costas lembram o Diplodocus e seus parentes. O estudo, liderado por Alexandra Reutter, saiu na revista PeerJ em abril de 2026. doi 10.7717/peerj.20945. As imagens do animal e do achado são reconstituições.\n\nQue nome você daria a um dinossauro? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#patagonia",
+    "#bicharracosaurus",
+    "#paleontologia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "LMU Munique (16/04/2026) — 155 milhões de anos, ~20 m, mais de 30 vértebras, costelas, quadril, adulto, semelhanças com Giraffatitan e Diplodocus, significado do nome: https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/palaeontologists-discover-new-long-necked-dinosaur-in-patagonia-dd830393.html",
+    "La Nación (26/04/2026) — Dionide Mesa, a coluna na rocha, a frase, ~15 m, ~20 t, um ano e meio de preparação: https://www.lanacion.com.ar/revista-lugares/encontre-un-bicharraco-el-puestero-de-la-patagonia-que-hallo-un-dinosaurio-de-160-millones-de-anos-y-nid26042026/",
+    "Ámbito (18/04/2026) — 15 a 20 m, ~20 t: https://www.ambito.com/informacion-general/bicharracosaurus-una-nueva-especie-dinosaurio-fue-descubierta-chubut-investigadores-del-conicet-n6268304",
+    "PeerJ 14:e20945 (artigo original): https://peerj.com/articles/20945"
+  ]
+}
