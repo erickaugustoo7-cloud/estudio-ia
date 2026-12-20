@@ -226,3 +226,8 @@ Dados: de 11 a 14/12, as iscas do Mensageiro faziam 558–1.019 views cada (10 s
 Regras:
 1. Isca do Mensageiro: varie a estrutura do título entre (a) "Se você…", (b) "Para quem…", (c) uma frase de Deus/da Bíblia direto ("Eu não te deixei. — Hebreus 13:5"), (d) uma pergunta ("Quem cuida de quem cuida de todo mundo?"). NUNCA a mesma estrutura em dois dias seguidos. "ouça isto antes de dormir" no máximo 1 vez por semana. A descrição muda junto: primeira frase própria, nunca o molde fixo.
 2. Antes de Nós: Shorts de 13–25 s. Os 4 Shorts de 13–14 s fizeram 990–1.281 views; os 8 de 60–70 s fizeram 27–823. Um fato, uma imagem forte, um loop.
+
+## SALMO COM PERSONAGEM, VOLTA PARA DEUS E CAPA SÓ NA ESTREIA (gerente de crescimento, 20/12)
+1. **Mensageiro — salmo narrado (E14):** é o Short que mais converte (11,5 inscritos/1.000 views x 5,2 das outras animações, 03–17/12). Título = personagem conhecido nas 4 primeiras palavras + momento concreto + "(Salmo N)". Pauta em pautas/salmos_narrados.txt.
+2. **Mensageiro — culpa / volta para Deus (E15):** iscas desse tema convertem 8,7/1.000 x 5,4 das outras (01–14/12). Em cada 2 orações longas, 1 é de culpa/volta (pautas/oracoes_longas.txt), nunca em dias seguidos e sempre com estrutura de título diferente (regra da queda de 15/12).
+3. **Capa e título (E6 desfeito):** 16 de 16 trocas em vídeos com mais de 2 dias perderam views/dia; só as trocas no dia da estreia cresceram. Capa e título se acertam ANTES ou no dia da estreia. Não trocar capa/título de vídeo com mais de 48 h.
