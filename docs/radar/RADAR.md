@@ -1,167 +1,173 @@
-# Radar — 13/12/2026
+# Radar — 20/12/2026
 
-Fonte principal: YouTube Shorts mais vistos dos últimos 7 dias (API oficial, região BR) — 196 vídeos no nicho de fé
-(74 em português) e 175 em curiosidades/espaço (47 em português, a maioria "como funciona" fora do nicho). Analisados só
-os em português e dentro do nicho; vídeos estrangeiros citados apenas como referência de formato. É um espelho do que
-viraliza no TikTok no mesmo nicho — não são dados do TikTok.
-Complemento: busca na web (Advento/Natal; Geminídeas 13–14/12; superlua 23–24/12; primeiras imagens do telescópio Roman;
-Starship voo 16; fósseis e arqueologia da semana), pesquisa de nicho do Antes de Nós (workflow `pesquisa-nicho`, 90 dias)
-e `dados/metricas/` (fotografia automática de 13/12; sem prints novos do Eric). Google Trends não consultado.
+Fonte principal: YouTube Shorts mais vistos dos últimos 7 dias (API oficial, região BR) — 120 vídeos no nicho de fé
+(78 em português) e 120 em curiosidades/espaço (45 em português, a maioria "como funciona" fora do nicho). Analisados só
+os em português e dentro do nicho; estrangeiros citados apenas como referência. É um espelho do que viraliza no TikTok no
+mesmo nicho — não são dados do TikTok.
+Complemento: busca na web (céu de fim de ano e de 2027, Starship voo 16, fósseis e arqueologia da semana), pesquisa de
+nicho do Antes de Nós (workflow `pesquisa-nicho`, 90 dias) e `dados/metricas/` (fotografia automática de 20/12; sem prints
+novos do Eric). Google Trends não consultado.
 
-**Métricas (`dados/metricas/ultimo_resumo.txt`, 13/12):** 241 inscritos (+47 desde 06/12), 32,7 mil views, 144 vídeos
-(36 longos, 108 Shorts); +17 inscritos e +2.829 views em ~1 dia. Novos que saíram fortes em menos de 1 dia:
-**"Se você vai passar o Natal sozinho, ouça isto 🙏" (949)** e "Mãe, se você guarda tudo no coração e ninguém vê, ouça isto" (938);
-"O Rei nasceu e foi deitado num cocho" (385). O longo "Se não há paz na sua casa neste Natal…" teve 15 views no 1º dia.
-Leitura: **Natal pelo lado da dor/solidão** está convertendo no próprio canal.
+**Métricas (`dados/metricas/ultimo_resumo.txt`, 20/12):** 279 inscritos (+38 desde 13/12), 40,8 mil views, 176 vídeos
+(44 longos, 132 Shorts). No último dia: +0 inscritos e +131 views, ou seja, o ritmo caiu. "Se você vai passar o Natal
+sozinho, ouça isto" chegou a 1.012 views e entrou no top 10. Os novos estão fracos no 1º dia: "O que Jesus disse ao entrar
+no mundo? (Salmo 40)" 48, "Moisés bateu na rocha" 45, e o longo do Salmo 32 só 4.
 
 ---
 
 ## Mensageiro de Fé
 
 ### Em alta
-1. **Oração de Natal com pedido nos comentários** — o maior sinal da semana (em espanhol, mas é o nosso formato).
-   - "Una oración especial antes de Navidad. 🙏🎄" (Un Minuto de Fe) — **5,0 mi**, **50 mil coment.**, 141 s — https://youtube.com/shorts/RfUxumTeXGI
-   - Em português, nada parecido no topo ainda → espaço aberto.
-2. **Oração por aperto financeiro / sustento** — campeã de comentários em português.
-   - "Antes de desistir da sua vida financeira, ouça essa oração. Deus ainda pode mudar sua história" (Lucas Reis) — **576 mil**, **20 mil coment.**, 101 s — https://youtube.com/shorts/qFxIa7wld9g
-   - Combina com o público masculino (provedor, conta no fim do ano).
-3. **Curiosidade "por que…" sobre o mundo espiritual**
-   - "Por que Lúcifer foi expulso do céu?" — 255 mil, 100 s — https://youtube.com/shorts/GhO3h9YQXbs
-   - Referência em inglês: "Jesus can see the future" — **9,7 mi**, 52 s — https://youtube.com/shorts/1wRQeO1Bp5I
-4. **Oração longa do Salmo 91 / família** segue estável (Bispo Bruno Leonardo, reposts de 98–233 mil, ~2 mil coment., 134 s — https://youtube.com/shorts/AtoDCSb1DA0 ; "ORAÇÃO PELA FAMÍLIA" 202 mil, 71 s — https://youtube.com/shorts/4CEi-QMhyEg).
-5. **Cena de compaixão com comida/pobres** — "ELES SÓ QUERIAM UM PRATO DE COMIDA" — 214 mil, 50 s — https://youtube.com/shorts/znDvd7BUqUk (nosso "pão dos pobres" já é o 2º mais visto do canal).
-6. **Lista curta "3 sinais de que Jesus está cuidando de você"** — 76 mil, 2,3 mil coment., 81 s — https://youtube.com/shorts/s0dQPPGiAek
+1. **Oração pelos filhos / pela casa** (o tema mais forte em português nesta semana)
+   - "Oração pelos filhos: três palavras para proteger seu filho" (Pr Fernando Branco) — **410 mil**, 1,8 mil coment., 90 s — https://youtube.com/shorts/Fc9f_ZqcFI8
+   - "Oração na porta de casa: consagre seu lar a Jesus" (mesmo canal) — 91 mil, 84 s — https://youtube.com/shorts/627KQBH3Njo
+   - "EU CREIO QUE DEUS OUVE A ORAÇÃO DE UMA MÃE" — 117 mil, 2,1 mil coment., 140 s — https://youtube.com/shorts/Aipsm462IDc
+   - Para o nosso público (homens): o **pai** orando pelo filho. Ninguém no topo está fazendo isso.
+2. **Oração "imperdível" / única no ano**, com pedido nos comentários (o campeão de comentários)
+   - "Existe uma oração que só se faz uma vez por ano" — 187 mil, **5,9 mil coment.**, 103 s — https://youtube.com/shorts/QYM01Nx5GiY
+   - "NÃO PULE ESSA ORAÇÃO, DEUS QUER ALCANÇAR SEU CORAÇÃO!" — **736 mil**, 4,3 mil coment., 145 s — https://youtube.com/shorts/MwLFIX0y-gE
+   - Encaixa na **última noite do ano** (31/12).
+3. **Jesus orando/chorando pela sua dor (Salmo)**
+   - "Jesus chora e ora pela sua dor 😭🙏 Poderoso Salmo 147" — 375 mil, **6,1 mil coment.**, 179 s — https://youtube.com/shorts/kqU5V-wpqk0
+4. **Oração para viagem** (época de estrada)
+   - "Oração para viagem: nunca saia sem fazer esta oração" — 106 mil, 114 s — https://youtube.com/shorts/xVJ8ygrbeBY
+5. **Lista "3 coisas que Jesus vê em você"**
+   - "3 coisas que Jesus vê em você que ninguém vê 🙏🏼 (a nº 1 é pra você)" — 94 mil, 1,9 mil coment., 80 s — https://youtube.com/shorts/173uYOprLVE
+6. **Cruz + pedido de gratidão** (curto)
+   - "DEIXE UMA PALAVRA DE GRATIDÃO PRA QUEM MORREU POR VOCÊ😰" — 166 mil, 9 s — https://youtube.com/shorts/joO8Q1kyeCI
 
 ### Ganchos que estão funcionando (adaptados ao canal)
-- "Se você vai passar este Natal longe de casa, lembre: Jesus também nasceu longe de casa."
-- "Antes de desistir das contas deste fim de ano, ouça o que Jesus disse a homens que não sabiam o que comer amanhã."
-- "Jesus disse a eles exatamente quem iam encontrar na rua — antes de acontecer."
-- "Por que Jesus disse que viu Satanás cair do céu como um raio?"
-- "Se você é homem e carrega sua casa nas costas, faça esta oração antes do Natal. Escreva Amém."
+- "Se você é pai e não sabe mais o que fazer pelo seu filho, ouça o que um pai disse a Jesus."
+- "Existe uma oração para a última noite do ano. Não pule."
+- "Antes de pegar a estrada neste fim de ano, faça esta oração. Escreva Amém."
+- "3 coisas que Jesus viu num pescador que ninguém via. A nº 3 é para você."
+- "Ele podia ir embora. Ficou na cruz por você. Deixe um obrigado."
 
 ### Duração e formato
-- Entre os 30 mais vistos em português: mediana **~82 s**; 19 têm ≥ 60 s, 7 ≤ 20 s. Os de mais comentários: **100–140 s** com oração e "escreva Amém".
-- Recomendação: longos de **90–130 s** (cena de Jesus + oração curta que o homem repete) e curtos de **10–15 s** com "se você…, ouça isto" (funcionou no canal).
+- Entre os 30 mais vistos em português: mediana **~91 s**. 19 têm ≥ 60 s e 7 têm ≤ 20 s. Os de mais comentários ficam entre **100 e 180 s**, com oração e pedido nos comentários ("escreva o nome", "Amém").
+- Recomendação: longos de **90–130 s** (cena de Jesus + oração que o homem repete) e curtos de **9–15 s** com pedido de uma palavra nos comentários.
 
 ### Evitar
-- Visões/profecias ("Ela viu o Presidente no Inferno", 556 mil; "Palavra profética [data]", Vinicius Iracet, 50–116 mil cada).
-- Tragédias reais como gancho ("Nove integrantes da Ágape Gospel Band partiram — Salmo 91", 383 mil) — não explorar luto alheio.
-- Política ("Mamdani usa versículo…", "Mendonça em oração no STF"); funis "clique no link / WhatsApp".
-- Spam "POWER OF JESUS #gaming" (Índia) e "Jesus edits" — dominam o topo bruto, fora do nicho.
-- Datas marianas (Imaculada 08/12, Guadalupe 12/12) puxaram canais católicos; não é o foco (Jesus no centro).
+- "Jesus' Kindness Saves All Living Creatures" (36 mi + 33 mi), "POWER OF JESUS" e "Jesus edits". Dominam o topo bruto, mas são spam estrangeiro.
+- "É IA ou Real?" (8,7 mi) e montagens com IA. Fora do estilo do canal.
+- "Palavra profética [data]" (Vinicius Iracet, 80–94 mil cada), vídeos com data no título ("16 de dezembro de 2026") e funis "clique no link do perfil".
+- Datas marianas e devoção católica ("Maria emociona…"). Não são o foco, porque Jesus fica no centro.
 
-### O que perdeu força desde 06/12
-- Mártires ("preferiram morrer a negar Jesus", 4,2 mi) e o trailer de The Chosen saíram do topo.
-- Subiram: oração de Natal (espanhol), oração financeira e curiosidade sobre o mundo espiritual.
+### O que perdeu força desde 13/12
+- A oração de Natal em espanhol (5 mi) e a oração financeira (576 mil) saíram do topo. A curiosidade "por que Lúcifer…" também não reapareceu.
+- Subiram a oração pelos filhos e pela casa, a oração "única no ano", Jesus orando pela sua dor e a oração para viagem.
 
 ### 5 pautas sugeridas (adicionadas à fila)
-1. Jesus nasceu longe de casa: José e Maria passaram aquela noite sem família, num lugar de animais em Belém (Lucas 2:1-7) — para o homem que vai passar o Natal longe ou sozinho
-2. Oração do homem antes do Natal: pela casa, pelo sustento e pela família — Jesus, o filho do carpinteiro, disse "vosso Pai sabe do que precisais" (Mateus 13:55; Mateus 6:31-33) — 100–130 s, "escreva Amém"
-3. Por que Jesus disse "eu via Satanás cair do céu como um raio"? O que aconteceu quando os 72 voltaram (Lucas 10:17-20) — curiosidade com Jesus no centro
-4. Jesus sabia antes: "ao entrar na cidade, encontrareis um homem levando um cântaro de água" — e tudo aconteceu como ele disse (Lucas 22:7-13)
-5. Curto 10–15 s: "Se o dinheiro não fecha neste fim de ano, ouça isto": "Não andeis ansiosos… vosso Pai celestial sabe" (Mateus 6:31-32)
+1. Oração do pai pelo filho: "Eu creio, Senhor, ajuda a minha incredulidade" — o pai que levou o filho a Jesus quando ninguém mais conseguia (Marcos 9:17-27) — 100–130 s, "escreva o nome do seu filho"
+2. Oração antes de pegar a estrada no fim de ano: Jesus prometeu "eis que estou convosco todos os dias" (Mateus 28:20) — para o homem que dirige com a família no carro — 90–120 s, "escreva Amém"
+3. A oração da última noite do ano: "Eis que faço novas todas as coisas" (Apocalipse 21:5) — para o homem que fecha o ano cansado ou devendo — publicar 31/12
+4. 3 coisas que Jesus viu em Pedro que ninguém via: o pescador da rede vazia (Lucas 5), a pedra (Mateus 16:18) e o pastor depois da queda (João 21:15-17) — lista, "a nº 3 é para você"
+5. Curto 9–15 s: "Ninguém a tira de mim; eu a dou por mim mesmo" (João 10:18). Ele podia ir embora e ficou na cruz por você. Deixe um obrigado.
 
 ---
 
 ## Curioso
 
 ### Em alta
-1. **Primeiras imagens do telescópio Roman (NASA, 07/12)** — a notícia da semana.
-   - "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman" (g1) — **2,0 mi**, 222 s — https://youtube.com/shorts/OnOQDyq0Ok4
-   - "NASA released the first images from the Roman Space Telescope" — 810 mil — https://youtube.com/shorts/DS-zC85-s0o
-   - Fatos (Sci.News, 08/12): 7 imagens; mosaico do centro da Via Láctea com ~300 milhões de estrelas; Carina em ~1 bilhão de pixels (9 h); lançado em 30/08/2026; ciência plena a partir de 01/01/2027.
-2. **"E se…" absurdo com buraco negro**
-   - "E se um buraco negro aparecesse no seu bolso? 🕳️" (Luz Antiga) — **2,7 mi**, 51 s — https://youtube.com/shorts/XlLIbHChumM
-   - "Esse número criaria um buraco negro na sua cabeça" — 324 mil — https://youtube.com/shorts/7EMip1qSZ3w
-3. **Céu de fim de ano / janeiro**
-   - "FINALMENTE! Mês que vem é janeiro de 2027 — o céu vai ser insano!" — 648 mil, 24 s — https://youtube.com/shorts/PrTWtl7V-ns
-   - "24 de Dezembro: a MAIOR superlua do ano!" — 552 mil, 24 s — https://youtube.com/shorts/F0pQmSqxoPw (já na fila: superlua 23/12 22h28 Brasília)
-   - Geminídeas: pico na noite de 13 para 14/12 (até ~150/h).
-4. **Comparação de planetas**
-   - "O MELHOR planeta pra morar é o PIOR de todos? 🪐" — 662 mil, 43 s — https://youtube.com/shorts/2LT5EBd3C5w
-   - "Put the other 7 planets inside Jupiter: they fill only 67%" — 737 mil — https://youtube.com/shorts/pfBAUjIG0XU
-5. **Histórias humanas/tristes no espaço** — "SADDEST LAST WORDS EVER" (Opportunity) — 3,0 mi (hindi); na pesquisa de nicho, "3 astronautas voltaram à Terra. Nenhum estava vivo." — **1,67 mi** (canal de 27 dias) — https://youtube.com/shorts/EYDrfNhFq1I
-6. **Animais no espaço** — "Animais que foram enviados ao espaço 🚀" — 114 mil, **1,5 mil coment.**, 16 s — https://youtube.com/shorts/WLAf1W3wZuI
+1. **Céu de 2027 / calendário de eventos**
+   - "Os Maiores Eventos Espaciais de 2027 no Céu Noturno! 🤩🌌" (Dossiê Cósmico) — **1,3 mi**, 24 s — https://youtube.com/shorts/MUiFbn25Xto
+   - "O Céu de 2027 Vai Ser Surreal: Salve Essas Datas!" — 275 mil, 27 s — https://youtube.com/shorts/C1m3D3Cu6ck
+   - Atenção: o vídeo de 1,3 mi cita uma "Lua de Sangue em 13 de março". Isso não bate com a lista de eclipses da NASA para 2027, que tem o **eclipse total do Sol de 02/08/2027** (~6 min, o mais longo do século em terra) e eclipses lunares penumbrais. Conferir antes de usar.
+2. **"Não se assuste" com evento do céu na data certa**
+   - "NÃO SE ASSUSTE dia 27 de Dezembro às 22h30! Luz Gigante ao Lado da Lua" — 203 mil, 34 s — https://youtube.com/shorts/3x95NS0vivo
+   - "À MEIA-NOITE de 31 de Dezembro TODO MUNDO vai olhar pro lugar errado!" (Sirius) — 309 mil, 31 s — https://youtube.com/shorts/0v3gB3dAfYE
+   - "NÃO DURMA dia 3 para 4 de Janeiro! Até 100 estrelas cadentes por hora" (Quadrântidas) — 115 mil, 32 s — https://youtube.com/shorts/TFoPAWVXRrk
+   - Fato (Itatiaia/CNN Brasil, 04/12): na noite de 27 para 28/12, Lua, Júpiter, Marte e Régulo aparecem juntos em Leão, melhor a partir da meia-noite. A superlua é em 23/12 (22h28) e o perigeu em 24/12 (05h31, ~356.650 km). A superlua já está na fila.
+   - Em inglês: "The Moon Will Break 3 Records This Christmas Eve!" — 2,3 mi — https://youtube.com/shorts/9nO69XrA5Hk
+3. **Morte tentando chegar ao espaço (história humana)**
+   - "ele morreu tentando chegar ao espaço" — **698 mil**, 37 s — https://youtube.com/shorts/CEIcbmp7fdA
+4. **Escala absurda / comparação**
+   - "As Serpentes Míticas Maiores Que a Terra [4K]" — 824 mil, 50 s — https://youtube.com/shorts/7x9Lc75h36k
+   - "Há mais estrelas no universo ou átomos no seu corpo" — 238 mil, 18 s — https://youtube.com/shorts/r7zLscS52bo
+   - "Cortando o Universo Até o Limite [4K]" — 423 mil — https://youtube.com/shorts/2Lf4iF1ROj4
+5. **Planetas em pergunta** — "Se cada país ganhasse um planeta, o Brasil ficaria com qual?" — 191 mil, 65 s — https://youtube.com/shorts/kF7rN071OpE ; "Qual seria sua idade em cada planeta?" — 148 mil (já na fila)
+6. **Buraco negro** segue: "E se o buraco negro do seu bolso durasse só 5 milésimos?" (Luz Antiga, continuação do viral de 2,7 mi) — 146 mil — https://youtube.com/shorts/WFskQ6W6TSk (já na fila)
 
-Agenda: Starship voo 16 previsto para **não antes de 16/12** (janelas FAA 16–22/12, 18h00–19h55 de Brasília).
+Agenda: a Starship (voo 16) tinha tentativas marcadas para 20, 21 e 22/12. A meta era pegar o propulsor e a nave na torre e soltar 24 Starlink V3. Se não voar até 22/12, fica para 4/1/2027. O resultado ainda não foi confirmado: **conferir antes de fazer a pauta.**
 
 ### Ganchos que estão funcionando
-- "A NASA acabou de abrir os olhos de um telescópio novo — e a primeira foto tem 300 milhões de estrelas."
-- "E se um buraco negro do tamanho de uma moeda caísse no seu bolso?"
-- "Três homens voltaram do espaço sentados em seus lugares. Nenhum estava vivo."
-- "Qual planeta você escolheria para morar? O melhor tem um problema."
-- "Antes do homem, quem foi ao espaço foram eles."
+- "Não se assuste se vir três luzes coladas na Lua na noite do dia 27."
+- "À meia-noite do Ano-Novo, todo mundo olha para os fogos. Olhe para cima."
+- "Ele construiu o próprio foguete para provar uma ideia. Não voltou."
+- "Tem mais estrelas no universo ou átomos no seu corpo? Chute nos comentários."
+- "Salve esta data: em 2027 o dia vai virar noite por mais de 6 minutos."
 
 ### Duração e formato
-- Mediana dos 30 mais vistos em português: **~55 s** (13 de 30 ≥ 60 s). Manter **45–70 s**, pergunta ao espectador no início.
+- Mediana dos 30 mais vistos em português: **~54 s**, mas os do nicho de céu/espaço que mais viralizaram têm **24–37 s**. Manter **25–45 s** para calendário do céu ("data + horário + onde olhar") e **45–70 s** para história e "e se".
 
 ### Evitar
-- "Como funciona" fora do nicho (paramotor, bafômetro, armas, faixa da esquerda) — domina a busca.
-- VFX falso ("death star approaching", "celestial giants") e memes/Roblox/anime.
-- "Vida inteligente descoberta" e afins sem fonte.
+- "Como funciona" fora do nicho (Cinema 4D, serraria, raio-X, trânsito). É o que domina a busca.
+- Calendários de 2027 com eventos errados ("Lua de sangue em março"). Sempre conferir na NASA.
+- Memes, Roblox, "gatinhos e buraco negro" e VFX sem base.
 
-### O que perdeu força desde 06/12
-- Fim do Sol, DART e mergulho em Júpiter saíram do topo (já na fila); Krikalev não reapareceu.
-- Subiram: telescópio Roman, "e se" com buraco negro, céu de dezembro/janeiro, comparação de planetas.
+### O que perdeu força desde 13/12
+- O telescópio Roman caiu: agora só 108 mil, num canal pequeno. Geminídeas e superlua deram lugar ao **céu da virada e de 2027**.
+- Subiram o calendário de 2027, o "não se assuste" com data marcada e as histórias trágicas de quem tentou ir ao espaço.
 
 ### 5 pautas sugeridas (adicionadas à fila)
-1. O telescópio Roman abriu os olhos: a 1ª foto do centro da Via Láctea tem ~300 milhões de estrelas (NASA, 07/12/2026; conferir números na NASA)
-2. E se um buraco negro do tamanho de uma moeda aparecesse no seu bolso? (massa, maré, o que aconteceria com a Terra — conferir cálculos)
-3. Soyuz 11 (1971): três cosmonautas voltaram à Terra sentados em seus lugares — e nenhum estava vivo (conferir causa: válvula de despressurização)
-4. Antes do homem, foram eles: moscas, macacos, a cadela Laika e as tartarugas que deram a volta na Lua (conferir datas)
-5. Qual planeta você escolheria para morar? O "melhor" de cada um e o problema que mata você (pergunta para os comentários; conferir dados)
+1. Não se assuste na noite de 27 para 28/12: Lua, Júpiter, Marte e a estrela Régulo juntos em Leão, a partir da meia-noite (conferir horário/posição no Stellarium) — publicar 26–27/12
+2. À meia-noite do Réveillon, olhe para cima: Sirius, a estrela mais brilhante do céu, estará alta sobre o Brasil (conferir altura e horário no Stellarium) — publicar 30–31/12
+3. O céu de 2027 com datas conferidas: Quadrântidas (3–4/01) e o eclipse total do Sol de 02/08/2027, com ~6 min de escuridão (o mais longo do século em terra; o que o Brasil vê — conferir na NASA)
+4. Ele construiu um foguete a vapor para provar que a Terra era plana — e morreu na queda (Mike Hughes, fev/2020; tom respeitoso, conferir fatos)
+5. Há mais estrelas no universo ou átomos no seu corpo? (pergunta para os comentários; conferir ordens de grandeza)
 
 ---
 
 ## Antes de Nós
 
 Decisão do Eric (24/11): o canal segue com história da humanidade, pré-história, primeiras civilizações e animais
-pré-históricos, guiado pelas tendências. Experimento E4 (10/12): em dezembro, documentários só de dinossauros/animais pré-históricos.
+pré-históricos, guiado pelas tendências. Experimento E4: em dezembro, documentários só de dinossauros/animais
+pré-históricos. E7 (13/12): Shorts de dinossauro primeiro, e todo título leva "dinossauro(s)".
 
 ### Pesquisa de nicho (YouTube, últimos 90 dias — `pesquisa-nicho.yml`, `dados/nichos_antes_de_nos.txt`)
 
 | Busca | Shorts: mediana | Shorts: % pequenos / novos | Longos: mediana | Longos: % pequenos / novos |
 |---|---:|---|---:|---|
-| documentário dinossauros | 238.673 | 60% / 44% | **1.148.222** | **80% / 64%** |
-| documentário animais pré-históricos | 33.954 | 72% / 44% | 310.314 | 80% / 52% |
-| documentário história antiga | 25.363 | 100% / 64% | 752.413 | 28% / 36% |
-| documentário egito antigo | 9.844 | 80% / 40% | 900.387 | 20% / 8% |
-| documentário pré-história | 145.740 | 72% / 56% | 557.523 | 60% / 60% |
-| civilizações perdidas | 4.673 | 64% / 20% | 152.678 | 68% / 36% |
-| sistema solar planetas | 1.185.309 | 52% / 44% | 306.560 | 32% / 20% |
-| curiosidades do espaço | 630.549 | 80% / 64% | 4.721 | 72% / 44% |
+| documentário dinossauros | 264.061 | 48% / 48% | **1.403.518** | **72% / 68%** |
+| documentário animais pré-históricos | 40.749 | 72% / 44% | 385.978 | 80% / 60% |
+| documentário história antiga | 15.590 | 92% / 72% | 563.163 | 28% / 40% |
+| documentário egito antigo | 9.757 | 76% / 36% | 620.002 | 32% / 20% |
+| documentário pré-história | 96.714 | 80% / 52% | **826.761** | 64% / 60% |
+| civilizações perdidas | 4.754 | 60% / 8% | 152.757 | 56% / 32% |
+| sistema solar planetas | 1.179.720 | 52% / 40% | 383.852 | 28% / 24% |
+| curiosidades do espaço | 684.177 | 68% / 48% | 1.956 | 68% / 36% |
 
-Leitura: **dinossauros** segue o melhor e ficou ainda mais aberto (longos 1,15 mi com **80% de canais pequenos e 64% novos**;
-mediana dos pequenos 1,04 mi). **Pré-história** subiu de novo (Shorts 146 mil, longos 558 mil com 60% novos). Animais
-pré-históricos: longos 310 mil com 80% pequenos. O "Reino Perdido" (141 dias, 30,5 mil inscritos) continua dono do topo:
-Carbonífero 3,39 mi, Cretáceo 3,18 mi, Madagascar 2,66 mi (as três já viraram docs nossos: ep08, ep10, ep11). Egito e
-civilizações perdidas seguem difíceis (8% e 20% de canais novos). Nos Shorts de dinossauro, vídeos ligados a Jurassic World
-(mosassauro) puxam views. Espaço é referência do Curioso.
+Leitura: **dinossauros** subiu de novo. Os longos passaram de 1,15 mi para **1,40 mi**, com 72% de canais pequenos e 68%
+novos, e a mediana dos canais pequenos é de 1,26 mi. **Animais pré-históricos** também subiu nos longos (310 → 386 mil,
+80% pequenos), e **pré-história** foi de 558 para 827 mil. O "Reino Perdido" (148 dias, 32,8 mil inscritos) segue no topo,
+com Carbonífero (3,62 mi) e Cretáceo (3,55 mi), que já viraram nossos ep08 e ep10. Também apareceu "Titanoboa Wasn't
+Alone: The Giant Snakes After the Dinosaurs" (canal pequeno, **2,97 mi**). Titanoboa já está no ep07, por isso não
+repetimos. Nos Shorts: "The Most Terrifying Bird That Ever Walked the Earth" (canal de 2,6 mil inscritos, **266 mil**), as
+**aves do terror**, que nunca fizemos. Seguem também os Shorts de Jurassic World com mosassauro (1,18 mi). Egito e
+civilizações perdidas continuam fechados (20% e 8% de canais novos), e história humana segue fraca no próprio canal (E4).
 
 ### Notícias da semana no universo do canal
-- **Pterossauro guardado ~150 anos em Cambridge identificado por brasileira:** *Hintighernia edingerae*, tapejarídeo sem dentes e com crista, descrito em 1870 sem classificação; estudo liderado por Rubi Pêgas (UFABC) com tomografia do crânio; hipótese de que a família nasceu na Europa e chegou à China e ao Brasil (Aventuras na História, 12/12).
-- **Aranhas-chicote de 115 milhões de anos no Ceará:** gênero novo *Maara* (*M. jaquelineae* e *M. armata*), Formação Crato, Chapada do Araripe — registro mais antigo da família Phrynichidae; não são aranhas verdadeiras e não têm veneno (Papers in Palaeontology; UFC — OpiniãoCE, 10/12).
-- **Tumba de ~2.200 anos com seis coroas funerárias douradas na Romênia** (necrópole da cidade grega de Callatis; Estado de Minas, 11/12).
-- Já feitos: *Infernogallus* ("galinha do inferno"), crânio de *Araeoscelis* (ouvido), *Paludohadros*, linhagem da China, tumba de Alexandre.
+- ***Lewisuchus admixtus*, o parente mais próximo dos dinossauros:** esqueleto quase completo e o primeiro crânio 3D (14,8 cm), de cerca de 236 milhões de anos, na Formação Chañares, noroeste da Argentina. Havia restos de pelo menos três indivíduos (Portal Viu, 17/12). **Ainda não feito.**
+- Já feitos ou já na produção: *Vividavenatrix* (Mongólia, PNAS, 16/12), *Atrociraptor* (Alberta, CJES, 20/12), *Dasosaurus* (Maranhão, 19/12), *Bicharracosaurus*, *Haolong*.
+- Neandertais em Évreux, na Normandia: ferramentas da última glaciação e um acampamento de 12 mil anos (Inrap, 08/12). Ficou de fora porque é história humana e o E7 dá prioridade a Shorts de dinossauro.
 
 ### Pautas escolhidas (adicionadas ao fim de `pautas/antes_de_nos.txt`)
-Já na fila: DOC Megalodonte; DOC Espinossauro (pode usar o *Spinosaurus mirabilis*, Science, fev/2026).
-1. SHORT | Pterossauro guardado 150 anos num museu de Cambridge foi identificado por uma brasileira (Hintighernia edingerae, parente do Tapejara do Ceará — Aventuras na História 12/12)
-2. SHORT | Aranhas-chicote de 115 milhões de anos no Ceará: as mais antigas da família no mundo (Maara, Chapada do Araripe — Papers in Palaeontology/UFC, 10/12)
-3. SHORT | Tumba de 2.200 anos com seis coroas douradas encontrada na Romênia (necrópole grega de Callatis — 11/12)
-4. DOC | Pterossauros: os répteis que dominaram o céu — do tamanho de um pardal ao de uma girafa (Quetzalcoatlus, Tapejara e os do Araripe; só com fonte)
-5. DOC | Os gigantes de pescoço longo: como os saurópodes viraram os maiores animais que já andaram na Terra (Argentinossauro, Patagotitan; só com fonte)
+Já na fila: DOC Saurópodes (pescoço longo).
+1. SHORT | Lewisuchus: o parente mais próximo dos dinossauros tinha 236 milhões de anos e acaba de ganhar o 1º crânio 3D (Formação Chañares, Argentina — Portal Viu 17/12; título com "dinossauros")
+2. DOC | Aves do terror: as aves gigantes que caçaram na América do Sul depois dos dinossauros, inclusive no Brasil (Kelenken, Titanis, Paraphysornis de Tremembé-SP; só com fonte)
+3. DOC | Os monstros do mar na era dos dinossauros: ictiossauros, plesiossauros e o mosassauro de verdade, não o do filme (só com fonte; não repetir trechos do ep07)
 
-Critério: dinossauros/animais pré-históricos têm a maior mediana nos longos e mais canais pequenos (DOC, respeitando o E4);
-notícias recentes viram SHORT. Não repetidos: os 12 docs e 26 Shorts já feitos (Purussaurus e mosassauro já estão no ep07;
-megafauna no ep03).
+Critério: os longos de dinossauros e de animais pré-históricos têm a maior mediana e mais canais pequenos e novos (DOC,
+dentro do E4). A notícia recente virou SHORT, com "dinossauros" no título (E7). Nada repete os 15 docs e os 34 Shorts já
+feitos.
 
 ---
 
-Fontes da web: [Sci.News — primeiras imagens do Roman](https://www.sci.news/astronomy/first-roman-images-15248.html) ·
-[New Space Economy — Starship voo 16](https://newspaceeconomy.ca/2026/12/09/boca-chica-launch-december-16-22-aviation-hazard-periods/) ·
-[Catraca Livre — Geminídeas](https://catracalivre.com.br/noticias/chuva-de-meteoros-geminideas-tem-pico-em-13-e-14-de-dezembro-como-e-quando-ver-no-ceu-do-brasil/) ·
-[Aventuras na História — pterossauro](https://aventurasnahistoria.com.br/noticias/historia-hoje/pterossauro-guardado-por-150-anos-e-identificado-por-cientista-brasileira.phtml) ·
-[OpiniãoCE — aranhas do Ceará](https://www.opiniaoce.com.br/opiniao-tech-2/2026/12/10/duas-novas-especies-de-aranhas-pre-historicas-sao-identificadas-em-fosseis-do-ceara/) ·
-[Estado de Minas — tumba na Romênia](https://em.com.br/ciencia/2026/12/7552969-fosseis-de-ancestrais-terrestres-dos-crocodilianos-encontrados-em-idaho-guardam-pistas-sobre-uma-conexao-entre-continentes-ha-cerca-de-100-milhoes-de-anos.html) ·
-[ABC News — Spinosaurus mirabilis](https://abcnews.com/International/scientists-discover-new-dinosaur-species-deep-sahara-desert/story?id=130241403)
+Fontes da web: [O Tempo — Vividavenatrix](https://www.otempo.com.br/ciencia/2026/12/16/nova-especie-de-dinossauro-tinha-bracos-curtos-e-garras-preservadas-veja-descoberta) ·
+[Portal Viu — Lewisuchus](https://www.portalviu.com.br/mundo/fossil-argentina-lewisuchus-precursor-dinossauros) ·
+[ZAP — Atrociraptor](https://zap.aeiou.pt/fosseis-raros-de-velociraptor-revelam-um-predador-invulgar-781594) ·
+[Aventuras na História — neandertais na Normandia](https://aventurasnahistoria.com.br/noticias/arqueologia/pecas-neandertais-da-era-do-gelo-e-sitio-de-12-000-anos-descobertos-na-normandia.phtml) ·
+[Itatiaia — céu de dezembro](https://www.itatiaia.com.br/brasil/fenomenos-astronomicos-dezembro-2026-superlua-chuva-meteoros-venus-lua/) ·
+[Drive Tesla Canada — Starship voo 16](https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/) ·
+[NASA — eclipses de 2027](https://eclipse.gsfc.nasa.gov/OH/OH2027.html) ·
+[Star Walk — Quadrântidas 2027](https://starwalk.space/pt/news/quadrantid-meteor-shower)
