@@ -96,14 +96,15 @@
    "prompt_imagem": "documentary reconstruction, Quetzalcoatlus skeleton, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Quetzalcoatlus skeleton"
+   "acervo": "Quetzalcoatlus skeleton",
+   "prompt_reserva": "one gigantic pterosaur with ONE head gliding far away above an empty dry plain, very long slender toothless beak like a stork, long stiff neck, wings of skin fully spread, short grey-brown fuzz on the body, its shadow on the ground"
   },
   {
    "trecho": "Ela voou no deserto. E depois, na frente de uma multidão, perdeu a cabeça e caiu. A resposta estava num lugar onde ninguém tinha procurado direito: nos braços do animal.",
-   "prompt_imagem": "documentary reconstruction, dry lake bed desert, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "one large mechanical flying model shaped like a pterosaur, cloth wings, long beak, gliding alone above a flat dry white lake bed",
+   "vazia": false,
    "animar": false,
-   "busca_video": "dry lake bed desert"
+   "epoca_imagem": "Death Valley desert in 1986, natural light, nobody"
   },
   {
    "trecho": "A história do gigante começa com um estudante. Em mil novecentos e setenta e um, Douglas Lawson tinha vinte e dois anos e estudava geologia na Universidade do Texas.",
@@ -131,7 +132,8 @@
    "prompt_imagem": "documentary reconstruction, Quetzalcoatlus size comparison, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Quetzalcoatlus size comparison"
+   "acervo": "Quetzalcoatlus size comparison",
+   "prompt_reserva": "one gigantic pterosaur with ONE head seen from the front, both enormous wings of skin stretched from one edge of the frame to the other, very long slender toothless beak like a stork, only sky behind it"
   },
   {
    "trecho": "Vinte e um metros é asa de avião. Os números caíram com o tempo, conforme apareceram mais ossos para comparar. Hoje, os cientistas estimam de dez a onze metros.",
@@ -191,21 +193,26 @@
    "prompt_imagem": "documentary reconstruction, bat skeleton, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "bat skeleton"
+   "acervo": "bat skeleton",
+   "prompt_reserva": "one brown bat with ONE head flying at dusk, thin wings of skin spread, the long finger bones visible through the skin, dark blue sky",
+   "epoca_reserva": "today, a living modern bat at dusk, untouched nature, no buildings"
   },
   {
    "trecho": "O quarto dedo da mão, o nosso anelar, esticado até ficar muitas vezes maior do que os outros. Imagine o seu dedo anelar com vários metros, segurando uma vela de pele que desce até a perna. Era assim que eles voavam.",
    "prompt_imagem": "documentary reconstruction, Pterodactylus wing fossil, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Pterodactylus wing fossil"
+   "acervo": "Pterodactylus wing fossil",
+   "prompt_reserva": "one large pterosaur with ONE head banking in the air, very long slender toothless beak like a stork, one huge wing of thin skin close to the viewer with sunlight shining through it, only sky behind it"
   },
   {
    "trecho": "Quem viu o primeiro pterossauro não fazia ideia do que estava olhando. Em mil setecentos e oitenta e quatro, o italiano Cosimo Collini descreveu um fóssil estranho, guardado numa coleção em Mannheim, na Alemanha.",
    "prompt_imagem": "documentary reconstruction, Pterodactylus antiquus holotype, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Pterodactylus antiquus holotype"
+   "acervo": "Pterodactylus antiquus holotype",
+   "prompt_reserva": "one open wooden drawer of an old natural history cabinet with flat pale limestone slabs, one lit candle beside it",
+   "epoca_reserva": "Europe around the year 1780, candlelit room of a naturalist's collection, dark wood"
   },
   {
    "trecho": "O animal era pequeno, tinha bico comprido cheio de dentes e um dedo enorme em cada mão. Collini descartou a ave. Descartou o morcego. E chegou a uma conclusão curiosa: devia ser um bicho do mar.",
@@ -223,7 +230,7 @@
   },
   {
    "trecho": "Na carta havia um desenho. Hermann imaginou o animal coberto de pelos, com uma asa de pele presa no dedo comprido. Ele achava que era um mamífero.",
-   "prompt_imagem": "close-up of an old ink drawing on yellowed paper of a small furry winged animal with a long beak, a quill pen and a candle beside it",
+   "prompt_imagem": "close-up of an old ink drawing on yellowed paper of one furry bat-like animal with two wide open wings of skin and a long beak, a quill pen and a candle beside it",
    "vazia": false,
    "animar": false,
    "epoca_imagem": "Europe around the year 1800, candlelit study of a naturalist, wood, paper, ink and stone"
@@ -260,7 +267,8 @@
    "prompt_imagem": "documentary reconstruction, Nemicolopterus, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Nemicolopterus"
+   "acervo": "Nemicolopterus",
+   "prompt_reserva": "one tiny pterosaur with ONE head resting on a mossy branch, short toothless beak, small wings of skin folded, short grey-brown fuzz on the body, forest behind it"
   },
   {
    "trecho": "De asas abertas, ele não chegava a vinte e cinco centímetros. Cabia na palma da mão. Foi anunciado como o menor pterossauro já encontrado. Ele recebeu o nome de Nemicolopterus.",
@@ -286,21 +294,25 @@
    "prompt_imagem": "documentary reconstruction, Hamipterus, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Hamipterus"
+   "acervo": "Hamipterus",
+   "prompt_reserva": "one very small baby pterosaur with ONE head, big eye, short beak, soft fuzz, small wings of skin fully spread, flying low over a calm green lagoon"
   },
   {
    "trecho": "São dois filhotes com poucos dias ou semanas de vida e menos de vinte centímetros de asa a asa. Os cientistas deram a eles o apelido de Lucky um e Lucky dois.",
    "prompt_imagem": "documentary reconstruction, Pterodactylus juvenile fossil, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Pterodactylus juvenile fossil"
+   "acervo": "Pterodactylus juvenile fossil",
+   "prompt_reserva": "two very small baby pterosaurs, each with ONE head, short beaks, soft fuzz, small wings of skin fully spread, flying above a blue lagoon with white sand islands"
   },
   {
    "trecho": "Os sortudos. Sorte, só depois de mortos. Cada um tinha uma asa quebrada, com o mesmo corte inclinado no osso. Um, na asa esquerda. O outro, na direita.",
    "prompt_imagem": "documentary reconstruction, Pterodactylus Solnhofen, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Pterodactylus Solnhofen"
+   "acervo": "Pterodactylus Solnhofen",
+   "prompt_reserva": "one flat pale limestone quarry wall with thin horizontal layers of rock, seen from the front",
+   "epoca_reserva": "today, quiet limestone quarry in Germany, natural light, nobody"
   },
   {
    "trecho": "Para a equipe da Universidade de Leicester, a explicação mais provável para uma fratura assim é uma rajada de vento, durante uma tempestade, há cento e cinquenta milhões de anos.",
@@ -359,7 +371,8 @@
    "prompt_imagem": "documentary reconstruction, Tapejaridae skeleton, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Tapejaridae skeleton"
+   "acervo": "Tapejaridae skeleton",
+   "prompt_reserva": "one pterosaur with ONE head, an enormous tall rounded crest like a sail on the head, short toothless beak, long neck, wings of skin fully spread, flying over a green plain"
   },
   {
    "trecho": "Pescoço longo, pernas compridas, asas relativamente curtas. Esse pterossauro provavelmente andava melhor do que voava.",
@@ -372,7 +385,9 @@
    "prompt_imagem": "documentary reconstruction, Santana Formation fossil fish, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Santana Formation fossil fish"
+   "acervo": "Vinctifer fossil",
+   "prompt_reserva": "one flat stone slab with the dark imprint of one whole fish pressed in the rock, on a wooden table",
+   "epoca_reserva": "today, quiet museum storage room, soft lamp light, dark background"
   },
   {
    "trecho": "No meio dos peixes, ele viu algo que não devia estar ali. Dentes finos como cerdas de escova, bem juntinhos. A rocha era um vômito fossilizado.",
@@ -391,7 +406,8 @@
    "prompt_imagem": "documentary reconstruction, Pterodaustro, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Pterodaustro"
+   "acervo": "Pterodaustro",
+   "prompt_reserva": "one gull-sized pterosaur with ONE head, very long thin jaws, wings of skin fully spread, short grey-brown fuzz on the body, flying above a shallow lagoon at sunset"
   },
   {
    "trecho": "Em mil novecentos e setenta e um, um homem chamado Alexandre Dobruski e o filho dele, João, cavavam uma vala em Cruzeiro do Oeste. Eles encontraram ossos.",
@@ -405,7 +421,9 @@
    "prompt_imagem": "documentary reconstruction, Caiuajara dobruskii, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Caiuajara dobruskii"
+   "acervo": "Caiuajara dobruskii",
+   "prompt_reserva": "one block of red sandstone rock lying on red earth beside a small brush and a chisel",
+   "epoca_reserva": "today, quiet dig site in southern Brazil, red earth, natural light"
   },
   {
    "trecho": "Quase todos jovens. Naquele tempo, o interior do Paraná era um deserto de dunas. E os pterossauros viviam em volta de um lago, como num oásis.",
@@ -415,10 +433,9 @@
   },
   {
    "trecho": "Para os autores do estudo, aquilo era uma colônia. Centenas de animais podem ter vivido e morrido ali, talvez em secas, talvez em tempestades de areia.",
-   "prompt_imagem": "documentary reconstruction, sand dunes wind, Late Cretaceous, natural light",
-   "vazia": true,
-   "animar": false,
-   "busca_video": "sand dunes wind"
+   "prompt_imagem": "a flock of small pterosaurs, each with ONE head, flying low across tall sand dunes in a huge orange sandstorm, wings of skin fully spread",
+   "vazia": false,
+   "animar": false
   },
   {
    "trecho": "Agora, de volta aos gigantes. Porque nem todos eram iguais. Há cerca de setenta e dois milhões de anos, a região da Transilvânia, na Romênia, era uma ilha.",
@@ -437,7 +454,8 @@
    "prompt_imagem": "documentary reconstruction, Hatzegopteryx, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Hatzegopteryx"
+   "acervo": "Hatzegopteryx",
+   "prompt_reserva": "one huge Hatzegopteryx pterosaur with ONE head, close view from the side of the massive broad toothless beak and thick short neck, short grey-brown fuzz, misty forest behind it"
   },
   {
    "trecho": "Cerca de dez metros de asa a asa. Os parentes dele tinham um pescoço fino, que podia passar de dois metros e meio. O dele era curto, largo e musculoso, com cerca de um metro e meio.",
@@ -474,10 +492,10 @@
   },
   {
    "trecho": "Aí veio o grande dia. Dezessete de maio de mil novecentos e oitenta e seis, numa base aérea perto de Washington. Mais de trezentas mil pessoas olhando para o alto.",
-   "prompt_imagem": "documentary reconstruction, blue sky white clouds, Late Cretaceous, natural light",
-   "vazia": true,
+   "prompt_imagem": "a very large crowd of people seen from behind, all looking up at an empty blue sky above a wide airfield",
+   "vazia": false,
    "animar": false,
-   "busca_video": "blue sky white clouds"
+   "epoca_imagem": "United States in May 1986, open airfield, 1980s clothing, bright daylight"
   },
   {
    "trecho": "O pterossauro foi rebocado até o céu e solto. Ele começou a girar. Girou tão forte que o pescoço quebrou. E a máquina caiu no chão, sem cabeça.",
@@ -523,11 +541,12 @@
    "prompt_imagem": "documentary reconstruction, Quetzalcoatlus skeleton mount, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Quetzalcoatlus skeleton mount"
+   "acervo": "Quetzalcoatlus skeleton mount",
+   "prompt_reserva": "one gigantic pterosaur with ONE head, close view from the side, very long slender toothless beak like a stork, thick muscular shoulder and wing arm, wing of skin spread, only sky behind it"
   },
   {
    "trecho": "As mãos já estavam no chão. Então Habib propôs outra coisa. O gigante não pulava com as pernas. Ele pulava com os braços. Primeiro, ele se agachava.",
-   "prompt_imagem": "close view of the powerful shoulder and thick muscular wing arm of one gigantic flying pterosaur with ONE head, wing of skin stretched wide behind the arm, short grey-brown fuzz, only clear blue sky behind it",
+   "prompt_imagem": "one gigantic pterosaur with ONE head leaving the ground, seen from high above, very long slender toothless beak like a stork, long neck, both enormous wings of skin pushing down, a big ring of dust bursting from the empty plain right below it",
    "vazia": false,
    "animar": false
   },
@@ -539,7 +558,7 @@
   },
   {
    "trecho": "Os mesmos músculos que batiam a asa davam o salto. Cerca de cinquenta quilos de músculo, só para o voo. E tudo isso, segundo Habib, levava menos de um segundo.",
-   "prompt_imagem": "close view from the side of one gigantic flying pterosaur, powerful thick shoulders and chest, enormous wings of skin fully spread on the downstroke, long neck with ONE head, only clear blue sky behind it",
+   "prompt_imagem": "one gigantic pterosaur with ONE head seen from the side, very long slender toothless beak like a stork, enormous wings of skin on the downstroke, climbing over an empty plain, a cloud of dust left behind on the ground",
    "vazia": false,
    "animar": false
   },
@@ -548,14 +567,17 @@
    "prompt_imagem": "documentary reconstruction, vampire bat, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "vampire bat"
+   "acervo": "Desmodus rotundus",
+   "prompt_reserva": "one small brown vampire bat crouched on the bare ground, resting on its folded wings, small face, dark night behind it",
+   "epoca_reserva": "today, a living modern bat at night, untouched nature, no buildings"
   },
   {
    "trecho": "Em dois mil e dez, Habib e Witton refizeram as contas do gigante: uns cinco metros de altura, dez metros de asa e de duzentos a duzentos e cinquenta quilos.",
    "prompt_imagem": "documentary reconstruction, Quetzalcoatlus giraffe, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Quetzalcoatlus giraffe"
+   "acervo": "Quetzalcoatlus giraffe",
+   "prompt_reserva": "one gigantic pterosaur with ONE head gliding above tall trees, the trees small below it, long stiff neck, very long slender toothless beak like a stork, wings of skin fully spread, short grey-brown fuzz on the body"
   },
   {
    "trecho": "E, com esse salto, ele podia voar. Segundo os autores, lá em cima ele cobria distâncias enormes. Podia até cruzar continentes. Isso é consenso? Quase. Em dois mil e vinte e um, num grande estudo sobre o Quetzalcoatlus, o paleontólogo Kevin Padian e colegas defenderam outra versão: um salto de mais de dois metros e meio, dado com as pernas, e só então a batida das asas.",
@@ -599,7 +621,8 @@
    "prompt_imagem": "documentary reconstruction, Arambourgiania, Late Cretaceous, natural light",
    "vazia": true,
    "animar": false,
-   "acervo": "Arambourgiania"
+   "acervo": "Arambourgiania",
+   "prompt_reserva": "several pterosaurs of different sizes flying together above a warm blue sea at sunset, each with ONE head, long toothless beaks, wings of skin fully spread"
   },
   {
    "trecho": "Eles não estavam desaparecendo. E alguns dos maiores de todos os tempos viveram justamente ali, no fim. Depois do asteroide, nenhum sobrou. Mais de cento e cinquenta milhões de anos de voo terminaram ali.",
@@ -616,7 +639,7 @@
   },
   {
    "trecho": "E você, o que faria se visse um bicho da altura de uma girafa se agachar, saltar e sair voando? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
-   "prompt_imagem": "silhouette of one gigantic pterosaur with ONE head against a huge setting sun, enormous wings fully spread, long neck, very long beak, orange clouds",
+   "prompt_imagem": "one gigantic pterosaur with ONE head flying across a huge setting sun, very long slender toothless beak like a stork, long neck, enormous wings of skin fully spread, orange clouds",
    "vazia": false,
    "animar": false
   }

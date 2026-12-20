@@ -9,7 +9,8 @@ from pathlib import Path
 
 import requests
 
-UA = {"User-Agent": "estudio-ia/1.0 (documentarios educativos; contato via GitHub)"}
+# 19/12 (Revisor, #549): a Wikimedia limita mais quem não se identifica com um endereço de contato no User-Agent
+UA = {"User-Agent": "estudio-ia/1.0 (https://github.com/erickaugustoo7-cloud/estudio-ia; documentarios educativos)"}
 _USADOS: set[str] = set()
 
 
@@ -84,7 +85,13 @@ def _wikimedia(q: str, n: int = 12) -> list[dict]:
     import re
     r = _get_calmo("https://commons.wikimedia.org/w/api.php", timeout=30, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filetype:bitmap",
-        "gsrlimit": n * 2, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}).json()
+        "gsrlimit": n * 2, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920})
+    # 19/12 (Revisor, #549): erro da API aparecia no log como "→ 0" (até para "bat skeleton"); agora o motivo fica escrito
+    if not r.ok:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    r = r.json()
+    if r.get("error"):
+        raise RuntimeError(f"API {r['error'].get('code')}: {str(r['error'].get('info'))[:120]}")
     out = []
     for pg in (r.get("query") or {}).get("pages", {}).values():
         ii = (pg.get("imageinfo") or [{}])[0]

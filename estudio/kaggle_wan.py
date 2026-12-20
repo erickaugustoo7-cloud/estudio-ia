@@ -1338,6 +1338,14 @@ def main():
         # moderno": o gerador punha o esqueleto no capim e o revisor reprovava o museu → imagem repetida (camelo vampiro).
         for i, c in enumerate(r["cenas"]):
             if c.get("acervo") and i not in acervo_img and i not in stock:
+                # 19/12 (Revisor, #549): sem foto, 14 fósseis de pterossauro viraram esqueleto e crânio de MAMÍFERO (o
+                # gerador não conhece a espécie). `prompt_reserva` no roteiro diz o que mostrar quando o acervo não tem.
+                if c.get("prompt_reserva"):
+                    cenas_img[i]["prompt_imagem"] = f"{prefixo_img} {c['prompt_reserva']}"
+                    cenas_img[i]["vazia"] = False
+                    if c.get("epoca_reserva"):
+                        cenas_img[i]["epoca_imagem"] = c["epoca_reserva"]
+                    continue
                 # 18/12 (melhoria contínua, #538): o acervo pedido era um LUGAR (cânion no Canadá) e a cena "solto no
                 # chão" virou um osso em base de museu. Paisagem sem foto no acervo usa o prompt do próprio roteiro.
                 if c.get("epoca_imagem") and re.search(r"\b(landscape|badlands|canyons?|deserts?|cliffs?|hills|valley|"
