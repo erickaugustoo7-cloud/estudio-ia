@@ -220,3 +220,9 @@ Reprova: imagem que não mostra o que a narração diz; cena genérica (pôr do 
 
 ## OS PRIMEIROS 45 SEGUNDOS (diretor, 16/12, pela curva de retenção de 35 vídeos longos dos 2 canais)
 O ponto em que o público mais abandona é o mesmo em quase todos os vídeos: entre 0:13 e 0:47. É logo depois do gancho, quando o narrador para de contar e passa a ANUNCIAR ("no fim eu vou te mostrar…", "neste documentário vamos entrar…") ou a dar datas e contexto. Em 30 s, o Mensageiro mantém em média ~53% do público e o Antes de Nós ~72%. Regra: depois do gancho vem a 2ª imagem forte (fato concreto, cena, personagem em ação), nunca um anúncio de agenda nem data. A promessa de revelação entra como meia frase colada num fato. Datas, períodos e contexto só depois de 1:00. Detalhes em MANUAL_LONGOS, tabela de retenção.
+
+## QUEDA DE 15/12 — NADA DE SHORT COM CARA DE CÓPIA (diretor, 20/12)
+Dados: de 11 a 14/12, as iscas do Mensageiro faziam 558–1.019 views cada (10 seguidas). A partir de 15/12 caíram para 25–276 (6 seguidas), com a mesma retenção. Logo antes da queda, o canal pôs no ar o MESMO Short duas vezes (13 e 14/12) e 3 cópias do Short da Arca (10/12). Também já tinha 21 iscas com o mesmo molde: "Se você…, ouça isto antes de dormir 🙏", com a mesma descrição. Causa provável: o YouTube leu o canal como conteúdo repetitivo e cortou a distribuição dos Shorts. As cópias foram tiradas do ar em 20/12.
+Regras:
+1. Isca do Mensageiro: varie a estrutura do título entre (a) "Se você…", (b) "Para quem…", (c) uma frase de Deus/da Bíblia direto ("Eu não te deixei. — Hebreus 13:5"), (d) uma pergunta ("Quem cuida de quem cuida de todo mundo?"). NUNCA a mesma estrutura em dois dias seguidos. "ouça isto antes de dormir" no máximo 1 vez por semana. A descrição muda junto: primeira frase própria, nunca o molde fixo.
+2. Antes de Nós: Shorts de 13–25 s. Os 4 Shorts de 13–14 s fizeram 990–1.281 views; os 8 de 60–70 s fizeram 27–823. Um fato, uma imagem forte, um loop.
