@@ -1,0 +1,504 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem se preocupa com um filho (Salmo 127)",
+ "titulo_youtube": "Se Você Se Preocupa Com Seu Filho, Ore Isto Antes de Dormir | Salmo 127",
+ "gancho_tela": "Você se preocupa com o seu filho?",
+ "referencia": "Salmo 127:3-4",
+ "cena_capa": 42,
+ "texto_capa": [
+  "SEU FILHO",
+  "*PREOCUPA?",
+  "DEUS SEGURA"
+ ],
+ "capa_prompt": "a Brazilian mother in her forties sitting on the edge of an empty bed at night, eyes closed in prayer, holding a folded blue sweater against her chest, worried but hopeful face, one tear on her cheek, warm golden light on her face, deep blue night behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "“Eis que os filhos são herança do Senhor” (Salmo 127:3). Uma oração para dormir para quem se preocupa com um filho: o pequeno que está doente, o adolescente de porta fechada, o adulto que foi para longe, o que não fala mais com você. Primeiro, a história de Jacó, que passou mais de vinte anos achando que tinha perdido José, enquanto “o Senhor, porém, estava com José” (Gênesis 39:21). Depois oramos juntos por cada idade e pela culpa que visita os pais à noite. E, perto do fim, o que Jacó disse ao abençoar José: de quem eram as mãos que seguravam o filho dele (Gênesis 49:24). Escreva nos comentários o primeiro nome do seu filho ou da sua filha e “Amém”. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo127",
+  "#OraçãoParaDormir",
+  "#OraçãoPelosFilhos",
+  "#OraçãoDaNoite",
+  "#Mães"
+ ],
+ "fontes": [
+  "Salmo 127:1-5 — Almeida Revista e Corrigida, https://www.bibliaon.com/versiculo/salmos_127_1-5/",
+  "Isaías 54:13 — Almeida Revista e Corrigida, https://www.bibliaon.com/versiculo/isaias_54_13/",
+  "Gênesis 37:2-3,13-14,31-35 — ARC, https://www.bibliaonline.com.br/roth+arc/gn/37",
+  "Gênesis 39:2,20-21 — ARC, https://www.bibliaonline.com.br/kjv+arc/gn/39",
+  "Gênesis 45:6,26-28 — ARC, https://www.bibliaonline.com.br/kjv+arc/gn/45",
+  "Gênesis 49:22-25 — ARC, https://www.bibliaonline.com.br/arc+dour/gn/49. 'Valente' é a mesma palavra só na tradução em português (no hebraico, gibbor no salmo e abir em Gênesis); por isso o roteiro diz 'na nossa Bíblia em português'",
+  "Mais de vinte anos de separação: 17 anos (Gênesis 37:2), 30 diante de Faraó (41:46), 7 de fartura (41:47) e 2 de fome (45:6)",
+  "Flecha que precisa ser preparada, mirada e é lançada uma vez: David Guzik e Matthew Henry, https://enduringword.com/bible-commentary/psalm-127 e https://mail.biblehub.com/commentaries/psalms/127-4.htm",
+  "Mãos de Deus sobre as mãos de José: https://enduringword.com/blog-archive/weekly-devotionals/pt/atirando-com-forca/; Albert Barnes liga os flecheiros à história do próprio José, https://biblehub.com/commentaries/genesis/49-24.htm (Keil e Delitzsch leem como conflitos futuros das tribos)"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Para quem se preocupa com um filho"
+  },
+  {
+   "cena": 4,
+   "titulo": "A túnica de José"
+  },
+  {
+   "cena": 13,
+   "titulo": "Entregue o nome dele"
+  },
+  {
+   "cena": 19,
+   "titulo": "Pela criança pequena"
+  },
+  {
+   "cena": 21,
+   "titulo": "Pelo adolescente"
+  },
+  {
+   "cena": 23,
+   "titulo": "Pelo filho longe"
+  },
+  {
+   "cena": 27,
+   "titulo": "A culpa dos pais"
+  },
+  {
+   "cena": 32,
+   "titulo": "O salmo das flechas"
+  },
+  {
+   "cena": 36,
+   "titulo": "José ainda vive"
+  },
+  {
+   "cena": 38,
+   "titulo": "As mãos que seguravam José"
+  },
+  {
+   "cena": 44,
+   "titulo": "Eu abro a mão"
+  },
+  {
+   "cena": 47,
+   "titulo": "Respire e descanse"
+  },
+  {
+   "cena": 48,
+   "titulo": "Salmo 127 devagar"
+  },
+  {
+   "cena": 51,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 39,
+  "o_que": "as mãos que seguravam José eram as de Deus: 'foram fortalecidos pelas mãos do Valente de Jacó' (Gênesis 49:24); o filho é flecha que sai da mão do pai (Salmo 127:4), mas não sai das mãos de Deus"
+ },
+ "short_isca": {
+  "cenas": [
+   42
+  ],
+  "texto_topo": "MEDO POR UM FILHO",
+  "titulo": "Se você está com medo por um filho, ouça isto antes de dormir 🙏",
+  "hashtags": [
+   "salmo127",
+   "oracao",
+   "filhos"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Você se preocupa com o seu filho até dormindo. O corpo deita, mas o ouvido fica acordado: o portão, o celular, a tosse no outro quarto.",
+   "prompt_imagem": "full moon behind slow clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Jacó também foi assim. Ele mandou o filho ver os irmãos, e o menino não voltou. Só muito depois ele entendeu de quem eram as mãos que seguravam José o tempo todo.",
+   "prompt_imagem": "a dirt path climbing dry rocky hills at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez o seu filho seja pequeno e esteja doente. Talvez já seja adulto e não atenda. Talvez durma debaixo do mesmo teto, e mesmo assim pareça tão longe de você.",
+   "prompt_imagem": "gentle ocean waves under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo. Esta noite o nome dele vai sair do seu peito e vai para as mãos certas.",
+   "prompt_imagem": "a single star shining in a deep blue sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "José tinha dezessete anos. Era o filho da velhice de Jacó, e o pai não escondia o quanto o amava. Deu a ele uma túnica de várias cores.",
+   "prompt_imagem": "golden wheat field moving in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Um dia, os irmãos mais velhos estavam longe com o rebanho. E Jacó pediu a José: vai, vê como estão os teus irmãos, e traze-me resposta. O menino respondeu: \"Eis-me aqui.\"",
+   "prompt_imagem": "green hills with grazing sheep in the morning",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Guarde esta cena. Foi o pai quem mandou. Ele viu José sumir na estrada, com aquela túnica colorida, esperando que ele voltasse logo com notícias.",
+   "prompt_imagem": "wide mountain valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas os irmãos tinham inveja. Venderam José a uns mercadores que iam para o Egito. Depois molharam a túnica no sangue de um cabrito e levaram para o pai reconhecer.",
+   "prompt_imagem": "dark storm clouds over an open plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Jacó olhou o pano e disse: \"É a túnica de meu filho; uma besta-fera o comeu.\" Ele rasgou as próprias roupas e chorou por muitos dias.",
+   "prompt_imagem": "heavy rain falling over a lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A família inteira tentou consolar Jacó. Ele não quis. Disse que desceria chorando até a sepultura. Quem já amou um filho não precisa que ninguém explique essa frase.",
+   "prompt_imagem": "dry desert with cracked earth",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E imagine o que ficava rodando na cabeça dele, noite após noite. Fui eu que mandei. Se eu não tivesse pedido… Se eu tivesse ido junto… Você conhece esse \"se\"?",
+   "prompt_imagem": "thick fog over a still river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora veja o que Jacó não podia ver. José estava vivo. Era escravo numa terra estranha, depois preso sem ter feito nada. E a Bíblia diz ali: \"O Senhor, porém, estava com José.\"",
+   "prompt_imagem": "milky way above a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Na mesma noite em que o pai chorava numa ponta do mapa, Deus estava acordado na outra ponta, ao lado do filho. A notícia que Jacó tinha era falsa. A presença de Deus era real.",
+   "prompt_imagem": "sunbeams breaking through clouds over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você quer companhia para orar pelos seus filhos, inscreva-se no canal. Toda noite tem uma oração aqui. Agora ajeite o travesseiro. Deixe o celular de lado, com o som ligado.",
+   "prompt_imagem": "calm lake reflecting a twilight sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Coloque a mão sobre o peito. Pense no rosto do seu filho, da sua filha. Do jeito que está hoje, não do jeito que você queria. Puxe o ar devagar… e solte.",
+   "prompt_imagem": "soft clouds drifting across the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Pai, eu estou com medo. Vou dizer assim, sem enfeite. Eu tenho medo do que pode acontecer com o meu filho quando eu não estou por perto.",
+   "prompt_imagem": "gentle rain falling on green leaves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu já imaginei o pior tantas vezes. O telefone tocando de madrugada. A notícia que ninguém quer ouvir. Eu sofro por coisas que nem aconteceram, Senhor. E isso me esgota.",
+   "prompt_imagem": "waves crashing on dark rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu digo o nome dele para Ti agora. Diga você também, baixinho… Mais uma vez, devagar… Deus ouviu esse nome antes de você escolher.",
+   "prompt_imagem": "stars slowly moving across the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Jacó ainda vai falar de mãos, no fim da vida dele, e essa fala é para você. Já chegamos lá. Antes, vamos orar por cada idade, porque cada idade dói de um jeito.",
+   "prompt_imagem": "morning fog lifting over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pela criança que dorme agora. Pela febre que não baixa, pelo exame marcado, pela fala que está demorando. Toca nesse corpinho, Jesus. E dá paciência para quem acorda cinco vezes por noite.",
+   "prompt_imagem": "field of wildflowers in the morning sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Guarda essa criança na escola. Do apelido que machuca, do canto onde ela fica sozinha no recreio. Coloca perto dela um amigo bom. Basta um, Senhor.",
+   "prompt_imagem": "butterflies over a flower meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelo adolescente que responde com uma palavra só. Que vive de porta fechada e fone no ouvido. Eu não sei o que ele lê de madrugada. Eu não sei por que ele anda triste. Tu sabes.",
+   "prompt_imagem": "lightning inside distant clouds at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Dá-me a pergunta certa, na hora certa. E quando ele finalmente falar, ajuda-me a ouvir até o fim, sem sermão. Que ele descubra que em casa pode contar a verdade.",
+   "prompt_imagem": "clear water flowing over smooth stones in a stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelo filho que cresceu e foi para longe. Que neste Natal talvez não venha. Pelo prato que eu ainda penso em colocar. Abençoa a casa onde ele está hoje, Pai, e quem está com ele.",
+   "prompt_imagem": "a bird flying alone over the ocean at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelo filho preso na bebida, na droga, no jogo, numa companhia que o destrói. Senhor, eu já briguei, já paguei, já implorei. Alcança esse filho onde a minha voz não chega mais.",
+   "prompt_imagem": "deep canyon in evening shadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E mostra a ajuda que existe: um médico, um grupo, alguém de confiança. Tira de mim a vergonha de pedir socorro. Amar não é dar conta de tudo em segredo.",
+   "prompt_imagem": "small stream joining a wide river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pelo filho que não fala mais comigo. Faz tempo. Eu repasso aquela conversa e não sei mais quem começou. Se eu errei, dá-me humildade para ligar primeiro. Amolece os dois lados.",
+   "prompt_imagem": "snow melting beside a mountain stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Aqui eu paro com você, porque tem uma acusação que visita os pais à noite: a culpa foi sua. Trabalhou demais. Gritou demais. Não percebeu a tempo.",
+   "prompt_imagem": "dark clouds moving over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego as vezes em que eu errei de verdade. Perdoa a minha ausência, a minha pressa, a palavra que eu não consigo recolher. Eu fiz muita coisa com o que eu tinha.",
+   "prompt_imagem": "autumn leaves falling in soft light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E o que não foi culpa minha, ajuda-me a largar. Jacó não vendeu José. Ele só mandou o filho ver os irmãos. Tem peso que eu carrego há anos e que nunca foi meu.",
+   "prompt_imagem": "a feather floating on still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você criou filhos que não nasceram de você, esta oração é sua também. Avó, padrasto, tia, madrinha. E se um filho seu já partiu, que o Senhor abrace essa saudade hoje.",
+   "prompt_imagem": "warm sunlight through tall trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Escreva nos comentários o primeiro nome do seu filho ou da sua filha. Eu vou orar por ele. E agora venha comigo até o salmo desta noite. É lá que aparecem as mãos.",
+   "prompt_imagem": "fireflies glowing in a meadow at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O Salmo cento e vinte e sete diz: \"os filhos são herança do Senhor.\" Antes de ser seu, ele já era de Deus. Você recebeu nos braços alguém que Deus já conhecia.",
+   "prompt_imagem": "sunrise over a quiet mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E logo depois vem uma comparação estranha: \"Como flechas na mão do valente, assim são os filhos da mocidade.\" Flechas? Por que não uma joia, que a gente tranca na gaveta?",
+   "prompt_imagem": "strong wind bending tall grass",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Porque joia se guarda. Flecha se prepara, e um dia sai da mão. O arqueiro endireita, mira com todo o cuidado… e chega a hora em que os dedos se abrem.",
+   "prompt_imagem": "eagle gliding over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "É isso que dói em criar filho. Você mira a vida inteira. Aí ele vai para a escola, para a rua, para outra cidade. E você fica com a mão vazia, olhando para onde ele foi.",
+   "prompt_imagem": "a grassy path through green hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Foi assim com Jacó, na estrada. E passaram mais de vinte anos. Até o dia em que os filhos chegaram do Egito com a notícia: \"José ainda vive.\" O coração do velho quase parou.",
+   "prompt_imagem": "first light of dawn over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "No começo ele nem acreditou. Depois a Bíblia diz que \"reviveu o espírito de Jacó\". E ele falou: \"ainda vive meu filho José; eu irei e o verei antes que eu morra.\" E viu.",
+   "prompt_imagem": "radiant sunrise over calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Anos depois, já perto da morte, Jacó abençoou José. E falou de flechas. \"Os flecheiros lhe deram amargura\", ele disse. Atiraram contra o meu menino. Mas o arco dele continuou firme.",
+   "prompt_imagem": "old tree standing alone in a golden field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E por quê? Escute o que esse pai descobriu. Os braços de José \"foram fortalecidos pelas mãos do Valente de Jacó\". Não foram as mãos do pai. Foram as mãos de Deus.",
+   "prompt_imagem": "golden sunlight pouring over a vast mountain range",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Você percebe? Jacó passou mais de vinte anos de mãos vazias. Mas José nunca ficou sem mãos. Quando a mão do pai não alcançava, a mão de Deus estava sobre a mão do filho.",
+   "prompt_imagem": "strong river running between mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Na nossa Bíblia em português, é a mesma palavra nos dois lugares: valente. No salmo, o valente que solta a flecha. Na bênção de Jacó, o Valente que nunca soltou José.",
+   "prompt_imagem": "sun rays over a calm ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você está com medo por um filho, ouça isto: ele pode estar longe das suas mãos, mas não está longe das mãos de Deus. Esta noite, Deus fica acordado. Você pode dormir.",
+   "prompt_imagem": "soft light breaking through clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Eu não posso te prometer o dia nem o jeito. Jacó esperou muito. Mas enquanto ele esperava, Deus já trabalhava. O silêncio do seu filho não é o silêncio de Deus.",
+   "prompt_imagem": "bright stars over a snowy mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Senhor, então eu abro a mão. Dói, mas eu abro. Segura o meu filho onde eu não alcanço. Põe as Tuas mãos sobre as mãos dele, e firma o que estiver tremendo.",
+   "prompt_imagem": "waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigado pela vida dele. Pelo primeiro choro, pela primeira risada, pelo abraço que eu ainda lembro. Obrigado porque Tu amas o meu filho mais do que eu consigo amar.",
+   "prompt_imagem": "golden sunset over a lavender field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se eu também sou um filho longe de casa, recebe-me hoje. Faz tempo que eu oro pelos outros e não Te conto de mim. Eu também preciso das Tuas mãos, Pai.",
+   "prompt_imagem": "quiet beach at night with small waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire comigo. Puxe o ar… o meu filho é herança do Senhor. Solte… eu abro a mão. Puxe o ar… Deus está com ele. Solte… eu posso descansar.",
+   "prompt_imagem": "northern lights over a quiet landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora ouça, de olhos fechados. \"Se o Senhor não edificar a casa, em vão trabalham os que edificam; se o Senhor não guardar a cidade, em vão vigia a sentinela.\"",
+   "prompt_imagem": "calm river under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Inútil vos será levantar de madrugada, repousar tarde, comer o pão de dores, pois assim dá ele aos seus amados o sono.\" O sono, hoje, é presente de Deus para você.",
+   "prompt_imagem": "slow clouds over a moonlit valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Eis que os filhos são herança do Senhor.\" E o profeta Isaías completa: \"E todos os teus filhos serão discípulos do Senhor; e a paz de teus filhos será abundante.\"",
+   "prompt_imagem": "milky way over a mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor guarde o seu filho esta noite, na cama, na estrada ou do outro lado do mundo. Que Ele fortaleça as mãos dele, e descanse as suas.",
+   "prompt_imagem": "calm sea under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e escreva nos comentários: meu filho está nas mãos de Deus. Mande para uma mãe ou um pai que está acordado agora.",
+   "prompt_imagem": "moonlight over a field of flowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não precisa vigiar mais nada hoje. Deus está com ele, e Deus está com você. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a peaceful meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
