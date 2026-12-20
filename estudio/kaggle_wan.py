@@ -858,8 +858,15 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
            "legenda": cfg.get("legenda") or canal.get("legenda_isca", "").format(titulo=titulo) or
                       (f"{titulo}. O {'estudo' if r.get('tipo') == 'estudo' else 'vídeo'} completo está no vídeo relacionado. "
                        "Escreva Amém e inscreva-se no canal." if r.get("tipo") in ("estudo", "documentario", "historia") else
-                       f"{titulo}. A oração completa para dormir está no vídeo relacionado. "
-                       "Escreva Amém e inscreva-se para orarmos juntos toda noite."),
+                       # 20/12: o molde fixo, repetido em 21 iscas, ajudou o YouTube a ler o canal como repetitivo
+                       # (queda de 15/12). A segunda frase agora varia pelo título; o roteirista pode mandar "legenda" própria.
+                       f"{titulo}. " + [
+                           "A oração completa está no vídeo relacionado. Deixe seu Amém aqui.",
+                           "Ore comigo a oração inteira no vídeo relacionado e escreva seu pedido nos comentários.",
+                           "Esta palavra é para você hoje. A oração completa está logo abaixo, no vídeo relacionado.",
+                           "Se isso falou com você, escreva Amém. A oração inteira está no vídeo relacionado.",
+                           "Guarde este versículo no coração. A oração completa para a noite está no vídeo relacionado.",
+                       ][sum(map(ord, titulo)) % 5]),
            "hashtags": tags, "fontes": r.get("fontes", []),
            "plataformas": cfg.get("plataformas") or (["facebook"] if loop else ["youtube"])}
     (out / "roteiro.json").write_text(json.dumps(rot, ensure_ascii=False, indent=2), encoding="utf-8")
