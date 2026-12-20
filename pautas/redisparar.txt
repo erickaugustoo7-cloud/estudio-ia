@@ -1,5 +1,4 @@
-19/12 06h43 (Revisor): Vividavenatrix e ouvido na gaveta redisparados (2 Shorts de 12 imagens, em sequência: a própria produção espera a anterior). Log das 2 últimas produções sem erro de cota.
+20/12 06h43 (Revisor): Short do Dasosaurus disparado sozinho (12 imagens; a última produção, às 08h22 UTC, não teve erro de cota).
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 2º VETO em 48 h (#547 e #549): NÃO redisparar antes de 22/12. Depois disso, só com cota e SOZINHO: roteiros_animados/doc_antes_de_nos_15_pterossauros.json (20/12 01h50 UTC: roteiro corrigido, com prompt_reserva nas cenas de fóssil; a isca sai junto. Se as imagens verticais da isca #550 ainda existirem, elas estavam boas)
-novo, ainda não produzido: roteiros_animados/short_antes_de_nos_dasosaurus_maranhao.json (19/12 16h: sonda do ModelScope às 19h24 UTC deu 'insufficient balance' e a Cloudflare também estava sem cota; validado OK. Ordem depois das 00h UTC: este Short é o próximo, quando houver cota; o doc 15 ficou para 22/12)

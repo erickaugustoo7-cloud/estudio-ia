@@ -1492,7 +1492,13 @@ def main():
         chave = os.getenv("GEMINI_API_KEY")
         canal_sg = {**canal_img, "estilo_visual": estilo, "regra_visual_pessoas": canal_img.get("regra_visual_pessoas", "")}
 
+        # 20/12 (Revisor, #551): a REGRA ("all people ... tiny figures far away") ia colada no prompt da paisagem vazia da
+        # oração e o gerador desenhava pessoinhas ao longe em 7 cenas. Paisagem de oração não leva regra de pessoas
+        # (a revisão continua com a regra completa).
+        canal_paisagem = {**canal_sg, "regra_visual_pessoas": ""}
+
         def _cena_sem_gpu(i):
+            so_paisagem = r.get("tipo") == "oracao" and cenas_img[i].get("vazia", True)
             c = {**cenas_img[i], "largura": 1344 if horiz else 768, "altura": 768 if horiz else 1344,
                  "prompt_imagem": _prompt_imagem(cenas_img[i]["prompt_imagem"], "", cenas_img[i].get("vazia", True),
                                                  cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),
@@ -1502,7 +1508,7 @@ def main():
             sem_revisao = None  # 14/12 (Revisor, #509): imagem gerada mas Gemini em HTTP 429 — melhor que repetir outra cena
             for tent in range(3):
                 bruta = pasta / f"cena_{i}_t{tent}.png"
-                if not visual.gerar_uma(canal_sg, c, bruta, semente + 100 * i + tent):
+                if not visual.gerar_uma(canal_paisagem if so_paisagem else canal_sg, c, bruta, semente + 100 * i + tent):
                     continue
                 jpg = pasta / f"cena_{i}_t{tent}.jpg"
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(bruta), "-q:v", "2", str(jpg)], check=True)
