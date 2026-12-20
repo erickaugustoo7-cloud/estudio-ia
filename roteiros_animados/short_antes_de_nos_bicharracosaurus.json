@@ -31,14 +31,14 @@
     },
     {
       "trecho": "Um dia, ele viu uma coluna de ossos saindo da rocha.",
-      "prompt_imagem": "a long curved row of big rounded dark brown stone blocks in a single line like the links of a giant chain, half buried in a pale sandstone slope, seen from above at a slight angle, low side light, deep shadows",
+      "prompt_imagem": "close view of a short row of seven big dark brown fossil vertebrae of a giant dinosaur, spool-shaped with broken bony spines, half buried in pale sandstone, seen from above at a slight angle, low side light, deep shadows",
       "vazia": true,
       "animar": false,
       "epoca_imagem": "today, dry windy Patagonian steppe, bare rocky hills, open sky"
     },
     {
       "trecho": "Para ele, todo osso grande era um \"bicharraco\": um bicho grande.",
-      "prompt_imagem": "one thick straight column-shaped dark brown fossil bone as wide as a tree trunk, partly buried in pale sandstone, only the upper half visible, cracked stone surface, close view, warm low light",
+      "prompt_imagem": "one enormous dark brown fossil leg bone lying flat on its side, sunk in pale sandstone, smooth cracked bone surface, one end hidden in the rock, close view from above, warm low light",
       "vazia": true,
       "animar": false,
       "epoca_imagem": "today, dry windy Patagonian steppe, bare rocky hills, open sky"
@@ -59,7 +59,7 @@
     },
     {
       "trecho": "E era estranho: parte do esqueleto lembrava um gigante da África.",
-      "prompt_imagem": "one giant sauropod dinosaur with front legs longer than hind legs, sloping back, neck raised almost vertical, small head eating from the top of a tall conifer tree, side view, wrinkled grey-brown scaly skin, blue dawn light",
+      "prompt_imagem": "the long neck and small head of one giant sauropod dinosaur rising above the tops of tall conifer trees, only the neck, head and shoulders visible above the treetops, side view, wrinkled grey-brown scaly skin, blue dawn light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true

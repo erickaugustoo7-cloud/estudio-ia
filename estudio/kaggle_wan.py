@@ -1498,7 +1498,9 @@ def main():
         canal_paisagem = {**canal_sg, "regra_visual_pessoas": ""}
 
         def _cena_sem_gpu(i):
-            so_paisagem = r.get("tipo") == "oracao" and cenas_img[i].get("vazia", True)
+            # 20/12 (Revisor, #554): no Short bíblico a mesma regra pôs pessoinhas em 7 cenas vazias e derrubou o final.
+            so_paisagem = ((r.get("tipo") == "oracao" and cenas_img[i].get("vazia", True)) or
+                           (r.get("canal", "biblico") == "biblico" and cenas_img[i].get("vazia") is True))
             c = {**cenas_img[i], "largura": 1344 if horiz else 768, "altura": 768 if horiz else 1344,
                  "prompt_imagem": _prompt_imagem(cenas_img[i]["prompt_imagem"], "", cenas_img[i].get("vazia", True),
                                                  cenas_img[i].get("epoca_imagem") or canal_img.get("epoca_imagem", ""),

@@ -2,3 +2,5 @@
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 2º VETO em 48 h (#547 e #549): NÃO redisparar antes de 22/12. Depois disso, só com cota e SOZINHO: roteiros_animados/doc_antes_de_nos_15_pterossauros.json (20/12 01h50 UTC: roteiro corrigido, com prompt_reserva nas cenas de fóssil; a isca sai junto. Se as imagens verticais da isca #550 ainda existirem, elas estavam boas)
+
+redisparar amanhã: roteiros_animados/short_antes_de_nos_bicharracosaurus.json (1º veto, #555, 20/12; cena 7 saiu com seis membros; prompts das cenas 3, 4 e 7 já corrigidos)

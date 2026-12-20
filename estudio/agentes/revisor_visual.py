@@ -73,7 +73,9 @@ no lugar da paisagem pedida). Letras legíveis continuam proibidas (item 5) e ge
 PRE_HISTORIA_ITEM6 = """
 ATENÇÃO: este canal é um documentário de PRÉ-HISTÓRIA, não um filme bíblico: dinossauros, fósseis e bichos extintos são
 o assunto normal. Reprove no item 6 se aparecer crânio ou esqueleto HUMANO que a descrição não pediu, ou se a parte do
-bicho descrita (garra, dente, chifre) aparecer solta, como faca, lâmina ou ferramenta, em vez de presa ao corpo."""
+bicho descrita (garra, dente, chifre) aparecer solta, como faca, lâmina ou ferramenta, em vez de presa ao corpo.
+CONTE os membros e as cabeças do bicho: nenhum dinossauro, réptil ou mamífero tem mais de quatro membros. Reprove no item 6
+se houver pata ou braço sobrando (ex.: saurópode de quatro patas com mais dois braços no peito) ou duas cabeças."""
 
 PERGUNTA_STOCK = """Este é um quadro de um vídeo de banco de imagens (Pixabay) usado como fundo num vídeo do canal {canal}
 ({regras}). Trecho narrado: "{trecho}". Examine a imagem inteira, inclusive fundo e cantos.
