@@ -1,0 +1,118 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha espinhos ocos que ninguém nunca tinha visto",
+  "gancho_tela": "UM DINOSSAURO COM ESPINHOS QUE NINGUÉM TINHA VISTO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous period, about 125 million years ago, eastern Asia: wild temperate forest of conifers and ferns; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Acharam um dinossauro com espinhos que ninguém nunca tinha visto.",
+      "prompt_imagem": "one single young plant-eating iguanodontian dinosaur, stocky body, four sturdy legs, long horse-like head with a small blunt beak, thick tapering tail, grey-green pebbly scaly skin, back and flanks covered with many thin stiff quill-like spines, walking straight toward the camera, spines raised and glowing in golden backlight, seen from low near the ground, only ferns and conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Eles eram ocos, nasciam na pele e cobriam boa parte do corpo.",
+      "prompt_imagem": "extreme close-up of the side of one plant-eating dinosaur, dozens of thin stiff pointed quill-like spines of different sizes growing out of grey-green pebbly scaly skin, side light, filling the frame",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O bicho morreu há cento e vinte e cinco milhões de anos, na China.",
+      "prompt_imagem": "one single young plant-eating iguanodontian dinosaur, stocky body, four sturdy legs, long horse-like head with a small blunt beak, thick tapering tail, grey-green pebbly scaly skin, back and flanks covered with many thin stiff quill-like spines, lying asleep on its belly on a bed of dry ferns, eyes closed, side view, soft blue evening light, conifer trunks behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E era só um filhote, com quase dois metros e meio de comprimento.",
+      "prompt_imagem": "one single young plant-eating iguanodontian dinosaur, stocky body, four sturdy legs, long horse-like head with a small blunt beak, thick tapering tail, grey-green pebbly scaly skin, back and flanks covered with many thin stiff quill-like spines, seen from high above, whole animal visible from head to tail, crossing a clearing of low green ferns, long shadow",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O fóssil guardou até a pele. Dá para ver as células dela.",
+      "prompt_imagem": "macro close-up of fossilized scaly reptile skin pressed flat into a pale grey stone slab, small rounded dark brown scales in a mosaic pattern, fine cracks, low side light",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, fossil study room in a natural history museum, dark plain background"
+    },
+    {
+      "trecho": "Os cientistas cortaram fatias finíssimas e olharam no microscópio.",
+      "prompt_imagem": "microscope view of a very thin slice of brown mineral, honeycomb pattern of tiny amber and dark cells, glowing light from behind, filling the frame",
+      "vazia": true,
+      "animar": false,
+      "epoca_imagem": "today, fossil study room in a natural history museum, dark plain background"
+    },
+    {
+      "trecho": "Mas para que um comedor de plantas precisava de tanto espinho?",
+      "prompt_imagem": "close-up of the long horse-like head and neck of one plant-eating dinosaur in side view, small blunt beak chewing green fern leaves, calm dark eye, short stiff spines along the neck, soft green light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A principal suspeita: naquela floresta viviam pequenos dinossauros carnívoros.",
+      "prompt_imagem": "one small slim predatory dinosaur standing on two hind legs among tall dark ferns, leaning far forward, head low, tail straight back, long narrow snout with sharp teeth, small scales, eyes fixed on the camera, dim blue light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Morder um filhote assim talvez fosse como morder um porco-espinho.",
+      "prompt_imagem": "one single young plant-eating iguanodontian dinosaur, stocky body, four sturdy legs, long horse-like head with a small blunt beak, thick tapering tail, grey-green pebbly scaly skin, back and flanks covered with many thin stiff quill-like spines, in side view, body lowered defensively, all the spines on its back standing up, dust around its feet, dark forest behind it, dramatic light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os espinhos também podiam ajudar no calor do corpo, ou a sentir o ambiente.",
+      "prompt_imagem": "view along the back of one plant-eating dinosaur from behind its shoulders, rows of thin stiff spines catching warm sunrise light, mist drifting between them, blurred conifers ahead",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E falta um mistério: ninguém sabe se os adultos também tinham espinhos.",
+      "prompt_imagem": "one very large adult iguanodontian dinosaur standing half hidden in thick white fog between conifer trunks, only the dark outline of its heavy body and long head visible, blue dawn light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário do espinossauro está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "one single young plant-eating iguanodontian dinosaur, stocky body, four sturdy legs, long horse-like head with a small blunt beak, thick tapering tail, grey-green pebbly scaly skin, back and flanks covered with many thin stiff quill-like spines, standing on a low mossy ridge, side view, head turned to the camera, spines shining against a huge orange sunset sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Haolong dongi, o \"dragão espinhoso\", viveu há cerca de 125 milhões de anos, no Cretáceo Inferior da China (Formação Yixian, Liaoning). O fóssil é de um animal jovem, quase completo, com cerca de 2,45 metros. A pele ficou tão bem preservada que dá para estudar as células. Espinhos ocos nascidos na pele nunca tinham sido descritos num dinossauro. A defesa contra predadores é a hipótese principal; controle de temperatura e função sensorial também são possíveis. Como só se conhece um indivíduo jovem, não se sabe se os adultos tinham espinhos. O nome homenageia o paleontólogo Dong Zhiming. Estudo de Huang e colegas, Nature Ecology & Evolution, fevereiro de 2026. doi 10.1038/s41559-025-02960-9. As imagens são reconstituições; a cor do animal é desconhecida.\n\nVocê acha que os adultos também tinham espinhos? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#haolong",
+    "#paleontologia",
+    "#fosseis",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "CNRS (04/02/2026) — espinhos ocos cutâneos, células da pele, jovem, herbívoro, pequenos carnívoros, hipóteses de função, adultos desconhecidos: https://www.cnrs.fr/en/press/dinosaur-spikes-exhibiting-unprecedented-properties-discovered-china",
+    "Wikipedia, Haolong — 2,45 m, Formação Yixian, significado do nome: https://en.wikipedia.org/wiki/Haolong",
+    "CNN Brasil (23/02/2026): https://www.cnnbrasil.com.br/ciencia/dinossauro-com-espinhos-ocos-nunca-antes-visto-e-descoberto-na-china/",
+    "SciTechDaily (22/02/2026): https://scitechdaily.com/this-125-million-year-old-dinosaur-had-spikes-like-a-porcupine/",
+    "Nature Ecology & Evolution (artigo original): https://doi.org/10.1038/s41559-025-02960-9"
+  ]
+}

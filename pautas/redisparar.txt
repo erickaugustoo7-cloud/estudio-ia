@@ -4,3 +4,4 @@ redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetad
 2º VETO em 48 h (#547 e #549): NÃO redisparar antes de 22/12. Depois disso, só com cota e SOZINHO: roteiros_animados/doc_antes_de_nos_15_pterossauros.json (20/12 01h50 UTC: roteiro corrigido, com prompt_reserva nas cenas de fóssil; a isca sai junto. Se as imagens verticais da isca #550 ainda existirem, elas estavam boas)
 
 redisparar amanhã: roteiros_animados/short_antes_de_nos_bicharracosaurus.json (1º veto, #555, 20/12; cena 7 saiu com seis membros; prompts das cenas 3, 4 e 7 já corrigidos)
+20/12 16h30 (rotina Antes de Nós): roteiro NOVO, ainda não produzido: roteiros_animados/short_antes_de_nos_haolong_espinhos.json (12 imagens, validado). Hoje já houve 2 produções do canal (Dasosaurus e Bicharracosaurus) e o ModelScope está sem saldo. Disparar depois das 00h UTC de 21/12, SOZINHO, depois do Bicharracosaurus; contam no limite de 2 por dia do canal.
