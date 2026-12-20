@@ -1,0 +1,116 @@
+{
+ "titulo": "Moisés perguntou o nome de Deus. Jesus usou esse nome",
+ "gancho_tela": "Moisés perguntou o nome de Deus",
+ "referencia": "Êxodo 3:1-14; João 8:56-59",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the rocky desert mountains of Sinai in the time of Moses, bare reddish granite, dry thorn scrub, sand, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Moisés perguntou o nome de Deus. Séculos depois, quiseram apedrejar Jesus por esse nome.",
+   "prompt_imagem": "a brilliant golden fire blazing inside one single green thorn bush on a dark rocky mountainside at dusk, tall flames rising among fresh green leaves, sparks and god rays lighting the red granite cliffs",
+   "prompt_movimento": "flames dance inside the bush, golden sparks rise, light flickers on the cliffs, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Moisés cuidava das ovelhas do sogro, no deserto.",
+   "prompt_imagem": "a flock of white and brown sheep crossing a vast dry desert valley, seen from high above, long shadows, one enormous red granite mountain rising behind them, dusty golden light",
+   "prompt_movimento": "the sheep drift slowly forward, dust rises behind the flock, slow aerial camera gliding over the valley",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No monte Horebe, uma sarça pegava fogo. E não virava cinza.",
+   "prompt_imagem": "extreme close-up of thorny branches with fresh green leaves wrapped in bright golden flames, every leaf green and whole inside the fire, dark rock behind, glowing sparks",
+   "prompt_movimento": "flames flow slowly around the green leaves, sparks float upward, leaves tremble, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Do fogo, a voz: Moisés, Moisés! Tire as sandálias. Este lugar é terra santa.",
+   "prompt_imagem": "one pair of worn flat leather sandals with simple leather straps lying empty on reddish desert sand, strong golden firelight falling on them from one side, small stones around, dark mountain slope behind",
+   "prompt_movimento": "golden firelight flickers across the sandals and the sand, fine dust drifts, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus viu a dor do seu povo escravo. E mandou Moisés ao faraó.",
+   "prompt_imagem": "thousands of wet mud bricks drying in long rows on the ground under a harsh sun, seen from high above, one colossal unfinished mud-brick wall beside them, dust in the air, a massive sandstone temple gate in the distance",
+   "prompt_movimento": "dust blows over the rows of bricks, heat shimmers in the air, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "ancient Egypt in the time of Moses, the green Nile valley edged by desert, sun-dried mud brick and sandstone only, nothing modern"
+  },
+  {
+   "trecho": "Moisés perguntou: quem sou eu? E se quiserem saber teu nome, que direi?",
+   "prompt_imagem": "one long rough wooden shepherd's staff lying alone on bare reddish rock, golden firelight glowing along the wood, deep blue dusk over empty desert mountains behind",
+   "prompt_movimento": "firelight flickers along the staff, sand blows softly over the rock, slow camera gliding along the wood",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus respondeu: Eu Sou o que Sou. Diga: Eu Sou me enviou.",
+   "prompt_imagem": "an immense column of golden light rising from a rocky mountain summit into a dark starry sky, the whole granite mountain glowing, clouds opening around the light, seen from far away across the desert",
+   "prompt_movimento": "the column of light pulses and grows brighter, clouds open slowly around it, slow camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No templo, perguntaram a Jesus: nem cinquenta anos, e você viu Abraão?",
+   "prompt_imagem": "a tall cream limestone sanctuary with a flat roof and a gold-plated facade on a vast walled stone platform, seen from a high angle in early morning sun, thin smoke rising from the courtyard, wide paved court",
+   "prompt_movimento": "thin smoke rises, sunlight slowly spreads over the gold facade, slow aerial camera descending toward the court",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "the great limestone sanctuary precinct of first century Judea, huge smooth cream limestone blocks and tall stone columns, nothing modern"
+  },
+  {
+   "trecho": "Jesus não disse: eu era. Disse: antes de Abraão nascer, Eu Sou.",
+   "prompt_imagem": "one powerful beam of golden light falling between two rows of tall limestone columns onto an empty stone floor, long covered colonnade in deep shadow, dust glowing in the light",
+   "prompt_movimento": "the beam of light grows brighter, dust swirls slowly inside it, slow camera gliding forward between the columns",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "the great limestone sanctuary precinct of first century Judea, huge smooth cream limestone blocks and tall stone columns, nothing modern"
+  },
+  {
+   "trecho": "Era o nome da sarça. Eles pegaram pedras para apedrejá-lo.",
+   "prompt_imagem": "a heap of rough jagged fist-sized stones on smooth limestone paving, seen from very low and close, harsh side light, dust hanging in the air, tall dark columns out of focus behind",
+   "prompt_movimento": "dust drifts over the stones, a dark shadow slowly slides across the paving, slow camera push in",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "the great limestone sanctuary precinct of first century Judea, huge smooth cream limestone blocks and tall stone columns, nothing modern"
+  },
+  {
+   "trecho": "Jesus se escondeu e saiu do templo. Êxodo três, João oito: o mesmo nome.",
+   "prompt_imagem": "a huge open stone gateway seen from inside a dark limestone passage, brilliant golden light pouring in through the opening, wide empty stone steps leading down outside, dry hills with olive trees beyond",
+   "prompt_movimento": "golden light pours through the gateway, dust floats in the rays, slow camera gliding toward the opening",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "the great limestone sanctuary precinct of first century Judea, huge smooth cream limestone blocks and tall stone columns, nothing modern"
+  },
+  {
+   "trecho": "Moisés perguntou o nome. Jesus veio responder a você, de perto. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "one single green thorn bush blazing with calm golden fire on a mountain ridge at sunrise, seen from high above, a narrow path leading up to it, the light of the fire spreading over the whole desert valley below",
+   "prompt_movimento": "the golden fire glows steadily, sunrise light spreads slowly over the valley, slow aerial camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, tu és o Eu Sou: ontem, hoje e na minha vida 🙏🔥\nÊxodo 3:1-14 · João 8:56-59\nComente Amém e envie para alguém que precisa conhecer essa história 🙏",
+ "hashtags": [
+  "#Moisés",
+  "#Jesus",
+  "#Bíblia",
+  "#EuSou",
+  "#Fé"
+ ],
+ "fontes": [
+  "Êxodo 3 NVI (bibleserver.com/NVIP.OL/Êxodo3): v.1 rebanho do sogro Jetro, Horebe; v.2 sarça em chamas que não se consumia; v.4-5 'Moisés, Moisés!', 'Tire as sandálias dos pés... terra santa'; v.7,10 Deus viu a opressão e envia Moisés ao faraó; v.11,13 'Quem sou eu...?', 'Que lhes direi?'; v.14 'Eu Sou o que Sou... Eu Sou me enviou a vocês'",
+  "João 8 NVI (bibleserver.com/NVIP.OL/João8): v.20 Jesus ensinava no templo; v.57 'Você ainda não tem cinquenta anos, e viu Abraão?'; v.58 'antes de Abraão nascer, Eu Sou!'; v.59 apanharam pedras, mas Jesus escondeu-se e saiu do templo",
+  "A ligação de João 8:58 com Êxodo 3:14 é a leitura cristã tradicional (referência cruzada da própria NVI)"
+ ]
+}
