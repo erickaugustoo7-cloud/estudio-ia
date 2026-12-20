@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-20T15:12+00:00",
+ "gerado": "2026-12-20T23:03+00:00",
  "canal": "Antes de Nós",
  "inscritos": 82,
- "views_total": 30724,
+ "views_total": 30910,
  "videos": 54,
  "periodo_dias": 90,
- "horas_longos": 85.8,
- "views_shorts": 28863,
- "views_longos": 1350,
+ "horas_longos": 88.7,
+ "views_shorts": 28985,
+ "views_longos": 1424,
  "por_dia": [
   [
    "2026-11-19",
@@ -200,8 +200,8 @@
   ],
   [
    "2026-12-16",
-   915,
-   246,
+   918,
+   247,
    6,
    2
   ],
@@ -211,37 +211,44 @@
    365,
    4,
    1
+  ],
+  [
+   "2026-12-18",
+   196,
+   194,
+   0,
+   0
   ]
  ],
  "trafego": [
   [
    "NO_LINK_OTHER",
-   20,
-   247
+   21,
+   249
   ],
   [
    "SUBSCRIBER",
-   543,
-   453
+   560,
+   454
   ],
   [
    "YT_CHANNEL",
-   136,
-   47
+   137,
+   55
   ],
   [
    "YT_SEARCH",
-   1099,
-   443
+   1133,
+   467
   ],
   [
    "RELATED_VIDEO",
-   765,
-   4391
+   816,
+   4539
   ],
   [
    "YT_OTHER_PAGE",
-   57,
+   58,
    59
   ],
   [
@@ -261,8 +268,8 @@
   ],
   [
    "SHORTS",
-   27547,
-   6783
+   27638,
+   6795
   ],
   [
    "HASHTAGS",
@@ -286,8 +293,8 @@
    "titulo": "Acharam um dinossauro de 20 metros numa obra no Maranhão — e o parente dele é espanhol",
    "publicado": "2026-12-20T12:24",
    "dur_s": 63,
-   "views": 13,
-   "likes": 1,
+   "views": 56,
+   "likes": 3,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -300,8 +307,8 @@
    "titulo": "Este dinossauro morreu há mais de 80 milhões de anos — e ainda tem as unhas",
    "publicado": "2026-12-19T14:32",
    "dur_s": 71,
-   "views": 147,
-   "likes": 7,
+   "views": 213,
+   "likes": 9,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -314,7 +321,7 @@
    "titulo": "Um crânio esquecido numa gaveta mudou a história da audição",
    "publicado": "2026-12-19T12:26",
    "dur_s": 63,
-   "views": 127,
+   "views": 158,
    "likes": 5,
    "coment": 0,
    "min_assistidos": 0,
@@ -328,12 +335,12 @@
    "titulo": "Este dinossauro era o \"pit bull\" dos raptores — e dois ossos podem ter revelado a cara dele",
    "publicado": "2026-12-19T05:27",
    "dur_s": 72,
-   "views": 95,
+   "views": 118,
    "likes": 5,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 1,
+   "media_s": 17,
+   "retencao_pct": 24.1,
    "inscritos": 0,
    "shares": 0
   },
@@ -345,9 +352,9 @@
    "views": 49,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 132,
+   "media_s": 168,
+   "retencao_pct": 15.5,
    "inscritos": 0,
    "shares": 0
   },
@@ -359,9 +366,9 @@
    "views": 27,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
+   "min_assistidos": 1,
+   "media_s": 10,
+   "retencao_pct": 61.4,
    "inscritos": 0,
    "shares": 0
   },
@@ -373,9 +380,9 @@
    "views": 54,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 189,
-   "media_s": 332,
-   "retencao_pct": 30.2,
+   "min_assistidos": 227,
+   "media_s": 343,
+   "retencao_pct": 31.3,
    "inscritos": 0,
    "shares": 0
   },
@@ -384,12 +391,12 @@
    "titulo": "O megalodonte dos filmes nunca existiu — nem na época dos dinossauros #shorts",
    "publicado": "2026-12-17T12:23",
    "dur_s": 14,
-   "views": 1234,
+   "views": 1281,
    "likes": 13,
    "coment": 0,
-   "min_assistidos": 133,
+   "min_assistidos": 143,
    "media_s": 15,
-   "retencao_pct": 109.2,
+   "retencao_pct": 108.7,
    "inscritos": 4,
    "shares": 0
   },
@@ -398,12 +405,12 @@
    "titulo": "O T-Rex do cinema alcança um jipe. O de verdade, não #shorts",
    "publicado": "2026-12-16T13:46",
    "dur_s": 13,
-   "views": 989,
+   "views": 990,
    "likes": 19,
    "coment": 0,
-   "min_assistidos": 85,
+   "min_assistidos": 87,
    "media_s": 12,
-   "retencao_pct": 97.0,
+   "retencao_pct": 96.1,
    "inscritos": 5,
    "shares": 0
   },
@@ -412,12 +419,12 @@
    "titulo": "O T-Rex Conseguia Te Alcançar? O Que o Cinema Errou Sobre o Tiranossauro | Documentário",
    "publicado": "2026-12-16T13:24",
    "dur_s": 1139,
-   "views": 60,
+   "views": 58,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 110,
-   "media_s": 174,
-   "retencao_pct": 15.3,
+   "media_s": 163,
+   "retencao_pct": 14.4,
    "inscritos": 1,
    "shares": 0
   },
@@ -440,7 +447,7 @@
    "titulo": "Em Madagascar, viveu um dinossauro que comia a própria espécie #shorts",
    "publicado": "2026-12-13T13:33",
    "dur_s": 14,
-   "views": 1043,
+   "views": 1044,
    "likes": 20,
    "coment": 0,
    "min_assistidos": 120,
@@ -482,12 +489,12 @@
    "titulo": "A \"arca\" de 157 metros da Turquia. O que acharam?",
    "publicado": "2026-12-11T17:38",
    "dur_s": 62,
-   "views": 710,
+   "views": 713,
    "likes": 21,
    "coment": 0,
    "min_assistidos": 436,
    "media_s": 59,
-   "retencao_pct": 96.5,
+   "retencao_pct": 96.3,
    "inscritos": 0,
    "shares": 0
   },
@@ -524,7 +531,7 @@
    "titulo": "Este dinossauro esperou 25 anos num museu para ganhar um nome",
    "publicado": "2026-12-09T14:59",
    "dur_s": 62,
-   "views": 331,
+   "views": 332,
    "likes": 10,
    "coment": 0,
    "min_assistidos": 71,
@@ -650,7 +657,7 @@
    "titulo": "Quase 100 machados de pedra escondidos no deserto do Kalahari",
    "publicado": "2026-12-04T19:29",
    "dur_s": 60,
-   "views": 1101,
+   "views": 1103,
    "likes": 35,
    "coment": 0,
    "min_assistidos": 783,
@@ -762,12 +769,12 @@
    "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
    "publicado": "2026-11-29T20:49",
    "dur_s": 62,
-   "views": 554,
+   "views": 555,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 134,
+   "min_assistidos": 135,
    "media_s": 25,
-   "retencao_pct": 40.8,
+   "retencao_pct": 40.9,
    "inscritos": 2,
    "shares": 0
   },
@@ -807,9 +814,9 @@
    "views": 519,
    "likes": 9,
    "coment": 0,
-   "min_assistidos": 2108,
+   "min_assistidos": 2115,
    "media_s": 361,
-   "retencao_pct": 31,
+   "retencao_pct": 31.0,
    "inscritos": 3,
    "shares": 2
   },
@@ -835,9 +842,9 @@
    "views": 960,
    "likes": 20,
    "coment": 0,
-   "min_assistidos": 363,
+   "min_assistidos": 364,
    "media_s": 40,
-   "retencao_pct": 64.8,
+   "retencao_pct": 64.9,
    "inscritos": 3,
    "shares": 0
   },
