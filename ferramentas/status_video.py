@@ -23,3 +23,10 @@ for v in r.json().get("items", []):
     print("  processamento:", json.dumps(v.get("processingDetails"), ensure_ascii=False))
     print("  stats:", json.dumps(v.get("statistics")), "| duração:", v["contentDetails"].get("duration"),
           "| restrições:", json.dumps(v["contentDetails"].get("regionRestriction")), "| contentRating:", json.dumps(v["contentDetails"].get("contentRating")))
+
+if os.getenv("DETALHE"):
+    for v in r.json().get("items", []):
+        sn = v["snippet"]
+        print("DETALHE", v["id"], "| cat", sn.get("categoryId"), "| lang", sn.get("defaultLanguage"), sn.get("defaultAudioLanguage"),
+              "| tags", sn.get("tags"), "| madeForKids", v["status"].get("madeForKids"), "| selfDeclared", v["status"].get("selfDeclaredMadeForKids"))
+        print("   DESC:", (sn.get("description") or "")[:500].replace("\n", " / "))

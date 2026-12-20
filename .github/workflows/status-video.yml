@@ -16,3 +16,4 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_TOKEN: ${{ secrets[inputs.token] }}
           VIDEOS: ${{ inputs.videos }}
+          DETALHE: "1"
