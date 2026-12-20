@@ -1,5 +1,5 @@
 19/12 06h43 (Revisor): Vividavenatrix e ouvido na gaveta redisparados (2 Shorts de 12 imagens, em sequência: a própria produção espera a anterior). Log das 2 últimas produções sem erro de cota.
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
-redisparar amanhã: roteiros_animados/doc_antes_de_nos_15_pterossauros.json (vetado 1x: #547 e isca #548, 19/12; causa corrigida no roteiro e no código. O log teve "ModelScope sem saldo": disparar SOZINHO, depois da virada da cota, antes dos Shorts)
+REDISPARADO 20/12 00h17 UTC (21h17 de 19/12), sozinho, com a cota renovada — NÃO disparar de novo; aguarda o Revisor: roteiros_animados/doc_antes_de_nos_15_pterossauros.json
 novo, ainda não produzido: roteiros_animados/short_antes_de_nos_dasosaurus_maranhao.json (19/12 16h: sonda do ModelScope às 19h24 UTC deu 'insufficient balance' e a Cloudflare também estava sem cota; validado OK. Ordem depois das 00h UTC: 1º o doc 15, sozinho; depois este Short, quando houver cota)
