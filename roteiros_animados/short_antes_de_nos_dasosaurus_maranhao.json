@@ -24,14 +24,14 @@
     },
     {
       "trecho": "No começo, os arqueólogos acharam que eram ossos de mamíferos gigantes da Era do Gelo.",
-      "prompt_imagem": "one single giant ground sloth, Megatherium, shaggy brown fur, huge curved claws, standing on its hind legs and pulling down a leafy branch, whole animal visible, dry savanna with scattered trees behind it, warm light",
+      "prompt_imagem": "one single giant ground sloth, Megatherium, bear-sized heavy body, long narrow sloth head with small eyes, no ape face, shaggy brown fur, huge curved front claws, side view, walking on all fours, belly and hind legs hidden by tall dry grass, scattered trees behind it, warm light",
       "vazia": true,
       "animar": false,
       "epoca_imagem": "Ice Age South America, about 20 thousand years ago, wild dry savanna"
     },
     {
       "trecho": "Só que da terra saiu um fêmur de um metro e meio.",
-      "prompt_imagem": "one single enormous fossil thigh bone, a thick straight column-shaped bone as wide as a tree trunk with rounded ends, dark brown stone texture, lying alone half buried in reddish earth, seen from above at a slight angle, filling the frame, low side light",
+      "prompt_imagem": "one single enormous fossil bone, thick straight column shape as wide as a tree trunk, cracked dark brown stone, partly buried, only the upper half visible coming out of reddish earth, seen from above at a slight angle, filling the frame, low side light",
       "vazia": true,
       "animar": false,
       "epoca_imagem": "today, bare reddish earth excavation in northern Brazil, open sky"
