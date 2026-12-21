@@ -1,0 +1,497 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem acha que errou demais para voltar (Salmo 130)",
+ "titulo_youtube": "Você Acha Que Errou Demais Para Voltar a Deus? Ouça Isto | Salmo 130",
+ "gancho_tela": "Você acha que errou demais para voltar?",
+ "referencia": "Salmo 130:3-6",
+ "cena_capa": 12,
+ "texto_capa": [
+  "DÁ TEMPO",
+  "*VOLTE",
+  "DEUS TE ESPERA"
+ ],
+ "capa_prompt": "a tired Brazilian man in his late thirties with a short beard standing at an open wooden door at night, eyes closed, hand on his chest, moved and relieved expression, warm golden light from inside the house on his face, deep blue night sky behind him, cinematic photo, no signs, no writing, no logos",
+ "legenda": "O filho tinha um discurso ensaiado, e o pai não esperou ele terminar (Lucas 15:20-22). Esta é uma oração para dormir para quem está longe de Deus e com vergonha de voltar: o erro que se repete, a promessa quebrada, a casa que já não acredita. Primeiro, a história que Jesus contou. Depois oramos juntos o Salmo 130, o grito de alguém que chamou por Deus lá do fundo: “Mas contigo está o perdão” (Salmo 130:4). E, perto do fim, o que o verbo hebraico “vigiar” revela sobre o jeito como Deus olha para você. Escreva nos comentários “eu estou voltando”, ou o primeiro nome de quem você quer ver de volta. Para orar com a gente toda noite, inscreva-se no canal. 🙏 Se a noite estiver pesada demais, converse com alguém: o CVV atende de graça, 24 horas, no 188.",
+ "hashtags": [
+  "#Salmo130",
+  "#OraçãoParaDormir",
+  "#VoltarParaDeus",
+  "#OraçãoDaNoite",
+  "#Perdão"
+ ],
+ "fontes": [
+  "Salmo 130:1-8 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc/sl/130",
+  "Lucas 15:11-24 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc/lc/15 (o filho planeja dizer 'faze-me como um dos teus trabalhadores' no v. 19 e essa parte não aparece na fala do v. 21)",
+  "Shamar no v. 3 ('observares') e no v. 6 ('guardas'): Alexander Maclaren, citado por David Guzik ('literally keep or watch, as in ver. 6'), https://enduringword.com/bible-commentary/psalm-130; Robert Alter, https://shaunlebron.github.io/alter/raw/text/part0756.html",
+  "Profundezas = águas fundas, figura de aflição (Salmo 69:1-2): Cambridge Bible, https://biblehub.com/commentaries/cambridge/psalms/130.htm",
+  "Salmo 121:4 — 'o guarda de Israel' (shomer, mesma raiz shamar); os Salmos 120–134 são os 'cânticos dos degraus'",
+  "CVV — Centro de Valorização da Vida, telefone 188, https://cvv.org.br"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Para quem acha que errou demais"
+  },
+  {
+   "cena": 4,
+   "titulo": "O filho que ensaiou um discurso"
+  },
+  {
+   "cena": 14,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 15,
+   "titulo": "Das profundezas"
+  },
+  {
+   "cena": 20,
+   "titulo": "O erro que se repete"
+  },
+  {
+   "cena": 24,
+   "titulo": "Pela sua casa"
+  },
+  {
+   "cena": 28,
+   "titulo": "O Natal que dói"
+  },
+  {
+   "cena": 30,
+   "titulo": "Pelo que se quebrou"
+  },
+  {
+   "cena": 33,
+   "titulo": "O Salmo 130"
+  },
+  {
+   "cena": 37,
+   "titulo": "A palavra vigiar"
+  },
+  {
+   "cena": 43,
+   "titulo": "Eu volto, Pai"
+  },
+  {
+   "cena": 47,
+   "titulo": "Salmo 130 devagar"
+  },
+  {
+   "cena": 51,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 37,
+  "o_que": "'observares' as iniquidades (Salmo 130:3) e 'guardas' da manhã (130:6) vêm do mesmo verbo hebraico, shamar (vigiar): Deus não fica de sentinela sobre o erro; quem errou é que pode esperar por Ele como a sentinela espera a manhã, e Deus vigia para guardar (Salmo 121:4)"
+ },
+ "short_isca": {
+  "cenas": [
+   41
+  ],
+  "texto_topo": "DEUS TE ESPERA",
+  "titulo": "Para quem tem vergonha de voltar para Deus depois de tanto tempo 🙏",
+  "hashtags": [
+   "salmo130",
+   "oracao",
+   "voltarparadeus"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Você acha que errou demais para voltar para Deus. Já tentou orar, e a frase morreu na garganta. Com que cara eu vou falar com Ele agora?",
+   "prompt_imagem": "deep dark ocean water at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Um homem gritou do fundo do poço com essa mesma vergonha. E a palavra que ele usou para falar dos próprios erros mudou o jeito de ele esperar o amanhecer.",
+   "prompt_imagem": "first light of dawn on a dark horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você tenha prometido que era a última vez, e não foi. Talvez tenha largado tudo há anos: a igreja, a oração, a Bíblia na gaveta. E hoje bateu saudade de Deus.",
+   "prompt_imagem": "an empty path covered in fog at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo. Você não precisa se arrumar por dentro primeiro. Esse homem não se arrumou. Ele gritou de onde estava.",
+   "prompt_imagem": "stars reflected on a still lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Jesus contou a história de um rapaz que também achou que não dava mais para voltar. Ele pediu ao pai a herança com o pai ainda vivo, juntou tudo e foi para longe.",
+   "prompt_imagem": "dirt road crossing dry hills at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Lá, ele gastou até a última moeda. Aí veio a fome naquela terra. E o filho de uma casa cheia foi parar num campo, tomando conta de porcos.",
+   "prompt_imagem": "dry cracked field under a hot sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A Bíblia diz que ele \"desejava encher o seu estômago com as bolotas que os porcos comiam, e ninguém lhe dava nada\". Repare nesta palavra: ninguém. O dinheiro tinha acabado, e não sobrou uma mão estendida.",
+   "prompt_imagem": "dark storm clouds over an empty plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Foi ali, com fome, que ele se lembrou de casa. E fez o que você talvez já tenha feito deitado nessa cama: ensaiou um discurso.",
+   "prompt_imagem": "strong wind bending tall grass",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Vou dizer assim: \"Pai, pequei contra o céu e perante ti.\" Já não sou digno de ser chamado teu filho. \"Faze-me como um dos teus trabalhadores.\" Ele não queria mais o quarto. Aceitava o alojamento.",
+   "prompt_imagem": "mountain valley under grey clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Imagine o caminho de volta. O pé machucado, a roupa com cheiro de porco, a frase repetida a cada curva. E o medo de encontrar a porta fechada.",
+   "prompt_imagem": "a winding trail through rocky mountains at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Só que o discurso nunca foi dito inteiro. \"Quando ainda estava longe, viu-o seu pai, e se moveu de íntima compaixão, e, correndo, lançou-se-lhe ao pescoço, e o beijou.\"",
+   "prompt_imagem": "sunbeams breaking through clouds over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O filho ainda conseguiu falar que não era digno. Mas a parte do trabalhador, a que ele tinha ensaiado, não saiu. O pai já estava pedindo a melhor roupa, um anel e sandálias.",
+   "prompt_imagem": "golden wheat field moving in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O beijo chegou antes do banho. Antes da explicação. Antes de qualquer prova de que ele ia mudar. É para esse Pai que você está com medo de voltar.",
+   "prompt_imagem": "radiant sunrise over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você quer recomeçar com Deus um dia de cada vez, inscreva-se no canal. Toda noite tem uma oração aqui. Agora ajeite o travesseiro e solte os ombros.",
+   "prompt_imagem": "calm river under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Puxe o ar devagar… e solte. Mais uma vez… e solte. Você não precisa ensaiar nada. Eu vou orando, e você me acompanha por dentro.",
+   "prompt_imagem": "soft clouds drifting across the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Pai, sou eu. Faz tempo. Eu nem sei como começar, então vou começar do fundo mesmo: \"Das profundezas a ti clamo, ó Senhor!\"",
+   "prompt_imagem": "large waves in a dark sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Na Bíblia, essas profundezas lembram águas fundas, onde o pé não encontra chão. É assim que eu estou, Senhor. Cansei de nadar fingindo que está tudo bem.",
+   "prompt_imagem": "underwater light rays in the deep blue ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "\"Senhor, escuta a minha voz!\" Mesmo rouca. Mesmo envergonhada. Eu não trouxe promessa nova, porque já quebrei muitas. Eu trouxe só a minha voz.",
+   "prompt_imagem": "gentle rain falling on a lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora conte a Ele, por dentro, há quanto tempo você está longe. Um mês? Dez anos? Diga o que te afastou… Ele está ouvindo até o fim.",
+   "prompt_imagem": "milky way above a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O homem deste salmo tinha medo de uma coisa: que Deus ficasse vigiando cada erro dele. Guarde essa palavra, vigiar. Ela volta daqui a pouco, e volta diferente.",
+   "prompt_imagem": "thick fog over a still river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego o erro que se repete. Eu caio, choro, prometo, aguento uma semana e caio de novo. Eu tenho vergonha de pedir perdão pela mesma coisa.",
+   "prompt_imagem": "waves crashing on dark rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Entra nesse hábito que me domina quando todo mundo dorme. Na bebida, na tela, na aposta, na mentira pequena que virou grande. Eu não quero mais isso. Ajuda o meu querer.",
+   "prompt_imagem": "heavy rain over a dark forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E dá-me coragem de pedir ajuda a uma pessoa de verdade. Um amigo firme, um pastor, um médico, um grupo. Ninguém sai de um poço fundo sem uma mão estendida.",
+   "prompt_imagem": "sunlight reaching the bottom of a deep canyon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se hoje o fundo estiver escuro demais, não passe a noite sozinho com isso. Acorde alguém da casa. No Brasil, o CVV atende de graça no telefone um, oito, oito, a noite toda.",
+   "prompt_imagem": "warm orange sunset over calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu entrego também a minha casa. A mãe que ora por mim há anos e eu nem atendo direito. O filho que me viu cair e aprendeu a não esperar muito de mim.",
+   "prompt_imagem": "a small stream flowing between mossy rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "A esposa, o marido, que já ouviu tantas vezes que agora vai ser diferente. Eu não posso exigir que confiem em mim amanhã cedo. Mas posso acordar e fazer uma coisa certa.",
+   "prompt_imagem": "morning mist over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se quem está longe não é você, mas alguém que você ama, diga o nome dessa pessoa agora. Pai, vê esse filho de longe. Corre na direção dele esta noite.",
+   "prompt_imagem": "a bird flying alone over the ocean at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Falta pouco para a palavra que eu pedi para você guardar. Antes, vamos falar com Deus sobre o Natal que está chegando, porque para muita gente ele dói.",
+   "prompt_imagem": "quiet starry night over dry hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Todo mundo vai se abraçar, e eu vou sorrir com esse nó por dentro. Tem gente à mesa que lembra do que eu fiz. Senhor, senta comigo nessa mesa. Segura a minha mão debaixo dela.",
+   "prompt_imagem": "frost melting on green leaves in the morning sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Livra-me de dois enganos, Pai: achar que o meu erro não foi nada, e achar que ele é maior do que Tu. Os dois me deixam longe de casa.",
+   "prompt_imagem": "deep valley between high mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Cuida do que o meu erro quebrou. O emprego perdido. A dívida que eu fiz calado. A saúde que eu não respeitei. Mostra-me por onde começar a consertar.",
+   "prompt_imagem": "dead branch with new green leaves in spring",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E quem foi ferido por mim, cura, mesmo que nunca volte a falar comigo. Eu não vou cobrar o perdão de ninguém. Vou pedir, vou esperar, e vou mudar.",
+   "prompt_imagem": "river flowing slowly through an autumn forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Escreva nos comentários só três palavras: eu estou voltando. Ou o primeiro nome de quem você quer ver de volta. Eu vou orar por você. E agora, sim, venha comigo até aquela palavra.",
+   "prompt_imagem": "fireflies glowing in a meadow at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Terceiro verso do Salmo cento e trinta: \"Se tu, Senhor, observares as iniquidades, Senhor, quem subsistirá?\" Se Deus ficasse anotando tudo, quem ficaria de pé? Ninguém. Nem o mais santo da igreja.",
+   "prompt_imagem": "huge mountain cliffs under dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E ele mesmo responde: \"Mas contigo está o perdão.\" Repare onde o perdão está. Não está no seu esforço, nem no fim de uma lista. Está com Deus. É lá que se busca.",
+   "prompt_imagem": "golden sunlight pouring over a vast mountain range",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Aí o salmo muda de cena. É noite. No alto do muro, um guarda está acordado, de olho no escuro, esperando a primeira linha de luz no horizonte.",
+   "prompt_imagem": "dark night sky slowly turning blue before sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "\"A minha alma anseia pelo Senhor mais do que os guardas pelo romper da manhã.\" E ele repete, porque a noite é comprida: \"sim, mais do que aqueles que esperam pela manhã\".",
+   "prompt_imagem": "first orange line of dawn over the mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora escute isto. Em hebraico, \"observares\", lá no verso dos pecados, e \"guardas\", aqui no verso da manhã, vêm do mesmo verbo: shamar. Vigiar. Ficar de olho.",
+   "prompt_imagem": "sun rising behind a mountain ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Percebe o que ele fez? Ele tinha medo de um Deus de sentinela, vigiando os erros dele. E descobriu que podia largar esse medo e virar ele mesmo a sentinela, esperando a luz chegar.",
+   "prompt_imagem": "sunrise light spreading over a sea of clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E tem mais uma. Outro salmo do mesmo grupo, o cento e vinte e um, diz que não dorme \"o guarda de Israel\". É o mesmo verbo. Deus vigia, sim. Vigia você, para te guardar.",
+   "prompt_imagem": "bright stars over a snowy mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O pai daquele rapaz não ficou em casa somando o dinheiro perdido. Os olhos dele estavam na estrada. Por isso ele viu o filho quando ainda estava longe.",
+   "prompt_imagem": "open road through golden hills at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Para você que acha que errou demais: Deus não está de vigia no seu erro. Ele está olhando a estrada, esperando você voltar. E de longe Ele já te viu.",
+   "prompt_imagem": "soft light breaking through clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Isso não faz o erro ser pequeno. Custou caro: Jesus foi até a cruz por ele. É por isso que o perdão está com Deus, e não com quem merece.",
+   "prompt_imagem": "sun rays breaking through clouds over a hill",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então eu volto, Pai. Sem discurso. Com esse cheiro de estrada, com esse pé machucado. Eu me arrependo do que fiz. Recebe-me, por causa de Jesus.",
+   "prompt_imagem": "waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu aceito a roupa limpa. Aceito ser filho de novo, e não só empregado. Isso é mais difícil do que eu pensava, Senhor. Mas eu aceito.",
+   "prompt_imagem": "field of wildflowers in the morning sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigado porque Tu me viste de longe. Obrigado pela saudade que me trouxe até aqui hoje. Agora eu sei que ela também era um chamado Teu.",
+   "prompt_imagem": "golden sunset over a lavender field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire comigo. Puxe o ar… das profundezas eu chamo. Solte… contigo está o perdão. Puxe o ar… a noite está passando. Solte… a manhã vem.",
+   "prompt_imagem": "northern lights over a quiet landscape",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora só escute. \"Das profundezas a ti clamo, ó Senhor! Senhor, escuta a minha voz! Sejam os teus ouvidos atentos à voz das minhas súplicas.\"",
+   "prompt_imagem": "gentle ocean waves under the moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Se tu, Senhor, observares as iniquidades, Senhor, quem subsistirá? Mas contigo está o perdão, para que sejas temido.\"",
+   "prompt_imagem": "slow clouds over a moonlit valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Aguardo o Senhor; a minha alma o aguarda, e espero na sua palavra. A minha alma anseia pelo Senhor mais do que os guardas pelo romper da manhã.\"",
+   "prompt_imagem": "calm lake before sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Espere Israel no Senhor, porque no Senhor há misericórdia, e nele há abundante redenção.\" Abundante. Sobra perdão para a sua história inteira.",
+   "prompt_imagem": "wide river under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor te encontre no caminho esta noite. Que Ele cale a voz que diz que é tarde. E que amanhã, quando a luz entrar pela janela, você se lembre: eu voltei.",
+   "prompt_imagem": "moonlight over a field of flowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e mande para alguém que está longe e com vergonha de voltar. Não precisa explicar. Só mande.",
+   "prompt_imagem": "calm sea under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. O guarda está acordado, e a porta de casa está aberta. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a peaceful meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
