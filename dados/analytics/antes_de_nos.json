@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-20T23:32+00:00",
+ "gerado": "2026-12-21T18:52+00:00",
  "canal": "Antes de Nós",
- "inscritos": 82,
- "views_total": 30910,
- "videos": 54,
+ "inscritos": 83,
+ "views_total": 31157,
+ "videos": 56,
  "periodo_dias": 90,
  "horas_longos": 88.7,
  "views_shorts": 28985,
@@ -228,8 +228,8 @@
   ],
   [
    "SUBSCRIBER",
-   560,
-   454
+   558,
+   443
   ],
   [
    "YT_CHANNEL",
@@ -238,8 +238,8 @@
   ],
   [
    "YT_SEARCH",
-   1133,
-   467
+   1138,
+   468
   ],
   [
    "RELATED_VIDEO",
@@ -248,7 +248,7 @@
   ],
   [
    "YT_OTHER_PAGE",
-   58,
+   57,
    59
   ],
   [
@@ -268,8 +268,8 @@
   ],
   [
    "SHORTS",
-   27638,
-   6795
+   27632,
+   6794
   ],
   [
    "HASHTAGS",
@@ -289,12 +289,40 @@
  ],
  "lista": [
   {
+   "id": "QJ_FZ905SZU",
+   "titulo": "Um pastor disse \"achei um bicharraco\". Era um dinossauro de 20 toneladas",
+   "publicado": "2026-12-21T14:35",
+   "dur_s": 67,
+   "views": 44,
+   "likes": 0,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
+   "id": "YwpXlJMdwGY",
+   "titulo": "Este dinossauro tinha espinhos ocos que ninguém nunca tinha visto",
+   "publicado": "2026-12-21T12:23",
+   "dur_s": 63,
+   "views": 54,
+   "likes": 8,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "iIkrcTYRT4k",
    "titulo": "Acharam um dinossauro de 20 metros numa obra no Maranhão — e o parente dele é espanhol",
    "publicado": "2026-12-20T12:24",
    "dur_s": 63,
-   "views": 56,
-   "likes": 3,
+   "views": 84,
+   "likes": 6,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -307,8 +335,8 @@
    "titulo": "Este dinossauro morreu há mais de 80 milhões de anos — e ainda tem as unhas",
    "publicado": "2026-12-19T14:32",
    "dur_s": 71,
-   "views": 213,
-   "likes": 9,
+   "views": 264,
+   "likes": 12,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -321,7 +349,7 @@
    "titulo": "Um crânio esquecido numa gaveta mudou a história da audição",
    "publicado": "2026-12-19T12:26",
    "dur_s": 63,
-   "views": 158,
+   "views": 162,
    "likes": 5,
    "coment": 0,
    "min_assistidos": 0,
@@ -335,7 +363,7 @@
    "titulo": "Este dinossauro era o \"pit bull\" dos raptores — e dois ossos podem ter revelado a cara dele",
    "publicado": "2026-12-19T05:27",
    "dur_s": 72,
-   "views": 118,
+   "views": 122,
    "likes": 5,
    "coment": 0,
    "min_assistidos": 1,
@@ -363,7 +391,7 @@
    "titulo": "O primeiro fóssil deste dinossauro foi destruído por uma bomba #shorts",
    "publicado": "2026-12-18T00:23",
    "dur_s": 17,
-   "views": 27,
+   "views": 28,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 1,
@@ -377,7 +405,7 @@
    "titulo": "O Megalodonte Ainda Existe? O Que os Filmes Erraram Sobre o Maior Tubarão da História | Documentário",
    "publicado": "2026-12-17T19:23",
    "dur_s": 1098,
-   "views": 54,
+   "views": 57,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 227,
@@ -391,7 +419,7 @@
    "titulo": "O megalodonte dos filmes nunca existiu — nem na época dos dinossauros #shorts",
    "publicado": "2026-12-17T12:23",
    "dur_s": 14,
-   "views": 1281,
+   "views": 1291,
    "likes": 13,
    "coment": 0,
    "min_assistidos": 143,
@@ -489,7 +517,7 @@
    "titulo": "A \"arca\" de 157 metros da Turquia. O que acharam?",
    "publicado": "2026-12-11T17:38",
    "dur_s": 62,
-   "views": 713,
+   "views": 717,
    "likes": 21,
    "coment": 0,
    "min_assistidos": 436,
@@ -601,7 +629,7 @@
    "titulo": "Dinossauros carnívoros não mordiam como você imagina",
    "publicado": "2026-12-06T20:49",
    "dur_s": 56,
-   "views": 1057,
+   "views": 1058,
    "likes": 39,
    "coment": 0,
    "min_assistidos": 283,
@@ -769,7 +797,7 @@
    "titulo": "Esse tiranossauro passou décadas disfarçado de outro dinossauro",
    "publicado": "2026-11-29T20:49",
    "dur_s": 62,
-   "views": 555,
+   "views": 557,
    "likes": 9,
    "coment": 0,
    "min_assistidos": 135,
@@ -853,7 +881,7 @@
    "titulo": "Um satélite achou um prédio egípcio enterrado na lama",
    "publicado": "2026-11-27T14:50",
    "dur_s": 65,
-   "views": 1242,
+   "views": 1243,
    "likes": 39,
    "coment": 0,
    "min_assistidos": 675,
