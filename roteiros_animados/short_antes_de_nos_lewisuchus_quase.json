@@ -1,0 +1,102 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este bicho era quase um dinossauro — e caçava no escuro",
+  "gancho_tela": "ESTE BICHO É QUASE UM DINOSSAURO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Triassic period, about 236 million years ago, southern Pangaea: warm wild land of ferns and conifers; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Este bicho de um metro é quase um dinossauro. Quase.",
+      "prompt_imagem": "one single small slim meat-eating reptile of the dawn of the dinosaurs, about one meter long, large long low head with sharp curved teeth, brown pebbly scaly skin, one low row of tiny bony plates along the neck and back, body held horizontal, long stiff tail straight back, running straight toward the camera on two hind legs, leaning far forward, small forearms tucked, mouth open, seen from low near the ground, golden backlight, dust, only ferns and conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele caçava há duzentos e trinta e seis milhões de anos, na Argentina.",
+      "prompt_imagem": "seen from high above, one single small slim meat-eating reptile of the dawn of the dinosaurs, about one meter long, large long low head with sharp curved teeth, brown pebbly scaly skin, one low row of tiny bony plates along the neck and back, body held horizontal, long stiff tail straight back, crossing a wide empty plain of reddish dry earth and scattered low ferns on two hind legs, whole animal visible from head to tail, long shadow",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É o parente mais próximo dos dinossauros que a ciência conhece.",
+      "prompt_imagem": "side view portrait, one single small slim meat-eating reptile of the dawn of the dinosaurs, about one meter long, large long low head with sharp curved teeth, brown pebbly scaly skin, one low row of tiny bony plates along the neck and back, body held horizontal, long stiff tail straight back, standing still on two hind legs on a flat dark rock, two small forearms tucked against the chest, whole body in profile, soft morning light, only ferns and conifers behind it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Tinha dentes curvos e serrilhados, bons para caçar.",
+      "prompt_imagem": "extreme close-up of ONLY the head of one small meat-eating reptile in side view, long low scaly snout half open, one row of small curved pointed teeth, brown pebbly scales, warm side light, dark green blurred ferns, filling the frame",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Corria nas patas de trás e tinha garras nas mãos.",
+      "prompt_imagem": "side view at full speed, one single small slim meat-eating reptile of the dawn of the dinosaurs, about one meter long, large long low head with sharp curved teeth, brown pebbly scaly skin, one low row of tiny bony plates along the neck and back, body held horizontal, long stiff tail straight back, running on two hind legs only through low ferns, long slender hind legs in mid stride, two small clawed forearms held near the chest, sideways motion blur in the background",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E os olhos contam um segredo: ele quase certamente caçava de noite.",
+      "prompt_imagem": "close-up of ONLY the face of one small meat-eating reptile at night, very large round shining dark eye reflecting moonlight, brown pebbly scales, long low snout, deep blue darkness around it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Então por que ele ainda não era um dinossauro?",
+      "prompt_imagem": "seen from behind, one single small slim meat-eating reptile of the dawn of the dinosaurs, about one meter long, large long low head with sharp curved teeth, brown pebbly scaly skin, one low row of tiny bony plates along the neck and back, body held horizontal, long stiff tail straight back, standing on two hind legs on a low ridge of bare earth, head turned to the side, enormous full moon low in the sky, blue night light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Uma pista está no tornozelo, ainda parecido com o de um crocodilo.",
+      "prompt_imagem": "ground-level close-up of ONLY the two scaly hind feet of one small running reptile pressing into wet red mud, long thin toes with small dark claws, thick scaly ankles, fresh footprints behind them, low side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E ele não é o avô dos dinossauros. Esse, ninguém encontrou ainda.",
+      "prompt_imagem": "empty wild Triassic valley at dawn, layered reddish and grey rock cliffs half covered by white mist, a trail of small three-toed footprints crossing the dry mud toward the fog",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O documentário do espinossauro está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "three-quarter front view, one single small slim meat-eating reptile of the dawn of the dinosaurs, about one meter long, large long low head with sharp curved teeth, brown pebbly scaly skin, one low row of tiny bony plates along the neck and back, body held horizontal, long stiff tail straight back, stopping on two hind legs at the edge of a dark conifer forest under moonlight, looking at the camera, large bright eyes, silver rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Lewisuchus admixtus viveu há cerca de 236 milhões de anos, no Triássico, onde hoje fica o Parque Nacional Talampaya, em La Rioja, na Argentina (Formação Chañares). Tinha cerca de 1 metro. Um esqueleto quase completo, com o primeiro crânio completo e a primeira mão conhecidos da espécie, foi apresentado em 16 de dezembro de 2026. A análise o coloca como o parente mais próximo dos dinossauros conhecido até hoje, mas não como o ancestral de todos eles; estudos anteriores montaram essa árvore de outro jeito, e ela ainda pode mudar. O hábito noturno foi estimado pelo formato dos olhos, comparado com o de aves e répteis de hoje. Estudo de Ezcurra e colegas, Nature Ecology & Evolution. As imagens são reconstituições; a cor do animal é desconhecida.\n\nVocê teria medo de encontrar um desses à noite? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#lewisuchus",
+    "#paleontologia",
+    "#triassico",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "CONICET (16/12/2026) — 1 m, crânio de 14,8 cm, dentes serrilhados, tornozelo ancestral, noturno e veloz, parente mais próximo mas não ancestral comum; artigo em Nature Ecology & Evolution, doi 10.1038/s41559-026-03242-8 (referência citada pelo CONICET): https://www.conicet.gov.ar/hallan-en-argentina-los-esqueletos-mejor-preservados-del-abuelo-de-los-dinosaurios/",
+    "Infobae (16/12/2026) — bípede, probabilidade de hábito noturno acima de 99%, grupo irmão de Dinosauria: https://www.infobae.com/america/ciencia-america/2026/12/16/como-era-el-abuelo-de-los-dinosaurios-cientificos-argentinos-hallaron-el-ejemplar-mas-completo-de-hace-236-millones-de-anos/",
+    "Nature World News (16/12/2026) — a posição na árvore difere de estudos anteriores: https://www.natureworldnews.com/articles/74573/20261216/near-complete-lewisuchus-skeletons-argentina-point-closest-known-relative-dinosaurs.htm"
+  ]
+}
