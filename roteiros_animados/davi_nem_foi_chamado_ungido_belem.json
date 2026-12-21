@@ -1,0 +1,111 @@
+{
+ "titulo": "Davi nem foi chamado pelo pai. Era o rei que Deus queria",
+ "gancho_tela": "Davi nem foi chamado pelo pai",
+ "referencia": "1 Samuel 16:1-13; Lucas 2:8-11",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the rocky limestone hill country of Judea around 1000 BC, terraced slopes, dry grass, wild olive trees, rough fieldstone, wood, wool and clay only, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Davi nem foi chamado pelo pai. E Deus estava escolhendo um rei.",
+   "prompt_imagem": "one brilliant shaft of golden light breaking through dark storm clouds onto a flock of white sheep on a dark rocky hillside, seen from high above, long shadows, dust glowing in the light",
+   "prompt_movimento": "the shaft of light grows brighter over the flock, clouds drift slowly, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Samuel foi a Belém com um chifre de óleo, com medo do rei Saul.",
+   "prompt_imagem": "one large curved ram's horn with a wooden stopper and a leather cord, lying alone on a rough limestone rock beside a dusty mountain trail, extreme close-up, stormy evening light, dark hills behind",
+   "prompt_movimento": "dust blows softly past the horn, storm light flickers over the hills, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Samuel viu Eliabe, o mais velho, e pensou: com certeza é este.",
+   "prompt_imagem": "one fine striped wool cloak neatly folded with a wide leather belt and a bronze dagger in its sheath on top, resting on a stone bench inside a fieldstone house, strong warm side light from a doorway",
+   "prompt_movimento": "warm light slides slowly over the bronze and the wool, dust floats, slow camera gliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas Deus disse: o homem vê a aparência. O Senhor vê o coração.",
+   "prompt_imagem": "one narrow beam of golden light entering a dark fieldstone room through a small square opening and falling on the bare earth floor, dust glowing inside the beam, deep shadows all around",
+   "prompt_movimento": "the beam of light slowly brightens, dust swirls inside it, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Passaram sete filhos. Deus não escolheu nenhum.",
+   "prompt_imagem": "seven tall rough wooden shepherd's staffs leaning side by side in a row against a sunlit fieldstone wall, long shadows on the dusty ground, seen from a low angle",
+   "prompt_movimento": "the long shadows slide slowly across the wall, dust drifts, slow camera gliding along the row of staffs",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Samuel perguntou: são todos? Jessé disse: falta o caçula, está com as ovelhas.",
+   "prompt_imagem": "a round sheepfold of low dry-stone walls on a lonely hillside with white sheep grazing around it, seen from high above, wide empty hills and olive trees, late afternoon golden light",
+   "prompt_movimento": "the sheep drift slowly on the grass, wind moves the olive trees, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Samuel avisou: ninguém se senta para comer enquanto ele não chegar.",
+   "prompt_imagem": "round flat barley loaves and a rough clay bowl of olives lying untouched on a woven reed mat spread on the ground of a stone courtyard, close-up from above, warm low sunlight, thin smoke drifting",
+   "prompt_movimento": "thin smoke drifts over the mat, sunlight fades slowly, slow camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Davi chegou do campo. Deus falou: é este! Levante-se e unja-o.",
+   "prompt_imagem": "a low open stone doorway seen from inside a dark fieldstone house, brilliant golden sunlight pouring in, one simple wooden shepherd's staff leaning beside the doorway, green hills outside",
+   "prompt_movimento": "golden light pours through the doorway and grows brighter, dust floats in the rays, slow camera gliding toward the opening",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O óleo desceu sobre Davi, na frente dos irmãos que passaram antes.",
+   "prompt_imagem": "extreme close-up of the open tip of one curved ram's horn tilted downward, a thick shining stream of golden olive oil pouring from it, lit by a beam of sunlight, dark background, glowing dust",
+   "prompt_movimento": "the golden oil flows down slowly and glows in the light, dust sparkles, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Uns mil anos depois, nos campos de Belém, o anjo anunciou: nasceu Cristo, o Senhor.",
+   "prompt_imagem": "an immense burst of white-gold light opening in a deep blue starry night sky above a dark rocky hillside, a flock of white sheep lit by the light below, seen from far away",
+   "prompt_movimento": "the light in the sky pulses and spreads slowly, stars shimmer, slow camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Cristo significa Ungido, como Davi. Primeiro Samuel dezesseis, Lucas dois.",
+   "prompt_imagem": "one rough stone feeding trough filled with golden straw inside a small limestone cave, one curved ram's horn resting on the straw, soft blue starlight and a warm golden ray falling on it from the cave entrance",
+   "prompt_movimento": "the golden ray grows warmer over the straw, dust floats, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ninguém chamou Davi. Deus mandou buscá-lo. Ele também vê o seu coração. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "one simple wooden shepherd's staff standing upright on top of a rocky hill in a brilliant golden sunrise, white sheep resting around it, vast misty valleys below, seen from high above",
+   "prompt_movimento": "sunrise light spreads slowly over the hills, mist drifts in the valleys, slow aerial camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, quando ninguém me chama, tu me vês por dentro 🙏🐑\n1 Samuel 16:1-13 · Lucas 2:8-11\nComente Amém e envie para alguém que se sente deixado de lado 🙏",
+ "hashtags": [
+  "#Davi",
+  "#Jesus",
+  "#Bíblia",
+  "#Belém",
+  "#Fé"
+ ],
+ "fontes": [
+  "1 Samuel 16 NVI (bibleserver.com/NVIP.OL/1 Samuel16): v.1 chifre com óleo, Belém, Jessé; v.2 Samuel teme que Saul o mate; v.6 'Com certeza é este'; v.7 'o homem vê a aparência, mas o SENHOR vê o coração'; v.10 sete filhos; v.11 'Ainda tenho o caçula, mas ele está cuidando das ovelhas' e 'não nos sentaremos para comer enquanto ele não chegar'; v.12 'É este! Levante-se e unja-o'; v.13 ungido na presença dos irmãos",
+  "Eliabe, o mais velho: 1 Samuel 17:13",
+  "Lucas 2:8-11 NVI (biblestudytools.com/nvip/lucas/2-11.html): 'Hoje, na cidade de Davi, nasceu o Salvador, que é Cristo, o Senhor'; nota da NVI: 'Cristo' (grego) e 'Messias' (hebraico) significam Ungido"
+ ]
+}
