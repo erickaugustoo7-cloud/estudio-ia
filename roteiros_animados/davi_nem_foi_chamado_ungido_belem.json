@@ -26,7 +26,7 @@
   },
   {
    "trecho": "Samuel viu Eliabe, o mais velho, e pensou: com certeza é este.",
-   "prompt_imagem": "one fine striped wool cloak neatly folded with a wide leather belt and a bronze dagger in its sheath on top, resting on a stone bench inside a fieldstone house, strong warm side light from a doorway",
+   "prompt_imagem": "one fine striped wool cloak neatly folded with a wide leather belt and a bronze dagger in its sheath on top, resting on a stone bench inside a fieldstone house, strong warm side light from an open doorway without a door",
    "prompt_movimento": "warm light slides slowly over the bronze and the wool, dust floats, slow camera gliding sideways",
    "vazia": true,
    "sem_banco": true
@@ -40,7 +40,7 @@
   },
   {
    "trecho": "Passaram sete filhos. Deus não escolheu nenhum.",
-   "prompt_imagem": "seven tall rough wooden shepherd's staffs leaning side by side in a row against a sunlit fieldstone wall, long shadows on the dusty ground, seen from a low angle",
+   "prompt_imagem": "a long row of tall rough wooden shepherd's staffs leaning side by side against a sunlit fieldstone wall, long shadows on the dusty ground, seen from a low angle",
    "prompt_movimento": "the long shadows slide slowly across the wall, dust drifts, slow camera gliding along the row of staffs",
    "vazia": true,
    "sem_banco": true
@@ -68,7 +68,7 @@
   },
   {
    "trecho": "O óleo desceu sobre Davi, na frente dos irmãos que passaram antes.",
-   "prompt_imagem": "extreme close-up of the open tip of one curved ram's horn tilted downward, a thick shining stream of golden olive oil pouring from it, lit by a beam of sunlight, dark background, glowing dust",
+   "prompt_imagem": "a single hollow horn, one closed pointed end and one open wide end, like a small drinking horn, shown whole from end to end, tilted downward, a thick shining stream of golden olive oil pouring from its open wide end, only one horn in the picture, lit by a beam of sunlight, dark background, glowing dust",
    "prompt_movimento": "the golden oil flows down slowly and glows in the light, dust sparkles, slow camera push in",
    "vazia": true,
    "sem_banco": true
@@ -82,7 +82,7 @@
   },
   {
    "trecho": "Cristo significa Ungido, como Davi. Primeiro Samuel dezesseis, Lucas dois.",
-   "prompt_imagem": "one rough stone feeding trough filled with golden straw inside a small limestone cave, one curved ram's horn resting on the straw, soft blue starlight and a warm golden ray falling on it from the cave entrance",
+   "prompt_imagem": "one rough stone feeding trough filled with golden straw inside a small limestone cave, a single small hollow horn with one closed pointed end and one open wide end resting on the straw, only one horn in the picture, soft blue starlight and a warm golden ray falling on it from the cave entrance",
    "prompt_movimento": "the golden ray grows warmer over the straw, dust floats, slow camera push in",
    "vazia": true,
    "sem_banco": true
