@@ -1,0 +1,73 @@
+{
+  "titulo": "Os magos deram ouro ao menino, e os cristãos lembraram deste salmo (Salmo 72)",
+  "gancho_tela": "OS MAGOS LEVARAM OURO A UM MENINO",
+  "referencia": "Salmos 72:6-8, 10-13, 15 e 17",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, dawn and golden hour light, soft volumetric rays, peaceful and reverent, warm gold and deep blue colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Judean hills and wilderness in biblical times, limestone rocks, wild untouched land",
+  "legenda": "Salmo 72 🙏 E viverá, e se lhe dará do ouro de Sabá.\nSalmos 72:6-8, 10-13, 15 e 17 (Almeida)\nA Bíblia não diz que os magos eram reis. Foram os cristãos que leram este salmo ao lado de Mateus 2:11.\nEscreva \"Amém\" se Jesus é o seu Rei.",
+  "hashtags": [
+    "#Salmo72",
+    "#Salmos",
+    "#ReisMagos",
+    "#Natal",
+    "#PalavraDeDeus"
+  ],
+  "fontes": [
+    "Salmos 72:6-8, 10-13, 15 e 17 — Almeida Revista e Corrigida 1911 (tradução de domínio público, grafia atualizada)",
+    "Mateus 2:11 — os magos entram na casa e oferecem ouro, incenso e mirra",
+    "A Bíblia não chama os magos de reis nem diz quantos eram: a ligação com o Salmo 72:10-11 é leitura cristã posterior"
+  ],
+  "cenas": [
+    {
+      "trecho": "Os magos levaram ouro a um menino. Séculos antes, um salmo já falava de reis trazendo presentes a um rei. Salmo setenta e dois. Ouça até chegar no ouro.",
+      "prompt_imagem": "one open carved cedar wood chest filled with gleaming ancient gold coins, resting on a rough stone floor, a brilliant column of silver-gold starlight falling on the gold through an open wooden doorway, deep blue night outside",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Ele descerá como a chuva sobre a erva ceifada, como os chuveiros que umedecem a terra. Nos seus dias florescerá o justo, e abundância de paz enquanto durar a lua. Dominará de mar a mar, e desde o rio até às extremidades da terra.",
+      "prompt_imagem": "soft rain falling on a short green meadow of wild grass below bare limestone hills, shining raindrops in warm golden light, a pale moon in the clearing sky",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os reis de Társis e das ilhas trarão presentes; os reis de Sabá e de Seba oferecerão dons. E todos os reis se prostrarão perante ele; todas as nações o servirão. E viverá, e se lhe dará do ouro de Sabá.",
+      "prompt_imagem": "a long line of camels loaded with carved wooden chests and woven wool blankets crossing wide desert dunes at dusk, seen from far away and high above, one brilliant star low in the deep blue sky",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Aí está o ouro. A Bíblia não diz que os magos eram reis. Mas os cristãos leram este salmo ao lado de Mateus, onde eles entram na casa, se prostram diante do menino e abrem ouro, incenso e mirra. E entenderam: o Rei do salmo tinha chegado.",
+      "prompt_imagem": "three small open carved wooden caskets side by side on a woven wool rug, one full of gleaming gold, one full of pale white frankincense resin tears, one full of dark red myrrh resin, a beam of golden starlight falling on them",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "E olhe com quem esse Rei se importa. Porque ele livrará ao necessitado quando clamar, como também ao aflito e ao que não tem quem o ajude. Compadecer-se-á do pobre e do aflito, e salvará as almas dos necessitados.",
+      "prompt_imagem": "one empty rough clay bowl lying on dry cracked earth beside a worn wooden staff, a strong ray of warm golden light breaking through dark clouds and falling on it",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "O seu nome permanecerá eternamente; o seu nome se irá propagando de pais a filhos enquanto o sol durar, e os homens serão abençoados nele; todas as nações lhe chamarão bem-aventurado.",
+      "prompt_imagem": "a huge golden sun rising over endless layers of bare Judean hills, seen from a high rocky summit, long rays of light filling the valleys and morning haze",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Talvez neste Natal você não tenha ouro para levar. Leve o seu clamor: é o necessitado que ele ouve. Escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia, como este, que já falava de ouro para um Rei.",
+      "prompt_imagem": "one rough wooden cross standing on a bare rocky hill at dawn, brilliant golden light behind it, one last bright star in the deep blue sky above",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "fundo_video": "imagens"
+}
