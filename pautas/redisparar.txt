@@ -3,3 +3,4 @@ redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetad
 2º VETO em 48 h (#547 e #549): NÃO redisparar antes de 22/12. Depois disso, só com cota e SOZINHO: roteiros_animados/doc_antes_de_nos_15_pterossauros.json (20/12 01h50 UTC: roteiro corrigido, com prompt_reserva nas cenas de fóssil; a isca sai junto. Se as imagens verticais da isca #550 ainda existirem, elas estavam boas)
 21/12 06h43 (Revisor): Bicharracosaurus e Haolong disparados (as 2 produções do Antes de Nós de hoje; limite do canal atingido).
 NOVO, 1ª produção (21/12 10h40; limite de 2/dia do canal já usado): a partir de 22/12, DEPOIS do doc 15 (regra 33): roteiros_animados/short_antes_de_nos_lewisuchus_quase.json
+NOVO, 1ª produção (21/12 16h50; limite de 2/dia do canal já usado): a partir de 22/12, DEPOIS do doc 15 e do Lewisuchus, só com cota e SOZINHO (regra 33): roteiros_animados/doc_antes_de_nos_16_sauropodes.json

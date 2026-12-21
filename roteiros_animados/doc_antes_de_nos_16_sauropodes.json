@@ -1,0 +1,680 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Gigantes de Pescoço Longo",
+ "titulo_youtube": "O Maior Dinossauro do Mundo Vivia na Água? O Erro de 100 Anos | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O MAIOR",
+  "*VIVIA NA ÁGUA?"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single gigantic sauropod dinosaur with ONE small head, very long neck, standing in a misty green lake with water up to its belly, placed entirely at the far right side of the frame, head pointing to the right, the whole left half empty dark misty sky and calm water, golden morning light on the scaly skin, giant ferns far away, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Cretaceous world about 100 million years ago, pristine uninhabited land of conifers and ferns, natural light, no text, no watermark",
+ "epoca_curta": "Cretaceous",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Ele nascia de um ovo do tamanho de um melão e podia chegar a 37 metros e 57 toneladas. Por mais de cem anos, cientistas acharam que um corpo assim só podia viver dentro da água. Neste documentário: o osso que um trabalhador rural viu na Patagônia em 2010 (Patagotitan), o rival Argentinossauro, o osso gigante que sumiu de um museu, a conta que tirou os saurópodes do pântano, o pescoço de 15 metros quase todo cheio de ar, o Macrocollum do Rio Grande do Sul, a infecção de Dolly, o campo de milhares de ovos na Argentina, o Nagatitan da Tailândia (2026), o pequeno Ibirania de São Paulo e, no fim, o que apareceu na barriga de Judy (Current Biology, 2025).\n\nTamanhos e pesos são estimativas e mudam com novos fósseis. As cenas com animais vivos são reconstituições.\n\nSe um gigante desses passasse na sua frente, você ficaria olhando ou correria? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#patagotitan",
+  "#argentinossauro",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Museu de História Natural de Londres — Patagotitan: 2010, estância La Flecha, seis animais, três enchentes, 37,5 m, 57 t (faixa 42,5–71,4 t), fêmur 2,38 m, 101 Ma: https://nhm.ac.uk/discover/dino-directory/patagotitan.html",
+  "Discover Wildlife — Aurelio Hernández, três escavações: https://www.discoverwildlife.com/dinosaurs/patagotitan-mayorum-facts ; NPR (09/08/2017) — nome e mais de 70 toneladas (curtas): https://www.npr.org/sections/thetwo-way/2017/08/09/542396807/this-could-be-the-biggest-dinosaur-ever-found-and-its-finally-got-a-name ; National Geographic (2014) — mais de 150 ossos e incerteza do 'maior': https://www.nationalgeographic.com/science/article/biggest-dinosaur-ever-maybe-maybe-not",
+  "ZME Science — Argentinossauro: Guillermo Heredia, 1987, 'madeira petrificada', 30–35 m, 65–80 t, até 7 km/h em modelo: https://zmescience.com/feature-post/natural-sciences/geology-and-paleontology/dinosaurs/argentinosaurus",
+  "Wikipedia, Maraapunisaurus — vértebra de 1877–78, 1,5 m preservado, até 2,7 m estimado, peça perdida (hipótese de Carpenter 2006); outros autores acham a medida exagerada: https://en.wikipedia.org/wiki/Maraapunisaurus",
+  "Taylor, história do estudo dos saurópodes — Owen 1841, Cetiosaurus 'réptil marinho', Kermack 1951, trilhas (Bird 1944), Coombs 1975: https://arxiv.org/pdf/1302.5142",
+  "CNRS (14/11/2017) — trilha de Plagne: 110 passos, 155 m, pegadas de 94–103 cm, 4 km/h, 150 Ma: https://www.eurekalert.org/news-releases/671092",
+  "Museu de História Natural de Londres (2023) — Mamenchisaurus sinocanadorum: 15,1 m de pescoço, 69–77% de ar, costelas de 4 m: https://www.nhm.ac.uk/press-office/press-releases/new-fossil-analysis-reveals-dinosaur-with-the-longest-neck-of-an.html",
+  "Agência FAPESP (19/04/2023) — Macrocollum, Agudo (RS), 225 Ma, sacos aéreos: https://agencia.fapesp.br/fossil-brasileiro-e-evidencia-mais-antiga-de-traco-evolutivo-que-favoreceu-o-gigantismo-de-dinossauros/41176",
+  "Ohio University (10/02/2022) — 'Dolly', infecção respiratória provável, Scientific Reports: https://www.eurekalert.org/news-releases/942650",
+  "Universidade de Queensland (10/08/2022) — almofada no calcanhar, Jannel e colegas, Science Advances: https://www.eurekalert.org/news-releases/961470",
+  "Auca Mahuevo — ScienceDaily (18/11/1998): https://www.sciencedaily.com/releases/1998/11/981118081844.htm ; Discover: https://www.discovermagazine.com/planet-earth/secrets-of-ancient-dinosaur-eggs",
+  "Filhote de Rapetosaurus (Science, 2016) — ~3,4 kg ao nascer, ~40 kg em semanas, fome na seca: https://www.livescience.com/54496-baby-dinosaur-died-of-starvation.html",
+  "Sander et al. 2011, Biological Reviews — ovos até 25 cm, 500–2.000 kg/ano, adulto em menos de 40 anos, sacos aéreos e calor: https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712",
+  "Sander 2013, PLoS ONE — sem mastigação, limite de ~18 t para mamíferos, 80% de economia, troca de dentes em ~35 dias, 200 a 400 ovos/ano, sem moela: https://pmc.ncbi.nlm.nih.gov/articles/PMC3812984",
+  "UCL/ScienceDaily (15/05/2026) — Nagatitan, 27 m, 27 t: https://www.sciencedaily.com/releases/2026/05/260515002121.htm",
+  "Sci.News (16/09/2022) — Ibirania parva, 5,7 m: https://www.sci.news/paleontology/ibirania-parva-11205.html",
+  "Cell Press (09/06/2025) — conteúdo da barriga de 'Judy', Diamantinasaurus, Poropat e colegas, Current Biology: https://www.eurekalert.org/news-releases/1085696 ; Smithsonian: https://www.smithsonianmag.com/smart-news/first-fossil-evidence-that-sauropods-were-herbivores-supports-a-widespread-assumption-about-the-long-necked-dinosaurs-180986767/"
+ ],
+ "short_isca": {
+  "texto_topo": "NASCIA DE UM OVO",
+  "titulo": "O maior dinossauro do mundo saía de um ovo do tamanho de um melão",
+  "hashtags": [
+   "dinossauros",
+   "patagotitan",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 63,
+  "o_que": "Os saurópodes não mastigavam: cabeça leve, pescoço longo e nenhum limite de tempo para comer (Sander 2013), com a prova na barriga de Judy (Current Biology, 2025)"
+ },
+ "cenas": [
+  {
+   "trecho": "O maior animal que já andou na Terra nascia minúsculo. Ele saía de um ovo do tamanho de um melão. E, quando crescia, podia chegar a trinta e sete metros de comprimento e cinquenta e sete toneladas.",
+   "prompt_imagem": "one tiny baby sauropod dinosaur with ONE head breaking out of one round cream-colored egg in a sandy nest, long thin neck, big dark eyes, in the background out of focus the enormous pillar-like leg of an adult, warm sunrise light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É o peso de quase dez elefantes africanos num corpo só. Por mais de cem anos, muita gente da ciência olhou para um bicho assim e disse: isso não consegue viver em terra firme.",
+   "prompt_imagem": "one single gigantic sauropod dinosaur with ONE small head, very long neck, four thick pillar-like legs, long tail held off the ground, grey-brown scaly skin, towering over tall conifer trees, seen from low near the ground, walking toward the viewer across an empty dry fern plain, golden light, dust",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então colocaram os gigantes dentro da água, boiando em pântanos, com a cabeça de fora. Estava errado. O segredo do tamanho deles era uma coisa que eles nunca faziam. E a prova ficou guardada dentro da barriga de um deles.",
+   "prompt_imagem": "one gigantic sauropod dinosaur sunk in a deep green swamp up to the base of its neck, only the very long neck and ONE small head above the calm water, mist, giant ferns",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A história do maior de todos começa com um trabalhador rural. Em dois mil e dez, Aurelio Hernández trabalhava na estância La Flecha, na Patagônia argentina, quando viu a ponta de um osso saindo do chão seco.",
+   "prompt_imagem": "one Argentine ranch worker with a beret and a poncho seen from behind, standing in an empty dry desert steppe, looking down at the tip of one large brown fossil bone sticking out of the ground",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, natural daylight, untouched dry Patagonian desert, realistic"
+  },
+  {
+   "trecho": "Quando os paleontólogos cavaram, apareceu um fêmur, o osso da coxa. Ele tinha dois metros e trinta e oito centímetros. Uma pessoa alta, em pé ao lado dele, ficava menor do que o osso.",
+   "prompt_imagem": "documentary reconstruction, Patagotitan femur, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Patagotitan femur",
+   "prompt_reserva": "one very long thick straight brown fossil thigh bone lying in orange rock, only the upper half visible, one paleontologist lying on the ground beside it for scale, seen from above",
+   "epoca_reserva": "today, natural daylight, untouched dry Patagonian desert, realistic"
+  },
+  {
+   "trecho": "E não era um animal só. Em três escavações, saíram da rocha mais de cento e cinquenta ossos, de pelo menos seis gigantes. Eles não morreram juntos.",
+   "prompt_imagem": "aerial view of one fossil dig site in an empty orange desert, several long brown fossil bones half buried in the rock, white plaster jackets, tiny workers with brushes",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, natural daylight, untouched dry Patagonian desert, realistic"
+  },
+  {
+   "trecho": "A rocha mostra três enchentes diferentes. Em épocas diferentes, aqueles animais voltaram ao mesmo lugar, e o lugar guardou os corpos. Em dois mil e dezessete, o bicho ganhou nome: Patagotitan mayorum.",
+   "prompt_imagem": "three gigantic sauropod dinosaurs, each with ONE small head, very long neck, four thick pillar-like legs, long tail held off the ground, grey-brown scaly skin, walking in single file through shallow brown flood water on a flat plain, heavy rain, dark clouds, seen from the side",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Titã da Patagônia. O segundo nome é uma homenagem à família Mayo, dona da fazenda. Ele viveu há cerca de cento e um milhões de anos.",
+   "prompt_imagem": "documentary reconstruction, Patagotitan skeleton, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Patagotitan skeleton",
+   "prompt_reserva": "side view of one single gigantic sauropod dinosaur with ONE small head, very long neck, four thick pillar-like legs, long tail held off the ground, grey-brown scaly skin, standing alone in an empty fern plain, whole animal inside the frame from head to tail"
+  },
+  {
+   "trecho": "E pertencia a um grupo que você conhece desde criança: os saurópodes, os dinossauros de pescoço comprido. Se você gosta de saber como esses animais eram de verdade, inscreva-se no Antes de Nós. Agora, uma pergunta simples, com uma resposta complicada.",
+   "prompt_imagem": "close-up of ONLY the head and upper neck of one sauropod dinosaur turning toward the viewer, small head with soft scaly lips and calm dark eyes, blurred green conifers behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Patagotitan foi o maior dinossauro do mundo? Talvez. Ele tem um rival, encontrado no mesmo país. Em mil novecentos e oitenta e sete, o fazendeiro Guillermo Heredia achou uma peça enorme em sua terra, perto da cidade de Plaza Huincul.",
+   "prompt_imagem": "one Argentine farmer in 1987 clothes kneeling beside one long brown fossil bone that looks like a petrified log, half buried in reddish earth, empty dry steppe around",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "Patagonia, Argentina, 1987, natural daylight, realistic"
+  },
+  {
+   "trecho": "Ele pensou que fosse um tronco de árvore petrificado. Era um osso da perna de um dinossauro. Em mil novecentos e noventa e três, ele recebeu o nome de Argentinossauro.",
+   "prompt_imagem": "documentary reconstruction, Patagonia desert landscape, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Patagonia desert landscape"
+  },
+  {
+   "trecho": "As contas para ele vão de trinta a trinta e cinco metros, e de sessenta e cinco a oitenta toneladas. Só que existe um problema: temos poucos ossos dele.",
+   "prompt_imagem": "documentary reconstruction, Argentinosaurus skeleton, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Argentinosaurus skeleton",
+   "prompt_reserva": "one single gigantic sauropod dinosaur with ONE small head, very long neck, four thick pillar-like legs, long tail held off the ground, grey-brown scaly skin, crossing an empty dry river plain at sunset, seen from far away, long shadow on the ground"
+  },
+  {
+   "trecho": "Algumas vértebras, uma parte da bacia, ossos da perna. É como tentar descobrir o tamanho de um navio olhando para três peças do casco. Por isso, os números mudam tanto.",
+   "prompt_imagem": "documentary reconstruction, Argentinosaurus vertebra, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Argentinosaurus vertebra",
+   "prompt_reserva": "one huge spool-shaped brown fossil vertebra resting on sand bags on a workshop table",
+   "epoca_reserva": "today, quiet museum storage room, soft light, dark background"
+  },
+  {
+   "trecho": "O próprio Patagotitan foi anunciado com cerca de setenta toneladas. Depois, a conta baixou para cinquenta e sete. Hoje, as estimativas vão de quarenta e duas a setenta e uma.",
+   "prompt_imagem": "two gigantic sauropod dinosaurs of different sizes standing side by side in profile on an empty plain, each with ONE small head, very long neck and four thick pillar-like legs, clear sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E existe um caso ainda mais estranho. Em mil oitocentos e setenta e sete, no Colorado, um coletor de fósseis encontrou um pedaço de vértebra de um metro e meio de altura.",
+   "prompt_imagem": "documentary reconstruction, Colorado red rocks canyon, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Colorado red rocks canyon"
+  },
+  {
+   "trecho": "O paleontólogo Edward Cope calculou que, inteiro, aquele único osso das costas passaria de dois metros e meio. Mais alto do que uma porta. Ele fez um desenho, publicou, guardou a peça.",
+   "prompt_imagem": "documentary reconstruction, Amphicoelias fragillimus vertebra, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Amphicoelias fragillimus vertebra",
+   "prompt_reserva": "close-up of an old ink drawing on yellowed paper of one tall thin-walled fossil vertebra seen from behind, a quill pen beside it",
+   "epoca_reserva": "United States in 1878, study of a naturalist, wood, paper and ink"
+  },
+  {
+   "trecho": "E o osso sumiu. Quando a coleção foi para o museu de Nova York, ele não estava lá. Nunca mais foi visto. Uma das hipóteses é que a rocha era tão frágil que ele se desfez em pó. O possível maior dinossauro da história hoje é só um desenho.",
+   "prompt_imagem": "one empty open wooden drawer lined with old straw and a little grey stone dust, handwritten blank paper tag, dim light",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "United States around 1900, dark storage room of an old museum, wood and dust"
+  },
+  {
+   "trecho": "Mas, antes de discutir qual era o maior, a ciência precisou resolver outra coisa. Como um corpo desses ficava em pé? Em mil oitocentos e quarenta e um, o inglês Richard Owen estudou alguns ossos enormes.",
+   "prompt_imagem": "one Victorian naturalist in a dark coat leaning over several huge brown fossil vertebrae on a wooden workbench, window light",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "England in 1841, study of a naturalist, wood, paper and stone"
+  },
+  {
+   "trecho": "As vértebras lembravam as de uma baleia. Ele deu ao animal o nome de Cetiossauro, o lagarto baleia. Um ano depois, foi o próprio Owen quem criou a palavra dinossauro.",
+   "prompt_imagem": "documentary reconstruction, Richard Owen naturalist, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Richard Owen naturalist",
+   "prompt_reserva": "one large round brown fossil vertebra on a wooden workbench beside an open antique book, window light",
+   "epoca_reserva": "England in 1842, study of a naturalist, wood, paper and stone"
+  },
+  {
+   "trecho": "E deixou o lagarto baleia de fora da lista. Para ele, aquilo era um réptil do mar. A ideia de que aqueles animais precisavam da água durou mais de um século.",
+   "prompt_imagem": "close-up of an old engraving on yellowed paper of one huge long-tailed reptile swimming in the sea like a whale, open antique book",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "England around 1842, study of a naturalist, wood, paper and ink"
+  },
+  {
+   "trecho": "Nos livros, eles apareciam afundados em lagos, com o pescoço servindo de tubo de respirar. Parecia lógico. A água seguraria o peso. O pescoço levaria o nariz até a superfície.",
+   "prompt_imagem": "documentary reconstruction, Charles Knight Brontosaurus 1897, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Charles Knight Brontosaurus 1897",
+   "prompt_reserva": "one gigantic sauropod dinosaur standing in a misty lake with water up to its shoulders, very long neck with ONE small head raised, water plants hanging from its mouth"
+  },
+  {
+   "trecho": "Só que ninguém tinha feito a conta direito. Em mil novecentos e cinquenta e um, um pesquisador chamado Kermack fez. E o resultado foi terrível para o tubo de respirar.",
+   "prompt_imagem": "documentary reconstruction, underwater sun rays, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater sun rays"
+  },
+  {
+   "trecho": "A água pesa. A poucos metros de profundidade, ela já aperta o peito com tanta força que os pulmões não conseguem se encher. Um gigante de pé no fundo do lago não respiraria.",
+   "prompt_imagem": "underwater view of the massive body and four pillar-like legs of one gigantic sauropod dinosaur standing on the bottom of a deep green lake, its very long neck rising toward the bright surface, bubbles, dark water",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele sufocaria. Outra prova estava no chão. No Texas, e depois em muitos outros lugares, apareceram trilhas de pegadas de saurópodes em terra firme. E as pegadas mostram as patas embaixo do corpo, como as de um elefante.",
+   "prompt_imagem": "documentary reconstruction, Paluxy River dinosaur tracks, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Paluxy River dinosaur tracks",
+   "prompt_reserva": "one line of very large round shallow footprints pressed in flat grey limestone rock, seen from above, low side light",
+   "epoca_reserva": "today, dry riverbed of flat limestone in Texas, natural daylight"
+  },
+  {
+   "trecho": "Nada de barriga se arrastando na lama. Uma dessas trilhas fica na França, em Plagne. São cento e dez passos seguidos, ao longo de cento e cinquenta e cinco metros.",
+   "prompt_imagem": "documentary reconstruction, sauropod trackway, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "sauropod trackway",
+   "prompt_reserva": "ground-level view of one long line of very large round footprints crossing a flat pale limestone surface toward the horizon",
+   "epoca_reserva": "today, flat limestone quarry in France, natural daylight"
+  },
+  {
+   "trecho": "Um único animal, atravessando uma planície há cento e cinquenta milhões de anos. Cada pata marcou cerca de um metro na lama. Pelos cálculos, ele andava a quatro quilômetros por hora.",
+   "prompt_imagem": "seen from high above, one single gigantic sauropod dinosaur with ONE small head walking alone across a wide wet mud flat, leaving a long straight line of round footprints behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É a velocidade de uma pessoa passeando. E o Argentinossauro? Num modelo de computador, no máximo, ele chegaria a uns sete quilômetros por hora. Você escaparia dele andando depressa. Eles andavam na terra. Então a pergunta voltou, mais forte. Como?",
+   "prompt_imagem": "low view of ONLY the four thick pillar-like legs and the belly of one gigantic sauropod dinosaur walking on dry cracked ground, dust rising around the feet, side view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A primeira parte da resposta está no lugar mais inesperado. Dentro dos ossos. Quando se corta uma vértebra de saurópode, ela não é maciça. É cheia de câmaras, como um queijo suíço.",
+   "prompt_imagem": "documentary reconstruction, sauropod vertebra pneumatic, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "sauropod vertebra pneumatic",
+   "prompt_reserva": "extreme close-up of one broken brown fossil vertebra with many small hollow chambers inside like a honeycomb",
+   "epoca_reserva": "today, quiet museum storage room, soft light, dark background"
+  },
+  {
+   "trecho": "E, com o animal vivo, essas câmaras tinham ar. O recorde de pescoço é de um animal da China, o Mamenquissauro. Quinze metros de pescoço. Mais de seis vezes o pescoço de uma girafa.",
+   "prompt_imagem": "documentary reconstruction, Mamenchisaurus skeleton, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Mamenchisaurus skeleton",
+   "prompt_reserva": "one Mamenchisaurus sauropod dinosaur with ONE small head and an extremely long straight neck longer than its body, four thick pillar-like legs, standing in a Jurassic conifer forest, side view, whole animal in the frame"
+  },
+  {
+   "trecho": "Os pesquisadores passaram as vértebras dele pelo tomógrafo. Estimaram que de sessenta e nove a setenta e sete por cento do volume era ar. O maior pescoço conhecido era, quase todo, vazio.",
+   "prompt_imagem": "documentary reconstruction, giraffe walking savanna, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "giraffe walking savanna"
+  },
+  {
+   "trecho": "E costelas finas, de até quatro metros, corriam por baixo das vértebras e deixavam o pescoço firme. Esse ar vinha dos pulmões. Como nas aves de hoje, o pulmão se ligava a bolsas de ar que se espalhavam pelo corpo e entravam nos ossos.",
+   "prompt_imagem": "documentary reconstruction, flock of geese flying, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "flock of geese flying"
+  },
+  {
+   "trecho": "Isso deixava o animal mais leve. Fazia a respiração render mais. E ajudava a jogar calor para fora, porque um corpo de dezenas de toneladas corre o risco de cozinhar por dentro.",
+   "prompt_imagem": "documentary reconstruction, misty forest morning, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "misty forest morning"
+  },
+  {
+   "trecho": "E um dos registros mais antigos desse truque está no Brasil. Em Agudo, no Rio Grande do Sul, viveu há duzentos e vinte e cinco milhões de anos o Macrocollum.",
+   "prompt_imagem": "documentary reconstruction, green hills Rio Grande do Sul, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "green hills Rio Grande do Sul"
+  },
+  {
+   "trecho": "Ele tinha só uns três metros e andava em duas pernas. Mas, na tomografia, pesquisadores brasileiros acharam sinais das bolsas de ar nas vértebras do pescoço e das costas. O truque que faria os gigantes apareceu muito antes dos gigantes.",
+   "prompt_imagem": "one small slender early dinosaur, Macrocollum, with ONE small head, long thin neck, standing on two hind legs only, body held horizontal, long tail straight back, two small forearms tucked, about three meters long, in a Triassic fern forest, side view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Esse sistema tinha um preço. E sabemos disso por causa de uma jovem chamada Dolly. Dolly foi um saurópode que viveu há cento e cinquenta milhões de anos, onde hoje fica o estado de Montana, nos Estados Unidos.",
+   "prompt_imagem": "one young sauropod dinosaur with ONE small head, long neck and four pillar-like legs, walking slowly through a Jurassic plain of low ferns, soft cloudy light, seen from the front",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ela não chegou à idade adulta. Em três vértebras do pescoço, os cientistas viram uma coisa errada. Caroços de osso, parecidos com brócolis, bem no ponto em que as bolsas de ar entravam no osso.",
+   "prompt_imagem": "extreme close-up of one brown fossil vertebra with a small rough lump of bone shaped like a tiny broccoli on its side, dark background",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, quiet museum storage room, soft light, dark background"
+  },
+  {
+   "trecho": "A explicação mais provável é uma infecção. Ela teria começado no sistema de respiração e chegado até o osso. Aves de hoje têm uma doença parecida, causada por um fungo.",
+   "prompt_imagem": "documentary reconstruction, pigeon close up, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "pigeon close up"
+  },
+  {
+   "trecho": "Se foi isso mesmo, Dolly teve febre, tosse, cansaço e dificuldade para respirar. Agora imagine uma tosse com um pescoço daqueles. É possível que a doença tenha matado o animal.",
+   "prompt_imagem": "one sick young sauropod dinosaur lying down on the forest floor among ferns, long neck stretched low on the ground, ONE small head with half closed eyes, rain, grey light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Segundo os autores, pode ser a primeira infecção desse tipo encontrada num dinossauro que não era ave.",
+   "prompt_imagem": "documentary reconstruction, foggy plain dusk, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "foggy plain dusk"
+  },
+  {
+   "trecho": "A segunda parte da resposta está nos pés. Se você colocar dezenas de toneladas em cima de ossos dos dedos, eles podem quebrar. O pé de um saurópode, só com os ossos, sofreria demais.",
+   "prompt_imagem": "extreme close-up of ONLY one huge round scaly hind foot of a sauropod dinosaur pressing into dry earth, three thick blunt claws, cracks in the ground, side view at ground level",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e vinte e dois, uma equipe da Austrália testou isso no computador. Eles montaram os pés de trás em três dimensões e aplicaram o peso do animal.",
+   "prompt_imagem": "one digital 3D model of a dinosaur foot, bones in white and one soft translucent blue pad under the heel, floating on a plain black background",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "computer simulation on black background, scientific visualization"
+  },
+  {
+   "trecho": "E a peça que faltava apareceu: uma almofada macia debaixo do calcanhar. Ela espalhava o peso e aliviava a pressão nos ossos. É o que os elefantes têm hoje.",
+   "prompt_imagem": "documentary reconstruction, elephant feet walking, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "elephant feet walking"
+  },
+  {
+   "trecho": "Por fora, o pé parece uma coluna. Por dentro, o animal está quase na ponta dos dedos, apoiado num calço de gordura e tecido. Os maiores animais da Terra andavam de salto, com amortecedor.",
+   "prompt_imagem": "documentary reconstruction, elephant walking slowly, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "elephant walking slowly"
+  },
+  {
+   "trecho": "Só que osso leve e pé macio ainda não explicam o tamanho. Para isso, é preciso voltar ao ovo.",
+   "prompt_imagem": "one round cream-colored dinosaur egg lying alone in a shallow nest of sand and dry leaves, soft morning light, close-up",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil novecentos e noventa e sete, uma equipe foi à Patagônia procurar fósseis de aves. Encontrou outra coisa. O chão estava coberto de cascas quebradas.",
+   "prompt_imagem": "documentary reconstruction, dry badlands desert, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dry badlands desert"
+  },
+  {
+   "trecho": "Eram milhares de ovos. Tantos que quase não dava para andar sem pisar em algum pedaço. O lugar ganhou o apelido de Auca Mahuevo, uma brincadeira com a palavra ovo.",
+   "prompt_imagem": "documentary reconstruction, Auca Mahuevo egg, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Auca Mahuevo egg",
+   "prompt_reserva": "ground covered with thousands of small curved dark grey pieces of fossil eggshell on dry reddish earth, close-up from above",
+   "epoca_reserva": "today, natural daylight, untouched dry Patagonian desert, realistic"
+  },
+  {
+   "trecho": "Há cerca de oitenta milhões de anos, fêmeas de titanossauro voltavam ali para fazer seus ninhos. E, dentro de alguns ovos, havia o que ninguém tinha visto antes.",
+   "prompt_imagem": "seen from above, wide sandy river plain with many shallow round nests full of cream-colored eggs, two adult sauropod dinosaurs with long necks walking carefully between the nests",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Embriões de saurópode, com dentes finos como a ponta de um lápis e a pele ainda marcada na pedra. Era uma pele de escamas, parecida com a de um lagarto.",
+   "prompt_imagem": "cutaway view of one round dinosaur egg with a tiny curled baby sauropod inside, long thin neck folded, small scales on the skin, warm light shining through the shell",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os bebês teriam uns trinta e poucos centímetros. Pense no contraste. Os ovos conhecidos desses gigantes não passavam de vinte e cinco centímetros. Um ovo muito maior precisaria de uma casca tão grossa que o filhote teria dificuldade para respirar e para sair.",
+   "prompt_imagem": "documentary reconstruction, titanosaur egg fossil, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "titanosaur egg fossil",
+   "prompt_reserva": "close-up of six round cream-colored dinosaur eggs with a rough bumpy shell half buried in sand"
+  },
+  {
+   "trecho": "Por isso, quase todo gigante começava do tamanho de um gato. E começava sozinho. Em Madagascar, um filhote de Rapetossauro foi achado com os ossos quase completos.",
+   "prompt_imagem": "one baby sauropod dinosaur the size of a cat with ONE head, long thin neck, four short sturdy legs, standing alone on fallen leaves under huge fern fronds",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele nasceu com uns três quilos e meio. Poucas semanas depois, já tinha quarenta. Os ossos mostram que ele andava e procurava comida desde cedo, sem depender dos pais.",
+   "prompt_imagem": "side view of one baby sauropod dinosaur with ONE head stretching its neck to bite a low green fern, dew drops, forest floor, macro view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E mostram também como ele morreu. De fome, durante uma seca. A maioria dos filhotes devia terminar assim, ou na boca de um predador. Mas as fêmeas grandes podiam botar centenas de ovos por ano.",
+   "prompt_imagem": "one thin baby sauropod dinosaur with ONE head walking alone across a cracked dry riverbed under a hot white sun, dead bushes",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Bastavam poucos sobreviventes. Um elefante faz o contrário. Tem um filhote por vez, depois de quase dois anos de gravidez. Se muitos morrem, a espécie demora demais para se recuperar.",
+   "prompt_imagem": "documentary reconstruction, baby elephant with mother, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "baby elephant with mother"
+  },
+  {
+   "trecho": "E quem sobrevivia crescia numa velocidade assustadora. No auge, um saurópode grande podia ganhar de quinhentos quilos a duas toneladas por ano. Ele chegava ao tamanho adulto em menos de quarenta anos. De um melão a um prédio deitado. Mas de onde vinha tanta comida?",
+   "prompt_imagem": "one half-grown sauropod dinosaur with ONE small head standing between the enormous pillar-like legs of an adult, green fern plain, afternoon light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Antes da resposta, uma pista. Esse tamanho não foi um acidente que aconteceu uma vez. Ele surgiu de novo e de novo, em ramos diferentes da família, por mais de oitenta milhões de anos.",
+   "prompt_imagem": "wide view of a Jurassic valley with five sauropod dinosaurs far away, each with ONE small head and a very long neck, conifer forest, river mist, golden light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Na África, na América do Norte, na China, na Argentina. Em maio de dois mil e vinte e seis, foi a vez da Tailândia. Cientistas apresentaram o Nagatitan, de vinte e sete metros e umas vinte e sete toneladas.",
+   "prompt_imagem": "documentary reconstruction, Thailand limestone mountains jungle, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Thailand limestone mountains jungle"
+  },
+  {
+   "trecho": "Os primeiros ossos estavam na beira de uma lagoa. Eles o chamaram de o último titã da Tailândia. As rochas mais novas daquela região vieram de um mar raso, e ali não se espera encontrar outro.",
+   "prompt_imagem": "documentary reconstruction, calm pond sunrise, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "calm pond sunrise"
+  },
+  {
+   "trecho": "Mas nem todo saurópode seguiu esse caminho. No interior de São Paulo, na região de São José do Rio Preto, viveu o Ibirania. Ele tinha menos de seis metros.",
+   "prompt_imagem": "one small stocky titanosaur dinosaur with ONE small head, short sturdy body as long as a van, medium long neck, four thick legs, small bony bumps on its back, walking on dry red earth among thorn bushes",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É um dos menores saurópodes já descritos. Os pesquisadores acham que as secas longas da região favoreceram os corpos pequenos. Só que ser gigante tinha uma vantagem enorme.",
+   "prompt_imagem": "documentary reconstruction, cracked dry earth drought, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "cracked dry earth drought"
+  },
+  {
+   "trecho": "Um adulto saudável, daquele tamanho, quase não tinha o que temer. Os maiores caçadores pesavam uma pequena parte do que ele pesava. Então o caminho estava aberto para quem conseguisse comer o suficiente.",
+   "prompt_imagem": "one large meat-eating theropod dinosaur, leaning far forward, tail straight back, looking up at one gigantic sauropod dinosaur whose pillar-like leg is taller than the hunter, dusty plain, side view",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O limite era a comida. E era na hora de comer que eles deixavam de fazer uma coisa que os grandes herbívoros de hoje fazem o dia inteiro.",
+   "prompt_imagem": "documentary reconstruction, conifer forest treetops, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "conifer forest treetops"
+  },
+  {
+   "trecho": "Olhe para a cabeça de um saurópode. Num corpo de mais de trinta metros, ela era minúscula. No Diplodoco, era pouco maior do que a de um cavalo.",
+   "prompt_imagem": "documentary reconstruction, Diplodocus skull, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Diplodocus skull",
+   "prompt_reserva": "extreme close-up of ONLY the head of one Diplodocus dinosaur in side view, small long low head, thin peg-shaped teeth at the front of the mouth, scaly skin, blurred ferns"
+  },
+  {
+   "trecho": "Durante muito tempo, isso pareceu um defeito. Como uma boca tão pequena alimentava um corpo tão grande? A resposta é o segredo que ficou guardado na barriga.",
+   "prompt_imagem": "looking up along the very long neck of one gigantic sauropod dinosaur to its ONE tiny head high among the treetops, seen from below its chest",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Eles não mastigavam. Um elefante passa a maior parte do dia comendo. E gasta muito desse tempo moendo folha com dentes enormes, numa cabeça enorme e pesada.",
+   "prompt_imagem": "front view close-up of ONLY the head of one gigantic sauropod dinosaur with its mouth open, swallowing a whole bunch of uncut green fern leaves, thin peg-shaped teeth only at the front, scaly skin, blurred conifers behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O paleontólogo Martin Sander, da Universidade de Bonn, fez uma conta. Quanto maior o mamífero, mais tempo ele precisa para mastigar. Com cerca de dezoito toneladas, ele teria que comer vinte e quatro horas por dia.",
+   "prompt_imagem": "documentary reconstruction, elephant eating leaves close up, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "elephant eating leaves close up"
+  },
+  {
+   "trecho": "Não existe hora vinte e cinco. Para quem mastiga, o tamanho acaba ali. E os maiores mamíferos terrestres que já existiram, parentes gigantes do rinoceronte, ficaram justamente por volta desse limite.",
+   "prompt_imagem": "documentary reconstruction, Paraceratherium, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Paraceratherium",
+   "prompt_reserva": "one gigantic hornless rhinoceros, Paraceratherium, with long legs and a thick neck, eating leaves from a tall tree, dry open woodland, side view"
+  },
+  {
+   "trecho": "O saurópode escapou dessa conta. Ele arrancava as folhas e engolia. Arrancava e engolia. Os dentes só cortavam. E gastavam tão rápido que, no Diplodoco, cada um era trocado mais ou menos a cada trinta e cinco dias.",
+   "prompt_imagem": "close-up of ONLY the mouth of one sauropod dinosaur pulling a conifer branch, thin pencil-shaped teeth at the front stripping green needles, leaves flying",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Sem mastigar, ele não precisava de dentes grandes nem de músculos pesados no rosto. A cabeça podia ser leve. E uma cabeça leve permite um pescoço comprido.",
+   "prompt_imagem": "one gigantic sauropod dinosaur in profile holding its very long neck straight forward like a crane arm above a fern plain, ONE tiny light head at the end, side view, evening light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Com um pescoço comprido, ele ficava parado e comia tudo em volta, como quem usa um braço de guindaste. Num modelo, um pescoço de nove metros economizava oitenta por cento da energia de se deslocar para comer.",
+   "prompt_imagem": "seen from high above, one sauropod dinosaur standing still while its very long neck sweeps in a wide curve over green ferns, ONE small head eating, a half circle of eaten plants around it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por muito tempo, se acreditou que eles engoliam pedras para moer a comida na barriga, como faz a galinha. Mas, nos esqueletos quase completos, essas pedras são raras demais.",
+   "prompt_imagem": "documentary reconstruction, river pebbles stones, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "river pebbles stones"
+  },
+  {
+   "trecho": "Não havia moinho nenhum. O trabalho era do tempo. As folhas ficavam ali por muito tempo, fermentando devagar, num tanque do tamanho do animal. Era uma teoria bonita.",
+   "prompt_imagem": "one enormous sauropod dinosaur resting on its belly in a warm fern clearing, huge round belly, neck raised, ONE small head with closed eyes, steam rising from the forest floor",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas faltava a prova. Em mais de um século de escavações, ninguém tinha encontrado a comida dentro de um saurópode. Até que, em dois mil e dezessete, na Austrália, voluntários e funcionários de um museu escavavam um jovem saurópode de onze metros, um Diamantinassauro apelidado de Judy.",
+   "prompt_imagem": "two museum volunteers with hats and brushes kneeling around a large brown fossil rib cage in flat dark soil, wide empty outback plain",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "Queensland outback, Australia, 2017, natural daylight, realistic"
+  },
+  {
+   "trecho": "Na altura da barriga havia uma camada estranha de rocha. Estava cheia de plantas. Era a última refeição dela, com pelo menos noventa e quatro milhões de anos.",
+   "prompt_imagem": "extreme close-up of one flat grey rock full of dark flattened fossil leaves and small twigs pressed together",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, quiet museum storage room, soft light, dark background"
+  },
+  {
+   "trecho": "O estudo saiu em junho de dois mil e vinte e cinco. Havia folhas de coníferas, frutos de samambaias com semente, que já não existem, e folhas de plantas com flores.",
+   "prompt_imagem": "documentary reconstruction, fossil conifer foliage, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "fossil conifer foliage",
+   "prompt_reserva": "macro view of green conifer needles, one small round seed pod and one broad leaf lying together on dark wet soil"
+  },
+  {
+   "trecho": "E os pedaços estavam cortados, mas não triturados. Judy tinha arrancado, engolido e deixado a barriga trabalhar. Os próprios autores avisam que é um animal só, e que ela podia estar doente ou com fome. Mas é a primeira vez que vimos o segredo por dentro.",
+   "prompt_imagem": "one young Diamantinasaurus sauropod dinosaur with ONE small head, sturdy body, four thick pillar-like legs, swallowing a mouthful of green leaves, more leaves hanging from its mouth, conifer woodland",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora junte as peças. Ossos cheios de ar. Pés com almofada. Centenas de ovos pequenos. E uma boca que não perdia tempo. Nenhuma dessas coisas, sozinha, faz um gigante.",
+   "prompt_imagem": "four sauropod dinosaurs of different ages walking together, each with ONE small head and a long neck, from one tiny baby to one gigantic adult, seen from the side, sunrise plain",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Juntas, elas abriram uma porta que nunca mais se abriu. Há sessenta e seis milhões de anos, o asteroide caiu. Os últimos saurópodes desapareceram com os outros grandes dinossauros.",
+   "prompt_imagem": "one huge asteroid burning with a long bright trail of fire across a dark blue sky above the silhouettes of two long-necked dinosaurs",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os mamíferos herdaram a Terra. Eles cresceram, viraram mamutes, preguiças gigantes, rinocerontes do tamanho de uma casa. Mas mastigavam. E pararam muito antes. A baleia-azul é mais pesada do que qualquer saurópode.",
+   "prompt_imagem": "documentary reconstruction, blue whale swimming, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "blue whale swimming"
+  },
+  {
+   "trecho": "Só que ela tem o mar para carregar o seu peso. Justamente a ajuda que, durante mais de um século, acharam que os pescoçudos também precisavam.",
+   "prompt_imagem": "documentary reconstruction, ocean underwater whale, Cretaceous, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean underwater whale"
+  },
+  {
+   "trecho": "Eles não precisavam. Carregaram tudo sozinhos, em terra firme, um passo de cada vez. E tudo começava num ovo que caberia nas suas duas mãos. Agora me conte.",
+   "prompt_imagem": "seen from behind, one single gigantic sauropod dinosaur with ONE small head and a very long neck walking away across an empty golden plain, long tail in the air, huge footprints in the ground",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Se você pudesse ver um desses gigantes passando, ficaria parado olhando ou sairia correndo? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
+   "prompt_imagem": "one single gigantic sauropod dinosaur with ONE small head, very long neck, four thick pillar-like legs, long tail held off the ground, grey-brown scaly skin, passing slowly in front of a huge setting sun, one tiny baby sauropod walking beside its foot, side view, orange sky",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O gigante que saía de um ovo"
+  },
+  {
+   "cena": 3,
+   "titulo": "Um osso no meio da Patagônia"
+  },
+  {
+   "cena": 9,
+   "titulo": "Quem foi o maior de todos?"
+  },
+  {
+   "cena": 17,
+   "titulo": "Os gigantes dentro da água"
+  },
+  {
+   "cena": 27,
+   "titulo": "Um corpo cheio de ar"
+  },
+  {
+   "cena": 34,
+   "titulo": "O dinossauro que ficou gripado"
+  },
+  {
+   "cena": 39,
+   "titulo": "Um sapato escondido"
+  },
+  {
+   "cena": 44,
+   "titulo": "Ovos do tamanho de um melão"
+  },
+  {
+   "cena": 54,
+   "titulo": "Gigantes em toda parte"
+  },
+  {
+   "cena": 61,
+   "titulo": "O que eles nunca faziam"
+  },
+  {
+   "cena": 75,
+   "titulo": "Por que ninguém mais ficou tão grande"
+  }
+ ]
+}

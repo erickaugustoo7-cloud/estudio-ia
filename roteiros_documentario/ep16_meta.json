@@ -1,0 +1,75 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "Os Gigantes de Pescoço Longo",
+ "titulo_youtube": "O Maior Dinossauro do Mundo Vivia na Água? O Erro de 100 Anos | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "O MAIOR",
+  "*VIVIA NA ÁGUA?"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single gigantic sauropod dinosaur with ONE small head, very long neck, standing in a misty green lake with water up to its belly, placed entirely at the far right side of the frame, head pointing to the right, the whole left half empty dark misty sky and calm water, golden morning light on the scaly skin, giant ferns far away, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "Cretaceous world about 100 million years ago, pristine uninhabited land of conifers and ferns, natural light, no text, no watermark",
+ "epoca_curta": "Cretaceous",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Ele nascia de um ovo do tamanho de um melão e podia chegar a 37 metros e 57 toneladas. Por mais de cem anos, cientistas acharam que um corpo assim só podia viver dentro da água. Neste documentário: o osso que um trabalhador rural viu na Patagônia em 2010 (Patagotitan), o rival Argentinossauro, o osso gigante que sumiu de um museu, a conta que tirou os saurópodes do pântano, o pescoço de 15 metros quase todo cheio de ar, o Macrocollum do Rio Grande do Sul, a infecção de Dolly, o campo de milhares de ovos na Argentina, o Nagatitan da Tailândia (2026), o pequeno Ibirania de São Paulo e, no fim, o que apareceu na barriga de Judy (Current Biology, 2025).\n\nTamanhos e pesos são estimativas e mudam com novos fósseis. As cenas com animais vivos são reconstituições.\n\nSe um gigante desses passasse na sua frente, você ficaria olhando ou correria? Escreva nos comentários.",
+ "hashtags": [
+  "#dinossauros",
+  "#patagotitan",
+  "#argentinossauro",
+  "#paleontologia",
+  "#documentário",
+  "#préhistória",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Museu de História Natural de Londres — Patagotitan: 2010, estância La Flecha, seis animais, três enchentes, 37,5 m, 57 t (faixa 42,5–71,4 t), fêmur 2,38 m, 101 Ma: https://nhm.ac.uk/discover/dino-directory/patagotitan.html",
+  "Discover Wildlife — Aurelio Hernández, três escavações: https://www.discoverwildlife.com/dinosaurs/patagotitan-mayorum-facts ; NPR (09/08/2017) — nome e mais de 70 toneladas (curtas): https://www.npr.org/sections/thetwo-way/2017/08/09/542396807/this-could-be-the-biggest-dinosaur-ever-found-and-its-finally-got-a-name ; National Geographic (2014) — mais de 150 ossos e incerteza do 'maior': https://www.nationalgeographic.com/science/article/biggest-dinosaur-ever-maybe-maybe-not",
+  "ZME Science — Argentinossauro: Guillermo Heredia, 1987, 'madeira petrificada', 30–35 m, 65–80 t, até 7 km/h em modelo: https://zmescience.com/feature-post/natural-sciences/geology-and-paleontology/dinosaurs/argentinosaurus",
+  "Wikipedia, Maraapunisaurus — vértebra de 1877–78, 1,5 m preservado, até 2,7 m estimado, peça perdida (hipótese de Carpenter 2006); outros autores acham a medida exagerada: https://en.wikipedia.org/wiki/Maraapunisaurus",
+  "Taylor, história do estudo dos saurópodes — Owen 1841, Cetiosaurus 'réptil marinho', Kermack 1951, trilhas (Bird 1944), Coombs 1975: https://arxiv.org/pdf/1302.5142",
+  "CNRS (14/11/2017) — trilha de Plagne: 110 passos, 155 m, pegadas de 94–103 cm, 4 km/h, 150 Ma: https://www.eurekalert.org/news-releases/671092",
+  "Museu de História Natural de Londres (2023) — Mamenchisaurus sinocanadorum: 15,1 m de pescoço, 69–77% de ar, costelas de 4 m: https://www.nhm.ac.uk/press-office/press-releases/new-fossil-analysis-reveals-dinosaur-with-the-longest-neck-of-an.html",
+  "Agência FAPESP (19/04/2023) — Macrocollum, Agudo (RS), 225 Ma, sacos aéreos: https://agencia.fapesp.br/fossil-brasileiro-e-evidencia-mais-antiga-de-traco-evolutivo-que-favoreceu-o-gigantismo-de-dinossauros/41176",
+  "Ohio University (10/02/2022) — 'Dolly', infecção respiratória provável, Scientific Reports: https://www.eurekalert.org/news-releases/942650",
+  "Universidade de Queensland (10/08/2022) — almofada no calcanhar, Jannel e colegas, Science Advances: https://www.eurekalert.org/news-releases/961470",
+  "Auca Mahuevo — ScienceDaily (18/11/1998): https://www.sciencedaily.com/releases/1998/11/981118081844.htm ; Discover: https://www.discovermagazine.com/planet-earth/secrets-of-ancient-dinosaur-eggs",
+  "Filhote de Rapetosaurus (Science, 2016) — ~3,4 kg ao nascer, ~40 kg em semanas, fome na seca: https://www.livescience.com/54496-baby-dinosaur-died-of-starvation.html",
+  "Sander et al. 2011, Biological Reviews — ovos até 25 cm, 500–2.000 kg/ano, adulto em menos de 40 anos, sacos aéreos e calor: https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712",
+  "Sander 2013, PLoS ONE — sem mastigação, limite de ~18 t para mamíferos, 80% de economia, troca de dentes em ~35 dias, 200 a 400 ovos/ano, sem moela: https://pmc.ncbi.nlm.nih.gov/articles/PMC3812984",
+  "UCL/ScienceDaily (15/05/2026) — Nagatitan, 27 m, 27 t: https://www.sciencedaily.com/releases/2026/05/260515002121.htm",
+  "Sci.News (16/09/2022) — Ibirania parva, 5,7 m: https://www.sci.news/paleontology/ibirania-parva-11205.html",
+  "Cell Press (09/06/2025) — conteúdo da barriga de 'Judy', Diamantinasaurus, Poropat e colegas, Current Biology: https://www.eurekalert.org/news-releases/1085696 ; Smithsonian: https://www.smithsonianmag.com/smart-news/first-fossil-evidence-that-sauropods-were-herbivores-supports-a-widespread-assumption-about-the-long-necked-dinosaurs-180986767/"
+ ],
+ "short_isca": {
+  "texto_topo": "NASCIA DE UM OVO",
+  "titulo": "O maior dinossauro do mundo saía de um ovo do tamanho de um melão",
+  "hashtags": [
+   "dinossauros",
+   "patagotitan",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ]
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 63,
+  "o_que": "Os saurópodes não mastigavam: cabeça leve, pescoço longo e nenhum limite de tempo para comer (Sander 2013), com a prova na barriga de Judy (Current Biology, 2025)"
+ }
+}
