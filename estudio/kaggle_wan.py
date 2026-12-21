@@ -663,7 +663,9 @@ def _pixabay_video(prompt: str, seg: float, destino: Path, usados: set, horizont
                      "bicycle", "airplane", "aircraft", "railway", "wind turbine", "windmill", "power line", "pylon",
                      # 2026-12-17 (Revisor, #526): surfista sem camisa com prancha no Short isca "não consegue dormir"
                      "surf", "surfer", "surfing", "surfboard", "swim", "swimmer", "bikini", "tourist", "hiker",
-                     "silhouette", "child", "family", "couple", "kite", "sport", "beach volleyball")
+                     "silhouette", "child", "family", "couple", "kite", "sport", "beach volleyball",
+                     # 2026-12-21 (Revisor, #557): rastro de navio na cena "profundezas" da oração
+                     "ship", "cruise", "ferry", "yacht", "vessel", "wake")
         natureza = ("nature", "landscape", "water", "sea", "ocean", "forest", "tree", "mountain", "lake", "river",
                     "waterfall", "sky", "cloud", "sunset", "sunrise", "beach", "wave", "field", "flower", "grass",
                     "star", "night", "moon", "desert", "meadow", "hill", "rain", "valley", "aurora", "fog", "mist")
