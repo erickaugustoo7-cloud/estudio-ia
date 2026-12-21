@@ -1,0 +1,17 @@
+name: Tráfego diário por fonte
+on:
+  workflow_dispatch:
+    inputs:
+      dias: {default: "28"}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && for t in YT_REFRESH_TOKEN YT_REFRESH_TOKEN_CURIOSO; do TOKEN_ENV=$t python ferramentas/trafego_diario.py; done
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CURIOSO: ${{ secrets.YT_REFRESH_TOKEN_CURIOSO }}
+          DIAS: ${{ inputs.dias }}
