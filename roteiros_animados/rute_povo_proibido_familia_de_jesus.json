@@ -1,0 +1,113 @@
+{
+ "titulo": "Rute era de um povo proibido. Entrou na família de Jesus",
+ "gancho_tela": "Rute era de um povo proibido",
+ "referencia": "Rute 1:16; Mateus 1:5",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the time of the judges of Israel, around 1100 BC, the rocky limestone hill country of Judah and the high dry plateau of Moab, barley fields, wild olive trees, rough fieldstone, wood, wool and clay only, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Rute era de um povo proibido. E entrou na família de Jesus.",
+   "prompt_imagem": "one single golden sheaf of barley standing alone in the middle of a vast harvested field at dusk, a brilliant shaft of golden light breaking through dark storm clouds and falling only on it, seen from high above, long shadows, dust glowing in the light",
+   "prompt_movimento": "the shaft of light grows brighter over the sheaf, storm clouds drift slowly, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A lei dizia: nenhum moabita poderá entrar na assembleia do Senhor.",
+   "prompt_imagem": "one old rolled parchment scroll lying alone on bare grey stone, no table, no furniture, no hands, one narrow beam of light falling across it, deep shadows all around, dust glowing in the beam",
+   "prompt_movimento": "the beam of light slides slowly over the scroll, dust floats, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Houve fome, e uma família de Belém fugiu para Moabe.",
+   "prompt_imagem": "a lonely dirt road winding east down barren rocky hills toward a high flat plateau far beyond a deep hazy valley, cracked dry empty fields in the foreground, harsh white sun, seen from high above",
+   "prompt_movimento": "hot dust blows along the road, heat haze shimmers over the valley, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os filhos casaram com moabitas, Orfa e Rute. Depois, os homens morreram.",
+   "prompt_imagem": "three small mounds of piled grey stones side by side on a bare windswept hillside of the high plateau at dusk, cold grey sky, dry grass bending in the wind",
+   "prompt_movimento": "the dry grass bends in the wind, grey clouds move slowly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A sogra, Noemi, voltou para Belém. Orfa se despediu. Rute ficou.",
+   "prompt_imagem": "a dusty road splitting into two paths on a barren plateau at sunset, seen from high above, one path fading into the dark east, the other path glowing golden toward distant western hills",
+   "prompt_movimento": "the golden light spreads slowly along the western path, dust drifts, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ela disse: o teu povo será o meu povo, o teu Deus, o meu Deus.",
+   "prompt_imagem": "a long dirt road climbing west into bare rocky limestone hills at sunrise, two lines of small footprints side by side in the soft dust of the road in the foreground, brilliant golden god rays over the hills",
+   "prompt_movimento": "golden sunrise light spreads over the footprints, dust floats in the rays, slow camera gliding forward along the road",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Chegaram a Belém na colheita da cevada. Rute: estrangeira, viúva e pobre.",
+   "prompt_imagem": "golden terraced barley fields on rocky slopes below a handful of one-story rough fieldstone huts with flat mud roofs on a hilltop, olive trees, warm morning light, seen from far above",
+   "prompt_movimento": "the barley ripples in the wind, morning haze drifts over the terraces, slow aerial camera gliding toward the hilltop",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ela recolheu as espigas que sobravam atrás dos ceifeiros, no campo de Boaz.",
+   "prompt_imagem": "loose stalks of barley lying scattered on golden stubble behind a long row of tied barley sheaves in a harvested field, low afternoon sun, a few tiny distant reapers at the far edge of the field",
+   "prompt_movimento": "warm wind stirs the loose stalks, long shadows stretch slowly, slow camera gliding low over the stubble",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Boaz mandou tirarem espigas dos feixes e deixarem cair para ela.",
+   "prompt_imagem": "extreme close-up of full golden ears of barley lying freshly dropped on the dusty ground beside a tied sheaf, grains glowing in a warm beam of sunlight, dust floating",
+   "prompt_movimento": "dust floats in the warm beam, the barley ears glow, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Boaz casou com Rute. O filho deles, Obede, foi avô do rei Davi.",
+   "prompt_imagem": "an empty small wooden cradle with a folded wool blanket inside a fieldstone house, golden sunlight pouring through an open doorway without a door, bundles of barley hanging on the stone wall",
+   "prompt_movimento": "golden light slowly grows warmer over the cradle, dust floats in the rays, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Séculos depois, Jesus nasceu em Belém. E Mateus escreveu: cuja mãe foi Rute.",
+   "prompt_imagem": "one rough stone feeding trough filled with golden barley straw inside a small limestone cave, soft blue starlight at the cave entrance and one warm golden ray falling on the straw, deep blue night sky with bright stars outside",
+   "prompt_movimento": "the golden ray grows warmer over the straw, stars shimmer outside, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A lei fechou a porta. Deus abriu para Rute e para você. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "an open stone doorway without a door in a rough fieldstone wall, brilliant golden sunrise light pouring through it, one golden sheaf of barley resting on the threshold, dust glowing in the rays",
+   "prompt_movimento": "golden light pours through the doorway and grows brighter, dust floats in the rays, slow camera gliding toward the opening",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, obrigado porque a tua porta se abriu para mim 🌾🙏\nRute 1:16 · Mateus 1:5\nComente Amém e envie para alguém que se sente de fora 🙏",
+ "hashtags": [
+  "#Rute",
+  "#Jesus",
+  "#Bíblia",
+  "#Belém",
+  "#Natal"
+ ],
+ "fontes": [
+  "Rute 1 NVI (bibleserver.com/NVIP.OL/Rute1): v.1 fome no tempo dos juízes, família de Belém de Judá vai para Moabe; v.3-5 Elimeleque morre, os filhos casam com as moabitas Orfa e Rute e morrem; v.14 'Orfa deu um beijo de despedida em sua sogra, mas Rute ficou com ela'; v.16 'O teu povo será o meu povo e o teu Deus será o meu Deus!'; v.22 'chegaram a Belém no início da colheita da cevada'",
+  "Deuteronômio 23:3 NVI (biblestudytools.com/nvip/deuteronomio/23-3.html): 'Nenhum amonita ou moabita ... poderá entrar na assembleia do SENHOR'",
+  "Rute 2 NVI (bibliaonline.com.br/nvi+niv/rt/2): v.2 'Rute, a moabita'; v.3 recolhe espigas atrás dos ceifeiros no campo de Boaz; v.16 'tirem para ela algumas espigas dos feixes' e deixem cair",
+  "Rute 4 NVI (bibleserver.com/NVIP.OL/Rute4): v.10 'a moabita Rute'; v.13 Boaz casou-se com Rute; v.17 Obede, pai de Jessé, pai de Davi",
+  "Mateus 1:5 NVI (biblestudytools.com/nvip/mateus/1-5.html): 'Boaz gerou Obede, cuja mãe foi Rute; Obede gerou Jessé'"
+ ]
+}
