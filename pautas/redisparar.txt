@@ -1,5 +1,5 @@
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 22/12 06h43 (Revisor): doc 15 pterossauros disparado SOZINHO (run 51025649244); terminou 11h13 e foi APROVADO (#564 e isca #565, revisado). Liberados, um de cada vez (regra 33): Lewisuchus, depois doc 16.
-NOVO, 1ª produção (21/12 10h40; limite de 2/dia do canal já usado): a partir de 22/12, DEPOIS do doc 15 (regra 33): roteiros_animados/short_antes_de_nos_lewisuchus_quase.json
-NOVO, 1ª produção (21/12 16h50; limite de 2/dia do canal já usado): a partir de 22/12, DEPOIS do doc 15 e do Lewisuchus, só com cota e SOZINHO (regra 33): roteiros_animados/doc_antes_de_nos_16_sauropodes.json
+22/12 10h20 (Antes de Nós): Lewisuchus disparado SOZINHO (CTA trocado para o doc 15, pterossauros). Limite de 2/dia do canal usado (doc 15 + Lewisuchus).
+NOVO, 1ª produção (21/12 16h50; limite de 2/dia do canal já usado): a partir de 23/12 (limite de 22/12 usado), só com cota e SOZINHO (regra 33): roteiros_animados/doc_antes_de_nos_16_sauropodes.json
