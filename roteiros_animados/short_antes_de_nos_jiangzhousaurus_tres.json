@@ -1,0 +1,115 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Três dinossauros carnívoros morreram lado a lado. Eram uma família?",
+  "gancho_tela": "3 DINOSSAUROS CARNÍVOROS MORRERAM JUNTOS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Middle Jurassic period, about 166 million years ago, southwestern China: warm wild land of ferns, cycads and tall conifers; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Três dinossauros carnívoros morreram juntos, lado a lado.",
+      "prompt_imagem": "side view, three large two-legged predatory dinosaurs walking in single file through an empty wild fern forest, one big adult in front, one almost as big behind it, one small young at the back, each with a big narrow deep head full of blade-like teeth, short strong arms with three claws, brown and grey pebbly scaly skin, body leaning far forward, head low, long stiff tail straight back like a seesaw, golden evening light, only ferns and tall conifers behind them",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Isso foi há cento e sessenta e seis milhões de anos, onde hoje fica a China.",
+      "prompt_imagem": "seen from high above, a vast empty wild valley of green ferns and tall dark conifers crossed by a winding stream, morning mist, three tiny two-legged dinosaurs walking in single file far below, long shadows",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os ossos estavam num espaço menor que um quarto pequeno.",
+      "prompt_imagem": "outdoors in a dig site cut into dark red sandy mudstone, seen from above, many large dark brown fossil leg bones and vertebrae lying flat and mixed together in a small patch of red rock, brushes and a measuring tape on the rock, bright daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E cada um tinha uma idade: um adulto, um quase adulto e um filhote.",
+      "prompt_imagem": "three-quarter front view, one large adult two-legged predatory dinosaur standing on two hind legs with one small young of the same kind beside its legs, big narrow deep head with blade-like teeth, short strong arms with three claws, brown and grey pebbly scaly skin, body leaning forward, long stiff tail straight back, in an empty wild fern forest, only ferns and conifers behind them, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Só o osso da coxa do adulto passava de sessenta centímetros.",
+      "prompt_imagem": "close-up of ONE single long dark brown fossil thigh bone lying alone on dark red rock, thick rounded ends, cracked surface, low side light, filling the frame",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ao lado deles, havia ossos de um gigante de pescoço longo.",
+      "prompt_imagem": "side view, one single huge long-necked plant-eating sauropod dinosaur on four thick pillar legs, very long neck held forward, small head, long tail, grey wrinkled skin, standing in an empty wild fern forest, only ferns and tall conifers behind it, hazy golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A espécie se chama Jiangzhousaurus, um caçador do grupo do alossauro.",
+      "prompt_imagem": "extreme close-up of ONLY the head and neck of one large predatory dinosaur in side view, big narrow deep head, mouth half open showing rows of blade-like serrated teeth, small rough bony bumps above the eye, brown and grey pebbly scales, warm side light, dark green blurred ferns behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os três esqueletos estavam desmontados do mesmo jeito. Sinal de que morreram na mesma época.",
+      "prompt_imagem": "outdoors, seen from directly above, a small patch of dark red mudstone with three separate groups of scattered dark brown fossil bones, long leg bones and vertebrae lying flat, bright daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Para os cientistas, é mais uma pista de que grandes carnívoros andavam em grupo.",
+      "prompt_imagem": "seen from the side, three large two-legged predatory dinosaurs running in single file along the edge of an empty wild conifer forest, adult, almost adult and small young, big narrow heads, brown and grey pebbly scaly skin, bodies held horizontal, tails straight back, dust behind their feet, low golden sun",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas ninguém sabe se caçavam juntos, ou se a água juntou os corpos.",
+      "prompt_imagem": "an empty wild muddy stream after a flood in a fern forest, brown water flowing over red mud, broken branches and fern fronds piled on the bank, grey stormy sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Três dinossauros carnívoros, lado a lado: família ou acaso?",
+      "prompt_imagem": "three-quarter front view, one large two-legged predatory dinosaur with big narrow deep head and blade-like teeth, brown and grey pebbly scaly skin, standing on two hind legs at the edge of a dark conifer forest at dusk, two more of the same kind, one smaller, standing just behind it, looking at the camera, orange rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O maior animal que já voou está no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of ONLY the face of one large predatory dinosaur at dusk, big narrow deep head, one large amber eye, rows of blade-like teeth along the jaw, brown and grey pebbly scales, dark ferns behind, orange rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Jiangzhousaurus huacaii viveu há cerca de 166 milhões de anos, no Jurássico Médio, em Yunyang (Chongqing, China), na Formação Shaximiao. Três esqueletos (um adulto, um subadulto e um juvenil, idades estimadas pelos cortes da fíbula) foram achados numa área de menos de 10 m², ao lado de ossos do saurópode Bashanosaurus. O fêmur do adulto mede 62,4 cm. Os três estavam igualmente desarticulados, o que indica que morreram mais ou menos na mesma época. Para os autores, o achado pode reforçar a ideia de que grandes terópodes viviam em grupo, mas ainda é preciso investigar se isso tem a ver com caça em conjunto ou outro comportamento; o agrupamento também pode ter vindo de morte simultânea ou de transporte pela água. Estudo de Dai e colegas, Communications Biology (15/12/2026). As imagens são reconstituições; a cor do animal é desconhecida.\n\nFamília ou acaso: o que você acha? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#jiangzhousaurus",
+    "#paleontologia",
+    "#jurassico",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News (21/12/2026) — 166 milhões de anos, Formação Shaximiao (Yunyang, Chongqing), adulto/subadulto/juvenil, menos de 10 m², ao lado do saurópode Bashanosaurus, mesma desarticulação = morreram na mesma época, 'potentially supports the gregariousness of large theropods', metriacantossaurídeo parente de Sinraptor e Yangchuanosaurus; Dai et al., Communications Biology, doi 10.1038/s42003-026-11373-8: https://www.sci.news/paleontology/jiangzhousaurus-huacaii-15283.html",
+    "OSN Media (18/12/2026) — fêmur do adulto 624 mm, nome do gênero vem de Jiangzhou (antigo nome de Chongqing), agrupamento também pode vir de morte simultânea ou transporte pela água: https://www.osnmedia.ru/world/communications-biology-v-knr-otkryli-novyj-vid-dinozavra/"
+  ]
+}
