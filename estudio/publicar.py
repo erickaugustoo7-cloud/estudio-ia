@@ -18,6 +18,35 @@ def gh(*args) -> str:
     return subprocess.run(["gh", *args], capture_output=True, text=True, check=True).stdout
 
 
+def longo_da_isca(dados: dict) -> tuple[str, str] | None:
+    """Short isca (pasta "isca_*"): acha a Issue do vídeo longo da mesma produção.
+
+    Devolve (número, situação) com situação "publicado", "vetado" ou "esperando"; None se não for isca ou não achar.
+    21/12 (melhoria contínua): os iscas das orações saíam de manhã e o longo só ~35 h depois (#542, #552, #558),
+    com o post dizendo "a oração completa está logo abaixo". REGRAS_FIXAS nº 32 agora vale no código.
+    """
+    pasta = str(dados.get("pasta", ""))
+    if not pasta.startswith("isca_"):
+        return None
+    alvo, run = pasta[len("isca_"):], str(dados.get("run_id", ""))
+    try:
+        lista = json.loads(gh("issue", "list", "--state", "all", "--label", "aprovacao", "--limit", "300",
+                              "--search", run, "--json", "number,state,labels,body"))
+    except Exception:  # noqa: BLE001
+        return None
+    for i in lista:
+        corpo = i.get("body") or ""
+        if f'"pasta": "{alvo}"' not in corpo or run not in corpo:
+            continue
+        nomes = {l["name"] for l in i["labels"]}
+        if "publicado" in nomes:
+            return str(i["number"]), "publicado"
+        if nomes & {"vetado", "rejeitado"} or i["state"] != "OPEN":
+            return str(i["number"]), "vetado"
+        return str(i["number"]), "esperando"
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--issue", required=True)
@@ -60,6 +89,22 @@ def main():
 
     trecho = info["body"].split(MARCA_INI, 1)[1].split(MARCA_FIM, 1)[0]
     dados = json.loads(re.search(r"\{.*\}", trecho, re.S).group(0))
+
+    longo = longo_da_isca(dados)
+    if longo and longo[1] == "esperando":  # isca só depois do longo (nº 32); fica na fila e sai na rodada seguinte
+        subprocess.run(["gh", "issue", "edit", n, "--remove-label", "publicando", "--remove-label", "aprovado"],
+                       capture_output=True)
+        log("publicar", f"Short isca: o longo (#{longo[0]}) ainda não foi ao ar — espero por ele")
+        return
+    if longo and longo[1] == "vetado":
+        subprocess.run(["gh", "label", "create", "vetado", "--color", "B60205", "--force"], capture_output=True)
+        for et in ("publicando", "aprovado", "fila", "fila-erro"):
+            subprocess.run(["gh", "issue", "edit", n, "--remove-label", et], capture_output=True)
+        subprocess.run(["gh", "issue", "edit", n, "--add-label", "vetado"], capture_output=True)
+        gh("issue", "comment", n, "--body", f"⏭️ Não publicado: o vídeo longo deste isca (#{longo[0]}) foi vetado "
+           "ou fechado sem ir ao ar, e o isca apontaria para um vídeo que não existe (REGRAS_FIXAS nº 32).")
+        log("publicar", f"Short isca: longo #{longo[0]} vetado — isca vetado junto")
+        return
     canal = carregar_canal(dados["canal"])
 
     # Plataformas que já saíram numa tentativa anterior não são publicadas de novo

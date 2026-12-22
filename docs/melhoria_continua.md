@@ -152,3 +152,15 @@ Se um problema registrado voltar, a correção anterior não bastou.
 | Short do Vividavenatrix (#537): crânio humano e garra solta | Antes de Nós | já tratada pelo Revisor em 18/12 | 1º da fila de redisparo de 19/12 (pautas/redisparar.txt) | observação |
 | Não há registro da auditoria de 17/12 neste arquivo (por isso o Moisés passou batido) | — | a execução de 17/12 não deixou seção aqui | a auditoria passa a conferir também as falhas desde a última seção registrada, e não só 24 h | observação |
 | Conferidas sem defeito grave: capas das orações dos Salmos 121, 63 e 32; títulos e horários do dia; sem duplicados | Mensageiro | — | — | observação |
+
+## 2026-12-21
+
+Auditoria desde 19/12 (não há seção de 19 e 20/12): 128 execuções, nenhuma falha; 12 produções, 9 publicadas, 4 vetadas pelo Revisor (doc. 15 pterossauros 2x com o isca, Bicharracosaurus 1ª versão — refeito e no ar).
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Short isca da oração vai ao ar ~35 h ANTES da oração (#542→#541, #552→#551, #558→#557), com o post "a oração completa está logo abaixo" apontando para nada | Mensageiro | REGRAS_FIXAS nº 32 (14/12) só estava no texto: o Revisor põe "fila"/"revisado" de manhã e a fila publica, enquanto a oração espera a vaga das 23h30 (há 1 oração de folga na frente) | `publicar.py` (`longo_da_isca`): isca com o longo aberto não sai e fica na fila; longo vetado → isca vetado; `fila_publicacao.py` não deixa o isca em espera ocupar a vez do canal; nº 32 atualizada | corrigido (causa) |
+| Instagram 2207076 em todos os envios (#554, #556, #561; ~5 tentativas por vídeo/dia) | Mensageiro | lado da Meta (23º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Shorts duplicados 4XGLyr99g9Q e 56G2DIkc5Bo (propostas de 12 e 14/12) | Mensageiro | — | ficaram privados em 20/12 (Visibilidade de vídeos, pelo Eric) | resolvido |
+| "Feliz Natal #fé #deus #jesus #jesus…" (youtu.be/E37b4_hgEoE, 20/12 23h01) com 0 views em ~20 h | Mensageiro | não saiu da esteira (sem Issue/roteiro) — envio manual? | só observar; hashtag repetida no título | observação |
+| Conferidas sem defeito: capas das orações "Seu filho preocupa?" (no ar) e "Dá tempo, volte" (#557); prévias do Salmo 72, Davi (#561), Bicharracosaurus (#559) e Haolong (#560) — ressalvas já anotadas pelo Revisor (chifre em V, acácias, espinhos como crista) | os dois | — | — | observação |

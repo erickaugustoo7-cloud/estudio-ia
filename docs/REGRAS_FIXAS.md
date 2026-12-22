@@ -113,6 +113,10 @@ Antes de produzir qualquer vídeo, confira item por item. Se algum não for cump
     porque cada redisparo do estudo gera um isca novo com o mesmo título, e o longo foi vetado nas duas vezes (o isca
     ficou apontando para um vídeo que não existe). Revisor: se o longo foi vetado, o isca recebe "vetado" junto; se o
     título do isca já saiu, não ponha "fila". O código (`estudio/publicar.py`) agora recusa título já publicado.
+    **21/12 (melhoria contínua):** a regra não era cumprida nas orações: o isca saía de manhã e a oração só na noite
+    seguinte (~35 h depois: #542, #552, #558), com o post dizendo "a oração completa está logo abaixo". Agora o código
+    segura: isca com o longo ainda aberto fica na fila e sai na 1ª rodada depois do longo; longo vetado → isca vetado.
+    Revisor pode pôr "fila" no isca normalmente.
 33. **Uma produção de imagens por vez; doc. longo primeiro (14/12).** Às 09h45 UTC o Revisor redisparou 3 roteiros
     juntos: o Short da galinha gastou o saldo do ModelScope ("insufficient balance") e o doc. do T-Rex, ao mesmo
     tempo, caiu no Pollinations (39 de 78 cenas repetidas, vetado). Depois da virada (00h UTC): dispare o roteiro mais

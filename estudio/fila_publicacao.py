@@ -99,6 +99,16 @@ def publicar():
     # Revisor 10/12: a nova tentativa da fila-erro também exige "revisado" (antes passava sem revisão)
     erros = [i for i in _issues("open", "fila-erro") if not {l["name"] for l in i["labels"]} & sem
              and "revisado" in {l["name"] for l in i["labels"]}]
+    # 21/12 (melhoria contínua): Short isca cujo longo ainda não saiu não ocupa a vez do canal (REGRAS_FIXAS nº 32)
+    from estudio.publicar import longo_da_isca
+    def _espera(i: dict) -> bool:
+        d = _dados(i.get("body") or "") or {}
+        lg = longo_da_isca(d) if str(d.get("pasta", "")).startswith("isca_") else None
+        if lg and lg[1] == "esperando":
+            log("fila", f"#{i['number']}: isca esperando o longo #{lg[0]} ir ao ar")
+            return True
+        return False
+    fila = [i for i in fila if not _espera(i)]
     novos: dict[str, dict] = {}
     for i in sorted(fila, key=lambda x: -x["number"]):
         novos.setdefault(_canal(i), i)
