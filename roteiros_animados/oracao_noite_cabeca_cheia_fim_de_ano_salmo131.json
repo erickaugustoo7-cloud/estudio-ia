@@ -1,0 +1,494 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem termina o ano com a cabeça cheia (Salmo 131)",
+ "titulo_youtube": "Senhor, Faz Calar Minha Cabeça Cheia Esta Noite | Salmo 131",
+ "gancho_tela": "Cabeça cheia no fim do ano?",
+ "referencia": "Salmo 131:2",
+ "cena_capa": 39,
+ "texto_capa": [
+  "CABEÇA",
+  "*CHEIA?",
+  "SOSSEGUE A ALMA"
+ ],
+ "capa_prompt": "a tired Brazilian woman in her forties lying in bed at night with her eyes closed and one hand resting on her chest, her face slowly relaxing into peace, soft warm light on her face, deep blue night sky through the window behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "Davi tinha o rei Saul ao alcance da mão, no escuro de uma caverna em En-Gedi, e cortou só a ponta do manto (1 Samuel 24). Esta é uma oração para dormir para quem chega ao fim do ano com a cabeça cheia: as contas de dezembro, a família, a mente que não desliga quando a luz apaga. Primeiro, a história da caverna. Depois oramos juntos o Salmo 131, de apenas três versículos: “Decerto, fiz calar e sossegar a minha alma; qual criança desmamada para com sua mãe” (Salmo 131:2). E, perto do fim, o que a palavra “desmamada” revela sobre o jeito de descansar em Deus. Escreva nos comentários o seu pedido, ou o primeiro nome de quem você quer que a gente ore. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo131",
+  "#OraçãoParaDormir",
+  "#Ansiedade",
+  "#OraçãoDaNoite",
+  "#PazInterior"
+ ],
+ "fontes": [
+  "Salmo 131:1-3 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/sl/131 (título: 'Cântico dos degraus, de Davi')",
+  "1 Samuel 24:1-22 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/1sm/24 (v.3 caverna; v.4 a orla do manto; v.5 'o coração doeu a Davi'; v.6; v.12; v.16 Saul chorou)",
+  "Criança desmamada x não desmamada; 'fiz calar' como escolha de Davi: David Guzik (com Spurgeon), https://enduringword.com/bible-commentary/pt/psalm-131/; Matthew Henry, https://biblehub.com/commentaries/mhcw/psalms/131.htm",
+  "Mateus 11:28-29; Isaías 26:3; Mateus 6:8; Salmo 4:8; 1 Pedro 5:7; Salmo 121:4 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Para quem está com a cabeça cheia"
+  },
+  {
+   "cena": 4,
+   "titulo": "Davi na caverna"
+  },
+  {
+   "cena": 15,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 16,
+   "titulo": "Coisas grandes demais"
+  },
+  {
+   "cena": 23,
+   "titulo": "Pelas contas do fim do ano"
+  },
+  {
+   "cena": 26,
+   "titulo": "Pela família"
+  },
+  {
+   "cena": 30,
+   "titulo": "Pela mente acelerada"
+  },
+  {
+   "cena": 37,
+   "titulo": "A criança desmamada"
+  },
+  {
+   "cena": 44,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 48,
+   "titulo": "Salmo 131 devagar"
+  },
+  {
+   "cena": 52,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 37,
+  "o_que": "'qual criança desmamada para com sua mãe' (Salmo 131:2): o bebê que mama vai ao colo pelo leite, chorando até ser atendido; a criança desmamada deita no peito da mãe só para estar com ela — Davi aprendeu a ir a Deus por quem Ele é, não só pelo que Ele dá; e 'fiz calar' é escolha, como soltar o manto de Saul na caverna"
+ },
+ "short_isca": {
+  "cenas": [
+   43
+  ],
+  "texto_topo": "CABEÇA CHEIA?",
+  "titulo": "Quem acalma a cabeça de quem carregou o ano inteiro? 🙏",
+  "hashtags": [
+   "salmo131",
+   "oracao",
+   "ansiedade"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Cabeça cheia no fim do ano, e o sono não chega. Você deita, apaga a luz, e a lista começa: o que não deu tempo, o que ficou pela metade, o que vem em janeiro.",
+   "prompt_imagem": "a clear night sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Davi também conheceu noites de perseguição e de cabeça cheia. E a imagem que ele escolheu para dizer como se acalma uma alma agitada é a que eu quero deixar com você hoje.",
+   "prompt_imagem": "first light of dawn over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez sejam as contas de dezembro. Talvez seja um filho que preocupa, um exame que você ainda não abriu, ou uma casa inteira que espera tudo de você.",
+   "prompt_imagem": "fog drifting over a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo um pouco. Você não precisa resolver nada agora. Primeiro, deixa eu te contar o que Davi fez no escuro de uma caverna.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Davi tinha sido ungido rei ainda moço, quando cuidava das ovelhas do pai. Mas quem estava no trono era Saul. E Saul queria Davi morto. Foram anos fugindo, dormindo em cavernas, sem saber se haveria amanhã.",
+   "prompt_imagem": "green hills under a cloudy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A Bíblia conta que Saul tomou três mil homens escolhidos e foi caçar Davi no deserto de En-Gedi, no meio das rochas onde vivem as cabras do monte.",
+   "prompt_imagem": "dry desert canyon with steep rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi e os seus homens estavam escondidos lá no fundo de uma caverna. E quem entrou nela, sozinho e sem saber de nada, foi justamente Saul.",
+   "prompt_imagem": "dark cave opening in a rocky cliff",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Os homens de Davi cochicharam no escuro: é hoje. O Senhor entregou o seu inimigo nas suas mãos. Era só um passo. Acabaria a fuga, acabaria o medo, e a coroa seria dele.",
+   "prompt_imagem": "strong wind over desert dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi se levantou. Chegou perto, devagar. E, em silêncio, cortou só a ponta do manto do rei. Mais nada.",
+   "prompt_imagem": "sunlight beams through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E logo depois a Bíblia conta uma coisa que quase passa despercebida: \"o coração doeu a Davi, por ter cortado a orla do manto de Saul\".",
+   "prompt_imagem": "rain falling on a quiet lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele segurou os seus homens e disse: \"O Senhor me guarde de que eu faça tal coisa ao meu senhor, ao ungido do Senhor\".",
+   "prompt_imagem": "waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare no que aconteceu ali. Davi tinha nas mãos uma coisa grande demais: o trono, a vingança, o próprio futuro. E ele soltou.",
+   "prompt_imagem": "river flowing through a peaceful valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Quando Saul saiu, Davi foi atrás, chamou o rei e mostrou o pedaço do manto. Disse: \"Julgue o Senhor entre mim e ti\". E Saul chorou alto.",
+   "prompt_imagem": "sunset over a wide desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi não tomou à força o que era Deus quem tinha que dar. E é com o nome desse homem que a Bíblia guarda um salmo de apenas três versículos: o Salmo 131.",
+   "prompt_imagem": "golden sunset over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Três versículos, que cabem inteiros numa noite de insônia. Se esta história já tocou você, inscreva-se no canal para orarmos juntos toda noite.",
+   "prompt_imagem": "stars over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora ajeite o travesseiro. Solte os ombros. Coloque a mão no peito… e respire fundo, devagar. Mais uma vez. Feche os olhos.",
+   "prompt_imagem": "gentle waves on a moonlit beach",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Repita comigo, no seu coração, as palavras de Davi: \"Senhor, o meu coração não se elevou, nem os meus olhos se levantaram\".",
+   "prompt_imagem": "snowy mountain peaks at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Não me exercito em grandes assuntos, nem em coisas muito elevadas para mim.\" Senhor, eu confesso: eu tenho carregado coisas grandes demais.",
+   "prompt_imagem": "clouds moving over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu tentei controlar o que não era meu. O humor das pessoas. O resultado do exame. A resposta que não veio. O que vai acontecer no ano que vem.",
+   "prompt_imagem": "autumn forest with falling leaves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não vou fingir que estou bem. Minha cabeça está cheia, Pai. Cheia de conversas que já passaram e de problemas que nem chegaram ainda.",
+   "prompt_imagem": "a lonely tree in a misty field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então, esta noite, eu faço como Davi naquela caverna. Eu solto o que é grande demais para mim. Eu deixo nas Tuas mãos… e não pego de volta.",
+   "prompt_imagem": "calm river at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "A Tua Palavra diz: \"Tu conservarás em paz aquele cuja mente está firme em ti; porque ele confia em ti\". Firma a minha mente em Ti, Senhor.",
+   "prompt_imagem": "still mountain lake at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E repare como Davi descreve uma alma calma: com uma criança no colo da mãe. Tem uma palavra nessa imagem que muda tudo… já vamos chegar nela.",
+   "prompt_imagem": "soft pink clouds at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego as contas deste fim de ano. O boleto que vence, o dinheiro que não fechou, o décimo terceiro que já foi embora, o trabalho que me cansa.",
+   "prompt_imagem": "wheat field swaying in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu fiz essas contas mil vezes na cabeça, deitado nesta cama, e elas não mudaram. Hoje eu paro de fazer contas e começo a confiar.",
+   "prompt_imagem": "sunlight through tall pine trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Jesus disse que o Pai sabe do que precisamos antes de pedirmos. Então me dá o pão de amanhã, Senhor… e a paz para dormir hoje.",
+   "prompt_imagem": "meadow of wildflowers at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Pai, eu coloco diante de Ti a minha família. Quem está perto e quem está longe. Quem me liga e quem parou de ligar.",
+   "prompt_imagem": "a quiet beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Cuida dos meus filhos onde eu não consigo chegar. Acalma as brigas que ficaram sem resolver. E guarda a mesa do nosso Natal, com quem vier e com quem faltar.",
+   "prompt_imagem": "warm sunset over rolling hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido hoje, escreva nos comentários. Pode ser só o primeiro nome de alguém que você ama. Eu vou orar por ele.",
+   "prompt_imagem": "stars reflected in calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E guarde esta palavra, que vem daqui a pouco: desmamada. Davi não comparou a alma dele a um bebê qualquer. Logo você vai entender por quê.",
+   "prompt_imagem": "moonlight over a quiet sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego a minha mente acelerada. Os pensamentos que voltam toda vez que eu apago a luz e a casa fica em silêncio.",
+   "prompt_imagem": "northern lights over a frozen lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O que eu deveria ter dito. O que eu não fiz. O que pode dar errado em janeiro. Faz calar essas vozes, Pai. Uma por uma.",
+   "prompt_imagem": "fog over a calm river at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Jesus disse: \"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei\". Eu estou cansado, Senhor. Eu venho do jeito que estou.",
+   "prompt_imagem": "sunrise over green mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E logo depois Ele disse que é \"manso e humilde de coração\". É o mesmo coração do Salmo 131: um coração que não se eleva, que não tenta segurar o mundo.",
+   "prompt_imagem": "gentle stream in a forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu aprendo contigo, Jesus. Eu não preciso ser forte esta noite. Eu não preciso ter todas as respostas. Eu só preciso ficar perto de Ti.",
+   "prompt_imagem": "a field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E perdoa a cobrança que eu faço comigo mesmo. Eu queria ter feito mais este ano, ter sido mais. Ensina-me a descansar no que Tu já fizeste por mim.",
+   "prompt_imagem": "quiet lake surrounded by trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire de novo. Devagar. Solte o ar como quem solta um peso… Agora sim. Vamos voltar àquela criança no colo da mãe.",
+   "prompt_imagem": "calm sea under soft clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Decerto, fiz calar e sossegar a minha alma; qual criança desmamada para com sua mãe.\" Desmamada. É aqui que o salmo abre o coração dele.",
+   "prompt_imagem": "milky way over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O bebê que ainda mama vai para o colo da mãe por causa do leite. Ele chora, se agita, puxa a roupa da mãe, até ser atendido. Ele ama a mãe, mas o que ele quer, naquela hora, é o leite.",
+   "prompt_imagem": "waves crashing on rocks at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A criança desmamada, não. Ela já não procura o leite. Ela deita no peito da mãe só porque quer estar com ela. E ali, quietinha, ela se acalma. Não ganha nada. E não precisa de nada.",
+   "prompt_imagem": "sunrise light over a peaceful meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Davi está dizendo: eu aprendi a ir até Deus não só pelo que Ele me dá, mas por quem Ele é. E foi isso que aquietou a minha alma.",
+   "prompt_imagem": "golden light over mountain peaks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E repare no verbo: fiz calar. Deus não apertou um botão dentro dele. Davi escolheu se aquietar, do mesmo jeito que escolheu soltar o manto do rei naquela caverna.",
+   "prompt_imagem": "rays of light through forest mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Talvez você tenha ido até Deus o ano inteiro com uma lista na mão. E está tudo bem, Ele ouviu cada pedido. Mas hoje você pode ir só para ficar perto.",
+   "prompt_imagem": "still lake reflecting the sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você termina o ano com a cabeça cheia, não precisa resolver tudo antes de dormir. Deite no colo de Deus como uma criança que só quer ficar perto.",
+   "prompt_imagem": "stars over a peaceful meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Leve com você estas promessas para a noite. \"Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.\" Salmo 4.",
+   "prompt_imagem": "full moon over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.\" Primeira carta de Pedro, capítulo cinco. Toda. Não sobra nenhuma para você carregar.",
+   "prompt_imagem": "soft clouds drifting at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Obrigado, Pai, por este ano. Pelo que deu certo e pelo que não deu. Tu estiveste em cada dia, até naqueles em que eu nem percebi. Obrigado pelo teto, pela comida, pelas pessoas que ficaram.",
+   "prompt_imagem": "sunset over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora, fique um momento em silêncio. Respire fundo… segure um pouco… e solte. Deixe a cabeça pesar no travesseiro, como no colo de alguém que te ama.",
+   "prompt_imagem": "gentle snowfall in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ouça o Salmo 131 inteiro, bem devagar. \"Senhor, o meu coração não se elevou, nem os meus olhos se levantaram;",
+   "prompt_imagem": "starry sky over desert dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "não me exercito em grandes assuntos, nem em coisas muito elevadas para mim.\" Deixe essas coisas grandes com Ele.",
+   "prompt_imagem": "calm river under the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Decerto, fiz calar e sossegar a minha alma; qual criança desmamada para com sua mãe, tal é a minha alma para comigo.\"",
+   "prompt_imagem": "quiet ocean at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "\"Espere Israel no Senhor, desde agora e para sempre.\" Desde agora. Não amanhã, não em janeiro, não quando tudo se resolver. Desde agora.",
+   "prompt_imagem": "dawn over misty hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor tire de você, esta noite, o peso do que é grande demais. Que a sua mente sossegue, e o seu corpo descanse até o amanhecer.",
+   "prompt_imagem": "moonlight over a field of flowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e mande para alguém que anda com a cabeça cheia. Às vezes é só disso que a pessoa precisa.",
+   "prompt_imagem": "calm sea under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você está no colo de quem nunca dorme. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a peaceful lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
