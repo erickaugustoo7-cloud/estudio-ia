@@ -1,4 +1,4 @@
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 23/12 06h43 (Revisor): doc 16 saurópodes disparado SOZINHO (run 51301319682), 44 cenas geradas como o doc 15. Próximo, só DEPOIS de terminar (regra 33): Jiangzhousaurus. Madagascar continua esperando a redução para ≤35 cenas.
-NOVO, 1ª produção (22/12 16h20; limite de 2/dia do canal já usado: doc 15 + Lewisuchus): 23/12, DEPOIS do doc 16 terminar, só com cota e SOZINHO (regra 33): roteiros_animados/short_antes_de_nos_jiangzhousaurus_tres.json (se o doc 16 já estiver no ar, trocar o CTA da última cena para ele)
+23/12 10h20 (produtor): Jiangzhousaurus disparado SOZINHO, CTA trocado para o doc 16 (saurópodes, aprovado #571). Madagascar continua esperando a redução para ≤35 cenas.
