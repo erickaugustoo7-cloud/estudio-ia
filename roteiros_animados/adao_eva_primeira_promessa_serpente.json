@@ -1,0 +1,114 @@
+{
+ "titulo": "Adão e Eva ouviram a 1ª promessa de Jesus. Foi à serpente",
+ "gancho_tela": "Adão ouviu Deus prometer Jesus",
+ "referencia": "Gênesis 3:15; Mateus 1:18-23",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the primeval garden at the dawn of the world, an immense untouched garden of giant ancient trees, deep green grass and clear rivers, pristine uninhabited land, nothing built, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Adão e Eva ouviram a primeira promessa de Jesus. Foi dita à serpente.",
+   "prompt_imagem": "one long dark serpent coiled along a thick low branch of a giant ancient tree, a brilliant shaft of golden light falling through the dense canopy onto it, lush garden below, seen from slightly above, dust glowing in the beam",
+   "prompt_movimento": "the shaft of golden light slowly brightens, leaves sway gently, dust floats in the beam, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Eles tinham comido o fruto proibido e se escondido entre as árvores.",
+   "prompt_imagem": "one single round ripe fruit with a bite taken out of it lying alone on the deep green grass, giant dark tree trunks behind it in the dusk shadows, a thin ray of evening light on the fruit",
+   "prompt_movimento": "the evening ray slowly fades over the fruit, grass stirs in a soft breeze, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus chamou: onde está você? Adão disse: fiquei com medo, porque estava nu.",
+   "prompt_imagem": "a wide golden beam of evening light piercing deep shadows between colossal ancient tree trunks in a vast dark garden, seen from high above, leaves glowing at the edge of the light",
+   "prompt_movimento": "the golden beam slowly sweeps between the trunks, leaves tremble, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Adão culpou a mulher. A mulher disse: a serpente me enganou.",
+   "prompt_imagem": "one long dark serpent gliding away through tall green grass at dusk, seen from high above, a curved wake of bent grass behind it, long shadows of giant trees",
+   "prompt_movimento": "the tall grass ripples in the wind along the serpent's path, shadows lengthen, slow aerial camera following",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Então Deus falou com a serpente: sobre o seu ventre você rastejará.",
+   "prompt_imagem": "one long winding serpent track pressed into bare pale dust on the ground, seen from high above, a harsh narrow beam of light falling along the track, dark grass at the edges",
+   "prompt_movimento": "dust drifts slowly across the track, the beam of light slides along it, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E ali, no meio da maldição, Deus escondeu uma promessa.",
+   "prompt_imagem": "one tiny green sprout growing out of cracked dry earth beside a winding serpent track in the dust, a single warm golden ray of light falling only on the sprout, darkness all around",
+   "prompt_movimento": "the golden ray grows warmer on the sprout, dust floats in the light, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Porei inimizade entre você e a mulher, entre a sua descendência e o descendente dela.",
+   "prompt_imagem": "the edge of the vast garden at twilight seen from high above, one half of the land bathed in warm golden light and the other half in deep blue shadow, one dark serpent lying small in the shadow",
+   "prompt_movimento": "the line between light and shadow moves slowly across the land, clouds drift, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Este ferirá a sua cabeça, e você lhe ferirá o calcanhar. Gênesis três, quinze.",
+   "prompt_imagem": "one heavy round grey stone resting on bare dust exactly where a winding serpent track ends, a dramatic beam of white-gold light falling on the stone from above, dust glowing in the beam",
+   "prompt_movimento": "dust swirls slowly in the beam of light around the stone, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Antes de mandá-los embora, Deus fez roupas de pele e os vestiu.",
+   "prompt_imagem": "two simple garments of rough brown animal hide folded on a flat rock at the edge of the garden, soft morning light falling on them, giant trees fading into mist behind",
+   "prompt_movimento": "morning mist drifts slowly behind the rock, light grows warmer on the hides, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Séculos depois, em Belém, nasceu um menino de uma virgem.",
+   "prompt_imagem": "one rough stone feeding trough filled with golden straw inside a small limestone cave, one warm golden ray falling on the straw, deep blue night sky with bright stars at the cave entrance",
+   "prompt_movimento": "the golden ray grows warmer over the straw, stars shimmer outside, slow camera push in",
+   "epoca_imagem": "first century Judea, a small limestone cave used as a stable in the hills of Bethlehem, rough stone and straw only, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Descendente da mulher, não do homem. Exatamente como Deus disse à serpente.",
+   "prompt_imagem": "one bright star shining alone above bare rocky limestone hills at night, its silver light falling in a single beam onto the dark entrance of a small cave in the hillside, seen from high above",
+   "prompt_movimento": "the star twinkles softly, its beam of light slowly brightens on the cave, slow aerial camera descending",
+   "epoca_imagem": "first century Judea, bare rocky limestone hills of Bethlehem with olive and thorn bushes, no pine trees, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O Natal começou no Éden, numa promessa à serpente. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "one tiny green sprout grown into a young tree full of leaves standing in a wide beam of golden sunrise light in the vast ancient garden, seen from high above, dust glowing in the rays",
+   "prompt_movimento": "the golden sunrise light spreads and grows brighter, leaves sway gently, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, obrigado porque cumpriste a tua promessa em Jesus 🌟🙏\nGênesis 3:15 · Mateus 1:18-23\nComente Amém e envie para alguém neste Natal 🙏",
+ "hashtags": [
+  "#AdãoEEva",
+  "#Jesus",
+  "#Bíblia",
+  "#Natal",
+  "#Gênesis"
+ ],
+ "fontes": [
+  "Gênesis 3 NVI (bibleserver.com/NVIP.OL/Gênesis3): v.6 a mulher comeu e deu ao marido; v.8 'esconderam-se da presença do SENHOR Deus entre as árvores do jardim'; v.9 'Onde está você?'; v.10 'Ouvi teus passos no jardim e fiquei com medo, porque estava nu'; v.12 'Foi a mulher que me deste por companheira'; v.13 'A serpente me enganou, e eu comi'; v.14 'Sobre o seu ventre você rastejará'; v.15 'Porei inimizade entre você e a mulher, entre a sua descendência e o descendente dela; este ferirá a sua cabeça, e você lhe ferirá o calcanhar'; v.21 'O SENHOR Deus fez roupas de pele e com elas vestiu Adão e sua mulher'; v.23-24 expulsão do Éden",
+  "Mateus 1:18-23: Maria achou-se grávida pelo Espírito Santo antes de se unir a José; 'a virgem ficará grávida e dará à luz um filho' (Isaías 7:14)",
+  "Lucas 2:4-7: nascimento em Belém, deitado na manjedoura",
+  "Gálatas 4:4 NVI (bibleserver.com/NVIP.OL/Gálatas4): 'Deus enviou seu Filho, nascido de mulher' — leitura cristã tradicional de Gênesis 3:15 como a primeira promessa do Messias (protoevangelho)"
+ ]
+}
