@@ -1,0 +1,519 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem carrega um erro antigo que ninguém sabe (Salmo 25)",
+ "titulo_youtube": "Para Quem Carrega um Erro Antigo Que Ninguém Sabe | Salmo 25",
+ "gancho_tela": "Um erro antigo que ninguém sabe?",
+ "referencia": "Salmo 25:7",
+ "cena_capa": 45,
+ "texto_capa": [
+  "AQUELE ERRO",
+  "*ANTIGO",
+  "TEM PERDÃO"
+ ],
+ "capa_prompt": "a Brazilian man in his fifties sitting on the edge of his bed at night, head bowed, hands clasped tightly in prayer, a single tear of relief on his cheek, soft warm golden light on his face, deep blue night sky through the window behind him, cinematic photo, no signs, no writing, no logos",
+ "legenda": "Jacó carregou uma mentira por vinte anos: “Eu sou Esaú, teu primogênito” (Gênesis 27:19). Na noite antes de reencontrar o irmão, sozinho à beira do rio Jaboque, ele ouviu de novo uma pergunta: “Qual é o teu nome?” (Gênesis 32:27). Esta é uma oração para dormir para quem carrega um erro antigo que ninguém sabe. Primeiro, a história de Jacó. Depois oramos juntos o Salmo 25: “Não te lembres dos pecados da minha mocidade nem das minhas transgressões; mas, segundo a tua misericórdia, lembra-te de mim” (Salmo 25:7). E, no último terço, o que aquela pergunta de uma palavra revela sobre confessar a Deus. Escreva nos comentários o seu primeiro nome, ou a palavra “perdão”, e a gente ora por você. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo25",
+  "#OraçãoParaDormir",
+  "#Perdão",
+  "#OraçãoDaNoite",
+  "#Culpa"
+ ],
+ "fontes": [
+  "Salmo 25:1-22 — Almeida Revista e Corrigida (domínio público), https://www.bibliaonline.com.br/kjv+arc/sl/25",
+  "Gênesis 27:18-19, 35-36, 41-43 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/kjv+arc/gn/27",
+  "Gênesis 32:6-7, 10-11, 22-31 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+dour/gn/32",
+  "Gênesis 31:41 (vinte anos); Gênesis 33:4 (Esaú correu, abraçou e choraram); 1 João 1:9; Isaías 43:25 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Um erro antigo que ninguém sabe"
+  },
+  {
+   "cena": 4,
+   "titulo": "A mentira de Jacó"
+  },
+  {
+   "cena": 8,
+   "titulo": "Vinte anos depois"
+  },
+  {
+   "cena": 16,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 17,
+   "titulo": "Os pecados da mocidade"
+  },
+  {
+   "cena": 23,
+   "titulo": "Pela vergonha"
+  },
+  {
+   "cena": 26,
+   "titulo": "Por quem eu feri"
+  },
+  {
+   "cena": 29,
+   "titulo": "Pela culpa que não deixa dormir"
+  },
+  {
+   "cena": 37,
+   "titulo": "Qual é o teu nome?"
+  },
+  {
+   "cena": 47,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 51,
+   "titulo": "Salmo 25 devagar"
+  },
+  {
+   "cena": 54,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 37,
+  "o_que": "'Qual é o teu nome?' (Gênesis 32:27) repete a pergunta da tenda de Isaque ('Quem és tu, meu filho?', 27:18), quando Jacó mentiu dizendo o nome do irmão; agora ele diz a verdade, 'Jacó' (o enganador, 27:36), e só depois da confissão recebe o nome novo, Israel — Deus pergunta não porque não sabe, mas para que a pessoa pare de se esconder; e é o que Davi pede no Salmo 25:7: esquece o meu pecado, lembra-te de mim"
+ },
+ "short_isca": {
+  "cenas": [
+   45
+  ],
+  "texto_topo": "UM ERRO ANTIGO?",
+  "titulo": "“Lembra-te de mim, por tua bondade, Senhor.” — Salmo 25:7 🙏",
+  "hashtags": [
+   "salmo25",
+   "oracao",
+   "perdao"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Um erro antigo que ninguém sabe pesa mais à noite. Você deita, a casa fica quieta, e ele volta. Algo que você fez há muitos anos e nunca contou a ninguém.",
+   "prompt_imagem": "a clear night sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Jacó carregou um erro assim por vinte anos. E uma pergunta de uma palavra só, numa noite à beira de um rio, mudou tudo. É essa pergunta que eu quero deixar com você hoje.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você era jovem quando aconteceu. Talvez tenha sido uma mentira, uma traição, uma palavra que feriu alguém da sua família. O tempo passou, mas a lembrança não foi embora.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo um pouco. Você não precisa contar nada para ninguém agora. Primeiro, deixa eu te contar o que aconteceu com Jacó.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Jacó era o irmão mais novo de Esaú. O pai, Isaque, já estava velho e quase cego, e ia dar ao filho mais velho a bênção da família.",
+   "prompt_imagem": "green hills under a cloudy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Jacó vestiu a roupa do irmão, cobriu as mãos com pele de cabrito e entrou na tenda do pai. E Isaque perguntou: Quem és tu, meu filho?",
+   "prompt_imagem": "dry golden grass field in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Jacó respondeu: Eu sou Esaú, teu primogênito. Uma mentira de quatro palavras. E levou a bênção que não era sua.",
+   "prompt_imagem": "dark storm clouds over an empty plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Quando Esaú voltou do campo e descobriu, gritou de dor. E disse no seu coração que, quando o pai morresse, mataria o irmão. Jacó fugiu naquela mesma época, para longe de casa.",
+   "prompt_imagem": "dusty desert road under a red sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Foram vinte anos longe. Ele casou, teve filhos, trabalhou duro, enriqueceu. Por fora, a vida andou. Por dentro, aquela noite na tenda do pai nunca foi resolvida.",
+   "prompt_imagem": "flock of sheep grazing on a green hillside",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Até que Deus mandou Jacó voltar para a sua terra. E voltar significava uma coisa só: encontrar Esaú. Encontrar o próprio erro, cara a cara.",
+   "prompt_imagem": "long empty road through rolling hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Os mensageiros voltaram com a notícia: Esaú vem ao teu encontro, e quatrocentos homens com ele. A Bíblia diz: Jacó temeu muito e angustiou-se.",
+   "prompt_imagem": "dark thunderstorm over a rocky valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Jacó fez uma das orações mais honestas da Bíblia. Disse: menor sou eu que todas as tuas beneficências. Livra-me da mão de meu irmão, porque o temo.",
+   "prompt_imagem": "first light of dawn over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Naquela noite, ele fez passar o vau de Jaboque as mulheres, os filhos e tudo o que tinha. E a Bíblia diz: Jacó, porém, ficou só.",
+   "prompt_imagem": "shallow river ford at night with stones",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Talvez você conheça essa noite. A casa dorme, todo mundo do outro lado do rio, e você fica sozinho com o que fez. Foi ali, sozinho, que Deus veio encontrar Jacó.",
+   "prompt_imagem": "stars reflected in a still pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Toda noite a gente ora junto. Agora fica comigo, porque o que aconteceu naquela madrugada ainda vai chegar.",
+   "prompt_imagem": "sunset over a calm ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Um varão lutou com Jacó até o amanhecer. Ele foi ferido na coxa, e mesmo assim não soltou. Disse: Não te deixarei ir, se me não abençoares. E então veio a pergunta. Já vamos chegar nela.",
+   "prompt_imagem": "dark clouds parting before sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora ajeite o travesseiro. Feche os olhos. Coloque a mão no peito e respire fundo, devagar. Solte o ar. E repita comigo, no seu coração.",
+   "prompt_imagem": "soft waves on a quiet beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu vou orar com as palavras do Salmo 25. A ti, Senhor, levanto a minha alma. Eu não vou fingir esta noite. Tem coisa no meu passado que eu nunca te entreguei de verdade.",
+   "prompt_imagem": "a calm lake surrounded by mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi escreveu: Não te lembres dos pecados da minha mocidade nem das minhas transgressões. Senhor, eu também tenho pecados da mocidade. E Tu sabes quais são.",
+   "prompt_imagem": "morning mist over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Aquela mentira que ainda me envergonha. Aquela pessoa que eu feri e nunca pedi perdão. Aquela escolha que mudou a vida de alguém. Eu trago tudo isso agora para perto de Ti.",
+   "prompt_imagem": "rain falling on a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu passei anos fingindo que esqueci. Mas Tu sabes que, de noite, a lembrança volta. Volta quando a casa fica em silêncio. Volta quando alguém fala daquela época.",
+   "prompt_imagem": "dark forest with fog at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, Davi pediu: Por amor do teu nome, perdoa a minha iniquidade, pois é grande. Ele não disse que era pequena. Eu também não vou dizer. É grande. Mas o Teu nome é maior.",
+   "prompt_imagem": "mountain peak glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E tem uma coisa que Davi pediu logo depois de pedir para Deus não lembrar. Uma coisa que Deus quer lembrar. Fica comigo, que nós vamos chegar nela.",
+   "prompt_imagem": "golden clouds at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela vergonha. Senhor, eu tenho medo de que descubram. Medo de que a minha família saiba quem eu fui. Davi também orou assim: não me deixes confundido.",
+   "prompt_imagem": "dry cracked desert under the sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tira de mim essa vergonha que me faz esconder o rosto. Olha para mim e tem piedade de mim, porque estou solitário e aflito. É assim que eu me sinto esta noite, Senhor.",
+   "prompt_imagem": "a lonely tree on a hill at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um peso desses, escreva nos comentários só o seu primeiro nome, ou a palavra perdão. Você não precisa contar o que foi. Eu vou orar por você.",
+   "prompt_imagem": "sunrise over a field of wildflowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelas pessoas que eu feri. Senhor, abençoa quem sofreu por causa de mim. Cura o que eu quebrei e não sei consertar.",
+   "prompt_imagem": "gentle waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se for o tempo de pedir perdão a alguém, me dá coragem, como deste a Jacó. Ele voltou para encontrar o irmão. Me mostra o caminho, como Davi pediu: Faze-me saber os teus caminhos, Senhor.",
+   "prompt_imagem": "winding river through a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se essa pessoa já não está aqui, ou não quer mais me ouvir, eu deixo nas Tuas mãos. Tu podes chegar onde eu já não chego.",
+   "prompt_imagem": "clouds drifting over distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela culpa que não me deixa dormir. Senhor, as ânsias do meu coração se têm multiplicado. Tira-me dos meus apertos.",
+   "prompt_imagem": "stormy sea waves under dark sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "João escreveu: Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça. Fiel e justo. Não é sorte, é promessa.",
+   "prompt_imagem": "calm sea after a storm with sunlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Então eu confesso agora, sem enfeitar. Fui eu. Eu fiz. Eu errei. E eu recebo o Teu perdão, mesmo sem merecer.",
+   "prompt_imagem": "first sunlight through morning fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela minha mente, Senhor. Quando eu deito, as cenas daquela época passam de novo, como um filme que eu não consigo desligar.",
+   "prompt_imagem": "full moon behind thin clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu sei o que fiz. Não preciso rever mil vezes. Guarda os meus pensamentos esta noite. Que a última imagem antes de dormir seja a Tua misericórdia, e não o meu erro.",
+   "prompt_imagem": "a quiet snowy mountain lake at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi orou: Guia-me na tua verdade e ensina-me, pois tu és o Deus da minha salvação; por ti estou esperando todo o dia. Eu também espero, Senhor. Espero ouvir que acabou.",
+   "prompt_imagem": "sunbeams through tall forest trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E pela minha família, Senhor. Se o meu erro ainda deixa marcas na minha casa, cura a minha casa. Que os meus filhos não carreguem o que eu carreguei.",
+   "prompt_imagem": "a peaceful meadow with wildflowers at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra da pergunta que Jacó ouviu à beira do rio? Agora chegou a hora. E o que ela revela pode tirar esse peso de você hoje.",
+   "prompt_imagem": "stars fading at dawn over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Vinte anos antes, na tenda do pai, perguntaram a Jacó: Quem és tu, meu filho? E ele mentiu. Disse o nome do irmão. Agora, ferido, agarrado, sem forças, ele ouve de novo: Qual é o teu nome?",
+   "prompt_imagem": "shallow river ford at dawn with mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E desta vez Jacó diz a verdade. Diz: Jacó. E Jacó, no tempo dele, queria dizer o enganador. O próprio Esaú tinha dito: Não foi o seu nome justamente chamado Jacó? Duas vezes me enganou.",
+   "prompt_imagem": "red sky at sunrise over the hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Dizer o próprio nome era confessar tudo. Era dizer: eu sou aquele que mentiu. Deus não perguntou porque não sabia. Perguntou para que Jacó, enfim, parasse de se esconder.",
+   "prompt_imagem": "sunlight breaking through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E foi justamente nessa hora, depois da confissão, que veio a resposta: Não se chamará mais o teu nome Jacó, mas Israel. O nome do erro saiu. Entrou um nome novo.",
+   "prompt_imagem": "golden sunrise over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A Bíblia diz que o sol nasceu quando ele passou a Peniel. E Jacó chamou o lugar assim porque, disse ele, a minha alma foi salva. Ele saiu mancando, mas saiu livre.",
+   "prompt_imagem": "sun rising over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "É isso que Davi pede no Salmo 25. Não te lembres dos pecados da minha mocidade. Mas, segundo a tua misericórdia, lembra-te de mim. Esquece o meu erro, Senhor, e lembra de mim.",
+   "prompt_imagem": "a river shining in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Deus não está esperando você inventar uma história melhor sobre si mesmo. Ele só quer ouvir a verdade da sua boca. E então Ele dá um nome novo.",
+   "prompt_imagem": "green meadow in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E o Esaú que vinha com quatrocentos homens? Ele correu ao encontro de Jacó, abraçou-o, beijou-o, e os dois choraram. O medo de vinte anos terminou num abraço.",
+   "prompt_imagem": "two rivers meeting in a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você carrega um erro antigo que ninguém sabe, Deus não te pergunta quem você é para te humilhar. Ele pergunta para te chamar por um nome novo. Diga a verdade a Ele esta noite. E durma perdoado.",
+   "prompt_imagem": "starry night sky over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então eu falo agora, Senhor, como Jacó falou. Este sou eu. Este é o meu nome. Este é o meu erro. Lembra-Te de mim, por Tua bondade.",
+   "prompt_imagem": "calm lake reflecting pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo comigo. Devagar. Solte o ar. Agora ouça algumas promessas para esta noite, uma de cada vez.",
+   "prompt_imagem": "soft waves on a beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Isaías escreveu que o próprio Deus apaga as nossas transgressões, por amor de Si mesmo, e dos nossos pecados não se lembra mais.",
+   "prompt_imagem": "a gentle stream in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Davi escreveu: Bom e reto é o Senhor; pelo que ensinará o caminho aos pecadores. Aos pecadores. Não só aos que nunca erraram.",
+   "prompt_imagem": "sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E ainda: Os meus olhos estão continuamente no Senhor, pois ele tirará os meus pés da rede. Ele tira você da rede do passado.",
+   "prompt_imagem": "a calm sea under a full moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora eu leio devagar alguns versos do Salmo 25. Só ouça. A ti, Senhor, levanto a minha alma. Deus meu, em ti confio.",
+   "prompt_imagem": "misty mountains at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Lembra-te, Senhor, das tuas misericórdias e das tuas benignidades, porque são desde a eternidade. Não te lembres dos pecados da minha mocidade nem das minhas transgressões.",
+   "prompt_imagem": "a field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Mas, segundo a tua misericórdia, lembra-te de mim, por tua bondade, Senhor. Guarda a minha alma e livra-me; não me deixes confundido, porquanto confio em ti.",
+   "prompt_imagem": "stars over a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa quem escreveu o nome nos comentários. Abençoa quem não teve coragem de escrever. Tu conheces cada nome.",
+   "prompt_imagem": "northern lights over a lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que esta noite seja a noite do seu Jaboque. Que você durma com um nome novo, e acorde mais leve. Você foi perdoado. Você não está sozinho.",
+   "prompt_imagem": "a peaceful lake at night with stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Deus esqueceu o erro e lembrou de você. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}

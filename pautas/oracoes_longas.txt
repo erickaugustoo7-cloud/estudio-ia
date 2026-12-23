@@ -7,7 +7,6 @@ data: 24/12 | Salmo 96 — Cantai ao Senhor um cântico novo: oração da noite 
 data: 25/12 | Salmo 98 — Todos os confins da terra viram a salvação do nosso Deus: gratidão no dia de Natal (com João 1:14; Lucas 2:20)
 # Gerente de crescimento 20/12 (E15): isca de CULPA / VOLTA PARA DEUS converte 8,7 inscritos/1.000 (6 iscas) x 5,4 das outras (13), 01–14/12; a oração longa mais vista do mês é desse tema (Salmo 51: 107 views, 406 min).
 # Linhas SEM data: usadas em ordem nos dias sem data (21–23 e 26–30/12). Culpa/volta alterna com outro tema (regra da queda de 15/12: nada repetido em dias seguidos). Estrutura do título e da isca muda a cada vez (REGRAS_FIXAS, queda de 15/12).
-Salmo 25 — Não te lembres dos pecados da minha mocidade: para quem carrega um erro antigo que ninguém sabe (culpa/volta; com 1 João 1:9)
 Salmo 112 — Não temerá más notícias; o seu coração está firme: para quem tem medo do que o ano que vem vai trazer (medo; com Isaías 41:10)
 Salmo 86 — Tu, Senhor, és bom e pronto a perdoar: para quem se afastou de Deus e não sabe como voltar (culpa/volta; com Lucas 15:11-24)
 Salmo 147 — Ele sara os de coração quebrantado: para quem chega ao fim do ano machucado (dor; com Mateus 5:4)
