@@ -1,0 +1,67 @@
+{
+  "titulo": "Davi escondido na caverna, com Saul a poucos passos (Salmo 57)",
+  "gancho_tela": "SAUL ENTROU NA CAVERNA",
+  "referencia": "Salmos 57:1-11",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "fundo_video": "imagens",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched ancient Judean desert wilderness, biblical times",
+  "legenda": "Salmo 57 🙏 Na sombra das tuas asas me abrigo, até que passem as calamidades.\nSalmos 57:1-11 (Almeida)\nEscreva \"Amém\" se você também está esperando a tempestade passar debaixo das asas de Deus.",
+  "hashtags": [
+    "#Salmo57",
+    "#Davi",
+    "#Salmos",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 57:1-11 — Almeida, reimpressão de 1911 (tradução de domínio público), ortografia atualizada",
+    "Título do salmo: quando fugia de diante de Saul, na caverna",
+    "1 Samuel 24:1-7 — Saul entra na caverna de En-Gedi onde Davi estava escondido"
+  ],
+  "cenas": [
+    {
+      "trecho": "Saul entrou na caverna onde Davi estava escondido. Três mil soldados caçavam Davi no deserto de En-Gedi. E a Bíblia diz que, fugindo de Saul, na caverna, Davi cantou isto. Salmo cinquenta e sete.",
+      "prompt_imagem": "the dark mouth of a deep limestone cave seen from far inside, blinding golden desert light pouring through the rough entrance, beams of light full of floating dust, rugged rock walls in shadow",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tem misericórdia de mim, ó Deus, tem misericórdia de mim, porque a minha alma confia em ti; e na sombra das tuas asas me abrigo, até que passem as calamidades. Clamarei ao Deus altíssimo, ao Deus que por mim tudo executa. Ele enviará desde os céus, e me salvará do desprezo daquele que procurava devorar-me. Deus enviará a sua misericórdia e a sua verdade.",
+      "prompt_imagem": "a great golden eagle spreading its wide wings over its nest on a high rocky cliff ledge in a desert canyon, warm golden hour light, wind in the feathers",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "A minha alma está entre leões, e eu estou entre aqueles que estão abrasados, filhos dos homens, cujos dentes são lanças e flechas, e a sua língua espada afiada. Sê exaltado, ó Deus, sobre os céus; seja a tua glória sobre toda a terra. Armaram uma rede aos meus passos; a minha alma está abatida; cavaram uma cova diante de mim, porém eles mesmos caíram no meio dela.",
+      "prompt_imagem": "a lion resting on warm boulders at the edge of a dry rocky desert ravine at dusk, seen from a distance, long shadows, dramatic red sky",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Preparado está o meu coração, ó Deus, preparado está o meu coração; cantarei, e direi salmos. Desperta, glória minha, desperta, alaúde e harpa; eu mesmo despertarei ao romper da alva.",
+      "prompt_imagem": "the first light of dawn breaking over a still salt sea below tall bare desert cliffs, pink and gold sky, soft mist on the water",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Louvar-te-ei, Senhor, entre os povos; eu te cantarei entre as nações. Pois a tua misericórdia é grande até aos céus, e a tua verdade até às nuvens. Sê exaltado, ó Deus, sobre os céus; e seja a tua glória sobre toda a terra.",
+      "prompt_imagem": "a vast morning sky of towering clouds lit gold above layered desert mountains, rays of sunlight streaming down across the valleys",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Naquela caverna, Davi podia ter matado Saul. Cortou só a orla do manto dele e deixou a causa nas mãos de Deus. Ele entrou com medo e saiu cantando. Se você também está esperando a tempestade passar, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunrise sky with rays of light, desert hills below",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
