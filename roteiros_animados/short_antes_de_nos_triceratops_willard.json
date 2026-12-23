@@ -1,0 +1,102 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro de três chifres pesava até 13 toneladas: conheça Willard",
+  "gancho_tela": "TRICERATOPS DE 13 TONELADAS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 66 million years ago, western North America: warm wild plain of ferns, low shrubs and scattered conifers; untouched ancient wilderness",
+  "cenas": [
+    {
+      "trecho": "Este Triceratops pesava até treze toneladas.",
+      "prompt_imagem": "low angle three-quarter front view, one single gigantic Triceratops with ONE head, huge bony frill, two long curved brow horns and one short thick nose horn, parrot-like beak, four thick pillar legs, grey-brown pebbly scaly skin, standing in an empty wild fern plain, only ferns and dry conifers behind it, dramatic golden evening light, dust in the air",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele tem até nome: Willard. Foi achado num rancho na Dakota do Norte, nos Estados Unidos.",
+      "prompt_imagem": "seen from high above, a vast empty dry badland of grey and tan eroded clay hills and gullies under a wide blue sky, today, wild prairie grass on top of the hills",
+      "epoca_imagem": "today, untouched badlands landscape of North Dakota",
+      "vazia": true,
+      "animar": false,
+      "reconstituicao": false
+    },
+    {
+      "trecho": "Do focinho até a ponta da cauda, seguindo a curva das costas: oito metros e meio.",
+      "prompt_imagem": "full side view, one single huge Triceratops walking slowly from left to right across an empty wild fern plain, whole body from beak to tail tip in the frame, big frill, two long brow horns, short nose horn, short thick tail, four pillar legs, grey-brown pebbly skin, only ferns and dry conifers behind it, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Só o osso da coxa mede um metro e trinta e dois.",
+      "prompt_imagem": "outdoors, one thick straight dark brown fossil leg bone lying flat and partly buried in grey clay rock, only the upper half visible, cracked surface, a measuring tape stretched beside it, bright daylight, seen from above",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O chifre do nariz tem trinta e seis centímetros.",
+      "prompt_imagem": "extreme close-up of ONLY the face of one Triceratops in side view, one short thick pointed horn on the nose above a parrot-like beak, the base of a long brow horn above the eye, grey-brown pebbly scales, warm side light, blurred green ferns behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O miolo dos ossos mostra que ele era adulto. Já tinha parado de crescer.",
+      "prompt_imagem": "microscope view of a thin polished slice of fossil bone, many fine tightly packed growth lines in amber and brown tones, glowing light from below, filling the frame",
+      "epoca_imagem": "today, laboratory microscope image",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false
+    },
+    {
+      "trecho": "Pouquíssimos Triceratops passam de oito metros com medida confiável. Willard é um deles.",
+      "prompt_imagem": "three-quarter rear view, one single huge Triceratops with ONE head standing on a low ridge in an empty wild fern plain, looking over the land, big frill and long brow horns outlined against the sky, grey-brown pebbly skin, only ferns and dry conifers around, orange sunset sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas ele não saiu inteiro: tem uma lesão no quadril e uma vértebra deformada.",
+      "prompt_imagem": "close-up of the hip and back of one Triceratops in side view, grey-brown pebbly scaly skin with one old healed rough scar on the hip, the edge of the big frill at the frame border, low hard side light, dark green ferns behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os cientistas agora querem saber o que aconteceu com esse gigante.",
+      "prompt_imagem": "seen from the side, one single huge Triceratops lowering its head with two long brow horns pointed forward, big frill raised, grey-brown pebbly skin, in an empty wild fern plain under a dark stormy sky, only ferns and dry conifers behind it, dust kicked up by its feet",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Os gigantes de pescoço longo estão no canal. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of ONLY the head of one Triceratops at dusk, three-quarter front view, one large amber eye, two long brow horns, short nose horn, parrot-like beak, edge of the bony frill, grey-brown pebbly scales, dark ferns behind, orange rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Willard é um Triceratops prorsus achado num rancho particular no condado de Bowman, Dakota do Norte (EUA), e hoje exposto no Sauriermuseum Aathal, na Suíça. Mede cerca de 8,5 m seguindo a curva da coluna, o fêmur tem cerca de 132 cm e o chifre do nariz, cerca de 36 cm; o peso estimado fica entre 10,6 e 13,3 toneladas. Para os autores, é um dos maiores Triceratops já documentados de forma confiável e um dos poucos com comprimento medido acima de 8 m. A análise microscópica dos ossos mostra que era adulto, com o esqueleto maduro. Há uma lesão no ílio (osso do quadril) e uma vértebra deformada, que ainda serão estudadas. Estudo de Maganuco e colegas, Swiss Journal of Palaeontology (dezembro de 2026). As imagens são reconstituições; a cor do animal é desconhecida.\n\nO que você acha que machucou o Willard? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#triceratops",
+    "#paleontologia",
+    "#cretaceo",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News (21/12/2026) — Willard, Triceratops prorsus, rancho no condado de Bowman (Dakota do Norte), Sauriermuseum Aathal; ~8,5 m pela curva da coluna, fêmur ~132 cm, chifre nasal ~36 cm, 10,6–13,3 t; 'one of the largest Triceratops ever reliably documented'; adulto com maturidade esquelética (Fabbri); lesão no ílio e vértebra deformada (Warner); Maganuco et al., Swiss Journal of Palaeontology 145: 1247-1272, doi 10.3897/sjp.145.209325: https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html"
+  ]
+}
