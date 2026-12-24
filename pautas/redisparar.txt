@@ -1,3 +1,4 @@
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 24/12 06h43 (Revisor): Short do Triceratops Willard disparado SOZINHO (run 51558507535), 1ª produção do Antes de Nós no dia. Madagascar continua esperando a redução para ≤35 cenas.
+25/12 (produtor, 24/12 16h): disparar SOZINHO, como 1ª produção do Antes de Nós no dia, roteiros_animados/doc_antes_de_nos_17_aves_do_terror.json (doc 17 Aves do terror, validado OK, 34 cenas geradas + 16 acervo com prompt_reserva + 31 vídeo; teaser short_isca preenchido). Não disparado em 24/12 porque Triceratops + T. rex já usaram a cota de 2 produções do canal.

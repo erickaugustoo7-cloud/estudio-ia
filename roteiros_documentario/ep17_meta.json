@@ -1,0 +1,71 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "As Aves do Terror",
+ "titulo_youtube": "Depois dos Dinossauros, Uma Ave de 2 Metros Caçava no Brasil | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "AVE DO TERROR",
+  "*NO BRASIL"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single tall flightless predatory bird with ONE head, large tall narrow head with a massive hooked beak, two long strong legs, tiny stubby wings, dark grey-brown plumage, standing in profile placed entirely at the far right side of the frame, head pointing to the right, beak slightly open, the whole left half empty golden grassland and dark dramatic sky, low golden sunset light, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "South America millions of years ago, after the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, natural light, no text, no watermark",
+ "epoca_curta": "prehistoric South America",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Depois que os grandes dinossauros sumiram, quem caçava no chão da América do Sul eram aves de até três metros, com um bico de gancho: as aves do terror. Neste documentário: o Kelenken e o maior crânio de ave já encontrado (achado por um estudante em Comallo, Argentina), como o bico funcionava (Andalgalornis, PLoS ONE 2010), o Paraphysornis da mina de argila do Vale do Paraíba (SP) e o médico que o estudou, a audição do Llallawavis, o gigante da Colômbia mordido por um jacaré (Papers in Palaeontology, 2024), a Titanis que chegou à América do Norte antes da ponte do Panamá e, no fim, a Eschatornis, a ave do terror da Bahia que passou décadas numa gaveta catalogada como urubu e tem cerca de 25 mil anos (Papers in Palaeontology, 2026). E a parente viva delas: a seriema.\n\nTamanhos, pesos e idades são estimativas e mudam com novos fósseis. As cenas com animais extintos são reconstituições.\n\nSe você encontrasse uma ave do terror num campo aberto, ficaria parado ou sairia correndo? Escreva nos comentários.",
+ "hashtags": [
+  "#avesdoterror",
+  "#dinossauros",
+  "#paleontologia",
+  "#préhistória",
+  "#documentário",
+  "#fósseis",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Wikipedia — Kelenken guillermoi: Comallo (Río Negro), estudante Guillermo Aguirre-Zabala, crânio de ~716 mm, cabeça a até 3 m, >100 kg, ~15 Ma, Formação Collón Curá; Bertelli, Chiappe & Tambussi 2007: https://en.wikipedia.org/wiki/Kelenken ; Chiappe & Bertelli 2006, Nature: https://www.nature.com/articles/443929a",
+  "Degrange et al. 2010, PLoS ONE — Andalgalornis: ~40 kg, 1,4 m, crânio rígido de cima para baixo e frágil para os lados, 133 N na ponta do bico, ataque e recuo: https://pmc.ncbi.nlm.nih.gov/articles/PMC2923598 ; National Geographic (Ed Yong, 2010): https://www.nationalgeographic.com/science/article/float-like-a-butterfly-sting-like-a-terror-bird",
+  "Pesquisa FAPESP — Herculano Alvarenga, mina de argila no Vale do Paraíba (1977), greve, Diógenes de Almeida Campos, descrição de 1982, ~2 m e ~200 kg, ~23 Ma, doutorado aos 48 anos, Museu de Taubaté (2004, ~14 mil peças): https://revistapesquisa.fapesp.br/es/el-coleccionista-de-huesos/",
+  "Pesquisa FAPESP (2011) — Alvarenga et al. 2010: osso de ave do terror do Uruguai (~15 mil anos, Washington Jones), seriema como parente vivo mais próximo, revisão de 14 gêneros e 18 espécies: https://revistapesquisa.fapesp.br/en/late-extinction/",
+  "Society of Vertebrate Paleontology / Phys.org (2015) — Llallawavis scagliai: >90% do esqueleto, ~3,5 Ma, 1,2 m, audição grave, Degrange et al., JVP: https://phys.org/news/2015-04-exceptionally-fossil-voice-ancient-terror.html",
+  "Johns Hopkins / ScienceDaily (04/11/2024) — ave do terror gigante de La Venta (Tatacoa, Colômbia), tibiotarso, César Perdomo, ~12 Ma, 5–20% maior, marcas de Purussaurus, Degrange et al., Papers in Palaeontology: https://www.sciencedaily.com/releases/2024/11/241104112355.htm ; Smithsonian (>2,5 m, >150 kg, cerca): https://www.smithsonianmag.com/smart-news/rare-terror-bird-fossil-found-in-colombia-reveals-the-enormous-size-of-a-prehistoric-predator-180985403/",
+  "Florida Museum — Titanis walleri: Ben Waller e Robert Allen, rio Santa Fé (1961–62), Brodkorb 1963, ~1,5 m, 5 a 1,8 Ma: https://www.floridamuseum.ufl.edu/florida-vertebrate-fossils/species/titanis-walleri/ ; MacFadden et al. 2007, Geology (Texas ~5 Ma, antes da ponte): https://www.floridamuseum.ufl.edu/science/terror-bird-arrived-in-north-america-before-land-bridge/",
+  "National Geographic (17/06/2026) — Eschatornis aterradora, ~25 mil anos por radiocarbono; registro uruguaio de ~17.500 anos datado por dente de Stegomastodon: https://www.nationalgeographic.com/science/article/last-terror-bird",
+  "Correio Braziliense (21/04/2026) — Toca dos Ossos (Ourolândia, BA), Cástor Cartelle, PUC Minas, catalogado como urubu, carbono-14, Rodrigo Parisi Dutra ('pode ser que ela tenha convivido com algum ser humano'): https://www.correiobraziliense.com.br/ciencia-e-saude/2026/04/7402509-fossil-escondido-em-museu-revela-nova-ave-do-terror-brasileira.html ; Gazeta do Povo — Victor Hugo Machado, 70–90 cm, até ~6 kg, 'última ave', DOI 10.1002/spp2.70080: https://www.gazetadopovo.com.br/brasil/fossil-bahia-revela-nova-especie-ave-do-terror-era-do-gelo/",
+  "Wikipedia — seriema-de-pés-vermelhos: 75–90 cm, 1,5–2,2 kg, cerrado/caatinga, bate a presa no chão, canto ao amanhecer: https://en.wikipedia.org/wiki/Red-legged_seriema"
+ ],
+ "short_isca": {
+  "texto_topo": "AVE DO TERROR",
+  "titulo": "Depois dos dinossauros, uma ave de 2 metros caçava no Brasil",
+  "hashtags": [
+   "dinossauros",
+   "avesdoterror",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ],
+  "prompts": {
+   "0": "one single tall flightless predatory bird with ONE head running fast across an empty open grassland, side view, whole body inside the frame, large tall narrow head with a massive hooked beak, two long strong scaly legs in full stride, tiny stubby wings, dark grey-brown plumage, only sky and golden grass behind it"
+  }
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 66,
+  "o_que": "O osso da gaveta da PUC Minas, catalogado como urubu, era de uma ave do terror da Bahia com ~25 mil anos (Eschatornis aterradora, 2026): a última conhecida, talvez da época dos primeiros humanos na América do Sul (hipótese)"
+ }
+}

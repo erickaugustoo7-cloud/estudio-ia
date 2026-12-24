@@ -1,0 +1,690 @@
+{
+ "canal": "antes_de_nos",
+ "titulo": "As Aves do Terror",
+ "titulo_youtube": "Depois dos Dinossauros, Uma Ave de 2 Metros Caçava no Brasil | Documentário",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "texto_capa": [
+  "AVE DO TERROR",
+  "*NO BRASIL"
+ ],
+ "selo_capa": "Documentário",
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single tall flightless predatory bird with ONE head, large tall narrow head with a massive hooked beak, two long strong legs, tiny stubby wings, dark grey-brown plumage, standing in profile placed entirely at the far right side of the frame, head pointing to the right, beak slightly open, the whole left half empty golden grassland and dark dramatic sky, low golden sunset light, realistic, 16:9, no text",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "epoca_imagem": "South America millions of years ago, after the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, natural light, no text, no watermark",
+ "epoca_curta": "prehistoric South America",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "legenda": "Depois que os grandes dinossauros sumiram, quem caçava no chão da América do Sul eram aves de até três metros, com um bico de gancho: as aves do terror. Neste documentário: o Kelenken e o maior crânio de ave já encontrado (achado por um estudante em Comallo, Argentina), como o bico funcionava (Andalgalornis, PLoS ONE 2010), o Paraphysornis da mina de argila do Vale do Paraíba (SP) e o médico que o estudou, a audição do Llallawavis, o gigante da Colômbia mordido por um jacaré (Papers in Palaeontology, 2024), a Titanis que chegou à América do Norte antes da ponte do Panamá e, no fim, a Eschatornis, a ave do terror da Bahia que passou décadas numa gaveta catalogada como urubu e tem cerca de 25 mil anos (Papers in Palaeontology, 2026). E a parente viva delas: a seriema.\n\nTamanhos, pesos e idades são estimativas e mudam com novos fósseis. As cenas com animais extintos são reconstituições.\n\nSe você encontrasse uma ave do terror num campo aberto, ficaria parado ou sairia correndo? Escreva nos comentários.",
+ "hashtags": [
+  "#avesdoterror",
+  "#dinossauros",
+  "#paleontologia",
+  "#préhistória",
+  "#documentário",
+  "#fósseis",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Wikipedia — Kelenken guillermoi: Comallo (Río Negro), estudante Guillermo Aguirre-Zabala, crânio de ~716 mm, cabeça a até 3 m, >100 kg, ~15 Ma, Formação Collón Curá; Bertelli, Chiappe & Tambussi 2007: https://en.wikipedia.org/wiki/Kelenken ; Chiappe & Bertelli 2006, Nature: https://www.nature.com/articles/443929a",
+  "Degrange et al. 2010, PLoS ONE — Andalgalornis: ~40 kg, 1,4 m, crânio rígido de cima para baixo e frágil para os lados, 133 N na ponta do bico, ataque e recuo: https://pmc.ncbi.nlm.nih.gov/articles/PMC2923598 ; National Geographic (Ed Yong, 2010): https://www.nationalgeographic.com/science/article/float-like-a-butterfly-sting-like-a-terror-bird",
+  "Pesquisa FAPESP — Herculano Alvarenga, mina de argila no Vale do Paraíba (1977), greve, Diógenes de Almeida Campos, descrição de 1982, ~2 m e ~200 kg, ~23 Ma, doutorado aos 48 anos, Museu de Taubaté (2004, ~14 mil peças): https://revistapesquisa.fapesp.br/es/el-coleccionista-de-huesos/",
+  "Pesquisa FAPESP (2011) — Alvarenga et al. 2010: osso de ave do terror do Uruguai (~15 mil anos, Washington Jones), seriema como parente vivo mais próximo, revisão de 14 gêneros e 18 espécies: https://revistapesquisa.fapesp.br/en/late-extinction/",
+  "Society of Vertebrate Paleontology / Phys.org (2015) — Llallawavis scagliai: >90% do esqueleto, ~3,5 Ma, 1,2 m, audição grave, Degrange et al., JVP: https://phys.org/news/2015-04-exceptionally-fossil-voice-ancient-terror.html",
+  "Johns Hopkins / ScienceDaily (04/11/2024) — ave do terror gigante de La Venta (Tatacoa, Colômbia), tibiotarso, César Perdomo, ~12 Ma, 5–20% maior, marcas de Purussaurus, Degrange et al., Papers in Palaeontology: https://www.sciencedaily.com/releases/2024/11/241104112355.htm ; Smithsonian (>2,5 m, >150 kg, cerca): https://www.smithsonianmag.com/smart-news/rare-terror-bird-fossil-found-in-colombia-reveals-the-enormous-size-of-a-prehistoric-predator-180985403/",
+  "Florida Museum — Titanis walleri: Ben Waller e Robert Allen, rio Santa Fé (1961–62), Brodkorb 1963, ~1,5 m, 5 a 1,8 Ma: https://www.floridamuseum.ufl.edu/florida-vertebrate-fossils/species/titanis-walleri/ ; MacFadden et al. 2007, Geology (Texas ~5 Ma, antes da ponte): https://www.floridamuseum.ufl.edu/science/terror-bird-arrived-in-north-america-before-land-bridge/",
+  "National Geographic (17/06/2026) — Eschatornis aterradora, ~25 mil anos por radiocarbono; registro uruguaio de ~17.500 anos datado por dente de Stegomastodon: https://www.nationalgeographic.com/science/article/last-terror-bird",
+  "Correio Braziliense (21/04/2026) — Toca dos Ossos (Ourolândia, BA), Cástor Cartelle, PUC Minas, catalogado como urubu, carbono-14, Rodrigo Parisi Dutra ('pode ser que ela tenha convivido com algum ser humano'): https://www.correiobraziliense.com.br/ciencia-e-saude/2026/04/7402509-fossil-escondido-em-museu-revela-nova-ave-do-terror-brasileira.html ; Gazeta do Povo — Victor Hugo Machado, 70–90 cm, até ~6 kg, 'última ave', DOI 10.1002/spp2.70080: https://www.gazetadopovo.com.br/brasil/fossil-bahia-revela-nova-especie-ave-do-terror-era-do-gelo/",
+  "Wikipedia — seriema-de-pés-vermelhos: 75–90 cm, 1,5–2,2 kg, cerrado/caatinga, bate a presa no chão, canto ao amanhecer: https://en.wikipedia.org/wiki/Red-legged_seriema"
+ ],
+ "short_isca": {
+  "texto_topo": "AVE DO TERROR",
+  "titulo": "Depois dos dinossauros, uma ave de 2 metros caçava no Brasil",
+  "hashtags": [
+   "dinossauros",
+   "avesdoterror",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ],
+  "prompts": {
+   "0": "one single tall flightless predatory bird with ONE head running fast across an empty open grassland, side view, whole body inside the frame, large tall narrow head with a massive hooked beak, two long strong scaly legs in full stride, tiny stubby wings, dark grey-brown plumage, only sky and golden grass behind it"
+  },
+  "trecho": "Depois dos dinossauros, uma ave de dois metros caçava no Brasil. Ela não voava. Corria. E o que ela tinha na cabeça era um bico curvo, afiado como um machado."
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 66,
+  "o_que": "O osso da gaveta da PUC Minas, catalogado como urubu, era de uma ave do terror da Bahia com ~25 mil anos (Eschatornis aterradora, 2026): a última conhecida, talvez da época dos primeiros humanos na América do Sul (hipótese)"
+ },
+ "cenas": [
+  {
+   "trecho": "Depois dos dinossauros, uma ave de dois metros caçava no Brasil. Ela não voava. Corria. E o que ela tinha na cabeça era um bico curvo, afiado como um machado.",
+   "prompt_imagem": "one single tall flightless predatory bird with ONE head running fast across an empty open grassland, side view, neck stretched forward, large tall narrow head with a massive hooked beak pointing ahead, two long strong scaly legs in full stride, tiny stubby wings held against the body, dark grey-brown plumage, dust behind it, only a few dry trees far away, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Por milhões de anos, ela e suas parentes foram as maiores caçadoras do chão da América do Sul. Os cientistas deram a elas um apelido que diz tudo: aves do terror.",
+   "prompt_imagem": "extreme close-up of ONLY the head of a tall flightless predatory bird in profile, very tall narrow head, massive sharp downward hooked beak, fierce yellow eye, grey-brown feathers on the neck, blurred golden grass behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a história delas termina num lugar improvável: uma gaveta de museu em Minas Gerais, onde um osso passou décadas com a etiqueta errada. Ninguém imaginava a idade daquele osso.",
+   "prompt_imagem": "one old wooden museum drawer pulled half open, holding one single small brown fossil leg bone fragment next to a faded handwritten paper tag, dim warm light, close-up",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside an old natural history museum storage room, dim light, realistic",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Imagine um campo aberto de capim alto. Um mamífero pequeno, de cascos, pasta com a cabeça baixa. Ele não ouve nada chegando. Quando levanta a cabeça, a ave já está correndo, com o pescoço esticado e o bico apontado para frente.",
+   "prompt_imagem": "documentary photo, deer grazing tall grass, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deer grazing tall grass"
+  },
+  {
+   "trecho": "Dois passos largos. Um golpe de cima para baixo. Mas como uma ave chegou ao topo da cadeia alimentar? Para entender, a gente precisa voltar ao dia em que o mundo perdeu os seus donos.",
+   "prompt_imagem": "seen from low near the ground, one tall flightless predatory bird charging through tall golden grass, hooked beak forward, long legs mid-stride, dust and seeds flying, only a few dry trees far away, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Há sessenta e seis milhões de anos, um asteroide caiu na Terra. Os grandes dinossauros desapareceram. Mas nem todos os dinossauros morreram. Um grupo pequeno sobreviveu: as aves.",
+   "prompt_imagem": "documentary reconstruction, meteor night sky, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "meteor night sky"
+  },
+  {
+   "trecho": "Sim, toda ave que você vê hoje é um dinossauro que deu certo. Naquela época, a América do Sul era uma ilha gigante, separada da América do Norte pelo mar.",
+   "prompt_imagem": "documentary photo, sparrow on branch, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sparrow on branch"
+  },
+  {
+   "trecho": "E ficou assim por dezenas de milhões de anos. Lá dentro, não chegaram os grandes felinos nem os lobos. Os predadores de quatro patas eram marsupiais carnívoros e crocodilos.",
+   "prompt_imagem": "documentary reconstruction, ocean waves aerial, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean waves aerial"
+  },
+  {
+   "trecho": "O chão aberto dos campos estava esperando um caçador. E quem ocupou esse lugar foram aves. Algumas desistiram de voar, ficaram altas, de pernas longas, e trocaram as asas por um bico enorme.",
+   "prompt_imagem": "documentary reconstruction, golden grassland wind, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "golden grassland wind"
+  },
+  {
+   "trecho": "A ciência chama essa família de Phorusrhacidae. O nome popular, aves do terror, é bem mais fácil de lembrar. E faz justiça a elas. Se você gosta de conhecer os animais que vieram antes de nós como eles eram de verdade, inscreva-se no Antes de Nós. Agora, vamos conhecer a maior cabeça de ave que já existiu.",
+   "prompt_imagem": "documentary reconstruction, Phorusrhacos skeleton, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Phorusrhacos skeleton",
+   "prompt_reserva": "one single tall flightless predatory bird with ONE head standing in an empty open grassland, large tall narrow head with a massive hooked beak, two long strong legs, tiny stubby wings, grey-brown plumage, side view, no houses, no road, no poles"
+  },
+  {
+   "trecho": "Ela apareceu no lugar menos esperado. Na vila de Comallo, na Patagônia argentina, entre duas casas, a uns cem metros da linha do trem. Quem achou foi um estudante do ensino médio, Guillermo Aguirre-Zabala.",
+   "prompt_imagem": "documentary reconstruction, Patagonia steppe landscape, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Patagonia steppe landscape"
+  },
+  {
+   "trecho": "Ele mesmo limpou o fóssil. E o que saiu da rocha era um crânio de ave com setenta e um centímetros de comprimento. É o maior crânio de ave já encontrado.",
+   "prompt_imagem": "documentary reconstruction, Kelenken skull, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Kelenken skull",
+   "prompt_reserva": "one single detached bare skull of a giant bird, only the head bone, very tall and narrow, massive downward hooked beak, one big empty hollow eye socket, lying alone on dark stone, seen exactly from the side, NOT a human skull, no cranium dome",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Só a cabeça tinha quase o comprimento do braço de um adulto. E quase tudo nela era bico, alto, estreito e com a ponta curvada para baixo.",
+   "prompt_imagem": "close-up of the enormous head of one giant flightless predatory bird, very tall narrow skull covered in feathers, massive hooked beak with a sharp tip, small fierce eye, empty cold steppe behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em dois mil e sete, os paleontólogos Sara Bertelli, Luis Chiappe e Claudia Tambussi deram nome ao bicho: Kelenken guillermoi. Kelenken é um espírito da mitologia do povo tehuelche, uma ave gigante de rapina.",
+   "prompt_imagem": "documentary reconstruction, Kelenken guillermoi, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Kelenken guillermoi",
+   "prompt_reserva": "one single gigantic flightless predatory bird with ONE head standing tall in an empty cold steppe of low dry bushes, enormous tall narrow head with a massive hooked beak, two long strong legs, tiny stubby wings, grey-brown plumage, side view, no houses, no road, no poles"
+  },
+  {
+   "trecho": "O segundo nome é uma homenagem ao estudante que achou o fóssil. A rocha onde ele estava se formou com cinzas de vulcões antigos, que cobriam a região de tempos em tempos.",
+   "prompt_imagem": "documentary reconstruction, volcanic ash landscape, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "volcanic ash landscape"
+  },
+  {
+   "trecho": "Foi essa cinza que guardou a cabeça inteira. Ele viveu há cerca de quinze milhões de anos. Pelas contas, a cabeça podia ficar a até três metros do chão, e o animal passava de cem quilos.",
+   "prompt_imagem": "one single gigantic flightless predatory bird with ONE head standing very tall on two long strong legs, seen from low near the ground, huge hooked beak high above the bushes, tiny stubby wings, grey-brown plumage, in an empty cold steppe of low dry bushes under a wide cloudy sky, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E havia uma surpresa nas pernas. O osso do pé era longo e fino. Isso sugere que um gigante desses corria mais rápido do que se pensava para uma ave tão pesada.",
+   "prompt_imagem": "low side view of ONLY the two long slender scaly legs and big three-toed feet of a giant flightless bird running across dry stony ground, dust rising, body out of frame",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Um bico daqueles parece feito para morder com força. Mas um estudo de dois mil e dez mostrou que a história era outra. Os pesquisadores escolheram o crânio de uma ave do terror menor, o Andalgalornis, da Argentina.",
+   "prompt_imagem": "documentary reconstruction, Andalgalornis skull, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Andalgalornis skull",
+   "prompt_reserva": "one digital scan of ONLY a tall narrow bird skull with a hooked beak, seen from the side, white on a plain black background, no body, no neck",
+   "epoca_reserva": "today, plain black background"
+  },
+  {
+   "trecho": "Ela tinha cerca de um metro e quarenta de altura e uns quarenta quilos. Eles colocaram o crânio num tomógrafo e montaram um modelo no computador.",
+   "prompt_imagem": "one digital 3D X-ray scan of ONLY a tall narrow bird skull with a hooked beak, seen exactly from the side, glowing white on a plain black background, no body, no neck",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Depois, testaram o que acontecia com o osso em cada tipo de movimento. O resultado foi claro. O crânio era muito rígido de cima para baixo.",
+   "prompt_imagem": "documentary reconstruction, Andalgalornis steulleti, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Andalgalornis steulleti",
+   "prompt_reserva": "one medium-sized flightless predatory bird with ONE head striking down with its hooked beak at the grass, long legs, grey-brown plumage, empty open grassland, side view, no houses"
+  },
+  {
+   "trecho": "Mas era frágil para os lados. Sacudir uma presa grande, de um lado para o outro, podia machucar a própria ave. Então os autores propuseram outro jeito de caçar.",
+   "prompt_imagem": "one flightless predatory bird striking straight down with its hooked beak into the tall grass, seen from the side, body leaning forward on two long legs, motion blur on the head, in an empty open grassland with tall golden grass and only a few scattered dry trees, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Golpes rápidos e certeiros, de cima para baixo, com o bico curvo. Bate e recua. Bate e recua. Como um boxeador ágil, que não fica parado trocando socos.",
+   "prompt_imagem": "one flightless predatory bird jumping back after a strike, long legs wide apart, tiny wings tight to the body, a small furry hoofed mammal fleeing through the grass in front of it, in an empty open grassland with tall golden grass and only a few scattered dry trees, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E a mordida, no sentido de apertar, era fraca. Na ponta do bico, o modelo calculou uma força de cento e trinta e três newtons. É menos do que muitos cães de hoje conseguem fazer.",
+   "prompt_imagem": "documentary reconstruction, dry grass wind close up, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dry grass wind close up"
+  },
+  {
+   "trecho": "Ou seja, a arma não era a mordida. Era o golpe, com o peso do corpo e do pescoço inteiros por trás do bico. Presas pequenas, ela provavelmente engolia inteiras.",
+   "prompt_imagem": "close-up of the sharp hooked beak of a flightless predatory bird holding one small lizard, feathers on the head, blurred dry grass behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As grandes, ela cansava com golpes, sempre mantendo distância. É uma hipótese tirada da física do osso. Mas ajuda a imaginar a cena: um campo aberto, uma presa correndo, e uma ave alta que chega, golpeia e se afasta antes do contra-ataque.",
+   "prompt_imagem": "documentary reconstruction, savanna grassland sunset, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "savanna grassland sunset"
+  },
+  {
+   "trecho": "E o Brasil? Por muito tempo, o melhor esqueleto de ave do terror do país ficou guardado na casa de um médico. Em mil novecentos e setenta e sete, trabalhadores de uma mina de argila no Vale do Paraíba, em São Paulo, acharam os ossos de um animal grande, quase completo.",
+   "prompt_imagem": "documentary reconstruction, red clay earth, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "red clay earth"
+  },
+  {
+   "trecho": "Herculano Alvarenga era ortopedista e professor de medicina em Taubaté. Naquele ano, uma greve na faculdade deixou tempo livre. Ele levou os ossos para casa para estudar.",
+   "prompt_imagem": "a Brazilian doctor in a plain white shirt sitting at a wooden desk in his home study, examining one large brown fossil bone closely with a hand lens, books on a shelf, window light",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "Brazil, 1977, a home study, natural window light, realistic",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Primeiro, ele achou que fosse um mamífero. Foi comparando osso por osso, com a ajuda por cartas de um geólogo do Rio de Janeiro, Diógenes de Almeida Campos, que percebeu que era uma ave.",
+   "prompt_imagem": "many large brown fossil bird bones laid out in rows on a wooden table, one long leg bone, vertebrae and one big curved hooked beak bone, old handwritten letters beside them, window light",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "Brazil, 1977, a home study, natural window light, realistic",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Em mil novecentos e oitenta e dois, saiu a descrição. Hoje o bicho se chama Paraphysornis brasiliensis, a ave do terror do Vale do Paraíba. Ela viveu há cerca de vinte e três milhões de anos.",
+   "prompt_imagem": "documentary reconstruction, Paraphysornis brasiliensis, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Paraphysornis brasiliensis",
+   "prompt_reserva": "one single heavy flightless predatory bird with ONE head, stocky body, short thick legs, enormous tall head with a big hooked beak, dark brown plumage, empty open woodland, side view, no houses"
+  },
+  {
+   "trecho": "Tinha uns dois metros de altura e pode ter chegado a duzentos quilos, segundo as estimativas de Alvarenga. O corpo era pesado e as pernas, curtas para o tamanho.",
+   "prompt_imagem": "one single heavy flightless predatory bird with ONE head, stocky body, short thick strong legs, enormous tall head with a big hooked beak, dark brown plumage, standing in an empty open woodland with tall grass and a few twisted dry trees, side view, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Não era uma corredora de velocidade. Era uma ave robusta, com um crânio enorme e um bico de gancho. O médico nunca mais parou. Aos quarenta e oito anos, entrou num doutorado na Universidade de São Paulo, justamente sobre as aves do terror.",
+   "prompt_imagem": "three-quarter view of the huge head and thick neck of a heavy flightless predatory bird, big hooked beak slightly open, dark brown feathers, soft afternoon light, blurred woodland behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mais tarde, publicou uma revisão de toda a família, com catorze gêneros e dezoito espécies. E fundou o Museu de História Natural de Taubaté, aberto em dois mil e quatro, que hoje guarda cerca de catorze mil peças.",
+   "prompt_imagem": "documentary reconstruction, Phorusrhacidae skeleton, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Phorusrhacidae skeleton",
+   "prompt_reserva": "one mounted fossil skeleton of a tall flightless bird with a huge hooked beak skull, standing on a museum pedestal, side view, dark background",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "A ave do terror mais famosa do Brasil saiu de uma mina de argila e de uma greve.",
+   "prompt_imagem": "documentary reconstruction, green hills valley, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "green hills valley"
+  },
+  {
+   "trecho": "Os ossos contam como um animal era por fora. Mas, às vezes, um fóssil guarda algo bem mais raro. Na Argentina, perto de Mar del Plata, apareceu uma ave do terror com mais de noventa por cento do esqueleto.",
+   "prompt_imagem": "documentary reconstruction, pampas grassland, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "pampas grassland"
+  },
+  {
+   "trecho": "É a mais completa já encontrada. Ela recebeu o nome de Llallawavis scagliai, a ave magnífica de Scaglia, em homenagem a uma família de naturalistas da cidade.",
+   "prompt_imagem": "documentary reconstruction, Llallawavis scagliai, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Llallawavis scagliai",
+   "prompt_reserva": "one medium-sized flightless predatory bird with ONE head, long thin legs, tall narrow head with a hooked beak, grey plumage, walking in an empty grassland, side view, no houses"
+  },
+  {
+   "trecho": "Hoje ela está em exposição no museu municipal de Mar del Plata. Ela viveu há cerca de três milhões e meio de anos e tinha um metro e vinte de altura.",
+   "prompt_imagem": "documentary reconstruction, Llallawavis skull, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Llallawavis skull",
+   "prompt_reserva": "one single detached bare skull of a medium-sized bird, only the head bone, very tall and narrow, massive downward hooked beak, one big empty hollow eye socket, lying alone on dark stone, seen exactly from the side, NOT a human skull, no cranium dome",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "O fóssil preservou até a traqueia, a caixa de voz e os pequenos ossos que ficam em volta do olho. E preservou o ouvido interno. Medindo esse ouvido, os pesquisadores estimaram que ela escutava melhor os sons graves, abaixo da média das aves de hoje.",
+   "prompt_imagem": "cutaway illustration of a tall narrow bird skull with a hooked beak seen from the side, the small coiled inner ear inside highlighted in glowing blue, plain black background, no body",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pela anatomia da voz, ela também pode ter tido um canto grave, numa faixa estreita. É a primeira vez que alguém reconstruiu a audição de uma ave do terror.",
+   "prompt_imagem": "one medium-sized flightless predatory bird with ONE head standing on two long legs, hooked beak open, calling with its neck stretched up, in an empty open grassland at dawn, light mist, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ouvir sons graves pode ajudar a perceber animais se mexendo por perto, ou a conversar a longa distância em campo aberto. Os autores tratam isso como hipótese.",
+   "prompt_imagem": "close-up of the head of a flightless predatory bird tilted to one side as if listening, hooked beak closed, tall grass around it, soft morning light",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas, pela primeira vez, a gente tem uma pista de como ela ouvia o mundo.",
+   "prompt_imagem": "documentary reconstruction, grass field dawn mist, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "grass field dawn mist"
+  },
+  {
+   "trecho": "Até pouco tempo, as maiores aves do terror conhecidas eram do sul do continente. Então apareceu um osso no deserto da Tatacoa, na Colômbia. Quem achou foi César Perdomo, um colecionador de fósseis da região.",
+   "prompt_imagem": "documentary reconstruction, red desert canyon erosion, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "red desert canyon erosion"
+  },
+  {
+   "trecho": "Segundo o relato, ele estava consertando uma cerca no seu sítio, há quase vinte anos. Era só a ponta de um osso da perna, guardada em um museu local.",
+   "prompt_imagem": "documentary reconstruction, old wooden fence desert, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "old wooden fence desert"
+  },
+  {
+   "trecho": "Só em dois mil e vinte e três os pesquisadores perceberam que era de uma ave do terror. O estudo saiu em dois mil e vinte e quatro, liderado pelo argentino Federico Degrange.",
+   "prompt_imagem": "documentary reconstruction, Phorusrhacidae tibiotarsus, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Phorusrhacidae tibiotarsus",
+   "prompt_reserva": "one broken end of a large brown fossil leg bone lying alone on dark stone, cracked surface, close-up, NOT a skull",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "O osso tem cerca de doze milhões de anos e é de cinco a vinte por cento maior que o das outras aves do terror conhecidas.",
+   "prompt_imagem": "one single gigantic flightless predatory bird with ONE head standing very tall on two long strong legs, massive hooked beak, grey-brown plumage, at the edge of an empty tropical forest with tall palm trees and ferns, side view, no houses, no huts",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pelas contas do próprio Degrange, essa ave passava de dois metros e meio e de cento e cinquenta quilos. Talvez a maior da família. Mas o osso guardava mais uma coisa: marcas de dentes.",
+   "prompt_imagem": "seen from low near the ground, side view, one gigantic flightless predatory bird with ONE head, long strong legs, grey-brown plumage, walking along a muddy tropical riverbank with only ferns and palms, towering over the ferns, hooked beak lowered, no houses, no huts",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pares de furos, que os pesquisadores atribuem a um jacaré gigante daquela região, o Purussaurus. As estimativas para ele passam de nove metros de comprimento. E tem mais um detalhe: esse é o registro de ave do terror mais ao norte da América do Sul.",
+   "prompt_imagem": "documentary reconstruction, Purussaurus skull, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Purussaurus skull",
+   "prompt_reserva": "one gigantic caiman with a very wide long flat snout and a low wide body completely covered in rows of bony armor plates, lying on an empty wild muddy riverbank with only palms and ferns, no huts, no houses"
+  },
+  {
+   "trecho": "Ela vivia numa região tropical, de rios e florestas, bem diferente dos campos frios da Patagônia. Não dá para saber se o jacaré caçou a ave ou comeu um corpo já morto.",
+   "prompt_imagem": "one gigantic caiman with a very wide long flat snout and a low wide body completely covered in rows of bony armor plates, half submerged in a brown tropical river, empty wild riverbank with only palms and ferns, no huts, no houses",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os autores suspeitam que, se ela foi atacada, não sobreviveu. Até a maior caçadora do chão tinha alguém maior esperando na beira do rio.",
+   "prompt_imagem": "close-up of one broken brown fossil leg bone lying alone on dark stone, two pairs of small round puncture holes in its surface, NOT a skull, NOT a jaw",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Durante milhões de anos, essas aves ficaram presas na ilha da América do Sul. Até que a terra entre os dois continentes começou a subir. Em mil novecentos e sessenta e um e sessenta e dois, dois jovens colecionadores, Ben Waller e Robert Allen, mergulhavam no fundo do rio Santa Fé, na Flórida.",
+   "prompt_imagem": "documentary reconstruction, tropical islands aerial, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "tropical islands aerial"
+  },
+  {
+   "trecho": "No meio do cascalho do rio, eles acharam ossos de uma ave grande. Em mil novecentos e sessenta e três, ela foi batizada de Titanis walleri.",
+   "prompt_imagem": "documentary reconstruction, river gravel underwater, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "river gravel underwater"
+  },
+  {
+   "trecho": "A única ave do terror conhecida na América do Norte. As estimativas de tamanho variam. Os trabalhos mais recentes falam em cerca de um metro e meio de altura.",
+   "prompt_imagem": "documentary reconstruction, Titanis walleri, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Titanis walleri",
+   "prompt_reserva": "one flightless predatory bird with ONE head, long strong legs, big hooked beak, grey plumage, in an empty open pine savanna, side view, no houses, no road"
+  },
+  {
+   "trecho": "E os fósseis dela têm de cinco milhões a um milhão e oitocentos mil anos. Aí veio a surpresa. Em dois mil e sete, uma equipe liderada por Bruce MacFadden, do Museu de História Natural da Flórida, analisou elementos químicos raros que ficam presos no osso enquanto ele fossiliza.",
+   "prompt_imagem": "one flightless predatory bird with ONE head, long strong legs, big hooked beak, grey plumage, walking through an empty open pine savanna with low palm bushes, side view, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os ossos da Flórida deram cerca de dois milhões de anos. Mas um osso de Titanis do Texas deu cerca de cinco milhões. O problema é que a ponte de terra no Panamá só ficou completa há uns três milhões de anos.",
+   "prompt_imagem": "documentary reconstruction, clear spring river, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "clear spring river"
+  },
+  {
+   "trecho": "Ou seja, a ave do terror pode ter chegado ao norte antes da ponte existir. Como? Os autores sugerem que ela atravessou ilhas que, mais tarde, viraram o istmo do Panamá.",
+   "prompt_imagem": "one flightless predatory bird walking alone on an empty sandy island beach between green jungle and a calm sea, seen from the side, long legs, hooked beak, no boats, no houses",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É uma hipótese. Mas mostra que essas aves eram mais aventureiras do que parecia.",
+   "prompt_imagem": "documentary reconstruction, tropical sea islands, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "tropical sea islands"
+  },
+  {
+   "trecho": "Só que a ponte do Panamá também abriu a porta no sentido contrário. Pela primeira vez, caçadores do norte desceram para a América do Sul. Chegaram felinos, cães selvagens, ursos.",
+   "prompt_imagem": "documentary reconstruction, Smilodon skeleton, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Smilodon skeleton",
+   "prompt_reserva": "one big muscular prehistoric cat with two very long curved saber-like upper fangs, short tail, tawny fur, walking through an empty open grassland, side view, no houses"
+  },
+  {
+   "trecho": "Predadores que vinham de milhões de anos de competição dura em outros continentes. Por muito tempo, a explicação foi simples: as aves do terror perderam essa disputa e desapareceram há uns dois milhões de anos.",
+   "prompt_imagem": "documentary photo, lion walking savanna, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "lion walking savanna"
+  },
+  {
+   "trecho": "Era isso que estava nos livros. Mas a natureza raramente é tão organizada. Em dois mil e dez, o próprio Herculano Alvarenga e colegas do Uruguai publicaram um pedaço de osso da perna de uma ave do terror pequena, encontrado perto de Montevidéu.",
+   "prompt_imagem": "documentary reconstruction, grassland river plain, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "grassland river plain"
+  },
+  {
+   "trecho": "A idade apontada era espantosa: algo como quinze mil anos. Outro achado uruguaio chegou a dezessete mil e quinhentos. Só que essas datas não vieram do osso da ave.",
+   "prompt_imagem": "documentary reconstruction, Stegomastodon, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegomastodon",
+   "prompt_reserva": "one large stocky prehistoric proboscid with a long trunk and two long upward curved tusks, short brown hair, walking on an empty grassy river plain, side view, no houses"
+  },
+  {
+   "trecho": "A mais recente veio de um dente de mastodonte achado na mesma camada de terra. Na época, um dos autores uruguaios, Washington Jones, disse que um encontro dessas aves com seres humanos era muito improvável.",
+   "prompt_imagem": "documentary reconstruction, mastodon molar tooth, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "mastodon molar tooth",
+   "prompt_reserva": "one big fossil molar tooth with rows of rounded cone-shaped cusps lying alone on dark stone, close-up, NOT a skull",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Ou seja, era uma pista forte, mas não uma prova. Faltava encontrar um osso de ave do terror que pudesse ser datado diretamente. E esse osso já estava encontrado. Só que estava na gaveta errada.",
+   "prompt_imagem": "documentary reconstruction, sediment rock layers, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sediment rock layers"
+  },
+  {
+   "trecho": "Na Bahia, no município de Ourolândia, existe uma caverna chamada Toca dos Ossos. O nome não é exagero. Na década de mil novecentos e oitenta, o paleontólogo Cástor Cartelle, fundador do Museu de Ciências Naturais da PUC Minas, em Belo Horizonte, fez expedições na caverna e trouxe milhares de fósseis.",
+   "prompt_imagem": "documentary reconstruction, limestone cave entrance, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "limestone cave entrance"
+  },
+  {
+   "trecho": "No meio deles, havia um fragmento de osso da perna de uma ave. Ele foi catalogado como sendo de um urubu. E foi guardado. Passaram-se décadas.",
+   "prompt_imagem": "inside a dry limestone cave, many old brown fossil bones of large animals scattered on the rocky floor, soft light from the cave entrance, only bones and rock",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Até que o biólogo Victor Hugo Machado resolveu olhar aquele osso de novo, com pesquisadores da PUC Minas, da Universidade Federal da Bahia e da Argentina.",
+   "prompt_imagem": "close-up of one small brown fossil leg bone fragment in an open cardboard box with an old handwritten paper tag, inside a metal museum storage drawer, cold white light",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside a natural history museum storage room, realistic",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Não era urubu. O formato do osso batia com o de uma ave do terror. Uma ave pequena, entre setenta e noventa centímetros de altura, com até uns seis quilos.",
+   "prompt_imagem": "one small flightless predatory bird with ONE head, slender body, long thin legs, tall narrow head with a sharp hooked beak, grey-brown plumage, running across an empty dry scrubland of thorny bushes and cacti under a bright blue sky, side view, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então eles fizeram o que ninguém tinha conseguido fazer com as outras: dataram o próprio osso, pelo carbono catorze. E o resultado chocou todo mundo. Vinte e cinco mil anos.",
+   "prompt_imagem": "one small brown fossil bone fragment on a white laboratory tray beside one small sealed sample tube, clean empty lab bench, soft light",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside a modern laboratory, realistic",
+   "sem_banco": true
+  },
+  {
+   "trecho": "A última ave do terror conhecida não viveu há milhões de anos. Ela andava pela Bahia no fim da Era do Gelo, quando já existiam preguiças gigantes e tigres-dentes-de-sabre por aqui.",
+   "prompt_imagem": "one small flightless predatory bird with a sharp hooked beak standing in the foreground of a dry scrubland with cacti, far behind it one giant ground sloth with a bear-sized body, long narrow sloth head, side view, on all fours, golden light, no houses",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O estudo saiu em março de dois mil e vinte e seis. O nome escolhido foi Eschatornis aterradora. Eschatornis quer dizer, em grego, a última ave.",
+   "prompt_imagem": "close-up of the head of a small flightless predatory bird, sharp hooked beak, bright eye, grey-brown feathers, thorny branches blurred behind it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E aterradora é uma referência ao apelido da família. Nas palavras de Victor Hugo Machado, a descoberta mostra que as aves do terror sobreviveram até o final do Pleistoceno, a última parte da Era do Gelo.",
+   "prompt_imagem": "documentary reconstruction, dry thorny scrubland, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dry thorny scrubland"
+  },
+  {
+   "trecho": "Milhões de anos depois do que dizia a explicação antiga. Por que ela durou tanto, se as gigantes sumiram? Victor Hugo Machado sugere que o tamanho pequeno ajudou.",
+   "prompt_imagem": "documentary reconstruction, Smilodon populator, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Smilodon populator",
+   "prompt_reserva": "one big muscular prehistoric cat with two very long curved saber-like upper fangs, short tail, tawny fur, resting among cacti in an empty dry scrubland, side view, no houses"
+  },
+  {
+   "trecho": "Uma ave de seis quilos não disputava as mesmas presas que os grandes felinos e ursos. E há uma pergunta que fica no ar. Vinte e cinco mil anos atrás, talvez já houvesse gente na América do Sul.",
+   "prompt_imagem": "one small flightless predatory bird with a sharp hooked beak catching a lizard among grey rocks in a dry scrubland, close view from the side",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Essa data ainda é muito discutida. Um dos pesquisadores do museu disse que pode ser que essa ave tenha convivido com algum ser humano. Ninguém tem prova disso. Mas, pela primeira vez, a pergunta faz sentido.",
+   "prompt_imagem": "documentary reconstruction, sunset dry plains, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sunset dry plains"
+  },
+  {
+   "trecho": "Se você mora no interior do Brasil, talvez já tenha ouvido um grito forte ao amanhecer, uma mistura de latido de cachorro com cacarejo de peru.",
+   "prompt_imagem": "documentary photo, seriema bird, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "seriema bird"
+  },
+  {
+   "trecho": "É a seriema. Uma ave de pernas longas, que vive no cerrado, na caatinga e nos campos, e que prefere correr a voar. Ela canta principalmente de madrugada, e os filhotes já começam a cantar com umas duas semanas de vida.",
+   "prompt_imagem": "documentary reconstruction, brazilian savanna cerrado, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "brazilian savanna cerrado"
+  },
+  {
+   "trecho": "Segundo os especialistas, a seriema é a parente viva mais próxima das aves do terror. As duas estão no mesmo grupo de aves, os cariamiformes. E ela tem um hábito que lembra muito as primas extintas.",
+   "prompt_imagem": "documentary photo, seriema bird walking, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "seriema bird walking"
+  },
+  {
+   "trecho": "Quando pega um lagarto ou uma cobra com o bico, bate a presa várias vezes no chão, até ela parar de se mexer. A seriema mede de setenta e cinco a noventa centímetros de comprimento e pesa uns dois quilos.",
+   "prompt_imagem": "documentary photo, seriema bird hunting, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "seriema bird hunting"
+  },
+  {
+   "trecho": "Tem mais ou menos o porte daquela última ave do terror da Bahia. Então, de certa forma, o desenho dessas caçadoras nunca saiu completamente do Brasil. Ele só ficou menor. E continua correndo pelos campos, todas as manhãs.",
+   "prompt_imagem": "documentary reconstruction, grassland sunrise, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "grassland sunrise"
+  },
+  {
+   "trecho": "Durante dezenas de milhões de anos, depois que os grandes dinossauros sumiram, aves ocuparam o trono dos caçadores na América do Sul. O Kelenken com a maior cabeça de ave que já existiu.",
+   "prompt_imagem": "wide view of an empty golden grassland at sunset with three tall flightless predatory birds with hooked beaks walking in single file, seen from the side, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O gigante da Colômbia, mordido por um jacaré. A ave pesada do Vale do Paraíba. A Titanis, que chegou ao norte antes da ponte. Cada um desses fósseis apareceu por acaso: numa vila, numa mina, numa cerca, no fundo de um rio.",
+   "prompt_imagem": "the giant hooked beak and head of a flightless predatory bird in profile, dark against an orange sunset sky, dry grass below",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nenhum deles foi procurado de propósito. E a pequena Eschatornis, que passou quase quarenta anos numa gaveta, com a etiqueta de urubu, guardando a idade que mudou a história da família.",
+   "prompt_imagem": "documentary reconstruction, sunset grassland, prehistoric South America, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "sunset grassland"
+  },
+  {
+   "trecho": "Agora me conte: se você encontrasse uma ave do terror num campo aberto, ficaria parado ou sairia correndo? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
+   "prompt_imagem": "one tall flightless predatory bird running straight toward the viewer across an empty open grassland, hooked beak forward, long legs mid-stride, dust, low angle, golden light, only a few dry trees far away, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "A caçadora que não voava"
+  },
+  {
+   "cena": 3,
+   "titulo": "O trono vazio"
+  },
+  {
+   "cena": 10,
+   "titulo": "O crânio entre duas casas"
+  },
+  {
+   "cena": 17,
+   "titulo": "Como caçava uma ave do terror"
+  },
+  {
+   "cena": 25,
+   "titulo": "O esqueleto da mina de argila"
+  },
+  {
+   "cena": 33,
+   "titulo": "O ouvido de uma caçadora"
+  },
+  {
+   "cena": 40,
+   "titulo": "O gigante da Colômbia"
+  },
+  {
+   "cena": 48,
+   "titulo": "A ave que chegou antes da ponte"
+  },
+  {
+   "cena": 55,
+   "titulo": "O fim que todo mundo esperava"
+  },
+  {
+   "cena": 61,
+   "titulo": "A ave da gaveta"
+  },
+  {
+   "cena": 72,
+   "titulo": "A parente que ainda canta no cerrado"
+  },
+  {
+   "cena": 77,
+   "titulo": "As donas do chão"
+  }
+ ]
+}
