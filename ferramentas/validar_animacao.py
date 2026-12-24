@@ -164,6 +164,10 @@ elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_L
     anim = sum(bool(c.get("animar")) for c in cenas)
     if anim > max_anim:
         erros.append(f"{anim} cenas animadas (máx. {max_anim}: o Kaggle demora; o resto ganha movimento de câmera)")
+elif r.get("canal") == "antes_de_nos":
+    # 24/12 (E13): 6 Shorts de 13–25 s fizeram ~1.000–1.300 views cada; os de 60–70 s, 100–370. A regra de 20/12 estava
+    # só no texto e a produção seguiu fazendo 60–70 s. Agora o validador barra: 30–65 palavras (~13–25 s), 4–8 cenas.
+    lim_c, lim_p, lim_t = (4, 8), (30, 65), (4, 17)
 else:
     lim_c, lim_p, lim_t = (8, 12), (100, 150), (6, 17)
 if not lim_c[0] <= len(cenas) <= lim_c[1]:
