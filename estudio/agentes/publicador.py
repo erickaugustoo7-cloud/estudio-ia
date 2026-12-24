@@ -568,6 +568,13 @@ def youtube_upload(video: Path, titulo: str, descricao: str, tags: list[str] | N
     priv = v.get("status", {}).get("privacyStatus")
     url = f"https://youtu.be/{v['id']}"
     capa = video.parent / "thumb.jpg"
+    try:  # 24/12: Short com thumb.jpg horizontal (16:9) é trocado pelo YouTube por um quadro automático; Short usa capa vertical
+        _d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                   str(video)], capture_output=True, text=True).stdout or 0)
+    except Exception:  # noqa: BLE001
+        _d = 0
+    if 0 < _d <= 180:
+        capa = video.parent / "nao_existe.jpg"
     if not capa.exists():  # vídeo longo sem capa pronta: gera uma a partir de um quadro do próprio filme
         try:
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
