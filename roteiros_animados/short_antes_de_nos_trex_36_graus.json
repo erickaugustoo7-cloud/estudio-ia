@@ -1,0 +1,68 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha a mesma temperatura que você: o T. rex a 36 graus",
+  "gancho_tela": "T. REX A 36 GRAUS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 67 million years ago, western North America: cool misty wild forest of ferns and conifers; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "O Tiranossauro rex tinha a temperatura do seu corpo: trinta e seis graus.",
+      "prompt_imagem": "close three-quarter front view, one single huge Tyrannosaurus rex with ONE head, massive deep skull, mouth slightly open showing big serrated teeth, tiny two-fingered arms, standing on two thick hind legs, body leaning forward, tail straight back, pebbly brown scaly skin, warm breath steaming from its mouth in cold morning air, in an empty wild fern forest, only ferns and dry conifers behind it, no river, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Isso foi medido no esmalte de três dentes, achados em Montana.",
+      "prompt_imagem": "ONE large curved fossil Tyrannosaurus tooth, thick and pointed like a banana, saw-edged serrated edges, dark brown glossy enamel, lying alone on bare grey stone, NOT a skull, NOT a jaw, NOT a bone, no hands, no fingers, no table, soft studio light, seen from the side",
+      "epoca_imagem": "today, fossil photographed in a laboratory",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false
+    },
+    {
+      "trecho": "Os átomos do esmalte guardam o calor do corpo onde ele cresceu.",
+      "prompt_imagem": "extreme macro close-up of the glossy cracked enamel surface of a dark brown fossil tooth, tiny serrations along one edge, glowing warm orange light from behind, filling the frame, no hands, no people",
+      "epoca_imagem": "today, laboratory macro photograph",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false
+    },
+    {
+      "trecho": "Os crocodilos que viviam ao lado dele ficavam perto dos trinta e um graus.",
+      "prompt_imagem": "one large crocodilian with a low wide body completely covered in rows of bony armor plates like a crocodile's back, lying half submerged in still dark swamp water among ferns, only ferns and dry trees behind it, no houses, no huts, no buildings, no road, grey misty light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva, porque quase ninguém sabe que...",
+      "prompt_imagem": "extreme close-up of ONLY the head of one Tyrannosaurus rex in side view, big deep skull, one amber eye, rows of serrated teeth, warm breath steaming from the nostrils in cool dawn air, pebbly brown scales, dark ferns behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Um estudo publicado na Science Advances em setembro de 2026 (Randon J. Flores e colegas, UCLA) mediu a temperatura do corpo do Tyrannosaurus rex pelo esmalte de três dentes da Formação Hell Creek, no condado de Carter, Montana (EUA). A técnica, chamada paleotermometria por isótopos agrupados, lê como átomos raros de carbono e oxigênio se ligaram no esmalte quando o dente se formou. Resultado: cerca de 36,3 °C em média, parecido com o nosso. Crocodilianos do mesmo ambiente ficavam por volta de 30,9 °C. Para os pesquisadores, o resultado apoia a ideia de um predador ativo, que mantinha o corpo mais quente que o ambiente. As imagens são reconstituições; a cor do animal é desconhecida.\n\nVocê imaginava o T. rex de sangue quente ou frio? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#trex",
+    "#tiranossauro",
+    "#paleontologia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Sci.News (18/09/2026) — T. rex ~36,3 °C (97,3 °F); esmalte de três dentes da Formação Hell Creek, a sudeste de Ekalaka, condado de Carter, Montana; paleotermometria por isótopos agrupados; crocodilianos do mesmo ecossistema ~30,9 °C; Flores et al. 2026, Science Advances 12, doi 10.1126/sciadv.aeb7653: https://www.sci.news/paleontology/tyrannosaurus-rex-body-temperature-15077.html",
+    "Live Science (set/2026) — 'They put the T. rex body temperature at 97.3 degrees Fahrenheit (36.3 degrees Celsius)'; Randon Flores (UCLA); 'supports the idea' de predador ativo: https://livescience.com/animals/dinosaurs/scientists-finally-figured-out-the-temperature-of-t-rexs-blood-and-it-was-as-hot-as-ours"
+  ]
+}
