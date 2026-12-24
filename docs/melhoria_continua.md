@@ -164,3 +164,15 @@ Auditoria desde 19/12 (não há seção de 19 e 20/12): 128 execuções, nenhuma
 | Shorts duplicados 4XGLyr99g9Q e 56G2DIkc5Bo (propostas de 12 e 14/12) | Mensageiro | — | ficaram privados em 20/12 (Visibilidade de vídeos, pelo Eric) | resolvido |
 | "Feliz Natal #fé #deus #jesus #jesus…" (youtu.be/E37b4_hgEoE, 20/12 23h01) com 0 views em ~20 h | Mensageiro | não saiu da esteira (sem Issue/roteiro) — envio manual? | só observar; hashtag repetida no título | observação |
 | Conferidas sem defeito: capas das orações "Seu filho preocupa?" (no ar) e "Dá tempo, volte" (#557); prévias do Salmo 72, Davi (#561), Bicharracosaurus (#559) e Haolong (#560) — ressalvas já anotadas pelo Revisor (chifre em V, acácias, espinhos como crista) | os dois | — | — | observação |
+
+## 2026-12-23
+
+Auditoria desde 21/12 (não há seção de 22/12): nenhuma execução com falha; 9 produções (22–23/12), todas publicadas no YouTube ou na fila. Capas conferidas: doc. 16 saurópodes, doc. 15 pterossauros, orações Salmo 25 e Salmo 131 — ok.
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Doc. 16 "O Maior Dinossauro do Mundo Vivia na Água?" (youtu.be/OiewDsO0fXo, no ar) com elefante (cenas 42/43) e baleia-jubarte (78) num lago do Cretáceo, no meio dos dinossauros | Antes de Nós | cenas de comparação `v:` ("elephant walking slowly") ganham do `montar_documentario.py` o prompt "…, Cretaceous"; vídeo do banco reprovado → imagem gerada com a época pré-histórica; `_separar_epocas` não conhecia girafa/elefante/baleia/garça e ainda via "Cretaceous" no prompt | `kaggle_wan._separar_epocas` decide pelo `busca_video` e conhece os bichos de comparação (doc 16: 9 cenas, doc 15: 4 cenas passam a "bicho de hoje"); `montar_documentario` não põe mais a época nessas cenas; REGRAS_FIXAS (23/12) — commit 4515c0b | corrigido (causa) / refazer o doc 16 = decisão do Eric |
+| Doc. 16: cena 64 com caracóis num prato (Pixabay) e dentes de terópode nas cenas 65/66/74 | Antes de Nós | já anotado pelo Revisor (#571) e regra de 23/12 em REGRAS_FIXAS | — | observação |
+| Instagram 2207076 em TODOS os envios de 22–23/12 (#566, #568, #573 e outros 10 em fila-erro); em 18/12 parte passava na repetição, agora nenhum | Mensageiro | lado da Meta (25º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Shorts com views quase zero após 2 dias: "Os magos deram ouro…" (rAJSMOCt-jQ, 3 views) e "Davi nem foi chamado pelo pai" (om6tGd3WnaE, 8 views), enquanto os vizinhos têm 140–600 | Mensageiro | não deu para saber daqui (sem acesso ao estado do vídeo) — pode ser não listado/restrito | conferir no YouTube Studio se estão públicos | proposta |
+| Prévias conferidas sem defeito novo: Adão e Eva (#573), Salmo 57 (#568), Rute (#566), Jiangzhousaurus (#574), Lewisuchus, orações Salmo 25/131 | os dois | — | — | observação |
