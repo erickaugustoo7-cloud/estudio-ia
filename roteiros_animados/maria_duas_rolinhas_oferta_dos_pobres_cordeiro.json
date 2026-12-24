@@ -1,0 +1,115 @@
+{
+ "titulo": "Maria e José não tinham um cordeiro. Ou tinham?",
+ "gancho_tela": "Maria não tinha um cordeiro",
+ "referencia": "Lucas 2:22-24; João 1:29",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "first century Judea under King Herod, around 5 BC: bare rocky limestone hills with olive and thorn bushes, the vast pale limestone platform, walls and colonnades of Herod's temple, stone, wood, clay and wool only, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Maria e José não tinham um cordeiro para oferecer a Deus.",
+   "prompt_imagem": "one small woven reed basket holding two grey turtledoves resting alone on a wide ancient pale limestone step, a brilliant shaft of golden morning light falling on the basket, huge stone colonnade rising behind in the haze, seen from slightly above",
+   "prompt_movimento": "the golden shaft of light slowly brightens, dust floats in the beam, the doves' feathers ruffle softly in the breeze, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Quarenta dias depois do parto, a Lei mandava a mãe ao templo.",
+   "prompt_imagem": "a winding dirt road climbing bare rocky limestone hills toward a tall cream limestone sanctuary with a flat roof and a gold-plated facade on a vast walled stone platform at sunrise, seen from high above, two tiny distant travelers on the road",
+   "prompt_movimento": "sunrise light spreads over the hills and flashes on the gold facade, thin mist drifts in the valley, slow aerial camera gliding forward",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A oferta pedida era um cordeiro de um ano. Levítico doze.",
+   "prompt_imagem": "a living young white lamb standing alone on smooth pale limestone paving in a vast temple courtyard, its four thin legs clearly visible, a wide beam of warm light falling on it from above, tall stone columns fading into shadow",
+   "prompt_movimento": "the lamb's wool stirs in a soft breeze, dust glows in the beam of light, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas a Lei tinha uma saída para quem não podia pagar.",
+   "prompt_imagem": "a row of small woven reed cages with grey doves stacked beside a massive stone column in a shaded temple colonnade, one narrow ray of light cutting through the shadow onto the cages, seen from high above",
+   "prompt_movimento": "the narrow ray of light slides slowly across the cages, dust drifts in the air, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Duas rolinhas ou dois pombinhos. Era a oferta dos pobres.",
+   "prompt_imagem": "two grey turtledoves perched side by side on a low rough limestone ledge, close-up, soft golden backlight outlining their feathers, the huge blurred stone wall of the temple behind them",
+   "prompt_movimento": "feathers ruffle gently in the breeze, golden backlight shimmers, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E foi essa a oferta que Maria levou. Lucas dois, vinte e quatro.",
+   "prompt_imagem": "an immense flight of pale limestone stairs leading up to the great walled temple platform, seen from high above, one tiny woven basket with two doves resting on a single step in a pool of golden light, the stairs vast and empty around it",
+   "prompt_movimento": "the pool of golden light slowly grows warmer around the basket, dust floats, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Era o filho primogênito, e a Lei dizia: será consagrado ao Senhor.",
+   "prompt_imagem": "the tall cream limestone sanctuary with a gold-plated facade rising inside the walled temple courts, seen from high above at morning, thin smoke rising from a great stone altar in front of it, beams of light through the smoke",
+   "prompt_movimento": "smoke rises slowly from the altar, light beams shift through it, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Parecia que aquela família não tinha nenhum cordeiro para dar.",
+   "prompt_imagem": "an empty wooden animal pen of rough poles beside the pale temple wall in late afternoon, only scattered straw on the stone ground inside, long shadows, one ray of light on the empty straw",
+   "prompt_movimento": "straw stirs in a light breeze, the ray of light slowly fades, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Trinta anos depois, junto ao Jordão, João Batista viu Jesus chegando.",
+   "prompt_imagem": "the green winding Jordan river cutting through a bare desert valley, seen from very high above, reeds along the banks, a few tiny distant figures standing at the water's edge, golden afternoon light",
+   "prompt_movimento": "the river water glitters and flows slowly, reeds sway, slow aerial camera descending",
+   "epoca_imagem": "first century Judea, the lower Jordan river valley, bare desert hills and green reeds along the water, nothing built, nothing modern",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E disse: Eis o Cordeiro de Deus, que tira o pecado do mundo!",
+   "prompt_imagem": "a living young white lamb standing alone on a flat rock beside the shining Jordan river, a dramatic beam of white-gold light falling on it from the clouds, reeds and desert hills behind",
+   "prompt_movimento": "the beam of light slowly brightens on the lamb, the river glitters, reeds sway, slow camera push in",
+   "epoca_imagem": "first century Judea, the lower Jordan river valley, bare desert hills and green reeds along the water, nothing built, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Naquele dia no templo, Maria não levava um cordeiro. Levava o Cordeiro no colo.",
+   "prompt_imagem": "a living young white lamb lying peacefully in golden straw beside a small woven basket with two grey turtledoves, on the pale stone steps of the temple, a radiant beam of golden light falling only on them, deep shadows around",
+   "prompt_movimento": "the golden beam grows warmer and brighter, dust glows in the light, the doves' feathers stir, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ele veio para quem só tem duas rolinhas. Feliz Natal. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "two grey turtledoves flying up together into a wide golden sunrise sky above the pale walls of the temple and the rocky limestone hills, seen from high above, rays of light through soft clouds",
+   "prompt_movimento": "the doves rise slowly into the light, clouds drift, sunrise rays spread wider, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, obrigado porque vieste para quem tem pouco 🕊️🙏\nLucas 2:22-24 · Levítico 12:8 · João 1:29\nComente Amém e envie para alguém neste Natal 🙏",
+ "hashtags": [
+  "#Maria",
+  "#Jesus",
+  "#Natal",
+  "#Bíblia",
+  "#CordeiroDeDeus"
+ ],
+ "fontes": [
+  "Levítico 12 NVI (bibleserver.com/OL.NVIP/Levítico12): v.2 menino, impura sete dias; v.4 mais trinta e três dias para a purificação (40 dias no total); v.6 'um cordeiro de um ano para o holocausto e um pombinho ou uma rolinha como oferta pelo pecado'; v.8 'Se ela não tiver recursos para oferecer um cordeiro, poderá trazer duas rolinhas ou dois pombinhos'",
+  "Lucas 2:22-24 NVI (biblestudytools.com/nvip/lucas/2-24.html; bibliaon.com/versiculo/lucas_2_22-24/): José e Maria o levaram a Jerusalém para apresentá-lo ao Senhor; 'Todo primogênito do sexo masculino será consagrado ao Senhor'; sacrifício de 'duas rolinhas ou dois pombinhos' (nota: Lv 12.8)",
+  "Lucas 3:23: Jesus tinha cerca de trinta anos ao começar o ministério",
+  "João 1:29: João viu Jesus aproximando-se e disse: 'Vejam! É o Cordeiro de Deus, que tira o pecado do mundo!' (ARA: 'Eis o Cordeiro de Deus, que tira o pecado do mundo!')",
+  "Templo reconstruído por Herodes, o Grande (obras iniciadas c. 20 a.C.)"
+ ]
+}

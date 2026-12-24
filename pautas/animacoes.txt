@@ -22,7 +22,8 @@
 # pulada 13/12 (a viagem dos magos, Mateus 2:1-11, já está em roteiros_animados/belem_sabiam_onde_magos_foram_sozinhos.json): Marcante | A Bíblia não diz que os magos eram três. Diz outra coisa sobre eles (Mateus 2:1-12)
 # pulada 15/12 (Emanuel/Isaías 7:14 já saiu como oração 'Emanuel — Deus está com você esta noite', Issue #493): Marcante | Emanuel: Isaías escreveu o nome de Jesus 700 anos antes. Quer dizer Deus conosco (Isaías 7:14; Mateus 1:21-23)
 # 22/12: só havia linhas com data (24/12 e 25/12, mantidas) → passagem escolhida fora da pauta: Rute, a moabita na genealogia de Jesus (Rute 1:16; Mateus 1:5)
-Marcante | data: 24/12 | Na noite do primeiro Natal, Deus chegou do jeito mais simples possível (Lucas 2:1-20)
+# pulada 24/12 (Lucas 2:1-20 já coberto: 'O imperador de Roma cumpriu uma profecia sem saber' 2:1-5, 'O Rei nasceu e foi deitado num cocho' 2:6-7, roteiros/pastores_belem.json 2:8-20): Marcante | data: 24/12 | Na noite do primeiro Natal, Deus chegou do jeito mais simples possível (Lucas 2:1-20)
+# 24/12: passagem escolhida fora da pauta: as duas rolinhas da apresentação no templo, a oferta dos pobres (Lucas 2:22-24; Levítico 12:8; João 1:29)
 Marcante | data: 25/12 | A Bíblia não diz o dia em que Jesus nasceu. Mas diz por que ele veio (João 1:14; João 3:16; Lucas 2:10-11)
 # 23/12: só havia linhas com data (24/12 e 25/12, mantidas) → passagem escolhida fora da pauta: a primeira promessa, dita à serpente (Gênesis 3:15; Mateus 1:18-23)
 # ===== fim do bloco de Natal
