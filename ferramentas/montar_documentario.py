@@ -6,6 +6,9 @@ from pathlib import Path
 
 import yaml
 
+_HOJE = re.compile(r"\b(giraffes?|elephants?|whales?|herons?|geese|goose|sparrows?|birds?|rhinos?|hippos?|horses?|cows?|"
+                   r"lions?|bears?|deer|snails?|dolphins?|sharks?|ostrich(?:es)?|crocodiles?|lizards?)\b", re.I)
+
 md, plano, saida = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 meta = json.loads(Path(sys.argv[4]).read_text(encoding="utf-8")) if len(sys.argv) > 4 else {}
 texto = md.read_text(encoding="utf-8")
@@ -30,6 +33,8 @@ for (titulo, corpo), plano_s in zip(secoes, visuais):
             c["vazia"] = False
         else:
             c["busca_video" if tipo == "v" else "acervo"] = termo
+            if tipo == "v" and _HOJE.search(termo):  # 23/12: bicho atual de comparação não leva a época pré-histórica
+                c["prompt_imagem"] = f"documentary photo, {termo}, today, natural light"
         cenas.append(c); buf.clear()
     for f in frases:
         buf.append(f)

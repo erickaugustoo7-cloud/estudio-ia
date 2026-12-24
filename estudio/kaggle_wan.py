@@ -1051,7 +1051,9 @@ MUSEU_EPOCA = ("today, inside a quiet natural history museum: the real fossil or
 _CENA_FOSSIL = re.compile(r"\b(museum|fossil(?:ized|s)?|skeletons?|skulls?|specimens?|display|exhibit|sculpture|statue|"
                           r"engraving|vintage illustration|drawing)\b", re.I)
 _BICHO_DE_HOJE = re.compile(r"\b(komodo|lizards?|iguanas?|crocodiles?|alligators?|birds?|doves?|pigeons?|hawks?|"
-                            r"sparrows?|chickens?|ostrich(?:es)?|emus?|parrots?|eagles?|owls?)\b", re.I)
+                            r"sparrows?|chickens?|ostrich(?:es)?|emus?|parrots?|eagles?|owls?|herons?|geese|goose|"
+                            r"ducks?|giraffes?|elephants?|whales?|rhinos?|rhinoceros(?:es)?|hippos?|hippopotamus|"
+                            r"horses?|cows?|cattle|lions?|bears?|deer|snails?|dolphins?|sharks?)\b", re.I)
 _BICHO_EXTINTO = re.compile(r"saur|raptor|archaeopteryx|dinosaur|mesozoic|cretaceous|jurassic|triassic|mammoth", re.I)
 # 18/12 (Revisor, #537): esta época dizia "skeleton, skull" e TODA cena de fóssil ganhava um crânio humano ao lado da
 # garra/osso pedido (e o bloco de gesso também). A época não nomeia osso nenhum: quem diz qual é o fóssil é o prompt.
@@ -1085,7 +1087,11 @@ def _separar_epocas(cenas_img: list, r: dict) -> int:
         if achados and not (achados <= {"skull"} and vivo):
             c["epoca_imagem"], c["museu"] = FOSSIL_EPOCA, True
             c["vazia"] = True  # sem isso o plano aberto pedia "figuras minúsculas ao longe" (gente no museu)
-        elif _BICHO_DE_HOJE.search(p) and not _BICHO_EXTINTO.search(p):
+        # 23/12 (melhoria contínua, doc. 16): cena de comparação com bicho atual ("giraffe walking savanna") ganha do
+        # montar_documentario o sufixo "Cretaceous"; vídeo do banco reprovado → girafa, elefante e baleia-azul no meio
+        # de dinossauros, no ar. Com busca_video, quem diz se o bicho é de hoje é a busca, não o prompt montado.
+        elif (_BICHO_DE_HOJE.search(c["busca_video"]) and not _BICHO_EXTINTO.search(c["busca_video"])) if c.get("busca_video") \
+                else (_BICHO_DE_HOJE.search(p) and not _BICHO_EXTINTO.search(p)):
             c["epoca_imagem"] = HOJE_EPOCA
         elif re.search(r"museum|skeleton", r.get("epoca_imagem", ""), re.I):
             c["epoca_imagem"] = _epoca_sem_museu(r["epoca_imagem"])
