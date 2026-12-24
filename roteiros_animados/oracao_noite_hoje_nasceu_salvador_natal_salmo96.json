@@ -1,0 +1,516 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir na noite de Natal: hoje vos nasceu o Salvador (Salmo 96)",
+ "titulo_youtube": "Hoje Nasceu o Salvador: Ore Comigo Nesta Noite de Natal | Salmo 96",
+ "gancho_tela": "Hoje vos nasceu o Salvador",
+ "referencia": "Salmo 96:1-2",
+ "cena_capa": 43,
+ "texto_capa": [
+  "HOJE",
+  "*NASCEU",
+  "O SALVADOR"
+ ],
+ "capa_prompt": "a Brazilian mother in her forties sitting alone at a simple table on Christmas Eve night, hands clasped in prayer, eyes closed, a soft smile of relief, one warm candle lighting her face, deep blue starry night sky through the window behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "Numa noite como esta, pastores que vigiavam o rebanho ouviram: “vos nasceu hoje o Salvador, que é Cristo, o Senhor” (Lucas 2:11). Nesta oração para dormir na véspera de Natal, primeiro a história dos pastores; depois oramos juntos o Salmo 96: “Cantai ao Senhor um cântico novo” e “anunciai a sua salvação de dia em dia” (Salmo 96:1-2). E, no último terço, a palavra do salmo que o anjo repetiu naquela noite em Belém. Escreva nos comentários o nome de alguém que você entrega a Deus neste Natal, ou a palavra “Natal”, e a gente ora por você. Para orar com a gente toda noite, inscreva-se no canal. Feliz Natal! 🙏",
+ "hashtags": [
+  "#Salmo96",
+  "#OraçãoDeNatal",
+  "#OraçãoParaDormir",
+  "#Natal",
+  "#OraçãoDaNoite"
+ ],
+ "fontes": [
+  "Salmo 96:1-13 — Almeida Revista e Corrigida (domínio público), https://www.bibliaonline.com.br/arc/sl/96",
+  "Lucas 2:7-20 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+dour/lc/2",
+  "Salmo 95:2 na Septuaginta (= Salmo 96:2): εὐαγγελίζεσθε ἡμέραν ἐξ ἡμέρας τὸ σωτήριον αὐτοῦ — https://sacred-texts.com/book/septuagint/psalms-psalms-chapter-95; Lucas 2:10 εὐαγγελίζομαι (Strong G2097) — https://bible.cc/greek/euangelizomai_2097.htm",
+  "1 Crônicas 16:23-33 (paralelo do Salmo 96, a arca levada a Jerusalém); Mateus 1:21-23; Isaías 9:6; João 14:27 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Pastores no campo de Belém"
+  },
+  {
+   "cena": 4,
+   "titulo": "Hoje vos nasceu o Salvador"
+  },
+  {
+   "cena": 13,
+   "titulo": "O cântico novo do Salmo 96"
+  },
+  {
+   "cena": 16,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 17,
+   "titulo": "Pelo cansaço desta noite"
+  },
+  {
+   "cena": 21,
+   "titulo": "Pela mesa e por quem falta"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pelo que faltou este ano"
+  },
+  {
+   "cena": 29,
+   "titulo": "Pelo medo do ano que vem"
+  },
+  {
+   "cena": 32,
+   "titulo": "Por quem está longe de Deus"
+  },
+  {
+   "cena": 35,
+   "titulo": "A palavra que o anjo repetiu"
+  },
+  {
+   "cena": 45,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 49,
+   "titulo": "Salmo 96 devagar"
+  },
+  {
+   "cena": 53,
+   "titulo": "Bênção de Natal"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 35,
+  "o_que": "No Salmo 96:2 ('anunciai a sua salvação de dia em dia') a Septuaginta usa εὐαγγελίζεσθε, 'anunciai a boa notícia' (raiz de 'evangelho'); em Lucas 2:10 o anjo usa o mesmo verbo, εὐαγγελίζομαι ('vos trago novas de grande alegria') — o céu cumpriu o salmo num campo, para pastores; e 'salvação' no hebraico é yeshuá, da família do nome Yeshua/Jesus (Mateus 1:21); os pastores voltaram louvando (Lc 2:20), os primeiros a cantar o cântico novo"
+ },
+ "short_isca": {
+  "cenas": [
+   43
+  ],
+  "texto_topo": "NATAL DIFÍCIL?",
+  "titulo": "Se o seu Natal não está como você sonhou, esta palavra é para você 🙏",
+  "hashtags": [
+   "salmo96",
+   "natal",
+   "oracao"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Numa noite como esta, pastores cansados ouviram: hoje vos nasceu o Salvador. Eles não estavam no templo. Estavam no campo, no frio, cuidando de ovelhas que nem eram deles. E foi para eles que o céu se abriu primeiro.",
+   "prompt_imagem": "a clear night sky full of stars over quiet desert hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Quase mil anos antes, um salmo já usava a palavra exata que o anjo diria naquela noite. E o que essa palavra quer dizer para a sua noite de Natal é o que eu quero te mostrar hoje.",
+   "prompt_imagem": "full moon rising over a calm ocean with silver reflections",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez esta véspera de Natal não esteja como você imaginou. Talvez falte alguém na mesa. Talvez falte dinheiro. Talvez você esteja só cansado, depois de cuidar de todo mundo o dia inteiro.",
+   "prompt_imagem": "a quiet mountain lake at dusk with soft pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo um pouco. Você não precisa fingir alegria agora. Primeiro, deixa eu te contar o que aconteceu naquele campo perto de Belém.",
+   "prompt_imagem": "rolling green hills under a deep blue evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Lucas escreveu: havia naquela mesma comarca pastores que estavam no campo e guardavam, durante as vigílias da noite, o seu rebanho. Vigílias da noite. Eles se revezavam acordados, para que nenhuma ovelha se perdesse.",
+   "prompt_imagem": "a dry grass field under the stars at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Pastor não era gente importante. Trabalhava ao relento, cheirava a ovelha, dormia pouco. Ninguém pensaria em mandar a notícia mais importante da história para aquele lugar.",
+   "prompt_imagem": "a rocky desert valley at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E eis que o anjo do Senhor veio sobre eles, e a glória do Senhor os cercou de resplendor. E a Bíblia diz uma coisa muito honesta: tiveram grande temor.",
+   "prompt_imagem": "bright sunbeams breaking through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E a primeira coisa que o anjo disse foi: Não temais. Antes da notícia, Deus cuidou do medo deles. Ele faz isso com você também.",
+   "prompt_imagem": "calm sea after a storm with golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Depois veio a notícia: eis aqui vos trago novas de grande alegria, que será para todo o povo. Pois, na cidade de Davi, vos nasceu hoje o Salvador, que é Cristo, o Senhor.",
+   "prompt_imagem": "golden sunrise over a vast open plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o sinal não era um palácio. Era este: achareis o menino envolto em panos e deitado numa manjedoura. O cocho onde os animais comiam. Porque não havia lugar para eles na estalagem.",
+   "prompt_imagem": "a quiet wooden fence in a misty meadow at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "No mesmo instante, apareceu com o anjo uma multidão dos exércitos celestiais, louvando a Deus e dizendo: Glória a Deus nas alturas, paz na terra, boa vontade para com os homens!",
+   "prompt_imagem": "the milky way glowing over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O céu inteiro cantou sobre um campo escuro. E os pastores não ficaram parados. Foram apressadamente e acharam Maria, e José, e o menino deitado na manjedoura.",
+   "prompt_imagem": "a winding path through hills under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Toda noite a gente ora junto aqui. E fica comigo, porque o salmo desta noite foi escrito para ser cantado exatamente assim.",
+   "prompt_imagem": "sunset over a peaceful lake with mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O Salmo noventa e seis começa: Cantai ao Senhor um cântico novo, cantai ao Senhor, todos os moradores da terra. Não só os sacerdotes. Todos. Até quem guarda ovelhas de madrugada.",
+   "prompt_imagem": "a field of wildflowers swaying in the evening wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Uma versão deste mesmo cântico aparece em Primeiro Crônicas, no dia em que Davi levou a arca de Deus para Jerusalém. Era canto de festa, de Deus chegando perto do Seu povo.",
+   "prompt_imagem": "a river flowing through a green valley at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o salmo termina dizendo: Alegre-se o campo com tudo o que há nele, ante a face do Senhor, porque vem. Porque vem. Naquela noite, em Belém, Ele veio. E veio primeiro para um campo.",
+   "prompt_imagem": "a lone olive tree on a hill at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora ajeite o travesseiro. Deixe o barulho da casa ficar do lado de fora por alguns minutos. Coloque a mão no peito, respire fundo, devagar… solte o ar. E repita comigo, no seu coração.",
+   "prompt_imagem": "soft waves on a quiet beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, nesta noite de Natal eu venho do jeito que eu estou. Eu não vou fingir. Tem alegria em mim, mas tem cansaço também. Tem saudade. Tem preocupação. E eu trago tudo isso até a Tua manjedoura.",
+   "prompt_imagem": "a calm lake surrounded by mountains under stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu corri o dia inteiro. Arrumei, cozinhei, comprei o que deu, tentei agradar todo mundo. E agora, no fim do dia, eu só quero descansar em Ti. Como os pastores, eu também passei a noite vigiando.",
+   "prompt_imagem": "morning mist over a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, Tu não mandaste a notícia para quem estava descansado. Mandaste para quem estava acordado trabalhando. Então eu sei que Tu me vês esta noite. Me vês cansado. E mesmo assim vens até mim.",
+   "prompt_imagem": "a gentle waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E tem uma palavra neste salmo que quase ninguém percebe, ligada direto ao que o anjo disse. Fica comigo, que nós vamos chegar nela.",
+   "prompt_imagem": "golden clouds drifting at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela minha mesa, Senhor. Pelos que estão comigo esta noite. Abençoa cada prato, cada abraço, cada conversa. E onde houver briga antiga, que a Tua paz chegue antes da sobremesa.",
+   "prompt_imagem": "rolling hills with soft evening light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E eu oro pelos lugares vazios da mesa. Por quem partiu este ano. Por quem está longe, trabalhando, doente, ou brigado comigo. Tu sabes o nome de cada um. Cuida deles onde eu não alcanço.",
+   "prompt_imagem": "a lonely tree on a hill at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O anjo disse: paz na terra. Senhor, começa pela minha casa. Pelo meu casamento. Pelos meus filhos. Que eles conheçam o Menino da manjedoura, e não só os enfeites do Natal.",
+   "prompt_imagem": "a peaceful meadow with wildflowers at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem alguém para entregar a Deus esta noite, escreva nos comentários o nome dessa pessoa, ou a palavra Natal. Eu vou orar por cada nome que chegar aqui.",
+   "prompt_imagem": "sunrise over a field of lavender",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelo que faltou este ano, Senhor. Faltou dinheiro para o presente. Faltou a ceia que eu queria. Tem conta esperando depois das festas. E eu tenho vergonha de dizer isso, mas Tu já sabes.",
+   "prompt_imagem": "dry cracked desert under a soft evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas o Teu Filho nasceu num cocho de animais, porque não havia lugar. Tu conheces a noite de quem não tem muito. Então eu solto essa vergonha nas Tuas mãos. O meu valor não está no que eu pude comprar.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Supre a minha casa no ano que vem. Dá trabalho a quem está desempregado. Dá sabedoria para as contas. E me ensina a agradecer pelo pouco que já está na mesa hoje.",
+   "prompt_imagem": "a wheat field moving in the wind at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Os pastores voltaram para o mesmo campo, para o mesmo trabalho. Mas voltaram cantando. Já, já eu te conto por quê. Fica comigo.",
+   "prompt_imagem": "stars reflected in a still pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelo medo, Senhor. Medo do ano que vem. Medo de um exame. Medo de perder alguém. Medo que eu não conto para ninguém na ceia, mas que volta quando a casa fica em silêncio.",
+   "prompt_imagem": "dark storm clouds over a rocky coast",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E Tu me dizes o que disseste aos pastores: Não temais. Eu recebo essa palavra agora. Não temas. O Salvador já nasceu. Tu não estás esperando o meu ano dar certo para estar comigo.",
+   "prompt_imagem": "first sunlight through morning fog in a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Guarda a minha mente esta noite. Que a última coisa que eu pense antes de dormir não seja o problema, mas o Menino deitado na manjedoura. Deus que se fez pequeno para chegar perto de mim.",
+   "prompt_imagem": "a full moon behind thin clouds over a lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E agora eu oro por quem está longe de Ti, Senhor. Por quem foi à igreja quando criança e se afastou. Por quem acha que o Natal é só festa. Fala com eles esta noite, como falaste com os pastores.",
+   "prompt_imagem": "a long empty road through hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Talvez seja você. Talvez faça muito tempo que você não fala com Deus. Ele não mandou o anjo para os perfeitos. Mandou para quem estava no escuro. Você ainda pode voltar, hoje, do jeito que está.",
+   "prompt_imagem": "the first light of dawn over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra da palavra que o salmo usava, a mesma que o anjo usou? Agora chegou a hora. E ela muda o jeito de olhar para esta noite.",
+   "prompt_imagem": "northern lights glowing over a quiet lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O Salmo noventa e seis diz no versículo dois: anunciai a sua salvação de dia em dia. No tempo de Jesus, os judeus que falavam grego liam os salmos numa tradução chamada Septuaginta.",
+   "prompt_imagem": "misty mountains glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E nessa tradução, a palavra anunciai é euangelízesthe. Quer dizer: anunciai a boa notícia. É dessa palavra que vem a nossa palavra evangelho.",
+   "prompt_imagem": "sunlight breaking through dark clouds over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Agora volte para o campo de Belém. Quando o anjo disse: eis aqui vos trago novas de grande alegria, Lucas usou o mesmo verbo. Euangelízomai. Eu vos anuncio a boa notícia.",
+   "prompt_imagem": "a vast field of grass glowing in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O salmo mandava: anunciem a boa notícia da salvação dele. E quase mil anos depois, o céu fez exatamente isso, num campo, para os pastores. O anjo cumpriu o salmo palavra por palavra.",
+   "prompt_imagem": "a golden sunrise over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E tem mais. A palavra hebraica para salvação neste versículo é yeshuá. Da mesma família do nome que o anjo mandou dar ao menino: Yeshua, Jesus. Porque ele salvará o seu povo dos seus pecados.",
+   "prompt_imagem": "sun rising over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A salvação que o salmo mandava anunciar ganhou um nome. E ganhou um rosto pequeno, envolto em panos, numa manjedoura. O anjo não trouxe uma ideia. Trouxe uma pessoa.",
+   "prompt_imagem": "a river shining in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E repare no fim da história. Lucas diz: voltaram os pastores glorificando e louvando a Deus por tudo o que tinham ouvido e visto. Eles foram os primeiros a cantar o cântico novo.",
+   "prompt_imagem": "green meadow in soft golden light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O campo continuou o mesmo. O frio, as ovelhas, o trabalho. Mas eles voltaram diferentes. O salmo pedia: alegre-se o campo. E o campo se alegrou.",
+   "prompt_imagem": "a flock of sheep grazing on a green hillside",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se o seu Natal não está como você sonhou, a boa notícia continua sendo para você. O anjo disse: para todo o povo. Para a casa cheia e para a casa vazia. Hoje vos nasceu o Salvador. Hoje. Também para você.",
+   "prompt_imagem": "a starry night sky over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então eu recebo, Senhor, a boa notícia desta noite. Eu não preciso que tudo esteja resolvido para cantar. Os pastores cantaram voltando para o mesmo campo. Eu também quero cantar um cântico novo.",
+   "prompt_imagem": "calm lake reflecting pink clouds at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo comigo. Devagar. Solte o ar. Agora ouça algumas promessas para esta noite, uma de cada vez.",
+   "prompt_imagem": "soft waves on a beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Isaías escreveu: Porque um menino nos nasceu, um filho se nos deu… e o seu nome será Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
+   "prompt_imagem": "a gentle stream in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Mateus escreveu que o nome dele seria Emanuel, que quer dizer: Deus conosco. Conosco. Na sua casa. Nesta noite.",
+   "prompt_imagem": "sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Jesus mesmo disse, já adulto: Deixo-vos a paz, a minha paz vos dou. Não se turbe o vosso coração, nem se atemorize.",
+   "prompt_imagem": "a calm sea under a full moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora eu leio devagar alguns versos do Salmo noventa e seis. Só ouça. Cantai ao Senhor um cântico novo, cantai ao Senhor, todos os moradores da terra.",
+   "prompt_imagem": "misty mountains at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Cantai ao Senhor, bendizei o seu nome; anunciai a sua salvação de dia em dia. Anunciai entre as nações a sua glória; entre todos os povos, as suas maravilhas.",
+   "prompt_imagem": "a field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Alegrem-se os céus, e regozije-se a terra; brame o mar e a sua plenitude. Alegre-se o campo com tudo o que há nele.",
+   "prompt_imagem": "ocean waves rolling under a pastel sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Então se regozijarão todas as árvores do bosque, ante a face do Senhor, porque vem. Porque vem.",
+   "prompt_imagem": "stars over a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa cada nome escrito nos comentários. Abençoa quem está numa casa cheia e quem está sozinho. Abençoa quem trabalha esta noite, como os pastores. Tu conheces cada um.",
+   "prompt_imagem": "a peaceful lake at night with stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que esta noite você durma sabendo que a melhor notícia do mundo também chegou até você. Hoje nasceu o Salvador. Você não está sozinho. Feliz Natal.",
+   "prompt_imagem": "the milky way over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã, no dia de Natal, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Glória a Deus nas alturas, paz na terra. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
