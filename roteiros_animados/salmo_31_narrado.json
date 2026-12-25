@@ -1,0 +1,68 @@
+{
+  "titulo": "Jesus disse as últimas palavras na cruz citando este salmo (Salmo 31)",
+  "gancho_tela": "AS ÚLTIMAS PALAVRAS DE JESUS",
+  "referencia": "Salmos 31:1-24",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "ancient Judea, bare rocky limestone hills with olive and thorn bushes, pristine uninhabited land, only stone, earth and sky",
+  "legenda": "Salmo 31 🙏 Nas tuas mãos encomendo o meu espírito; tu me remiste, Senhor, Deus da verdade.\nSalmos 31:5 (Almeida) · Lucas 23:46\nAntes de dormir, entregue o seu dia a Deus. Escreva \"Amém\" se você entrega a sua vida nas mãos dele.",
+  "hashtags": [
+    "#Salmo31",
+    "#Salmos",
+    "#Jesus",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 31:1-5, 12, 14-16, 24 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "Lucas 23:46 — \"Pai, nas tuas mãos entrego o meu espírito\" (Almeida Revista e Corrigida)",
+    "Título do salmo: \"Salmo de Davi para o cantor-mor\"",
+    "Salmo 31:6 (numeração hebraica) faz parte da oração judaica antes de dormir (Shemá al ha-mitá)"
+  ],
+  "cenas": [
+    {
+      "trecho": "As últimas palavras de Jesus na cruz vieram de um salmo. Clamando com grande voz, ele disse: Pai, nas tuas mãos entrego o meu espírito. E, havendo dito isso, expirou. Essa frase é do Salmo trinta e um, uma oração de Davi. Ouça com calma.",
+      "prompt_imagem": "one rough wooden cross standing alone on a bare rocky hill under a dark stormy sky, a single beam of golden light breaking through the clouds onto it, seen from below",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Em ti, Senhor, confio; nunca me deixes confundido; livra-me pela tua justiça. Inclina para mim os teus ouvidos, livra-me depressa; sê a minha firme rocha, uma casa fortíssima que me salve. Porque tu és a minha rocha e a minha fortaleza; pelo que, por amor do teu nome, guia-me e encaminha-me.",
+      "prompt_imagem": "a massive sheer limestone cliff rising like a fortress above a desert valley at golden dawn, warm light on the rock face, soft mist below",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Tira-me da rede que para mim esconderam, pois tu és a minha força. Nas tuas mãos encomendo o meu espírito; tu me remiste, Senhor, Deus da verdade. Encomendar é entregar aos cuidados de alguém. Até hoje, essa frase faz parte da oração judaica antes de dormir.",
+      "prompt_imagem": "a torn old rope net lying open on bare grey rocks, golden morning light rising over the limestone hills behind it",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Estou esquecido no coração deles, como um morto; sou como um vaso quebrado. Mas eu confiei em ti, Senhor; e disse: Tu és o meu Deus. Os meus tempos estão nas tuas mãos; livra-me das mãos dos meus inimigos e dos que me perseguem. Faze resplandecer o teu rosto sobre o teu servo; salva-me por tuas misericórdias.",
+      "prompt_imagem": "one broken clay jar lying alone on bare grey stone, a warm ray of sunlight falling on the cracked pieces, dark background",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Davi orou isso cercado de inimigos. Jesus orou na hora mais escura, e acrescentou uma palavra que o salmo não tem: Pai. Ele não entregou a vida ao nada, entregou ao Pai. E no terceiro dia, o túmulo estava vazio.",
+      "prompt_imagem": "a dark square doorway cut into a flat vertical rock cliff face, a huge round flat stone disc like a millstone leaning beside it, first golden sunrise light pouring in",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Esforçai-vos, e ele fortalecerá o vosso coração, vós todos que esperais no Senhor. Hoje à noite, antes de dormir, diga você também: Pai, nas tuas mãos entrego o meu espírito. Se você entrega a sua vida a ele, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a deep starry night sky over quiet rocky hills, a soft golden glow of dawn rising on the horizon",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "fundo_video": "imagens"
+}
