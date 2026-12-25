@@ -1,0 +1,75 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha espinhos nas mãos",
+  "gancho_tela": "ESPINHOS NAS MÃOS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 67 million years ago, Gobi region of Mongolia: wide sandy plains with low dry shrubs and scattered conifers under a warm dusk sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro tinha espinhos nas mãos.",
+      "prompt_imagem": "one single small slim two-legged dinosaur with ONE head, filling the frame, side view, body held horizontal like a seesaw, long thin running legs, long stiff tail held straight back, small narrow head with a long thin snout, very short thick arms each ending in one big curved hooked claw, small pebbly lizard-like scales, a thin line of short stiff quills along the back, standing on an empty wild sandy plain with only low dry shrubs behind it, warm dusk light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um único dedo gigante, com uma garra curva e fina.",
+      "prompt_imagem": "close-up of ONLY one short thick dinosaur forearm in side view, ending in one single large thin curved hooked claw like an eagle talon, two tiny stub claws beside it, small pebbly grey-brown lizard-like scales, the body out of frame, plain sandy ground blurred behind, warm dusk rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E três espinhos de osso no pulso, apontando para todos os lados.",
+      "prompt_imagem": "extreme close-up of ONLY the wrist of one small dinosaur arm, three short sharp cone-shaped bony spikes sticking out of the wrist, one pointing forward, one backward and one inward, one big curved hooked claw below them, pebbly grey-brown lizard-like scales, the body out of frame, dark blurred background, warm side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Para os cientistas, era a ferramenta certa para segurar um ovo.",
+      "prompt_imagem": "one single small slim two-legged dinosaur with ONE head standing on its two hind legs only, side view, holding one large smooth pale oval egg tight against its chest with both very short clawed arms, long thin snout, long stiff tail held straight back, small pebbly lizard-like scales, on an empty wild sandy plain with only low dry shrubs behind it, dusk light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A garra furava a casca, e ele fugia com o ovo.",
+      "prompt_imagem": "seen from high above at dusk, one single small slim two-legged dinosaur with ONE head running fast across an empty wild sandy plain, body held horizontal, long stiff tail straight back, one pale oval egg clutched against its chest, long shadow and a trail of dust behind it, low dry shrubs, warm orange sky light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história, como este.",
+      "prompt_imagem": "close-up of ONLY the head of one small slim dinosaur in side view, long thin pointed snout, one dark round alert eye, small pebbly lizard-like scales, a few short stiff quills on the neck, one hooked claw of its short arm raised in the lower corner of the frame, dark dusk sky behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Manipulonyx reshetovi foi um pequeno dinossauro alvarezssaurídeo, de uns 50 cm, que viveu há cerca de 67 milhões de anos onde hoje é o deserto de Gobi, na Mongólia (Formação Nemegt). O esqueleto foi escavado em 1979 por V. Reshetov e ficou décadas guardado em coleção russa. Em dezembro de 2025, Alexander Averianov, Alexey Lopatin e Andrey Atuchin o descreveram nos Proceedings of the Zoological Institute of the Russian Academy of Sciences: a mão tinha um dedo enorme com garra curva, dois dedos minúsculos e três espinhos ósseos no pulso — os primeiros vistos num alvarezssaurídeo. Para os autores, os braços serviam para segurar um ovo e furar a casca, e não para cavar cupinzeiros. É uma hipótese: outros paleontólogos, como Denver Fowler, ainda duvidam. As imagens são reconstituições; a cor e a cobertura do corpo são desconhecidas.\n\nVocê acha que ele roubava ovos ou caçava insetos? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#mongolia",
+    "#manipulonyx",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Science News (14/01/2026) — 'This dino's fossil claw suggests it snatched eggs, not insects'; ~67 milhões de anos; escavado em 1979 na Formação Nemegt, Gobi; ~50 cm; dedo grande e dois minúsculos, espinhos na mão; dúvida de Denver Fowler: https://www.sciencenews.org/article/dinosaurs-fossil-claw-snatched-eggs",
+    "Wikipedia — Manipulonyx reshetovi; Averianov, Lopatin & Atuchin (2025), Proc. Zool. Inst. RAS 329(4): 382–408, doi 10.31610/trudyzin/2025.329.4.382; três espinhos cônicos no metacarpo (para frente, para trás e para dentro); braços para segurar ovos: https://en.wikipedia.org/wiki/Manipulonyx",
+    "Everything Dinosaur (06/01/2026) — novo parvicursoríneo do Gobi; espinhos únicos no pulso para segurar e manipular ovos: https://blog.everythingdinosaur.com/blog/_archives/2026/01/06",
+    "Smithsonian (21/12/2026) — entre as 10 histórias de dinossauros de 2026: 'some of the strangest hands ever seen on a dinosaur': https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/"
+  ]
+}
