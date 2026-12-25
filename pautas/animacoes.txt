@@ -24,7 +24,6 @@
 # 22/12: só havia linhas com data (24/12 e 25/12, mantidas) → passagem escolhida fora da pauta: Rute, a moabita na genealogia de Jesus (Rute 1:16; Mateus 1:5)
 # pulada 24/12 (Lucas 2:1-20 já coberto: 'O imperador de Roma cumpriu uma profecia sem saber' 2:1-5, 'O Rei nasceu e foi deitado num cocho' 2:6-7, roteiros/pastores_belem.json 2:8-20): Marcante | data: 24/12 | Na noite do primeiro Natal, Deus chegou do jeito mais simples possível (Lucas 2:1-20)
 # 24/12: passagem escolhida fora da pauta: as duas rolinhas da apresentação no templo, a oferta dos pobres (Lucas 2:22-24; Levítico 12:8; João 1:29)
-Marcante | data: 25/12 | A Bíblia não diz o dia em que Jesus nasceu. Mas diz por que ele veio (João 1:14; João 3:16; Lucas 2:10-11)
 # 23/12: só havia linhas com data (24/12 e 25/12, mantidas) → passagem escolhida fora da pauta: a primeira promessa, dita à serpente (Gênesis 3:15; Mateus 1:18-23)
 # ===== fim do bloco de Natal
 # pulada 17/12 (já há roteiros_animados/jose_do_egito.json e roteiros/jose.json, com a venda por vinte peças de prata e Gênesis 50:20; pauta sem outra linha válida hoje → Moisés e a rocha, Números 20): Marcante | Os irmãos venderam José por vinte moedas de prata. Anos depois ele disse: Deus tornou em bem (Gênesis 37:26-28; 50:19-21)

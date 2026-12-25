@@ -1,0 +1,119 @@
+{
+ "titulo": "Jesus nasceu em 25 de dezembro? A Bíblia não diz",
+ "gancho_tela": "A Bíblia não diz o dia",
+ "referencia": "João 1:14; João 3:16; Lucas 2:11",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Judea, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "Judea around 5 BC under King Herod, bare rocky limestone hills with olive and thorn bushes, small first century fieldstone villages with flat mud roofs, stone, wood, clay and wool only, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "A Bíblia não diz o dia em que Jesus nasceu.",
+   "prompt_imagem": "a rough stone manger filled with golden straw inside a dark limestone cave stable, a brilliant beam of white-gold starlight falling through the cave mouth onto the straw, seen from slightly above, deep shadows around",
+   "prompt_movimento": "the beam of starlight shimmers, dust floats slowly in the light, straw stirs faintly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Lucas conta o imperador, o censo e a cidade. Não conta a data.",
+   "prompt_imagem": "a long dirt road winding through bare rocky limestone hills at dusk toward a handful of one-story rough fieldstone huts with flat mud roofs on a far hilltop, a thin line of tiny distant travelers with donkeys on the road, seen from very high above",
+   "prompt_movimento": "dust drifts along the road, the last golden light slides over the hills, slow aerial camera gliding forward along the road",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mateus diz só: nos dias do rei Herodes. Nem dia, nem mês.",
+   "prompt_imagem": "the dark marble hall of Herod's palace at night, a large empty throne carved in stone between tall columns, bronze torches burning on the walls, deep shadows",
+   "prompt_movimento": "the torch flames flicker and cast moving shadows on the columns, smoke curls, very slow camera push in toward the throne",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A festa no dia vinte e cinco só aparece em Roma, séculos depois.",
+   "prompt_imagem": "the long marble colonnade of an ancient Roman basilica at dusk seen from high above, terracotta tiled roofs around it, warm golden light pouring between the white columns",
+   "prompt_movimento": "golden light shifts slowly between the columns, thin clouds drift, slow aerial camera descending",
+   "epoca_imagem": "Rome in the fourth century AD, marble basilicas with long colonnades and terracotta tiled roofs, stone and marble only, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os evangelhos não guardaram a data. Guardaram o motivo.",
+   "prompt_imagem": "two rolled parchment scrolls lying alone on bare grey stone in darkness, a single shaft of golden light falling on them from above, dust glowing in the beam",
+   "prompt_movimento": "dust floats in the shaft of light, the light slowly brightens on the scrolls, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "De noite, no campo, o anjo disse aos pastores: hoje vos nasceu o Salvador.",
+   "prompt_imagem": "a flock of sheep resting on a dark rocky hillside at night, a small campfire glowing among the rocks, the sky above torn open by a blazing burst of white-gold light, seen from high above",
+   "prompt_movimento": "the burst of light pulses and spreads across the clouds, the campfire flickers, sheep wool stirs in the wind, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus amou o mundo de tal maneira que deu o seu Filho. João três, dezesseis.",
+   "prompt_imagem": "close-up of golden straw in a rough stone feeding trough, a folded strip of plain linen cloth resting on the straw, a warm radiant beam of light falling on it from above, dark cave walls behind",
+   "prompt_movimento": "the warm beam grows slowly brighter, dust glows in the air, very slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E João escreveu: o Verbo se fez carne e habitou entre nós.",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs on a hill at night under a vast starry sky, warm firelight glowing from one open doorway, one bright star above sending a beam onto the roofs",
+   "prompt_movimento": "the stars twinkle, the firelight in the doorway flickers, faint mist drifts over the hill, slow aerial camera descending toward the doorway",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No grego, habitou quer dizer armou a sua tenda. João um, catorze.",
+   "prompt_imagem": "one large tent of dark woven goat-hair cloth stretched on wooden poles standing alone in a vast desert valley at dusk, bare red granite mountains behind, golden god rays across the sand",
+   "prompt_movimento": "the goat-hair cloth ripples in the wind, sand blows softly across the ground, god rays shift, slow camera push in",
+   "epoca_imagem": "the Sinai desert in the time of Moses, bare red granite mountains and wide sandy valleys, goat-hair tents and wooden poles only, nothing built, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Com Moisés, a tenda de Deus ficava no meio do acampamento.",
+   "prompt_imagem": "seen from very high above, a huge desert camp of hundreds of small dark goat-hair tents arranged in a wide square around one large tent in the center, a tall column of glowing white cloud rising above the central tent, red granite mountains around",
+   "prompt_movimento": "the column of cloud glows and rises slowly, smoke from campfires drifts, slow aerial camera descending toward the central tent",
+   "epoca_imagem": "the Sinai desert in the time of Moses, bare red granite mountains and wide sandy valleys, goat-hair tents and wooden poles only, nothing built, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ninguém anotou o dia. Mas o porquê ficou escrito: Deus veio morar perto de você.",
+   "prompt_imagem": "the rough stone manger with golden straw inside the limestone cave stable seen from the cave mouth, a brilliant star beam pouring onto it, the starry sky and dark hills visible outside",
+   "prompt_movimento": "the star beam shimmers and grows warmer, dust floats in the light, slow camera push in toward the manger",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Feliz Natal. Siga o Mensageiro de Fé.",
+   "prompt_imagem": "a wide golden sunrise over bare rocky limestone hills and a small village of fieldstone huts with flat roofs, rays of light through soft clouds, seen from high above",
+   "prompt_movimento": "sunrise rays spread wider, mist lifts from the valleys, clouds drift, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, obrigado porque vieste morar perto de mim ✨🙏\nJoão 1:14 · João 3:16 · Lucas 2:11\nComente Amém e envie para alguém neste Natal 🙏",
+ "hashtags": [
+  "#Natal",
+  "#Jesus",
+  "#Bíblia",
+  "#fé",
+  "#João316"
+ ],
+ "fontes": [
+  "Lucas 2:1-7: César Augusto, o recenseamento, Belém — sem data do nascimento",
+  "Mateus 2:1 NVI (bibleserver.com/NVIP.OL/Mateus2): 'Depois que Jesus nasceu em Belém da Judeia, nos dias do rei Herodes'",
+  "Lucas 2:11 ARA (bibliaonline.com.br/ara/lc/2/11): 'é que hoje vos nasceu, na cidade de Davi, o Salvador, que é Cristo, o Senhor.'",
+  "João 3:16 ARA (bibliaonline.com.br/ara/jo/3/16): 'Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito...'",
+  "João 1:14 ARA (bibliaonline.com.br/ara/jo/1/14): 'E o Verbo se fez carne e habitou entre nós'",
+  "Grego skēnoō (Strong 4637, biblehub.com/greek/4637.htm): 'to pitch or live in a tent', usado em João 1:14 (eskēnōsen)",
+  "Números 2:17: a tenda da congregação no meio dos arraiais",
+  "Cronógrafo de 354 (en.wikipedia.org/wiki/Chronograph_of_354): 'VIII kal. Ian. natus Christus in Betleem Iudeae' — referência mais antiga à festa em 25 de dezembro (Roma, séc. IV)"
+ ]
+}
