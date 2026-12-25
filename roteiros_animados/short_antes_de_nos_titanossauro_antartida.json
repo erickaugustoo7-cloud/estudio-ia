@@ -1,0 +1,77 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um dinossauro de pescoço longo viveu na Antártida",
+  "gancho_tela": "DINOSSAURO NA ANTÁRTIDA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 82 million years ago, Antarctic Peninsula: cool misty temperate forest of tall conifers and ferns under dim polar twilight; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Um dinossauro de pescoço longo viveu na Antártida.",
+      "prompt_imagem": "one single long-necked sauropod dinosaur with ONE head, small head, very long neck raised high, bulky body on four thick pillar-like legs, long tail, pebbly grey-brown scaly skin, side view, walking between tall dark conifers in a misty temperate forest, dim pink polar twilight sky low on the horizon, no snow, no ice, no river, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um geólogo achou um osso da cauda dele numa ilha gelada.",
+      "prompt_imagem": "bare brown rocky slopes and dark sandstone ledges of a cold Antarctic island, patches of white snow, grey icy sea and floating ice in the distance, overcast sky, wide landscape view, no animals, no dinosaurs",
+      "epoca_imagem": "today, untouched Antarctic landscape, no buildings, no vehicles, no people",
+      "vazia": true,
+      "animar": false,
+      "reconstituicao": false
+    },
+    {
+      "trecho": "O osso passou quarenta anos guardado numa gaveta.",
+      "prompt_imagem": "one single small spool-shaped fossil vertebra, short thick bone cylinder with a hollow cup on one end and a rounded knob on the other, dark brown stone, lying alone inside an open old wooden drawer lined with yellowed paper, NOT a skull, no other bones, no hands, no fingers, no people, soft dim light",
+      "epoca_imagem": "today, old museum storage room",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false
+    },
+    {
+      "trecho": "Uma tomografia revelou: era de um titanossauro.",
+      "prompt_imagem": "close view of ONLY the long neck and small head of one single titanosaur sauropod dinosaur with ONE head, rising above the tops of dark conifer trees, small blunt head with peg-like teeth, pebbly grey-brown scales, misty forest below, soft pink twilight light, no snow",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Há oitenta e dois milhões de anos, ali havia florestas, não gelo.",
+      "prompt_imagem": "seen from high above, a vast green temperate forest of tall conifers and ferns along a hilly coast, one single small long-necked sauropod dinosaur with ONE head walking in a clearing far below, low golden polar sun, mist between the trees, no snow, no ice, no houses, no roads",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história, como este.",
+      "prompt_imagem": "extreme close-up of ONLY the small head of one titanosaur sauropod dinosaur in side view, blunt rounded snout, one dark calm eye, pebbly grey-brown scales, breath steaming in the cool air, dark misty conifers behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Em dezembro de 1985, o geólogo Mike Thomson, do British Antarctic Survey, achou uma vértebra da cauda na Ilha James Ross, na Península Antártica (Formação Santa Marta). O osso, de uns 10 cm, foi levado ao Reino Unido e ficou cerca de 40 anos guardado sem estudo. Em junho de 2026, uma equipe liderada por Paul Barrett (Museu de História Natural de Londres) publicou na Acta Palaeontologica Polonica que, pelas tomografias, a vértebra é de um titanossauro, um dinossauro de pescoço longo — e que ela foi o primeiro osso de dinossauro coletado na Antártida, antes do Antarctopelta (1986). Tem cerca de 82 milhões de anos; o animal teria uns 6–7 metros (jovem ou espécie pequena). Naquela época a Antártida tinha florestas temperadas. As imagens são reconstituições; a cor do animal é desconhecida.\n\nVocê imaginava dinossauros na Antártida? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#antartida",
+    "#titanossauro",
+    "#paleontologia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "UCL News (29/06/2026) — primeiro dinossauro achado na Antártida descrito; vértebra da cauda achada por Mike Thomson (BAS) há 40 anos, Formação Santa Marta; Titanosauria; 6–7 m; floresta temperada: https://www.ucl.ac.uk/news/2026/jun/first-ever-dinosaur-found-antarctica-described-science",
+    "Smithsonian (jul/2026) — 'A Fossil From Antarctica Sat in a Drawer for 40 Years'; osso de ~10 cm; dezembro de 1985, Ilha James Ross; ~82 milhões de anos: https://www.smithsonianmag.com/smart-news/a-fossil-from-antarctica-sat-in-a-drawer-for-40-years-it-turned-out-to-be-the-first-dinosaur-bone-ever-found-on-the-continent-180989042/",
+    "Live Science — tomografias de alta resolução; Paul Barrett primeiro autor; Acta Palaeontologica Polonica 71(2): 349–362, doi 10.4202/app.01315.2025: https://livescience.com/animals/dinosaurs/antarcticas-first-dinosaur-fossil-belonged-to-a-group-of-the-largest-animals-ever",
+    "Sci.News (01/07/2026) — achado em 9/12/1985, BAS D.8621.25; primeiro osso de dinossauro coletado na Antártida, antes do Antarctopelta (1986): https://www.sci.news/paleontology/antarctic-titanosaur-14888.html"
+  ]
+}
