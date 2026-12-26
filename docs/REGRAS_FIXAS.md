@@ -153,7 +153,7 @@ Se algum item falhar, corrija antes de produzir. É melhor 1 vídeo bom do que 2
 
 ## DEZEMBRO = NATAL no Mensageiro (decisão do Eric, 07/12)
 - As pautas (pautas/animacoes.txt e pautas/oracoes_longas.txt) começam com o bloco de Natal: use em ordem.
-- Linha com "data: DD/12" só pode ser usada NESSE dia. Se hoje for o dia de uma delas, use-a antes de qualquer outra; se ainda não for, pule-a (deixe no arquivo) e use a próxima sem data.
+- Linha com "data: DD/12" (ou "DD/01") só pode ser usada NESSE dia. Se hoje for o dia de uma delas, use-a antes de qualquer outra; se ainda não for, pule-a (deixe no arquivo) e use a próxima sem data.
 - **ORAÇÃO com data vai ao ar UM DIA DEPOIS de produzida (25/12, melhoria contínua).** A oração feita de manhã só é publicada na noite SEGUINTE (há sempre 1 oração revisada esperando a vez). Por isso as de Natal sairam atrasadas: "noite de Natal" (Salmo 96, feita 24/12) foi ao ar 25/12 e "no dia de Natal" (Salmo 98, feita 25/12) ficou para 26/12; na véspera saiu a oração comum do Salmo 25. Regras:
   - Roteirista de orações: em `pautas/oracoes_longas.txt`, "data: DD/MM" é o dia em que vai AO AR. Roteirize essa linha no dia ANTERIOR (ex.: "data: 31/12" → roteiro em 30/12).
   - Publicador das 20h31: antes de pegar a oração mais antiga, procure uma oração revisada cujo título/legenda/pauta seja do dia de HOJE (Natal, véspera, último dia do ano, Ano Novo…) e publique ESSA; a outra espera.
