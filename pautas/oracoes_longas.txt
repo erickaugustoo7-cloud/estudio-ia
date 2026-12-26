@@ -9,3 +9,17 @@ Salmo 86 — Tu, Senhor, és bom e pronto a perdoar: para quem se afastou de Deu
 Salmo 147 — Ele sara os de coração quebrantado: para quem chega ao fim do ano machucado (dor; com Mateus 5:4)
 data: 31/12 (vai ao ar 31/12 à noite: ROTEIRIZAR EM 30/12 — REGRAS_FIXAS, Natal) | Salmo 90 — Ensina-nos a contar os nossos dias: oração da última noite do ano (com Isaías 43:18-19; Lamentações 3:22-23)
 # ===== fim do bloco de Natal
+
+# ===== CALENDÁRIO 2027: 'data' = dia em que VAI AO AR (roteirize no dia anterior)
+data: 10/02/2027 | Quarta-feira de Cinzas: lembra-te que és pó — e amado por Deus (Salmo 103:13-14; Gênesis 3:19)
+data: 26/03/2027 | Sexta-feira Santa: as sete palavras de Jesus na cruz (Lucas 23; João 19; Salmo 22)
+data: 28/03/2027 | Páscoa: Ele não está aqui, ressuscitou (Mateus 28:1-10)
+data: 09/05/2027 | Dia das Mães: oração pelas mães e por quem sente falta da mãe (Provérbios 31; Isaías 66:13)
+data: 16/05/2027 | Pentecostes: o Espírito que não deixa ninguém sozinho (Atos 2:1-4; João 14:16-18)
+data: 12/06/2027 | Oração pelo casamento e pelo amor que esfriou (1 Coríntios 13:4-7)
+data: 08/08/2027 | Dia dos Pais: oração pelos pais e por quem não teve um pai presente (Salmo 68:5; Salmo 103:13)
+data: 10/09/2027 | Setembro Amarelo: oração para quem está cansado de lutar (Salmo 34:18; Mateus 11:28) — descrição com CVV 188
+data: 12/10/2027 | Oração pelos filhos, de noite, antes de dormir (Salmo 127:3; Isaías 54:13)
+data: 02/11/2027 | Finados: oração para quem sente saudade de quem partiu (João 11:25-26; Apocalipse 21:4)
+data: 24/12/2027 | Noite de Natal: hoje vos nasceu o Salvador (Lucas 2:8-14)
+data: 31/12/2027 | Última noite do ano: Ebenézer, até aqui nos ajudou o Senhor (1 Samuel 7:12)

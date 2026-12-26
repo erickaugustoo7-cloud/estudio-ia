@@ -11,3 +11,42 @@
 # adiado (E7: Short sem dinossauro converte 4× menos): SHORT | Tumba de 2.200 anos com seis coroas douradas encontrada na Romênia (necrópole grega de Callatis — 11/12)
 # Radar 20/12 — pesquisa de nicho: dinossauros longos 1,40 mi (72% canais pequenos, 68% novos); animais pré-históricos longos 386 mil (80% pequenos); pré-história longos 827 mil
 DOC | Os monstros do mar na era dos dinossauros: ictiossauros, plesiossauros e o mosassauro de verdade, não o do filme (só com fonte; não repetir trechos do ep07)
+
+# ===== CALENDÁRIO 2027 (diretor, 26/12/2026). 'mês: MM/AAAA' = só use naquele mês, na ordem; 'data:' = só naquele dia.
+# Tendências do Radar e notícias de descobertas passam NA FRENTE. Todo DOC sai com o teaser de ~25 s.
+DOC | mês: 01/2027 | Brachiosaurus: como um animal de 50 toneladas bebia água?
+DOC | mês: 01/2027 | Stegosaurus: para que serviam as placas das costas?
+DOC | mês: 01/2027 | Allosaurus, o predador do Jurássico que reinou antes do T-Rex
+DOC | mês: 02/2027 | Giganotosaurus: o gigante da Patagônia que rivalizou com o T-Rex
+SHORT | mês: 02/2027 | data: 12/02/2027 | Dia de Darwin: os fósseis gigantes que Darwin desenterrou na Argentina
+DOC | mês: 02/2027 | Utahraptor: o raptor de verdade, muito maior que o do cinema
+DOC | mês: 03/2027 | Mosasaurus: o lagarto marinho que dominou os oceanos do Cretáceo
+DOC | mês: 03/2027 | Dunkleosteus: o peixe blindado que mordia mais forte que um tubarão
+DOC | mês: 03/2027 | Ictiossauros: répteis que pareciam golfinhos e davam à luz no mar
+DOC | mês: 04/2027 | As 5 extinções em massa: a Terra já quase morreu cinco vezes
+SHORT | mês: 04/2027 | data: 22/04/2027 | Dia da Terra: a extinção que matou 90% da vida, antes dos dinossauros
+DOC | mês: 04/2027 | A Grande Morte do Permiano: o pior dia da história da vida
+SHORT | mês: 05/2027 | data: 18/05/2027 | Dia Internacional dos Museus: o fóssil mais caro já vendido
+DOC | mês: 05/2027 | Sue, o T-Rex mais completo do mundo, e a briga na justiça pelo esqueleto
+DOC | mês: 05/2027 | Archaeopteryx: o fóssil que mostrou que as aves vieram dos dinossauros
+DOC | mês: 06/2027 | Dinossauros do Brasil: os gigantes que viveram onde você mora
+DOC | mês: 06/2027 | Irritator e Oxalaia: os espinossaurídeos brasileiros
+DOC | mês: 06/2027 | Staurikosaurus: um dos primeiros dinossauros do mundo era brasileiro
+DOC | mês: 07/2027 | A Era do Gelo: mamutes, tigres-dentes-de-sabre e preguiças gigantes
+DOC | mês: 07/2027 | A megafauna brasileira: tatus do tamanho de carros e preguiças de 4 toneladas
+DOC | mês: 07/2027 | Tigre-dentes-de-sabre: para que servia um dente de 28 cm?
+DOC | mês: 08/2027 | Pteranodon: como um réptil de 7 metros de asas levantava voo?
+DOC | mês: 08/2027 | Tupandactylus: o pterossauro brasileiro com a crista mais estranha do mundo
+DOC | mês: 08/2027 | Os pterossauros não eram dinossauros: o que eles eram afinal?
+DOC | mês: 09/2027 | Antes dos dinossauros: Dimetrodon e os répteis com vela nas costas
+DOC | mês: 09/2027 | A explosão do Cambriano: os primeiros monstros dos oceanos
+DOC | mês: 09/2027 | Anomalocaris: o primeiro grande predador da Terra
+SHORT | mês: 10/2027 | data: 12/10/2027 | Dia das Crianças: dinossauros do tamanho de uma galinha
+DOC | mês: 10/2027 | Os animais pré-históricos mais assustadores que existiram de verdade
+SHORT | mês: 10/2027 | data: 31/10/2027 | O monstro pré-histórico mais assustador que já viveu
+DOC | mês: 10/2027 | Aves do terror: os pássaros carnívoros gigantes da América do Sul
+DOC | mês: 11/2027 | Dinossauros vivos: por que a galinha é parente do T-Rex
+DOC | mês: 11/2027 | Celacanto: o peixe 'extinto' há 66 milhões de anos que foi pescado vivo
+DOC | mês: 11/2027 | Crocodilos: os sobreviventes que viram os dinossauros nascerem e morrerem
+DOC | mês: 12/2027 | O último dia dos dinossauros, contado pelos fósseis de Tanis
+DOC | mês: 12/2027 | As maiores descobertas de dinossauros de 2027 (preencher com as notícias do ano)
