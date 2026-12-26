@@ -1,0 +1,480 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem tem medo do que o ano que vem vai trazer (Salmo 112)",
+ "titulo_youtube": "Se Você Tem Medo do Que o Ano Que Vem Vai Trazer, Ore Isto | Salmo 112",
+ "gancho_tela": "Medo do que o ano que vem vai trazer?",
+ "referencia": "Salmo 112:7",
+ "cena_capa": 41,
+ "texto_capa": [
+  "SEM MEDO",
+  "*2027",
+  "DEUS CHEGOU ANTES"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties standing at an open window at night, hands clasped in prayer against her chest, eyes closed, a calm brave expression, soft warm golden light on her face, deep blue starry sky behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "O rei Josafá recebeu a pior notícia da vida: “Vem contra ti uma grande multidão” (2 Crônicas 20:2). Ele teve medo, buscou o Senhor e orou diante de todo o povo: “não sabemos nós o que faremos; porém os nossos olhos estão postos em ti” (2 Crônicas 20:12). Esta é uma oração para dormir para quem tem medo do que o ano que vem vai trazer. Primeiro, a história de Josafá. Depois oramos juntos o Salmo 112: “Não temerá maus rumores; o seu coração está firme, confiando no Senhor” (Salmo 112:7). E, no último terço, a palavra que Deus disse sobre o amanhã — e o que aconteceu com o vale para onde a má notícia apontava. Escreva nos comentários o seu primeiro nome, ou a palavra “firme”, e a gente ora por você. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo112",
+  "#OraçãoParaDormir",
+  "#AnoNovo",
+  "#OraçãoDaNoite",
+  "#Medo"
+ ],
+ "fontes": [
+  "Salmo 112:1, 4, 7-8 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/kjv+arc/sl/112",
+  "2 Crônicas 20:1-26 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/roth+arc/2cr/20",
+  "Isaías 41:10, 13 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/is/41",
+  "Beraca (hebraico berakah) = bênção"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Medo do ano que vem"
+  },
+  {
+   "cena": 4,
+   "titulo": "A notícia que chegou a Josafá"
+  },
+  {
+   "cena": 9,
+   "titulo": "Não sabemos o que faremos"
+  },
+  {
+   "cena": 15,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 16,
+   "titulo": "Um coração firme"
+  },
+  {
+   "cena": 22,
+   "titulo": "Pelo trabalho e pelas contas"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pela família e pela saúde"
+  },
+  {
+   "cena": 32,
+   "titulo": "A palavra sobre o amanhã"
+  },
+  {
+   "cena": 43,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 47,
+   "titulo": "Salmo 112 devagar"
+  },
+  {
+   "cena": 49,
+   "titulo": "Bênção para a noite"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 32,
+  "o_que": "Josafá tinha medo do amanhã e Deus respondeu justamente com 'Amanhã, descereis contra eles' (2 Crônicas 20:16): Deus já estava no dia seguinte antes de ele chegar; o povo foi cantando 'a sua benignidade dura para sempre' (20:21), não precisou lutar, e o lugar para onde a má notícia apontava virou o vale de Beraca, 'bênção' (20:26) — é o coração firme do Salmo 112:7, que não teme maus rumores porque sabe Quem já está lá"
+ },
+ "short_isca": {
+  "cenas": [
+   41
+  ],
+  "texto_topo": "MEDO DO ANO NOVO?",
+  "titulo": "Se você tem medo do que o ano que vem vai trazer, ouça isto 🙏 | Salmo 112",
+  "hashtags": [
+   "salmo112",
+   "oracao",
+   "anonovo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Medo do que o ano que vem vai trazer tira o sono. Faltam poucos dias, e você já está pensando nas contas, no emprego, na saúde, nos filhos.",
+   "prompt_imagem": "a clear night sky full of stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Um rei de Judá recebeu a pior notícia da vida dele, numa noite parecida com a sua. E Deus respondeu com uma palavra só, sobre o amanhã. É essa palavra que eu quero deixar com você hoje.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você tenha medo de um exame que vai sair. De uma demissão que todo mundo comenta. De um filho que está tomando um caminho que te assusta. Ou só medo, sem nome, do que vem por aí.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica comigo um pouco. Você não precisa resolver o ano inteiro esta noite. Primeiro, deixa eu te contar o que aconteceu com Josafá.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Josafá era rei de Judá. Um dia chegaram mensageiros correndo e disseram: Vem contra ti uma grande multidão dalém do mar e da Síria.",
+   "prompt_imagem": "dark storm clouds over an empty plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E eles já estão em Hazazom-Tamar, que é En-Gedi. Moabitas, amonitas e gente do monte Seir. Um exército inteiro, e já perto, a poucos dias de Jerusalém.",
+   "prompt_imagem": "dry desert canyon at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Não era boato distante. Era notícia ruim batendo na porta. E a Bíblia não esconde a reação dele. Diz assim: Então, Josafá temeu.",
+   "prompt_imagem": "dark thunderstorm over a rocky valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Eu gosto muito disso. O rei teve medo. A Bíblia não chama isso de falta de fé. Mas olha o que vem logo depois: e pôs-se a buscar o Senhor.",
+   "prompt_imagem": "first light of dawn over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ele chamou o povo inteiro para jejuar. Vieram de todas as cidades de Judá. Homens, mulheres, e até as crianças pequenas ficaram em pé diante do Senhor.",
+   "prompt_imagem": "green hills under a cloudy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o rei orou na frente de todos. Lembrou que na mão de Deus há força e poder. E terminou com a frase mais honesta que um rei já disse em público.",
+   "prompt_imagem": "golden clouds at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Disse: não sabemos nós o que faremos; porém os nossos olhos estão postos em ti. Um rei, com exército, dizendo diante de todo o povo: eu não sei o que fazer.",
+   "prompt_imagem": "sunbeams through tall forest trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Talvez seja exatamente assim que você está terminando este ano. Sem saber o que fazer com o que vem. E tudo bem dizer isso para Deus. Josafá disse.",
+   "prompt_imagem": "stars reflected in a still pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Toda noite a gente ora junto. E fica comigo, porque a resposta que Deus deu ainda vai chegar.",
+   "prompt_imagem": "sunset over a calm ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ali mesmo, no meio do povo, o Espírito do Senhor veio sobre um levita chamado Jaaziel. E ele disse: Não temais, nem vos assusteis por causa desta grande multidão.",
+   "prompt_imagem": "sunlight breaking through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Porque a peleja não é vossa, senão de Deus. E então ele disse uma palavra sobre o dia seguinte. Uma palavra que mudou tudo. Já vamos chegar nela.",
+   "prompt_imagem": "dark clouds parting before sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora ajeite o travesseiro. Feche os olhos. Coloque a mão no peito e respire fundo, devagar. Solte o ar. E repita comigo, no seu coração.",
+   "prompt_imagem": "soft waves on a quiet beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu vou orar com as palavras do Salmo 112. Eu não vou fingir que estou tranquilo. Eu tenho medo do ano que vem. Tu já sabes disso.",
+   "prompt_imagem": "a calm lake surrounded by mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O salmista escreveu sobre quem teme ao Senhor: Não temerá maus rumores; o seu coração está firme, confiando no Senhor. Senhor, eu quero esse coração firme. O meu está tremendo.",
+   "prompt_imagem": "morning mist over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Ele não disse que as más notícias nunca chegariam. Disse que elas não iam mandar no coração. É isso que eu Te peço esta noite.",
+   "prompt_imagem": "rain falling on a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela minha mente. Senhor, eu imagino o pior antes de acontecer. Eu ensaio conversas difíceis. Eu faço contas de madrugada. Acalma essa cabeça cansada.",
+   "prompt_imagem": "full moon behind thin clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu prometeste em Isaías: não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus. Eu recebo isso agora, Senhor. Tu és o meu Deus no ano que vem também.",
+   "prompt_imagem": "calm sea after a storm with sunlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E tem uma coisa que Josafá fez antes da batalha que ninguém espera de um exército. Fica comigo, que nós vamos chegar nela.",
+   "prompt_imagem": "clouds drifting over distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelo meu trabalho e pelas minhas contas. Senhor, Tu vês o que está atrasado. Tu vês o emprego que balança. Tu vês o mês que não fecha.",
+   "prompt_imagem": "dry golden grass field in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não sei o que vou fazer, mas os meus olhos estão postos em Ti. Abre portas que eu não vejo. Dá sabedoria nas escolhas. E dá pão para cada dia, como Tu sempre deste.",
+   "prompt_imagem": "winding river through a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um medo assim para o ano que vem, escreva nos comentários só o seu primeiro nome, ou a palavra firme. Você não precisa explicar. Eu vou orar por você.",
+   "prompt_imagem": "sunrise over a field of wildflowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela minha família. Senhor, eu tenho medo pelos meus filhos. Medo das escolhas deles, das amizades, das estradas. Guarda quem eu amo onde eu não consigo estar.",
+   "prompt_imagem": "a peaceful meadow with wildflowers at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra que no dia do perigo, até as crianças pequenas ficaram diante de Ti com Josafá. Eu coloco os meus filhos diante de Ti também, Senhor. Cada um pelo nome.",
+   "prompt_imagem": "gentle waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela saúde. Pelo exame que vai sair. Pelo corpo que já não responde como antes. Por quem está no hospital esta noite. Senhor, sê o médico desta casa.",
+   "prompt_imagem": "a lonely tree on a hill at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O Salmo 112 diz: Aos justos nasce luz nas trevas. Luz nas trevas, Senhor. Não depois da noite. Dentro dela. Faz nascer essa luz aqui, agora.",
+   "prompt_imagem": "mountain peak glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelo medo sem nome. Aquele que não tem motivo claro, só aperto no peito. Senhor, eu entrego esse aperto. Eu solto ele nas Tuas mãos.",
+   "prompt_imagem": "stormy sea waves under dark sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu disseste: Porque eu, o Senhor, teu Deus, te tomo pela tua mão direita e te digo: não temas, que eu te ajudo. Segura a minha mão no primeiro dia de janeiro, Senhor.",
+   "prompt_imagem": "first sunlight through morning fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra da palavra que Deus disse a Josafá sobre o dia seguinte? Agora chegou a hora. E ela pode mudar o jeito como você vai entrar no ano que vem.",
+   "prompt_imagem": "stars fading at dawn over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Jaaziel disse ao povo: Amanhã, descereis contra eles. Amanhã. Josafá estava com medo do amanhã. E Deus respondeu falando justamente do amanhã, antes de o amanhã chegar.",
+   "prompt_imagem": "golden sunrise over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Deus não esperou o dia seguinte para ver o que ia acontecer. Ele já estava lá. Ele já sabia onde o inimigo ia subir, e disse: parai, estai em pé e vede a salvação do Senhor.",
+   "prompt_imagem": "sun rising over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Na manhã seguinte, Josafá saiu para o deserto de Tecoa e disse ao povo: crede no Senhor. E então fez a coisa que ninguém espera de um exército.",
+   "prompt_imagem": "dusty desert road under a red sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Ele colocou cantores na frente dos soldados. E eles cantavam: Louvai o Senhor, porque a sua benignidade dura para sempre. Caminharam para o medo cantando.",
+   "prompt_imagem": "red sky at sunrise over the hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E a Bíblia diz: ao tempo em que começaram com júbilo e louvor, o Senhor pôs emboscadas. Os inimigos se voltaram uns contra os outros. Judá não precisou lutar.",
+   "prompt_imagem": "sunlight breaking through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Quando chegaram à atalaia do deserto, olharam para a multidão que tanto temiam, e nenhum escapou. A notícia que tirou o sono do rei terminou sem uma batalha dele.",
+   "prompt_imagem": "sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E no quarto dia eles se juntaram num vale e ali louvaram o Senhor. E chamaram àquele lugar vale de Beraca, que quer dizer bênção, até ao dia de hoje.",
+   "prompt_imagem": "green meadow in soft morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Entende? O lugar para onde a má notícia apontava virou o Vale da Bênção. O caminho que eles temiam virou o lugar onde agradeceram.",
+   "prompt_imagem": "a river shining in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "É isso que o Salmo 112 quer dizer. O coração firme não teme maus rumores não porque sabe o que vem. Mas porque sabe Quem já está lá.",
+   "prompt_imagem": "calm lake reflecting pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você tem medo do que o ano que vem vai trazer, lembre: Deus já está no amanhã. Ele chegou antes de você em janeiro. Entre no ano novo como Josafá: sem saber, mas com os olhos postos Nele.",
+   "prompt_imagem": "starry night sky over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então eu falo agora, Senhor, como Josafá falou. Eu não sei o que farei no ano que vem. Mas os meus olhos estão postos em Ti. E a Tua benignidade dura para sempre.",
+   "prompt_imagem": "northern lights over a lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo comigo. Devagar. Solte o ar. Agora ouça algumas promessas para esta noite, uma de cada vez.",
+   "prompt_imagem": "soft waves on a beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Isaías escreveu: eu te esforço, e te ajudo, e te sustento com a destra da minha justiça. Ele sustenta. Você não precisa se segurar sozinho.",
+   "prompt_imagem": "a gentle stream in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Jaaziel disse: a peleja não é vossa, senão de Deus. O que você tem medo de enfrentar em janeiro, Ele enfrenta com você.",
+   "prompt_imagem": "a calm sea under a full moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E o Salmo 112 diz: O seu coração, bem firmado, não temerá. Bem firmado. Como uma casa que não cai quando o vento sopra.",
+   "prompt_imagem": "misty mountains at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora eu leio devagar alguns versos do Salmo 112. Só ouça. Bem-aventurado o homem que teme ao Senhor, que em seus mandamentos tem grande prazer.",
+   "prompt_imagem": "a field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Aos justos nasce luz nas trevas; ele é piedoso, misericordioso e justo. Não temerá maus rumores; o seu coração está firme, confiando no Senhor.",
+   "prompt_imagem": "stars over a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa quem escreveu o nome nos comentários. Abençoa quem tem medo e não teve coragem de escrever. Leva cada um para o seu vale de Beraca no ano que vem.",
+   "prompt_imagem": "a quiet snowy mountain lake at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que você durma esta noite sem carregar o ano inteiro nas costas. Amanhã, Deus já está lá. Você não está sozinho.",
+   "prompt_imagem": "a peaceful lake at night with stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. O seu coração pode ficar firme, porque Deus já está no ano que vem. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
