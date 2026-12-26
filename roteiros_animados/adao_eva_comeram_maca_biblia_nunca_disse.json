@@ -1,0 +1,107 @@
+{
+ "titulo": "Adão e Eva comeram maçã? A Bíblia nunca disse isso",
+ "gancho_tela": "Adão e Eva comeram maçã?",
+ "referencia": "Gênesis 3:6-7",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "the primeval garden at the dawn of the world, an immense untouched garden of giant ancient trees, deep green grass and clear rivers, pristine uninhabited land, nothing built, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Adão e Eva comeram maçã? A Bíblia nunca diz isso.",
+   "prompt_imagem": "one single shiny red apple lying alone on deep green grass under a colossal ancient tree, a brilliant shaft of golden light falling only on the apple, dust glowing in the beam, dark trunks behind",
+   "prompt_movimento": "the golden shaft of light slowly brightens on the apple, dust floats in the beam, grass stirs, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No Éden, Deus disse a Adão: coma livremente de qualquer árvore do jardim.",
+   "prompt_imagem": "a vast paradise garden seen from high above at sunrise, hundreds of giant fruit trees along four winding clear rivers, golden volumetric light rays breaking through morning mist",
+   "prompt_movimento": "morning mist drifts over the rivers, sun rays slowly spread across the trees, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Só uma ficou proibida: a árvore do conhecimento do bem e do mal.",
+   "prompt_imagem": "one solitary enormous ancient tree standing alone in the middle of a wide open clearing, a single dramatic beam of light falling on it from a break in the clouds, the rest of the garden in shadow, seen from high above",
+   "prompt_movimento": "clouds drift slowly, the beam of light pulses softly on the lone tree, leaves sway, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Depois, a mulher viu que a árvore era atraente aos olhos.",
+   "prompt_imagem": "low heavy branches of a giant ancient tree glowing in warm golden backlight, ripe fruits hanging half hidden among dark glossy leaves, sunlight sparkling through the foliage",
+   "prompt_movimento": "the branches sway gently in a warm breeze, sparkles of light flicker through the leaves, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Tomou do seu fruto, comeu e deu ao marido. Fruto. Nenhum nome.",
+   "prompt_imagem": "one ripe fruit of unknown kind, dark and round, resting in deep shadow on a flat grey rock beneath the giant tree, only its outline lit by a thin rim of evening light",
+   "prompt_movimento": "the thin rim of light slowly fades on the fruit, leaves drift down past the rock, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No hebraico, a palavra é peri, fruto qualquer. Maçã, tapuach, não aparece ali.",
+   "prompt_imagem": "many different wild fruits of varied shapes and colors scattered across a wide flat stone under ancient trees, round, oval and long, a soft beam of light across them, seen from above",
+   "prompt_movimento": "the beam of light slides slowly across the fruits, dust floats in the air, slow overhead camera drifting",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Escritos judeus antigos apostavam em uva, em figo, até em trigo.",
+   "prompt_imagem": "a cluster of dark purple grapes, three ripe green figs and a small sheaf of golden wheat side by side on a flat stone, warm late afternoon light rays, dust particles glowing",
+   "prompt_movimento": "the wheat ears tremble in a light breeze, warm light slowly shifts across the fruits, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A maçã só tomou conta séculos depois, nas igrejas medievais da França.",
+   "prompt_imagem": "a carved Romanesque stone relief of a tree heavy with round apples above a massive arched stone doorway of a twelfth century abbey, raking golden evening light across the carving, seen from below",
+   "prompt_movimento": "the golden evening light slowly climbs across the stone carving, dust drifts in the air, slow camera tilt up",
+   "epoca_imagem": "medieval France in the twelfth century, a Romanesque abbey of pale carved limestone in green countryside, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas o texto cita uma espécie de árvore naquele mesmo dia.",
+   "prompt_imagem": "the edge of the vast garden at dusk seen from high above, wind bending tall grass, far away one wide tree with huge broad lobed leaves catching the last golden light",
+   "prompt_movimento": "wind ripples through the tall grass, the last golden light lingers on the distant tree, slow aerial camera pushing toward it",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os olhos dos dois se abriram, e costuraram folhas de figueira para se cobrir.",
+   "prompt_imagem": "several huge broad lobed green fig leaves stitched together with thin plant fiber lying on a flat rock in the garden, dim evening light, long shadows of giant trees",
+   "prompt_movimento": "the edges of the fig leaves lift slightly in the breeze, shadows lengthen slowly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Gênesis três, versículo sete: a única espécie de árvore citada é a figueira.",
+   "prompt_imagem": "one large wide fig tree with huge broad lobed leaves and small green figs standing in a beam of golden light at the edge of the ancient garden, seen from slightly above, dust glowing in the rays",
+   "prompt_movimento": "the broad fig leaves sway gently, the golden beam grows brighter, slow camera orbit around the tree",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A Bíblia não guardou o nome do fruto. Guardou a ordem quebrada. Siga o Mensageiro.",
+   "prompt_imagem": "the one solitary enormous ancient tree alone in its wide clearing at sunset, seen from very high above, its long shadow stretching across the empty garden, golden god rays through the clouds",
+   "prompt_movimento": "the long shadow slowly stretches across the garden, clouds drift, god rays shimmer, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, ensina-me a ler a tua Palavra como ela é 📖🙏\nGênesis 2:16-17 · 3:6-7\nComente Amém e conte: você também achava que era maçã?",
+ "hashtags": ["#AdãoEEva", "#Bíblia", "#Gênesis", "#CuriosidadesBíblicas", "#FrutoProibido"],
+ "fontes": [
+  "Gênesis 2:16-17 NVI: 'Coma livremente de qualquer árvore do jardim, mas não coma da árvore do conhecimento do bem e do mal'",
+  "Gênesis 3:6-7 (bibliaon.com/versiculo/genesis_3_6-7): 'a árvore parecia agradável ao paladar, era atraente aos olhos [...] tomou do seu fruto, comeu-o e o deu a seu marido'; 'Os olhos dos dois se abriram [...] juntaram folhas de figueira para cobrir-se' (Almeida: 'coseram folhas de figueira')",
+  "HISTORY, 'Why the apple became the forbidden fruit' (history.com/articles/apple-forbidden-fruit-bible): o hebraico usa 'pri' (fruto genérico); 'tapuach' (maçã) não aparece no relato; uva (1 Enoque; Talmude, Rabi Meir), figo, trigo entre os candidatos antigos; a maçã domina a arte francesa a partir do séc. XII–XIII",
+  "Rutgers Today, 'How the Forbidden Fruit Became an Apple' (rutgers.edu/news/how-forbidden-fruit-became-apple): 'the Bible never actually specifies what Adam and Eve ate'; a maçã surgiu na França no séc. XII; o trocadilho latino malum/malum não tem apoio nas fontes (por isso não foi usado)"
+ ]
+}
