@@ -27,3 +27,8 @@
 # 23/12: só havia linhas com data (24/12 e 25/12, mantidas) → passagem escolhida fora da pauta: a primeira promessa, dita à serpente (Gênesis 3:15; Mateus 1:18-23)
 # ===== fim do bloco de Natal
 # pulada 17/12 (já há roteiros_animados/jose_do_egito.json e roteiros/jose.json, com a venda por vinte peças de prata e Gênesis 50:20; pauta sem outra linha válida hoje → Moisés e a rocha, Números 20): Marcante | Os irmãos venderam José por vinte moedas de prata. Anos depois ele disse: Deus tornou em bem (Gênesis 37:26-28; 50:19-21)
+# Diretor 26/12: o Natal mostrou o que funciona. Os Shorts de curiosidade que contrariam o que todo mundo acha da data venceram ("Jesus nasceu em 25 de dezembro? A Bíblia não diz": 1.189 views em 1 dia; "Maria e José não tinham um cordeiro. Ou tinham?": 757). Próximas datas no mesmo ângulo. Gancho em pergunta; resposta conferida no texto.
+Marcante | data: 29/12 | O ano novo de Deus não começava em janeiro. Ele mesmo marcou outro mês (Êxodo 12:1-2)
+Marcante | data: 31/12 | Na última noite do ano, Jesus diria isto: não se preocupe com o amanhã (Mateus 6:25-34)
+Marcante | data: 01/01 | Ninguém começa o ano do zero. As misericórdias de Deus se renovam cada manhã (Lamentações 3:22-23)
+Marcante | data: 05/01 | No Dia de Reis, os magos não encontraram Jesus num presépio. A Bíblia diz onde foi (Mateus 2:9-11)
