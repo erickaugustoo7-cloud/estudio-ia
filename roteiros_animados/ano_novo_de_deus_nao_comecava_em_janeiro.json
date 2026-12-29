@@ -1,0 +1,111 @@
+{
+ "titulo": "O ano novo de Deus não começava em janeiro",
+ "gancho_tela": "Deus não começava o ano em janeiro",
+ "referencia": "Êxodo 12:2",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Egypt in the time of Moses, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "ancient Egypt in the time of Moses, the green Nile delta land of Goshen, one-story mud-brick houses with flat roofs, palm trees, distant stone temples and obelisks, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "O ano novo de Deus não começava em janeiro.",
+   "prompt_imagem": "a field of young green barley ears glowing in a brilliant shaft of golden dawn light beside the river Nile, dust shining in the beam, a distant Egyptian obelisk dark against the sunrise, seen from slightly above",
+   "prompt_movimento": "the barley ears sway in a warm breeze, the shaft of light slowly brightens, dust floats in the beam, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Janeiro vem de Jano, um deus romano dos começos.",
+   "prompt_imagem": "two massive bronze doors of a small ancient Roman stone shrine in an empty forum at dusk, raking orange torchlight on the bronze, marble columns behind, seen from below",
+   "prompt_movimento": "the torchlight flickers across the bronze doors, smoke drifts slowly, slow camera tilt up",
+   "epoca_imagem": "ancient Rome, an empty stone forum with marble columns and temples, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas no Egito, antes da última praga, Deus falou a Moisés e Arão.",
+   "prompt_imagem": "the land of Goshen at night seen from very high above, clusters of flat-roofed mud-brick houses along the dark Nile, a huge storm sky torn open by one vertical column of white light falling from the clouds",
+   "prompt_movimento": "the column of light pulses softly, storm clouds roll slowly, the Nile shimmers, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "\"Este mês será para vós o princípio dos meses.\"",
+   "prompt_imagem": "a thin new crescent moon rising over the dark river Nile at twilight, its silver reflection on the water, dark palm trees and a distant obelisk against the sky, first stars appearing",
+   "prompt_movimento": "the crescent moon glows brighter, the reflection ripples on the river, palm leaves stir, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O mês se chamava abibe: espigas verdes de cevada.",
+   "prompt_imagem": "close-up of young green barley ears heavy with grain, morning dew on the bristles, soft golden backlight through the stalks, a mud-brick wall blurred far behind",
+   "prompt_movimento": "the barley ears bend gently in the breeze, dew drops sparkle in the light, slow camera drift sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Caía entre março e abril, com a cevada já espigando no campo.",
+   "prompt_imagem": "wide green barley fields stretching to the horizon along the Nile delta in spring, seen from high above, irrigation canals shining, golden volumetric light breaking through morning mist",
+   "prompt_movimento": "mist drifts over the fields, waves of wind roll across the barley, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No dia dez desse mês, cada família tomou um cordeiro.",
+   "prompt_imagem": "a living young white lamb standing beside the open doorway without a door of a mud-brick house at golden hour, its four thin legs clearly visible, long warm shadows on the dusty ground",
+   "prompt_movimento": "the lamb's wool stirs in the breeze, the golden light slowly fades, dust floats, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No dia catorze, o sangue do cordeiro marcou os batentes das portas.",
+   "prompt_imagem": "the wooden lintel and two doorposts of a mud-brick house at night marked with dark red smears, a closed rough wooden door, moonlight and the glow of a fire inside through the cracks, seen from the empty street",
+   "prompt_movimento": "the firelight flickers through the cracks of the door, moonlight shifts slowly, slow camera push in toward the lintel",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "No dia seguinte, um povo escravo saiu livre do Egito.",
+   "prompt_imagem": "an immense desert plain at sunrise seen from very high above, a very long thin line of tiny distant travelers and flocks leaving the mud-brick towns of the Nile behind, dust clouds glowing gold",
+   "prompt_movimento": "the golden dust clouds drift slowly, the sunrise light spreads across the plain, slow aerial camera rising",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus fez o ano de Israel começar na noite da liberdade.",
+   "prompt_imagem": "the night sky over the Nile delta full of stars, a thin crescent moon above the river, the dark flat roofs of Goshen far below, one soft beam of light from the sky touching the land",
+   "prompt_movimento": "stars twinkle slowly, the soft beam of light breathes on the land, the river shimmers, slow camera tilt down",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Séculos depois, nesse mesmo mês, na Páscoa, Jesus foi crucificado. Êxodo doze, versículo dois.",
+   "prompt_imagem": "one rough wooden cross on a bare rocky hill outside an ancient stone city wall at dawn, seen from high and far away, golden god rays breaking through dark clouds behind it",
+   "prompt_movimento": "the god rays slowly widen through the clouds, dust drifts across the hill, slow aerial camera pushing toward the cross",
+   "epoca_imagem": "first century Judea, bare rocky limestone hills, olive and thorn bushes, an ancient walled stone city, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O ano novo de Deus não começa numa data. Começa no Cordeiro. Siga o Mensageiro.",
+   "prompt_imagem": "a living young white lamb standing alone on a bare rocky hill at sunrise, its four thin legs clearly visible, a brilliant shaft of golden light falling on it, green barley field far below",
+   "prompt_movimento": "the golden shaft of light slowly brightens on the lamb, the wool stirs in the breeze, dust glows, slow aerial camera rising",
+   "epoca_imagem": "first century Judea, bare rocky limestone hills, olive and thorn bushes, nothing modern",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, que o meu ano comece em ti 🐑🙏\nÊxodo 12:1-2 · 13:4 · João 1:29\nComente Amém e conte: você sabia que o ano de Israel começava na primavera?",
+ "hashtags": ["#AnoNovo", "#Bíblia", "#Êxodo", "#CuriosidadesBíblicas", "#Páscoa"],
+ "fontes": [
+  "Êxodo 12:1-3 Almeida Atualizada (biblestudytools.com/aa/exodo/12-2.html): 'Este mês será para vós o princípio dos meses; este vos será o primeiro dos meses do ano'; 'Ao décimo dia deste mês tomará cada um para si um cordeiro'",
+  "Êxodo 12:6-7, 12:13 (dia 14, sangue nos umbrais e na verga); Números 33:3 (saíram no dia quinze do primeiro mês, no dia seguinte à Páscoa); Ester 3:7 (primeiro mês = nisã)",
+  "Êxodo 13:4 NVI (biblestudytools.com/nvip/exodo/13-4.html): 'Neste dia do mês de abibe vocês estão saindo' — nota: aproximadamente março/abril",
+  "Strong H24 abib (biblehub.com/hebrew/24.htm): 'fresh, young ears of barley'; nome do mês depois chamado nisã",
+  "HISTORY, 'When the New Year Wasn't in January' (history.com/articles/new-year-march-ancient-rome): 'January was named after Janus, the god of beginnings and transitions'",
+  "Jesus crucificado na Páscoa: Marcos 14:1-2,12; João 19:14; João 1:29 (Cordeiro de Deus); 1 Coríntios 5:7"
+ ]
+}
