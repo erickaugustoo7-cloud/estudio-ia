@@ -1,4 +1,4 @@
 Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 26/12 06h43 (Revisor): Short Manipulonyx disparado SOZINHO (run 51930049189), 1ª produção do Antes de Nós no dia (a rotina das 10h17 conta como uma das 2 do dia). Madagascar continua esperando a redução para ≤35 cenas.
-29/12 11h27 (rotina Antes de Nós 10h17): doc 18 PRONTO E NÃO DISPARADO (2 execuções do Mensageiro em andamento): roteiros_animados/doc_antes_de_nos_18_monstros_do_mar.json (validador OK). A próxima rotina do Antes de Nós dispara ESTE doc em vez de produzir outro (é a produção dela). Apague esta linha ao disparar.
+29/12 12h58: doc 18 do Antes de Nós disparado (run 52558296507) — 1ª produção do canal no dia.
