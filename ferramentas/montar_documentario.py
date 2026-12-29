@@ -8,6 +8,9 @@ import yaml
 
 _HOJE = re.compile(r"\b(giraffes?|elephants?|whales?|herons?|geese|goose|sparrows?|birds?|rhinos?|hippos?|horses?|cows?|"
                    r"lions?|bears?|deer|snails?|dolphins?|sharks?|ostrich(?:es)?|crocodiles?|lizards?)\b", re.I)
+# 29/12 (Revisor, doc 18): reserva de lugar/paisagem ("Paris old buildings", "badlands Kansas", "limestone cave tunnel")
+# com "reconstruction + época" ganhava dinossauros terrestres andando no meio; sem bicho no termo, a reserva é paisagem vazia.
+_BICHO = re.compile(r"saur|dino|ichthy|ictio|plesio|mosa|reptile|animal|creature|fish|skeleton|fossil|bone|skull|jaw", re.I)
 
 md, plano, saida = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 meta = json.loads(Path(sys.argv[4]).read_text(encoding="utf-8")) if len(sys.argv) > 4 else {}
@@ -35,6 +38,8 @@ for (titulo, corpo), plano_s in zip(secoes, visuais):
             c["busca_video" if tipo == "v" else "acervo"] = termo
             if tipo == "v" and _HOJE.search(termo):  # 23/12: bicho atual de comparação não leva a época pré-histórica
                 c["prompt_imagem"] = f"documentary photo, {termo}, today, natural light"
+            elif not _HOJE.search(termo) and not _BICHO.search(termo):  # 29/12: lugar sem bicho não ganha dinossauro
+                c["prompt_imagem"] = f"documentary photo, {termo}, empty scene, no animals, no dinosaurs, no people, natural light"
         cenas.append(c); buf.clear()
     for f in frases:
         buf.append(f)
