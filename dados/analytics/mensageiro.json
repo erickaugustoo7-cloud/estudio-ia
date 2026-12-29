@@ -1,21 +1,14 @@
 {
- "gerado": "2026-12-28T19:58+00:00",
+ "gerado": "2026-12-29T17:10+00:00",
  "canal": "Mensageiro de Fé | Orações e Estudos Bíblicos",
- "inscritos": 322,
- "views_total": 47265,
- "videos": 203,
+ "inscritos": 324,
+ "views_total": 47286,
+ "videos": 204,
  "periodo_dias": 90,
- "horas_longos": 122.8,
- "views_shorts": 44453,
- "views_longos": 2893,
+ "horas_longos": 123.5,
+ "views_shorts": 44857,
+ "views_longos": 2933,
  "por_dia": [
-  [
-   "2026-11-26",
-   644,
-   486,
-   4,
-   0
-  ],
   [
    "2026-11-27",
    337,
@@ -218,18 +211,25 @@
    1104,
    19,
    3
+  ],
+  [
+   "2026-12-26",
+   462,
+   147,
+   4,
+   0
   ]
  ],
  "trafego": [
   [
    "NO_LINK_OTHER",
-   35,
-   257
+   38,
+   292
   ],
   [
    "SUBSCRIBER",
-   1325,
-   584
+   1351,
+   585
   ],
   [
    "YT_CHANNEL",
@@ -238,13 +238,13 @@
   ],
   [
    "YT_SEARCH",
-   1542,
-   645
+   1574,
+   652
   ],
   [
    "RELATED_VIDEO",
-   1599,
-   6176
+   1607,
+   6182
   ],
   [
    "YT_OTHER_PAGE",
@@ -253,8 +253,8 @@
   ],
   [
    "EXT_URL",
-   156,
-   116
+   158,
+   117
   ],
   [
    "PLAYLIST",
@@ -263,13 +263,13 @@
   ],
   [
    "NOTIFICATION",
-   30,
+   32,
    44
   ],
   [
    "SHORTS",
-   42330,
-   13292
+   42708,
+   13389
   ],
   [
    "HASHTAGS",
@@ -289,18 +289,32 @@
  ],
  "lista": [
   {
+   "id": "Io_wcwmduAE",
+   "titulo": "Adão e Eva comeram maçã? A Bíblia nunca disse isso",
+   "publicado": "2026-12-29T14:23",
+   "dur_s": 72,
+   "views": 65,
+   "likes": 7,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "pIb7IPFDrhc",
    "titulo": "Se o seu Natal não está como você sonhou, esta palavra é para você 🙏 #shorts",
    "publicado": "2026-12-26T00:25",
    "dur_s": 18,
-   "views": 775,
-   "likes": 50,
+   "views": 777,
+   "likes": 51,
    "coment": 0,
-   "min_assistidos": 35,
-   "media_s": 13,
-   "retencao_pct": 77.8,
-   "inscritos": 6,
-   "shares": 0
+   "min_assistidos": 64,
+   "media_s": 14,
+   "retencao_pct": 79.0,
+   "inscritos": 8,
+   "shares": 2
   },
   {
    "id": "atIqpMMIIzA",
@@ -310,9 +324,9 @@
    "views": 37,
    "likes": 1,
    "coment": 2,
-   "min_assistidos": 37,
-   "media_s": 266,
-   "retencao_pct": 36.7,
+   "min_assistidos": 68,
+   "media_s": 182,
+   "retencao_pct": 25.2,
    "inscritos": 0,
    "shares": 0
   },
@@ -321,12 +335,12 @@
    "titulo": "Jesus nasceu em 25 de dezembro? A Bíblia não diz",
    "publicado": "2026-12-25T14:33",
    "dur_s": 67,
-   "views": 1216,
+   "views": 1217,
    "likes": 90,
    "coment": 3,
-   "min_assistidos": 558,
-   "media_s": 59,
-   "retencao_pct": 88.2,
+   "min_assistidos": 568,
+   "media_s": 58,
+   "retencao_pct": 87.7,
    "inscritos": 8,
    "shares": 7
   },
@@ -335,14 +349,14 @@
    "titulo": "Jesus disse as últimas palavras na cruz citando este salmo (Salmo 31)",
    "publicado": "2026-12-25T12:24",
    "dur_s": 113,
-   "views": 279,
-   "likes": 23,
+   "views": 281,
+   "likes": 24,
    "coment": 2,
-   "min_assistidos": 163,
-   "media_s": 94,
-   "retencao_pct": 83.4,
-   "inscritos": 3,
-   "shares": 0
+   "min_assistidos": 216,
+   "media_s": 100,
+   "retencao_pct": 89.3,
+   "inscritos": 4,
+   "shares": 2
   },
   {
    "id": "_TRn7z_neSg",
@@ -354,7 +368,7 @@
    "coment": 0,
    "min_assistidos": 22,
    "media_s": 14,
-   "retencao_pct": 90,
+   "retencao_pct": 90.1,
    "inscritos": 3,
    "shares": 0
   },
@@ -367,8 +381,8 @@
    "likes": 2,
    "coment": 0,
    "min_assistidos": 218,
-   "media_s": 183,
-   "retencao_pct": 26.5,
+   "media_s": 178,
+   "retencao_pct": 25.8,
    "inscritos": 1,
    "shares": 1
   },
@@ -380,9 +394,9 @@
    "views": 155,
    "likes": 13,
    "coment": 0,
-   "min_assistidos": 70,
-   "media_s": 72,
-   "retencao_pct": 43.4,
+   "min_assistidos": 74,
+   "media_s": 73,
+   "retencao_pct": 44.1,
    "inscritos": 0,
    "shares": 1
   },
@@ -394,9 +408,9 @@
    "views": 767,
    "likes": 44,
    "coment": 0,
-   "min_assistidos": 343,
+   "min_assistidos": 349,
    "media_s": 59,
-   "retencao_pct": 82.9,
+   "retencao_pct": 82.4,
    "inscritos": 3,
    "shares": 2
   },
@@ -408,9 +422,9 @@
    "views": 430,
    "likes": 17,
    "coment": 0,
-   "min_assistidos": 33,
-   "media_s": 14,
-   "retencao_pct": 111.6,
+   "min_assistidos": 34,
+   "media_s": 15,
+   "retencao_pct": 115.5,
    "inscritos": 2,
    "shares": 0
   },
@@ -422,9 +436,9 @@
    "views": 95,
    "likes": 5,
    "coment": 0,
-   "min_assistidos": 152,
-   "media_s": 183,
-   "retencao_pct": 29.0,
+   "min_assistidos": 153,
+   "media_s": 179,
+   "retencao_pct": 28.4,
    "inscritos": 0,
    "shares": 0
   },
@@ -450,9 +464,9 @@
    "views": 278,
    "likes": 28,
    "coment": 4,
-   "min_assistidos": 179,
-   "media_s": 73,
-   "retencao_pct": 67.7,
+   "min_assistidos": 180,
+   "media_s": 72,
+   "retencao_pct": 67.3,
    "inscritos": 1,
    "shares": 2
   },
@@ -480,7 +494,7 @@
    "coment": 0,
    "min_assistidos": 279,
    "media_s": 49,
-   "retencao_pct": 81.2,
+   "retencao_pct": 80.9,
    "inscritos": 7,
    "shares": 4
   },
@@ -489,7 +503,7 @@
    "titulo": "Rute era de um povo proibido. Entrou na família de Jesus",
    "publicado": "2026-12-22T14:30",
    "dur_s": 80,
-   "views": 663,
+   "views": 664,
    "likes": 22,
    "coment": 0,
    "min_assistidos": 488,
@@ -503,7 +517,7 @@
    "titulo": "Se Você Se Preocupa Com Seu Filho, Ore Isto Antes de Dormir | Salmo 127",
    "publicado": "2026-12-21T23:35",
    "dur_s": 707,
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 29,
@@ -562,9 +576,9 @@
    "views": 19,
    "likes": 0,
    "coment": 2,
-   "min_assistidos": 47,
-   "media_s": 187,
-   "retencao_pct": 26.6,
+   "min_assistidos": 57,
+   "media_s": 215,
+   "retencao_pct": 30.5,
    "inscritos": 1,
    "shares": 0
   },
@@ -573,7 +587,7 @@
    "titulo": "Moisés perguntou o nome de Deus. Jesus usou esse nome",
    "publicado": "2026-12-20T14:22",
    "dur_s": 81,
-   "views": 40,
+   "views": 41,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 19,
@@ -661,8 +675,8 @@
    "likes": 4,
    "coment": 0,
    "min_assistidos": 27,
-   "media_s": 80,
-   "retencao_pct": 110.9,
+   "media_s": 77,
+   "retencao_pct": 105.9,
    "inscritos": 0,
    "shares": 1
   },
@@ -699,7 +713,7 @@
    "titulo": "Davi jogou fora a água que mais queria beber. Por quê?",
    "publicado": "2026-12-18T14:25",
    "dur_s": 74,
-   "views": 7,
+   "views": 10,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 2,
@@ -741,7 +755,7 @@
    "titulo": "O salmo que Pedro usou para provar que Jesus ressuscitou (Salmo 16)",
    "publicado": "2026-12-17T14:23",
    "dur_s": 87,
-   "views": 28,
+   "views": 29,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 6,
@@ -825,7 +839,7 @@
    "titulo": "O Texto Mais Lido em Casamentos Foi Escrito Para Uma Igreja em Guerra | As Cartas de Paulo, Ep. 7",
    "publicado": "2026-12-16T10:36",
    "dur_s": 647,
-   "views": 16,
+   "views": 17,
    "likes": 2,
    "coment": 0,
    "min_assistidos": 60,
@@ -857,9 +871,9 @@
    "likes": 8,
    "coment": 0,
    "min_assistidos": 72,
-   "media_s": 89,
-   "retencao_pct": 110.7,
-   "inscritos": 1,
+   "media_s": 87,
+   "retencao_pct": 108.4,
+   "inscritos": 2,
    "shares": 2
   },
   {
@@ -942,7 +956,7 @@
    "coment": 2,
    "min_assistidos": 71,
    "media_s": 29,
-   "retencao_pct": 230.1,
+   "retencao_pct": 229.1,
    "inscritos": 0,
    "shares": 2
   },
@@ -965,7 +979,7 @@
    "titulo": "O salmo que os judeus rezam três vezes por dia há séculos (Salmo 145)",
    "publicado": "2026-12-14T00:23",
    "dur_s": 114,
-   "views": 400,
+   "views": 401,
    "likes": 23,
    "coment": 6,
    "min_assistidos": 427,
@@ -1024,9 +1038,9 @@
    "views": 206,
    "likes": 14,
    "coment": 2,
-   "min_assistidos": 109,
-   "media_s": 72,
-   "retencao_pct": 87.1,
+   "min_assistidos": 110,
+   "media_s": 71,
+   "retencao_pct": 86.2,
    "inscritos": 0,
    "shares": 1
   },
@@ -1147,7 +1161,7 @@
    "titulo": "Se Você Vai Passar o Natal Sozinho, Ouça Isto | Salmo 68",
    "publicado": "2026-12-10T23:32",
    "dur_s": 651,
-   "views": 54,
+   "views": 55,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 82,
@@ -1245,7 +1259,7 @@
    "titulo": "Paulo Disse “Põe na Minha Conta” Por Um Escravo Fugitivo | As Cartas de Paulo, Ep. 6",
    "publicado": "2026-12-10T10:37",
    "dur_s": 635,
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 29,
@@ -1474,7 +1488,7 @@
    "coment": 0,
    "min_assistidos": 76,
    "media_s": 18,
-   "retencao_pct": 131.2,
+   "retencao_pct": 130.5,
    "inscritos": 16,
    "shares": 0
   },
@@ -2967,7 +2981,7 @@
    "titulo": "Oração para quem está doente",
    "publicado": "2026-11-10T09:21",
    "dur_s": 83,
-   "views": 367,
+   "views": 368,
    "likes": 33,
    "coment": 2,
    "min_assistidos": 256,
@@ -3052,7 +3066,7 @@
    "publicado": "2026-11-09T03:27",
    "dur_s": 10,
    "views": 1159,
-   "likes": 95,
+   "likes": 94,
    "coment": 4,
    "min_assistidos": 132,
    "media_s": 15,
