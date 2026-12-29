@@ -1,0 +1,69 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro foi achado com o braço de um crocodilo na boca",
+  "gancho_tela": "UM CROCODILO NA BOCA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 68 million years ago, central Patagonia: wide flat plains of low ferns and scattered dark conifers under a stormy amber sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro foi achado com o braço de um crocodilo na boca.",
+      "prompt_imagem": "one single huge two-legged predatory dinosaur with ONE head, filling the frame, side view, body leaning far forward, head low, long stiff tail held straight back, long low narrow skull full of sharp curved teeth, its jaws clamped on the thick scaly front leg of a low wide armored reptile covered in rows of bony plates lying flat on the ground, strong arms with very long curved hooked claws, in an empty wild fern plain with only dark conifers behind it, flat empty horizon, stormy amber light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um caçador da Patagônia, de mais de sete metros, com garras enormes.",
+      "prompt_imagem": "seen from low at the side, one single huge two-legged predatory dinosaur with ONE head walking across an empty wild fern plain, body held horizontal like a seesaw, long stiff tail straight back, long low narrow head with sharp teeth, two strong arms held forward, each hand with two very long curved hooked claws like giant sickles of horn, pebbly grey-brown scales, only dark conifers behind it, flat empty horizon, no debris, no ruins, dramatic storm clouds",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Entre os dentes, o osso do braço de um parente dos crocodilos.",
+      "prompt_imagem": "extreme close-up of ONLY the head of one huge predatory dinosaur in side view, long low narrow snout, rows of long curved serrated pointed teeth, one short thick dark brown limb bone held crosswise between its teeth, pebbly grey-brown scales, one fierce amber eye, the body out of frame, dark stormy sky blurred behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Com possíveis marcas de mordida. Talvez a última refeição dele.",
+      "prompt_imagem": "one single low wide-bodied armored reptile with ONE head, its back completely covered in rows of bony armor plates like a crocodile's back, short sprawling legs, long low snout, crawling through tall wet ferns at dusk in an empty wild fern plain, only dark conifers behind it, flat empty horizon, a long dark shadow of a huge two-legged predator falling across the ferns beside it",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história, como este dinossauro.",
+      "prompt_imagem": "close-up of the head and chest of one huge predatory dinosaur in side view, long low narrow skull, mouth slightly open showing sharp curved teeth, one dark alert eye, one strong arm raised in the lower corner of the frame ending in a very long curved hooked claw, pebbly grey-brown scales, dark storm sky behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Joaquinraptor casali foi um megaraptorídeo, um terópode carnívoro de mais de 7 metros e cerca de uma tonelada, com garras enormes nas mãos, que viveu no fim do Cretáceo (cerca de 70 a 66 milhões de anos atrás) na Formação Lago Colhué Huapi, em Chubut, na Patagônia argentina. O esqueleto foi descrito por Lucio Ibiricu e colegas na Nature Communications (2025, doi 10.1038/s41467-025-63793-5). Junto da mandíbula estava o úmero (osso do braço) de um crocodiliforme, encostado nos dentes e com possíveis marcas de mordida. Para os autores, isso sugere — sem provar — que ele comia esse animal quando morreu; outras explicações (briga, ou ossos juntados pela água) também foram consideradas. Pelos anéis de crescimento, ele tinha pelo menos 19 anos. As imagens são reconstituições; a cor e o aspecto do corpo são desconhecidos.\n\nVocê acha que foi a última refeição dele ou uma coincidência? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#patagonia",
+    "#joaquinraptor",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Ibiricu, L. M. et al. (2025). Latest Cretaceous megaraptorid theropod dinosaur sheds light on megaraptoran evolution and palaeobiology. Nature Communications 16, 8298. doi 10.1038/s41467-025-63793-5",
+    "National Geographic (23/09/2025) — 'New megaraptor discovered—with its final meal still in its mouth'; osso do braço de um crocodilo entre as mandíbulas; mais de 7 m e mais de uma tonelada; 70–66 milhões de anos: https://www.nationalgeographic.com/science/article/dinosaur-megaraptor-new-fossil-argentina-final-meal",
+    "ScienceAlert (24/09/2025) — úmero de crocodiliforme com marcas de dentes; Ibiricu: 'suggesting – though not proving'; idade mínima de 19 anos: https://www.sciencealert.com/new-megaraptor-species-found-with-shocking-last-meal-still-in-its-mouth",
+    "Wikipedia — Joaquinraptor; úmero direito de crocodiliforme em contato com coroas dentárias da mandíbula; Formação Lago Colhué Huapi, Chubut; ~7 m, ~1.036 kg: https://en.wikipedia.org/wiki/Joaquinraptor",
+    "PBS NewsHour/AP (23/09/2025) — cerca de 7 m; 66–70 milhões de anos: https://www.pbs.org/newshour/science/scientists-uncover-fossil-of-dinosaur-feasting-on-ancient-crocodile"
+  ]
+}
