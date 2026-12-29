@@ -190,3 +190,9 @@ Auditoria desde 23/12 (24–25/12): 9 produções, nenhuma falha; todas revisada
 | Instagram 2207076 em todos os envios (#580, #585 e mais 13); só 1 passou na repetição (#523) | Mensageiro | lado da Meta (27º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
 | Shorts com poucas views (rAJSMOCt-jQ 3, om6tGd3WnaE 8, z9ON9jZZrM4 6) | os dois | conferido pela API (status-video): todos públicos, processados, sem restrição nem "para crianças" — não é erro, é o algoritmo | proposta de 23/12 encerrada | observação |
 | Conferidas sem defeito novo: capas Salmo 96 e 98; prévias Salmo 31, "Jesus nasceu em 25/12?", Titanossauro (ressalva da vértebra já anotada pelo Revisor), Willard e T. rex 36 graus | os dois | — | — | observação |
+
+## 2026-12-29 (diretor)
+| problema | canal | causa | correção | status |
+|---|---|---|---|---|
+| 3 dias sem nenhuma produção (26–29/12) | os 2 | as tarefas agendadas do Claude pararam de disparar sozinhas (nenhuma execução registrada); os crons do GitHub continuaram | disparo manual das rotinas; cada tarefa salva de novo com o mesmo horário, e o Revisor voltou a disparar sozinho às 14h43Z | corrigido |
+| ninguém percebeu a parada por 3 dias | os 2 | todo alarme dependia das próprias tarefas do Claude | .github/workflows/vigia-producao.yml: cron do GITHUB, todo dia às 14h07, avisa o Eric no Telegram se passar 20 h sem produção | corrigido |
