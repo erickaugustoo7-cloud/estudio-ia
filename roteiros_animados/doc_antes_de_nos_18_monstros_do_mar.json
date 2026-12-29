@@ -1,0 +1,702 @@
+{
+ "canal": "antes_de_nos",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "selo_capa": "Documentário",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "titulo": "Os Monstros do Mar",
+ "titulo_youtube": "Na Era dos Dinossauros, o Mosassauro de Verdade Não Era o do Filme | Documentário",
+ "texto_capa": [
+  "MOSASSAURO",
+  "*DE VERDADE"
+ ],
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single Mosasaurus, a huge marine lizard with ONE head, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, swimming in profile placed entirely at the far right side of the frame, head pointing to the right, jaws slightly open, the whole left half empty deep blue ocean water with sunlight rays from the surface, realistic, 16:9, no text",
+ "epoca_imagem": "prehistoric ocean in the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no boats, no power lines, no people, natural light, no text, no watermark",
+ "epoca_curta": "prehistoric ocean",
+ "legenda": "O mosassauro de verdade não era o monstro do cinema: era um lagarto marinho gigante, parente dos lagartos de hoje, com uma segunda fileira de dentes no céu da boca e, como mostrou um Prognathodon jovem da Jordânia (Lindgren et al., Nature Communications, 2013), uma barbatana em meia-lua na cauda. Neste documentário: o crânio de Maastricht levado para Paris (e as 600 garrafas de vinho prometidas a quem o achasse), Mary Anning e os primeiros ictiossauros e plesiossauros de Lyme Regis, o Elasmosaurus que Cope montou com a cabeça na cauda, o pescoço que não ficava em pé como o de um cisne, a mãe Polycotylus com um único filhote enorme (Science, 2011), o ictiossauro que nascia de cabeça (Chaohusaurus) e o Stenopterygius com gordura sob a pele (Nature, 2018). E, no fim, o Ichthyotitan severnensis: a mandíbula achada por Ruby Reynolds, de 11 anos, e pelo pai numa praia de Somerset, de um ictiossauro que pode ter passado de 25 metros (PLOS ONE, 2024).\n\nTamanhos e idades são estimativas e mudam com novos fósseis. As cenas com animais extintos são reconstituições.\n\nQual desses monstros do mar você gostaria de ver de perto: o mosassauro, o plesiossauro ou o ictiossauro gigante? Escreva nos comentários.",
+ "hashtags": [
+  "#mosassauro",
+  "#dinossauros",
+  "#paleontologia",
+  "#préhistória",
+  "#documentário",
+  "#fósseis",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Lund University (10/09/2013) — Prognathodon jovem de ~1,5 m, Harrana (Jordânia), achado em 2008, tecidos moles da barbatana da cauda estudados por Johan Lindgren em 2011, Nature Communications: https://www.lunduniversity.lu.se/article/unique-fossil-marine-lizard-discovered ; VOA: https://www.voanews.com/a/ancient-lizard-had-a-shark-like-fin/1747859.html",
+  "DutchNews (07/12/2023) — crânio de Maastricht levado como espólio no cerco de 1794, no Muséum national d'Histoire naturelle; Maastricht pede de volta; Cuvier: https://www.dutchnews.nl/2023/12/give-us-back-our-dinosaur-skull-dutch-museum-tells-france",
+  "Oceans of Kansas (M. Everhart) — Hoffmann, cônego Godding, processo, 600 garrafas de vinho, Conybeare 1822 ('lagarto do Mosa'), achado entre 1770 e 1774 segundo Mulder (2003): https://oceansofkansas.com/mosahoff.html",
+  "Geological Society of London — Plesiosaurus de Mary Anning (10/12/1823), apresentado em 20/02/1824 no corredor, Cuvier achou que era fraude: https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/reconstruction-of-life/plesiosaurus-dolichodeirus/",
+  "Wikipedia — Temnodontosaurus: crânio achado por Joseph Anning ~1810 em Black Ven (Lyme Regis), resto por Mary Anning em 1812; órbitas >25 cm, possivelmente os maiores olhos do reino animal: https://en.wikipedia.org/wiki/Temnodontosaurus",
+  "Wikipedia — Elasmosaurus: Theophilus Turner, Fort Wallace (Kansas) 1867, Cope 1868, cabeça na cauda, Leidy em 1870, Marsh e a Guerra dos Ossos, 72 vértebras no pescoço (~7,1 m), pescoço pouco flexível que não ficava alto acima da água: https://en.wikipedia.org/wiki/Elasmosaurus",
+  "National Geographic (12/08/2011) — Polycotylus latippinus de 78 milhões de anos e 4,7 m com um único embrião de ~1,5 m, achado em 1987; O'Keefe & Chiappe, Science: https://www.nationalgeographic.com/science/article/110811-plesiosaurs-live-birth-fossils-young-science-chiappe-dinosaurs-fetus",
+  "National Geographic (12/02/2014) — Chaohusaurus de 248 milhões de anos, parto de cabeça, três embriões; Ryosuke Motani, PLOS ONE: https://www.nationalgeographic.com/animals/article/140212-sea-monster-ichthyosaur-reptiles-paleontology-science-animals",
+  "National Geographic (05/12/2018) — Stenopterygius de ~180 milhões de anos de Holzmaden com gordura sob a pele e dorso escuro; Lindgren et al., Nature: https://www.nationalgeographic.com/science/article/incredible-jurassic-ichthyosaur-fossil-preserves-skin-blubber",
+  "University of Bristol (18/04/2024) — Ichthyotitan severnensis: Justin e Ruby Reynolds (11 anos), Blue Anchor, maio de 2020 a outubro de 2022; Paul de la Salle, Lilstock, maio de 2016; mandíbula (surangular) >2 m; animal >25 m; ~202 milhões de anos; Dean Lomax, PLOS ONE: https://bristol.ac.uk/news/2024/april/giant-ichthyosaur-discovery.html ; ITV: https://www.itv.com/news/westcountry/2024-04-18/father-and-daughter-find-fossil-of-gigantic-sea-creature-on-beach"
+ ],
+ "short_isca": {
+  "texto_topo": "MOSASSAURO",
+  "titulo": "Na era dos dinossauros, o mosassauro de verdade não era o do filme",
+  "hashtags": [
+   "dinossauros",
+   "mosassauro",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ],
+  "prompts": {
+   "0": "side view, whole body inside the frame, one single Mosasaurus, a huge marine lizard with ONE head, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, leaping out of the sea surface with jaws open, spray around it, only waves and sky"
+  }
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 67,
+  "o_que": "O maior réptil marinho não foi o mosassauro: foi o Ichthyotitan severnensis, ictiossauro de talvez >25 m e ~202 milhões de anos, cuja mandíbula foi achada por Ruby Reynolds, de 11 anos, e pelo pai em Blue Anchor (PLOS ONE, 2024)"
+ },
+ "cenas": [
+  {
+   "trecho": "O mosassauro de verdade não era o monstro do filme. No cinema, ele salta da água e engole um tubarão inteiro de uma vez. A cena é ótima.",
+   "prompt_imagem": "one single Mosasaurus, a huge marine lizard with ONE head, bursting up through the sea surface with its jaws wide open, spray and waves around it, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, open ocean far from any land, only waves and sky",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas o animal de verdade era outro. Ele era um lagarto. Um lagarto gigante que voltou para o mar. E, segundo os fósseis, a cauda dele terminava numa barbatana que quase ninguém imagina.",
+   "prompt_imagem": "close-up of the rear half of one huge marine lizard swimming underwater, long tail ending in a large crescent-shaped two-lobed tail fin, the lower lobe much bigger and pointing down, grey skin with tiny scales, head out of frame, open blue water",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E ele nem foi o maior monstro daqueles mares. A pista do maior de todos foi encontrada por uma menina de onze anos, andando numa praia da Inglaterra com o pai.",
+   "prompt_imagem": "one large dark brown fossil jawbone fragment, long flat and heavy, lying alone on wet grey pebbles at low tide, layered cliffs behind, no people, no hands",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, an empty grey pebble beach below dark layered mudstone cliffs in Somerset, England, overcast light, realistic, no people",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Imagine mergulhar num oceano quente, muito antes de existir qualquer baleia. A água é clara. Lá embaixo passa uma sombra comprida, com quatro nadadeiras e um pescoço que não acaba mais.",
+   "prompt_imagem": "seen from above through clear blue water, one single long-necked plesiosaur with ONE head gliding over a pale sandy sea floor, small head at the end of a very long straight stiff neck held forward horizontally, broad flat oval body, four long wing-shaped flippers, short tail, dark grey skin",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mais perto da superfície, um vulto escuro e rápido, com olhos do tamanho de um prato, corta a água atrás de lulas. E, no fundo azul, uma cabeça longa cheia de dentes vira devagar na sua direção.",
+   "prompt_imagem": "one single ichthyosaur, a marine reptile with ONE head, speeding just below the sea surface toward a few small squid, very long narrow toothed snout, one huge round eye, smooth streamlined spindle-shaped body, triangular dorsal fin on the back, vertical crescent-shaped tail fin, four small flippers, dark grey back and pale belly, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nenhum desses animais era dinossauro. Os dinossauros viviam em terra. Esses eram répteis que voltaram para o mar, cada grupo por um caminho diferente. Os ictiossauros pareciam peixes enormes, com focinho fino.",
+   "prompt_imagem": "documentary reconstruction, deep blue ocean underwater, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deep blue ocean underwater"
+  },
+  {
+   "trecho": "Os plesiossauros tinham quatro nadadeiras como asas e, muitos deles, um pescoço comprido. E os mosassauros eram lagartos marinhos, primos distantes dos lagartos e das serpentes de hoje.",
+   "prompt_imagem": "documentary reconstruction, underwater sunlight rays ocean, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater sunlight rays ocean"
+  },
+  {
+   "trecho": "Durante a era dos dinossauros, eles se revezaram no topo da cadeia alimentar dos oceanos. Uns sumiram antes, outros chegaram depois. Mas todos respiravam ar, como você.",
+   "prompt_imagem": "documentary reconstruction, ocean waves aerial, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean waves aerial"
+  },
+  {
+   "trecho": "Se você gosta de conhecer os animais que vieram antes de nós como eles eram de verdade, inscreva-se no Antes de Nós. Agora, vamos começar pelo monstro mais famoso de todos, e por um crânio que causou uma guerra.",
+   "prompt_imagem": "front view in deep blue water, one huge marine lizard with ONE head slowly turning its long toothy head toward the viewer, rows of conical teeth, small dark eyes, grey-brown scaly skin, body fading into the blue behind it, only water around it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A história começa debaixo da terra, nas galerias de uma pedreira de calcário perto de Maastricht, na Holanda. Os trabalhadores cortavam blocos de pedra quando apareceu uma mandíbula enorme, cheia de dentes.",
+   "prompt_imagem": "documentary reconstruction, limestone cave tunnel, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "limestone cave tunnel"
+  },
+  {
+   "trecho": "Isso aconteceu por volta de mil setecentos e setenta, segundo os registros mais aceitos. O crânio passou pelas mãos de um cirurgião chamado Hoffmann, que colecionava fósseis, e acabou numa briga na justiça com o cônego Godding, dono das terras.",
+   "prompt_imagem": "documentary reconstruction, Mosasaurus hoffmannii skull Maastricht, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Mosasaurus hoffmannii skull Maastricht",
+   "prompt_reserva": "one huge fossil jaw of a marine lizard with big conical teeth embedded in a slab of pale yellow limestone, lying alone on dark stone, NOT a mammal skull, NOT a dinosaur",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Godding ganhou. Mas a história não parou aí. Durante o cerco a Maastricht pelas tropas francesas, no fim do século dezoito, o crânio foi escondido. Segundo os relatos da época, um representante francês prometeu seiscentas garrafas de vinho a quem encontrasse o fóssil.",
+   "prompt_imagem": "documentary reconstruction, Siege of Maastricht 1794, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Siege of Maastricht 1794",
+   "prompt_reserva": "an old star-shaped stone fortress with brick walls beside a wide river, grey smoke in the sky, seen from far away, no people",
+   "epoca_reserva": "Netherlands, late 18th century, realistic oil painting style"
+  },
+  {
+   "trecho": "Pouco depois, um grupo de soldados apareceu com ele. O crânio foi levado para Paris. E está lá até hoje, no Museu Nacional de História Natural.",
+   "prompt_imagem": "documentary reconstruction, Muséum national d'histoire naturelle Paris, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Muséum national d'histoire naturelle Paris",
+   "prompt_reserva": "the grand old stone facade of a natural history museum building in Paris with tall windows, trees in front, no people",
+   "epoca_reserva": "today, Paris, daylight, realistic"
+  },
+  {
+   "trecho": "Em dois mil e vinte e três, o museu de Maastricht pediu publicamente para a França devolver a peça. Em Paris, o naturalista Georges Cuvier estudou o crânio e mostrou que não era de crocodilo nem de baleia.",
+   "prompt_imagem": "documentary reconstruction, Paris old buildings, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Paris old buildings"
+  },
+  {
+   "trecho": "Era de um lagarto gigante, de um tipo que não existia mais. Parece pouco hoje. Mas, naquela época, muita gente achava que nenhuma espécie podia desaparecer da Terra.",
+   "prompt_imagem": "one single Mosasaurus with ONE head swimming alone through dim greenish deep water, side view, whole body inside the frame, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, only water around it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O crânio de Maastricht foi uma das provas de que espécies inteiras podiam sumir para sempre. Em mil oitocentos e vinte e dois, o geólogo inglês William Conybeare deu o nome ao animal: Mosasaurus, o lagarto do rio Mosa, o rio que passa por Maastricht.",
+   "prompt_imagem": "documentary reconstruction, Maastricht river, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Maastricht river"
+  },
+  {
+   "trecho": "Então, como era um mosassauro de verdade? Para começar, ele não tinha nada de dinossauro. Era um parente dos lagartos de hoje, um réptil escamoso. A maior espécie, o Mosasaurus hoffmannii, viveu no fim da era dos dinossauros, entre oitenta e dois e sessenta e seis milhões de anos atrás.",
+   "prompt_imagem": "side view, whole body inside the frame, one single giant Mosasaurus with ONE head cruising through open blue ocean, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pelas estimativas, passava de dez metros de comprimento. A cabeça era longa e baixa. As mandíbulas tinham dentes cônicos e fortes. E ele tinha uma arma escondida: uma segunda fileira de dentes no céu da boca, que ajudava a puxar a presa para dentro.",
+   "prompt_imagem": "extreme close-up of ONLY the open mouth of a huge marine lizard seen from the front, big conical teeth on the jaws and a second row of smaller teeth on the roof of the mouth, underwater, the rest of the body out of frame",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As patas viraram nadadeiras. O corpo ficou comprido e roliço. A pele era coberta de escamas pequenas, que ajudavam a deslizar na água. Ele comia de tudo o que conseguia pegar.",
+   "prompt_imagem": "one huge marine lizard with a long toothy head biting one large coiled ammonite shell underwater, side view, grey-brown scaly skin, four paddle flippers, open blue water",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Peixes, tartarugas, aves marinhas, outros répteis do mar, até outros mosassauros. Há conchas de amonites com marcas de dentes que muitos pesquisadores atribuem a eles. Por muito tempo, os desenhos mostravam o mosassauro como uma enguia gigante com patas, ondulando o corpo inteiro e com uma cauda reta, sem barbatana.",
+   "prompt_imagem": "documentary reconstruction, ammonite mosasaur bite marks, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "ammonite mosasaur bite marks",
+   "prompt_reserva": "one large coiled fossil ammonite shell with a row of small round holes punched in it, lying alone on dark stone, close-up",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Era assim que quase todo mundo o imaginava. E muitas reconstituições, em livros e no cinema, seguiram essa ideia por muito tempo. Até que um fóssil pequeno, achado no deserto, mudou essa imagem.",
+   "prompt_imagem": "documentary reconstruction, Tylosaurus Charles R. Knight, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Tylosaurus Charles R. Knight",
+   "prompt_reserva": "old-fashioned illustration of a long snake-like marine lizard swimming at the sea surface, straight thin tail with no fin, yellowed paper, no text",
+   "epoca_reserva": "an old 19th-century natural history book illustration"
+  },
+  {
+   "trecho": "Em dois mil e oito, numa região chamada Harrana, no centro da Jordânia, apareceu o esqueleto de um mosassauro jovem, com cerca de um metro e meio de comprimento.",
+   "prompt_imagem": "documentary reconstruction, desert Jordan landscape, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "desert Jordan landscape"
+  },
+  {
+   "trecho": "Era de um gênero chamado Prognathodon. Em dois mil e onze, o paleontólogo sueco Johan Lindgren, da Universidade de Lund, foi até a Jordânia para estudar a peça.",
+   "prompt_imagem": "documentary reconstruction, Prognathodon, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Prognathodon",
+   "prompt_reserva": "one young small mosasaur with ONE head, short deep head with thick conical teeth, streamlined body, four paddle flippers, crescent-shaped two-lobed tail fin with the bigger lobe pointing down, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef"
+  },
+  {
+   "trecho": "E percebeu uma coisa que ninguém tinha visto. Em volta da cauda, a rocha guardava a marca dos tecidos moles. Dava para ver o contorno inteiro da barbatana.",
+   "prompt_imagem": "seen from directly above, a dark flat slab of rock with the flattened fossil tail bones of a marine lizard, and around the tail end the dark imprint of a two-lobed crescent-shaped tail fin, lying alone on dark stone",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside a natural history museum, plain dark background, soft light, realistic",
+   "sem_banco": true
+  },
+  {
+   "trecho": "A ponta da cauda não era reta. Ela tinha uma barbatana com dois lobos, em forma de meia-lua. Lembrava a cauda de um tubarão, só que virada de cabeça para baixo, com o lobo maior apontando para o fundo.",
+   "prompt_imagem": "seen from below, one huge marine lizard swimming overhead against the bright sea surface, long body, four paddle flippers, crescent-shaped two-lobed tail fin with the lower lobe bigger, dark silhouette, sunlight rays",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O estudo saiu em dois mil e treze, na revista Nature Communications. Os autores concluíram que os mosassauros mais avançados tinham um corpo hidrodinâmico, com uma barbatana na cauda, feito para nadar rápido em mar aberto.",
+   "prompt_imagem": "documentary reconstruction, underwater ocean blue light, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater ocean blue light"
+  },
+  {
+   "trecho": "Os mosassauros chegaram nesse desenho por conta própria. Ictiossauros, tubarões e golfinhos fizeram o mesmo, cada um no seu tempo. Na ciência, isso se chama evolução convergente: o mar empurra animais diferentes para a mesma forma.",
+   "prompt_imagem": "documentary photo, dolphins swimming underwater, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dolphins swimming underwater"
+  },
+  {
+   "trecho": "Então a imagem antiga, do lagarto ondulando como uma cobra, está desatualizada. O de verdade era mais parecido com um nadador de mar aberto, de cauda forte, que caçava em velocidade.",
+   "prompt_imagem": "head-on view, one single Mosasaurus with ONE head charging fast through open water after a school of silver fish, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, only water around it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas os mosassauros chegaram tarde. Muito antes deles, outros répteis já dominavam os mares. E quem os revelou ao mundo foi uma família pobre de uma cidadezinha do litoral inglês.",
+   "prompt_imagem": "documentary reconstruction, Jurassic coast cliffs, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Jurassic coast cliffs"
+  },
+  {
+   "trecho": "Lyme Regis fica no sul da Inglaterra, ao pé de falésias que desmoronam com as tempestades. A cada queda de barreira, aparecem conchas e ossos de pedra.",
+   "prompt_imagem": "documentary reconstruction, cliff coast england waves, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "cliff coast england waves"
+  },
+  {
+   "trecho": "A família Anning vivia de vender esses fósseis aos turistas. Por volta de mil oitocentos e dez, o jovem Joseph Anning achou nas falésias um crânio estranho, com um focinho longo e um olho enorme.",
+   "prompt_imagem": "documentary reconstruction, Mary Anning, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Mary Anning",
+   "prompt_reserva": "dark grey crumbling shale cliffs above an empty pebble beach on a stormy day, no people",
+   "epoca_reserva": "England, early 19th century, realistic"
+  },
+  {
+   "trecho": "Pouco depois, a irmã dele, Mary Anning, ainda adolescente, encontrou o resto do esqueleto. Era um ictiossauro, um dos primeiros conhecidos pela ciência. Hoje se sabe que pertencia ao gênero Temnodontosaurus.",
+   "prompt_imagem": "documentary reconstruction, Temnodontosaurus skull, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Temnodontosaurus skull",
+   "prompt_reserva": "one long narrow fossil skull with a very long toothed snout and one huge round eye socket with a ring of bony plates, embedded flat in a grey slab of rock, lying alone, NOT a mammal skull, NOT a bird skull",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Mary Anning nunca parou. Em dezembro de mil oitocentos e vinte e três, ela encontrou um esqueleto quase completo de um animal ainda mais estranho: corpo largo, quatro nadadeiras e um pescoço comprido demais.",
+   "prompt_imagem": "documentary reconstruction, Plesiosaurus dolichodeirus, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Plesiosaurus dolichodeirus",
+   "prompt_reserva": "seen from above, one complete fossil skeleton of a long-necked marine reptile lying flat in a grey slab of rock, small skull, very long neck, wide ribcage, four flippers made of many small bones",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Era um plesiossauro. O esqueleto foi apresentado na Sociedade Geológica de Londres, em fevereiro do ano seguinte. Era tão grande que não subiu a escada e ficou exposto no corredor.",
+   "prompt_imagem": "documentary reconstruction, old stone staircase, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "old stone staircase"
+  },
+  {
+   "trecho": "E Cuvier, o maior especialista da época, desconfiou. Achou que podia ser uma fraude, ossos de bichos diferentes montados juntos. Só depois ele se convenceu de que o animal era real.",
+   "prompt_imagem": "one single long-necked plesiosaur with ONE head swimming calmly in clear blue water, side view, whole body inside the frame, small head at the end of a very long straight stiff neck held forward horizontally, broad flat oval body, four long wing-shaped flippers, short tail, dark grey skin, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mary Anning não podia entrar na Sociedade Geológica, que naquela época não aceitava mulheres. Mesmo assim, ela é lembrada hoje como uma das pioneiras da paleontologia.",
+   "prompt_imagem": "documentary reconstruction, Mary Anning plesiosaur drawing, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Mary Anning plesiosaur drawing",
+   "prompt_reserva": "an old hand-drawn ink sketch of a long-necked marine reptile skeleton on yellowed paper, no text",
+   "epoca_reserva": "an old 19th-century letter on a plain dark background"
+  },
+  {
+   "trecho": "Os plesiossauros ainda iam causar uma das maiores confusões da ciência. Em mil oitocentos e sessenta e sete, um médico do exército americano, Theophilus Turner, achou ossos enormes perto do Forte Wallace, no Kansas.",
+   "prompt_imagem": "documentary reconstruction, Kansas prairie, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Kansas prairie"
+  },
+  {
+   "trecho": "Ele não era paleontólogo, mas avisou quem entendia do assunto. Os ossos chegaram ao paleontólogo Edward Drinker Cope, na Filadélfia. Ele deu nome ao bicho em mil oitocentos e sessenta e oito: Elasmosaurus platyurus.",
+   "prompt_imagem": "documentary reconstruction, Edward Drinker Cope, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Edward Drinker Cope",
+   "prompt_reserva": "a long row of large dark brown fossil vertebrae laid out on an old wooden workbench, daylight from a window",
+   "epoca_reserva": "United States, 1860s, a naturalist's workroom, realistic, no people"
+  },
+  {
+   "trecho": "Cope montou a reconstrução e mandou imprimir. Só que, no desenho dele, a cabeça estava na ponta errada. Ele colocou o crânio na ponta da cauda.",
+   "prompt_imagem": "documentary reconstruction, Elasmosaurus Cope 1869 reconstruction, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Elasmosaurus Cope 1869 reconstruction",
+   "prompt_reserva": "old 19th-century ink engraving of a long marine reptile skeleton on yellowed paper",
+   "epoca_reserva": "an old 19th-century science book page, no text"
+  },
+  {
+   "trecho": "Quem percebeu foi outro paleontólogo, Joseph Leidy, numa reunião em mil oitocentos e setenta. Cope tentou recolher as cópias e imprimiu uma versão corrigida. Mas o rival dele, Othniel Marsh, nunca deixou ninguém esquecer o erro.",
+   "prompt_imagem": "documentary reconstruction, old library books, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "old library books"
+  },
+  {
+   "trecho": "Esse foi um dos episódios da chamada Guerra dos Ossos, a disputa entre Cope e Marsh para ver quem descobria mais fósseis. E por que o erro?",
+   "prompt_imagem": "documentary reconstruction, badlands Kansas, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "badlands Kansas"
+  },
+  {
+   "trecho": "Porque o pescoço do Elasmosaurus era tão longo que parecia uma cauda. Ele tinha setenta e duas vértebras no pescoço, que mediam juntas cerca de sete metros.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Elasmosaurus with ONE head, neck clearly longer than its body, small head at the end of a very long straight stiff neck held forward horizontally, broad flat oval body, four long wing-shaped flippers, short tail, dark grey skin, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O animal inteiro passava de dez metros, e mais da metade disso era pescoço. A cabeça, pequena, ficava lá na ponta, com dentes finos e compridos para prender peixes e lulas.",
+   "prompt_imagem": "close-up of ONLY the small head of a long-necked marine reptile catching one small silver fish, long thin needle-like interlocking teeth, the long neck extending out of the frame, underwater, blue water",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora, um detalhe importante. Os desenhos antigos mostravam esse pescoço erguido para fora da água, curvo como o de um cisne. A ciência de hoje diz que não dava.",
+   "prompt_imagem": "documentary reconstruction, Elasmosaurus Charles R. Knight, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Elasmosaurus Charles R. Knight",
+   "prompt_reserva": "old-fashioned painting of a long-necked marine reptile holding its head high above a calm sea, yellowed canvas",
+   "epoca_reserva": "an old 19th-century painting"
+  },
+  {
+   "trecho": "Os estudos das vértebras mostram que o pescoço era pouco flexível e não podia ser mantido alto acima da água. Ele ficava mais esticado para a frente, dentro do mar.",
+   "prompt_imagem": "low near the sea floor, one long-necked plesiosaur with ONE head, neck stretched straight forward and level with its body, hunting fish among rocks, small head at the end of a very long straight stiff neck held forward horizontally, broad flat oval body, four long wing-shaped flippers, short tail, dark grey skin, blue water, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A imagem do monstro do lago com o pescoço em pé não combina com os fósseis.",
+   "prompt_imagem": "documentary reconstruction, loch lake mist Scotland, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "loch lake mist Scotland"
+  },
+  {
+   "trecho": "Por quase dois séculos, ninguém sabia como os plesiossauros nasciam. Eles botavam ovos na praia, como as tartarugas? Ou davam à luz no mar? A resposta estava num fóssil escavado no Kansas em mil novecentos e oitenta e sete.",
+   "prompt_imagem": "documentary reconstruction, ocean waves beach, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean waves beach"
+  },
+  {
+   "trecho": "Ele passou décadas guardado no Museu de História Natural do Condado de Los Angeles. Era uma fêmea de Polycotylus latippinus, um plesiossauro de pescoço curto, com setenta e oito milhões de anos e cerca de quatro metros e setenta de comprimento.",
+   "prompt_imagem": "documentary reconstruction, Polycotylus latippinus, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Polycotylus latippinus",
+   "prompt_reserva": "one short-necked plesiosaur with ONE head, large long head with toothy jaws, short thick neck, broad body, four long wing-shaped flippers, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef"
+  },
+  {
+   "trecho": "Dentro dela havia um filhote. Um só, enorme, com cerca de um metro e meio. Quase um terço do tamanho da mãe. O estudo saiu em dois mil e onze, na revista Science, assinado por Robin O'Keefe e Luis Chiappe.",
+   "prompt_imagem": "one short-necked plesiosaur mother with ONE head, long toothy head, broad body and four long flippers, with one single large baby of the same shape swimming close beside her, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi a prova de que os plesiossauros davam à luz filhotes vivos, no mar. E um filhote grande, sozinho, sugere outra coisa. Entre os animais de hoje, quem tem um filho grande de cada vez costuma cuidar dele depois do nascimento, como as baleias.",
+   "prompt_imagem": "documentary photo, whale mother calf underwater, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "whale mother calf underwater"
+  },
+  {
+   "trecho": "Os autores levantaram a hipótese de que as mães plesiossauro também cuidavam dos filhotes, talvez em pequenos grupos. Não dá para provar com ossos. Mas é uma imagem muito diferente da de um monstro solitário.",
+   "prompt_imagem": "three short-necked plesiosaurs swimming in single file, seen from the side, long toothy heads, broad bodies, four long flippers each, open blue ocean, only water around them",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora, os mais antigos dos três. Ictiossauro quer dizer lagarto-peixe. E o nome faz sentido: eles tinham um focinho longo, um corpo em forma de fuso, uma nadadeira nas costas e uma cauda em meia-lua.",
+   "prompt_imagem": "side view, whole body inside the frame, one single ichthyosaur with ONE head gliding through clear blue water, very long narrow toothed snout, one huge round eye, smooth streamlined spindle-shaped body, triangular dorsal fin on the back, vertical crescent-shaped tail fin, four small flippers, dark grey back and pale belly, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Mas os primeiros ictiossauros não eram assim. Num fóssil da China, com duzentos e quarenta e oito milhões de anos, uma fêmea de Chaohusaurus morreu no meio de um parto.",
+   "prompt_imagem": "documentary reconstruction, Chaohusaurus, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Chaohusaurus",
+   "prompt_reserva": "seen from above, a slab of grey rock with the flattened fossil of a small slender marine reptile and one tiny baby skeleton near its hips, lying alone, NOT a mammal",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Um filhote ainda estava dentro dela. Outro estava preso na bacia, saindo de cabeça. E um terceiro estava ao lado. Animais que nascem no mar costumam sair de cauda, para não se afogarem antes do fim do parto.",
+   "prompt_imagem": "one small slender early ichthyosaur with ONE head, long lizard-like body, small flippers, long thin tail without a big tail fin, with one tiny baby of the same shape swimming just behind her, shallow warm sea over sand, only water around them",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Nascer de cabeça é coisa de bicho de terra. Para o pesquisador Ryosuke Motani e a equipe dele, é uma pista de que os ancestrais dos ictiossauros viviam em terra firme.",
+   "prompt_imagem": "documentary photo, lizard walking sand, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "lizard walking sand"
+  },
+  {
+   "trecho": "Com o tempo, eles mudaram muito. Na Alemanha, em Holzmaden, há pedreiras de xisto onde os ictiossauros aparecem com o contorno do corpo inteiro marcado na pedra.",
+   "prompt_imagem": "documentary reconstruction, Holzmaden ichthyosaur, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Holzmaden ichthyosaur",
+   "prompt_reserva": "a black shale slab with the fossil of a marine reptile, the dark outline of the whole body with a dorsal fin and a crescent tail fin around the skeleton, lying alone",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Foi ali que os cientistas viram, pela primeira vez, a nadadeira das costas e a cauda em meia-lua, que não têm osso nenhum. E algumas fêmeas aparecem com vários filhotes pequenos ainda dentro do corpo.",
+   "prompt_imagem": "documentary reconstruction, Stenopterygius, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stenopterygius",
+   "prompt_reserva": "a black shale slab with the fossil skeleton of a slender marine reptile with a long snout, a few tiny skeletons inside its ribcage, lying alone",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Os ictiossauros também davam à luz no mar. Num desses fósseis, um Stenopterygius de cerca de cento e oitenta milhões de anos, a equipe de Johan Lindgren encontrou restos químicos de uma camada de gordura sob a pele, como a das baleias.",
+   "prompt_imagem": "documentary reconstruction, underwater ocean surface light, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater ocean surface light"
+  },
+  {
+   "trecho": "O estudo saiu na revista Nature, em dois mil e dezoito. A mesma pele mostrou que o dorso era mais escuro que a barriga. Visto de cima, o dorso escuro se confundia com o fundo do mar.",
+   "prompt_imagem": "seen from directly above, one single ichthyosaur with ONE head swimming over very deep dark water, its dark back almost blending into the darkness below, very long narrow toothed snout, one huge round eye, smooth streamlined spindle-shaped body, triangular dorsal fin on the back, vertical crescent-shaped tail fin, four small flippers, dark grey back and pale belly",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Visto de baixo, a barriga clara se perdia na luz da superfície. E o Temnodontosaurus, aquele da família Anning, tinha órbitas com mais de vinte e cinco centímetros de largura.",
+   "prompt_imagem": "extreme close-up of ONLY the head of a huge ichthyosaur, one gigantic round eye with a ring of bony plates around it, long toothed snout, dark deep water, body out of frame",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "É possível que tenha tido os maiores olhos de todo o reino animal. Olhos assim enxergam no escuro, lá no fundo.",
+   "prompt_imagem": "documentary reconstruction, deep sea dark underwater, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deep sea dark underwater"
+  },
+  {
+   "trecho": "Mas qual foi o maior réptil marinho de todos? A resposta começou a aparecer numa praia da Inglaterra, perto do canal de Bristol. Em maio de dois mil e dezesseis, um colecionador de fósseis chamado Paul de la Salle andava pela praia de Lilstock, em Somerset, quando viu um pedaço de osso grande demais para ser de qualquer réptil conhecido.",
+   "prompt_imagem": "documentary reconstruction, Somerset beach, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Somerset beach"
+  },
+  {
+   "trecho": "Era parte de uma mandíbula. Os paleontólogos estudaram a peça e publicaram em dois mil e dezoito. Parecia de um ictiossauro gigante. Mas um osso só não bastava para ter certeza.",
+   "prompt_imagem": "one long dark fossil jawbone fragment lying alone on wet grey pebbles at low tide, close-up, layered grey cliffs blurred behind, no people, no hands",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, an empty grey pebble beach below dark layered mudstone cliffs in Somerset, England, overcast light, realistic, no people",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Então, em maio de dois mil e vinte, um pai e uma filha procuravam fósseis numa praia ali perto, chamada Blue Anchor. Justin Reynolds e a filha dele, Ruby, de onze anos.",
+   "prompt_imagem": "documentary reconstruction, pebble beach low tide, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "pebble beach low tide"
+  },
+  {
+   "trecho": "Foi Ruby quem achou o primeiro pedaço de osso. Os dois continuaram voltando à praia e, até outubro de dois mil e vinte e dois, juntaram mais pedaços.",
+   "prompt_imagem": "several dark brown fossil bone pieces laid out in a row on wet grey beach pebbles, seen from above, no people, no hands",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, an empty grey pebble beach below dark layered mudstone cliffs in Somerset, England, overcast light, realistic, no people",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Montados, formavam outra mandíbula, com mais de dois metros de comprimento. Pai e filha levaram os pedaços ao paleontólogo Dean Lomax, que já estudava o primeiro osso.",
+   "prompt_imagem": "many dark brown fossil bone pieces fitted together into one very long gently curved jawbone lying on a plain white table, a yellow tape measure stretched beside it, no people, no hands",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside a plain modern paleontology laboratory, realistic, no people",
+   "sem_banco": true
+  },
+  {
+   "trecho": "E, dessa vez, dava para comparar os dois. Eram ossos da mesma parte da mandíbula, de animais da mesma espécie. E de um tamanho absurdo. Pelas contas da equipe, esse ictiossauro podia passar de vinte e cinco metros de comprimento.",
+   "prompt_imagem": "two very long gently curved dark fossil jawbones lying side by side on a plain grey table, seen from above, no people, no hands",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, inside a plain modern paleontology laboratory, realistic, no people",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mais ou menos o tamanho de uma baleia-azul. O estudo saiu em abril de dois mil e vinte e quatro, na revista PLOS ONE. A espécie ganhou o nome de Ichthyotitan severnensis, o lagarto-peixe gigante do Severn, o rio que deságua naquele canal.",
+   "prompt_imagem": "seen from below, one single gigantic ichthyosaur with ONE head swimming far above against the bright sea surface, enormous long body, very long narrow toothed snout, one huge round eye, smooth streamlined spindle-shaped body, triangular dorsal fin on the back, vertical crescent-shaped tail fin, four small flippers, dark grey back and pale belly, sunlight rays, only water around it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E ele viveu há cerca de duzentos e dois milhões de anos, no fim do Triássico. Ou seja, o maior monstro dos mares não foi o mosassauro do filme.",
+   "prompt_imagem": "side view, whole body inside the frame, one colossal Ichthyotitan, a giant ichthyosaur with ONE head, very long narrow toothed snout, one huge round eye, smooth streamlined spindle-shaped body, triangular dorsal fin on the back, vertical crescent-shaped tail fin, four small flippers, dark grey back and pale belly, swimming near the surface of an endless open ocean, only water and sky, no land",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Foi um ictiossauro que nadou muito antes, quando os dinossauros ainda estavam começando. Ainda é uma estimativa feita a partir de pedaços de mandíbula. Novos fósseis podem mudar o número.",
+   "prompt_imagem": "documentary reconstruction, underwater ocean light rays, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "underwater ocean light rays"
+  },
+  {
+   "trecho": "Mas, por enquanto, a pista do maior réptil que já nadou nos oceanos foi encontrada por uma menina de onze anos, andando na areia com o pai.",
+   "prompt_imagem": "documentary reconstruction, beach waves sand, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "beach waves sand"
+  },
+  {
+   "trecho": "Cada um desses grupos teve o seu fim. Os ictiossauros foram os primeiros a sumir. Eles desapareceram ainda no Cretáceo, dezenas de milhões de anos antes do asteroide.",
+   "prompt_imagem": "documentary reconstruction, ocean waves storm, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ocean waves storm"
+  },
+  {
+   "trecho": "A causa ainda é discutida. Uma das ideias é que eles não conseguiram acompanhar mudanças rápidas na temperatura dos oceanos, mas é só uma das hipóteses.",
+   "prompt_imagem": "documentary reconstruction, stormy sea, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "stormy sea"
+  },
+  {
+   "trecho": "Os mosassauros e os plesiossauros chegaram até o último dia da era dos dinossauros. Há sessenta e seis milhões de anos, um asteroide caiu onde hoje é o México.",
+   "prompt_imagem": "documentary reconstruction, meteor shower night, prehistoric ocean, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "meteor shower night"
+  },
+  {
+   "trecho": "Os oceanos ficaram escuros e frios por um tempo. O plâncton morreu, e com ele a base da cadeia alimentar. Os grandes répteis marinhos desapareceram junto com os grandes dinossauros.",
+   "prompt_imagem": "one single Mosasaurus with ONE head swimming alone in dark murky water under a dim reddish light from the surface, side view, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, only water around it",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Depois disso, o mar levou milhões de anos para ganhar novos gigantes. E eles não foram répteis. Foram mamíferos que voltaram da terra para a água: as baleias.",
+   "prompt_imagem": "documentary photo, humpback whale underwater, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "humpback whale underwater"
+  },
+  {
+   "trecho": "É curioso pensar que as baleias repetiram o caminho dos ictiossauros. Corpo em forma de fuso, gordura sob a pele, filhotes que nascem no mar. O oceano, mais uma vez, desenhou a mesma forma.",
+   "prompt_imagem": "documentary photo, whale tail ocean, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "whale tail ocean"
+  },
+  {
+   "trecho": "O mosassauro de verdade não era o monstro do filme. Era um lagarto gigante, com dentes no céu da boca e uma barbatana em meia-lua na cauda.",
+   "prompt_imagem": "three-quarter view from behind, one single Mosasaurus with ONE head swimming away into the blue, its crescent-shaped two-lobed tail fin with the bigger lobe pointing down clearly visible, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O plesiossauro não erguia o pescoço como um cisne. E a mãe dele carregava um único filhote enorme. Os ictiossauros tinham gordura como as baleias, olhos enormes e começaram a vida, há muito tempo, nascendo como bichos de terra.",
+   "prompt_imagem": "wide view, one Elasmosaurus with ONE head, neck stretched straight forward, gliding past the viewer, small head at the end of a very long straight stiff neck held forward horizontally, broad flat oval body, four long wing-shaped flippers, short tail, dark grey skin, swimming underwater in the open blue ocean far from any land, only water around it, sunlight rays from the surface, no boats, no divers, no coral reef",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E o maior de todos apareceu aos pedaços, numa praia, nas mãos de uma menina de onze anos. Talvez ainda existam ossos dele esperando na areia.",
+   "prompt_imagem": "one large dark fossil jawbone fragment half buried in wet sand and pebbles at low tide, small waves behind it, no people, no hands",
+   "vazia": false,
+   "animar": false,
+   "epoca_imagem": "today, an empty grey pebble beach below dark layered mudstone cliffs in Somerset, England, overcast light, realistic, no people",
+   "sem_banco": true
+  },
+  {
+   "trecho": "Agora me conte: qual desses monstros do mar você gostaria de ver de perto, o mosassauro, o plesiossauro ou o ictiossauro gigante? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
+   "prompt_imagem": "wide view, one gigantic ichthyosaur with ONE head swimming just below the sunlit sea surface, very long narrow toothed snout, one huge round eye, smooth streamlined spindle-shaped body, triangular dorsal fin on the back, vertical crescent-shaped tail fin, four small flippers, dark grey back and pale belly, endless open ocean, only water around it",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "O monstro do filme"
+  },
+  {
+   "cena": 3,
+   "titulo": "Um mar cheio de répteis"
+  },
+  {
+   "cena": 9,
+   "titulo": "O grande animal de Maastricht"
+  },
+  {
+   "cena": 16,
+   "titulo": "Um lagarto que voltou para o mar"
+  },
+  {
+   "cena": 21,
+   "titulo": "A cauda que mudou tudo"
+  },
+  {
+   "cena": 28,
+   "titulo": "A menina dos fósseis"
+  },
+  {
+   "cena": 36,
+   "titulo": "O pescoço que foi parar na cauda"
+  },
+  {
+   "cena": 46,
+   "titulo": "Uma mãe e o seu filhote"
+  },
+  {
+   "cena": 51,
+   "titulo": "Os lagartos-peixe"
+  },
+  {
+   "cena": 61,
+   "titulo": "A menina da praia"
+  },
+  {
+   "cena": 71,
+   "titulo": "O fim dos monstros"
+  },
+  {
+   "cena": 77,
+   "titulo": "O que os ossos contam"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "canal": "antes_de_nos",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "selo_capa": "Documentário",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "titulo": "Os Monstros do Mar",
+ "titulo_youtube": "Na Era dos Dinossauros, o Mosassauro de Verdade Não Era o do Filme | Documentário",
+ "texto_capa": [
+  "MOSASSAURO",
+  "*DE VERDADE"
+ ],
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single Mosasaurus, a huge marine lizard with ONE head, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, swimming in profile placed entirely at the far right side of the frame, head pointing to the right, jaws slightly open, the whole left half empty deep blue ocean water with sunlight rays from the surface, realistic, 16:9, no text",
+ "epoca_imagem": "prehistoric ocean in the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no boats, no power lines, no people, natural light, no text, no watermark",
+ "epoca_curta": "prehistoric ocean",
+ "legenda": "O mosassauro de verdade não era o monstro do cinema: era um lagarto marinho gigante, parente dos lagartos de hoje, com uma segunda fileira de dentes no céu da boca e, como mostrou um Prognathodon jovem da Jordânia (Lindgren et al., Nature Communications, 2013), uma barbatana em meia-lua na cauda. Neste documentário: o crânio de Maastricht levado para Paris (e as 600 garrafas de vinho prometidas a quem o achasse), Mary Anning e os primeiros ictiossauros e plesiossauros de Lyme Regis, o Elasmosaurus que Cope montou com a cabeça na cauda, o pescoço que não ficava em pé como o de um cisne, a mãe Polycotylus com um único filhote enorme (Science, 2011), o ictiossauro que nascia de cabeça (Chaohusaurus) e o Stenopterygius com gordura sob a pele (Nature, 2018). E, no fim, o Ichthyotitan severnensis: a mandíbula achada por Ruby Reynolds, de 11 anos, e pelo pai numa praia de Somerset, de um ictiossauro que pode ter passado de 25 metros (PLOS ONE, 2024).\n\nTamanhos e idades são estimativas e mudam com novos fósseis. As cenas com animais extintos são reconstituições.\n\nQual desses monstros do mar você gostaria de ver de perto: o mosassauro, o plesiossauro ou o ictiossauro gigante? Escreva nos comentários.",
+ "hashtags": [
+  "#mosassauro",
+  "#dinossauros",
+  "#paleontologia",
+  "#préhistória",
+  "#documentário",
+  "#fósseis",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "Lund University (10/09/2013) — Prognathodon jovem de ~1,5 m, Harrana (Jordânia), achado em 2008, tecidos moles da barbatana da cauda estudados por Johan Lindgren em 2011, Nature Communications: https://www.lunduniversity.lu.se/article/unique-fossil-marine-lizard-discovered ; VOA: https://www.voanews.com/a/ancient-lizard-had-a-shark-like-fin/1747859.html",
+  "DutchNews (07/12/2023) — crânio de Maastricht levado como espólio no cerco de 1794, no Muséum national d'Histoire naturelle; Maastricht pede de volta; Cuvier: https://www.dutchnews.nl/2023/12/give-us-back-our-dinosaur-skull-dutch-museum-tells-france",
+  "Oceans of Kansas (M. Everhart) — Hoffmann, cônego Godding, processo, 600 garrafas de vinho, Conybeare 1822 ('lagarto do Mosa'), achado entre 1770 e 1774 segundo Mulder (2003): https://oceansofkansas.com/mosahoff.html",
+  "Geological Society of London — Plesiosaurus de Mary Anning (10/12/1823), apresentado em 20/02/1824 no corredor, Cuvier achou que era fraude: https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/reconstruction-of-life/plesiosaurus-dolichodeirus/",
+  "Wikipedia — Temnodontosaurus: crânio achado por Joseph Anning ~1810 em Black Ven (Lyme Regis), resto por Mary Anning em 1812; órbitas >25 cm, possivelmente os maiores olhos do reino animal: https://en.wikipedia.org/wiki/Temnodontosaurus",
+  "Wikipedia — Elasmosaurus: Theophilus Turner, Fort Wallace (Kansas) 1867, Cope 1868, cabeça na cauda, Leidy em 1870, Marsh e a Guerra dos Ossos, 72 vértebras no pescoço (~7,1 m), pescoço pouco flexível que não ficava alto acima da água: https://en.wikipedia.org/wiki/Elasmosaurus",
+  "National Geographic (12/08/2011) — Polycotylus latippinus de 78 milhões de anos e 4,7 m com um único embrião de ~1,5 m, achado em 1987; O'Keefe & Chiappe, Science: https://www.nationalgeographic.com/science/article/110811-plesiosaurs-live-birth-fossils-young-science-chiappe-dinosaurs-fetus",
+  "National Geographic (12/02/2014) — Chaohusaurus de 248 milhões de anos, parto de cabeça, três embriões; Ryosuke Motani, PLOS ONE: https://www.nationalgeographic.com/animals/article/140212-sea-monster-ichthyosaur-reptiles-paleontology-science-animals",
+  "National Geographic (05/12/2018) — Stenopterygius de ~180 milhões de anos de Holzmaden com gordura sob a pele e dorso escuro; Lindgren et al., Nature: https://www.nationalgeographic.com/science/article/incredible-jurassic-ichthyosaur-fossil-preserves-skin-blubber",
+  "University of Bristol (18/04/2024) — Ichthyotitan severnensis: Justin e Ruby Reynolds (11 anos), Blue Anchor, maio de 2020 a outubro de 2022; Paul de la Salle, Lilstock, maio de 2016; mandíbula (surangular) >2 m; animal >25 m; ~202 milhões de anos; Dean Lomax, PLOS ONE: https://bristol.ac.uk/news/2024/april/giant-ichthyosaur-discovery.html ; ITV: https://www.itv.com/news/westcountry/2024-04-18/father-and-daughter-find-fossil-of-gigantic-sea-creature-on-beach"
+ ],
+ "short_isca": {
+  "texto_topo": "MOSASSAURO",
+  "titulo": "Na era dos dinossauros, o mosassauro de verdade não era o do filme",
+  "hashtags": [
+   "dinossauros",
+   "mosassauro",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ],
+  "prompts": {
+   "0": "side view, whole body inside the frame, one single Mosasaurus, a huge marine lizard with ONE head, long low narrow lizard head with rows of big conical teeth, long thick streamlined body, four paddle-shaped flippers, long tail ending in a crescent-shaped two-lobed tail fin with the bigger lobe pointing down, grey-brown skin with tiny scales, dark back and pale belly, leaping out of the sea surface with jaws open, spray around it, only waves and sky"
+  }
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 67,
+  "o_que": "O maior réptil marinho não foi o mosassauro: foi o Ichthyotitan severnensis, ictiossauro de talvez >25 m e ~202 milhões de anos, cuja mandíbula foi achada por Ruby Reynolds, de 11 anos, e pelo pai em Blue Anchor (PLOS ONE, 2024)"
+ }
+}
