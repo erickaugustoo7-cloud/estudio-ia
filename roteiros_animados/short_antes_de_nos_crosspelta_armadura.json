@@ -1,0 +1,67 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha uma armadura de placas com espinhos",
+  "gancho_tela": "UMA ARMADURA COM ESPINHOS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous period, about 142 million years ago, eastern Utah: dry open plain of low ferns and scattered tall dark conifers under a hazy golden sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro andava coberto por uma armadura de placas com espinhos.",
+      "prompt_imagem": "one single low wide four-legged armored dinosaur with ONE head, filling the frame, side view, small head with a short toothless beak held low, broad back completely covered in rows of flat rectangular bony plates, each plate with one upright pointed spine, long sharp spikes sticking out from the shoulders and sides, short thick pillar-like legs, tail lined with flat bony blades, no tail club, in an empty wild fern plain with only dark conifers behind it, flat empty horizon, no debris, no ruins, warm golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Cada placa era mais larga que comprida, com um espinho em pé.",
+      "prompt_imagem": "extreme close-up of ONLY the broad armored back of one dinosaur seen from above at an angle, neat rows of flat grey-brown bony plates wider than they are long, each plate with one short upright cone-shaped spine rising from its rear center, rough pebbly skin between the plates, the head and legs out of frame, low golden side light casting long shadows from each spine",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ele viveu em Utah, há cerca de 142 milhões de anos.",
+      "prompt_imagem": "wide high view of one single low wide four-legged armored dinosaur with ONE head walking slowly across an empty wild fern plain, seen from the side, back covered in rows of plates with upright spines, long spikes along its sides, small head with a short beak, red sandstone cliffs far on the horizon, only dark conifers and ferns around it, flat empty land, no river, no houses, no road, no poles, hazy golden morning sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "No mesmo lugar havia ossos de três deles: provavelmente um adulto e dois jovens.",
+      "prompt_imagem": "three low wide four-legged armored dinosaurs walking in single file, seen from the side, one big one in front and two much smaller ones behind it, each with ONE small beaked head, backs covered in rows of plates with upright spines and short side spikes, no tail clubs, in an empty wild fern plain with only dark conifers behind them, flat empty horizon, no river, no houses, soft evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história, como este dinossauro.",
+      "prompt_imagem": "close-up of the head and front of one low armored dinosaur in three-quarter view, small head with a short toothless beak and one dark calm eye, thick neck covered with bony plates and short upright spines, long sharp spikes sticking out from the shoulder, rough grey-brown pebbly skin, blurred dark conifers behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Crosspelta deblieuxi é um anquilossauro (dinossauro blindado) do grupo dos polacantídeos, descrito em 25/12/2026 por James Kirkland e Ethan Warner-Cowgill, do Serviço Geológico de Utah, na revista Geology of the Intermountain West (doi 10.31711/giw.v13.pp209-263). Os ossos vieram do sítio Doelling's Bowl, no Membro Yellow Cat Inferior da Formação Cedar Mountain, perto de Moab e do Parque Nacional Arches (EUA), e têm cerca de 142 milhões de anos (Berriasiano, começo do Cretáceo). É o anquilossauro identificável mais antigo do Cretáceo da América do Norte. No mesmo lugar havia restos de pelo menos três indivíduos — provavelmente um adulto e dois jovens. As placas das costas eram mais largas que compridas, cada uma com uma projeção em forma de espinho. O nome quer dizer 'escudo de Cross', em homenagem a Jim Cross e família; 'deblieuxi' homenageia o paleontólogo Don DeBlieux, que achou o local. As imagens são reconstituições; a cor e o aspecto exato do corpo são desconhecidos.\n\nSe você tivesse que enfrentar um predador, preferiria essa armadura ou ser rápido? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#anquilossauro",
+    "#crosspelta",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Kirkland, J. I. & Warner-Cowgill, E. (2026). Crosspelta deblieuxi gen. et sp. nov., a new polacanthid (Dinosauria: Ankylosauria) from the Lower Yellow Cat Member of the Cedar Mountain Formation (Lower Cretaceous; Berriasian) of eastern Utah. Geology of the Intermountain West 13, 209-263. doi 10.31711/giw.v13.pp209-263",
+    "Sci.News (28/12/2026) — cerca de 142 milhões de anos; pelo menos três indivíduos, provável adulto e dois jovens; placas largas com projeção em espinho; anquilossauro mais antigo do Cretáceo da América do Norte: https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html",
+    "KTVX/ABC4 via Yahoo (29/12/2026) — 'Cross's shield'; homenagem a Jim Cross e a Don DeBlieux; placas 'wider than they are long'; perto de Moab: https://www.yahoo.com/news/science/articles/newly-discovered-armored-dinosaur-named-200433581.html"
+  ]
+}
