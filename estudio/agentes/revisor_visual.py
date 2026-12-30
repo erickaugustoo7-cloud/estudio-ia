@@ -80,7 +80,8 @@ se houver pata ou braço sobrando (ex.: saurópode de quatro patas com mais dois
 PERGUNTA_STOCK = """Este é um quadro de um vídeo de banco de imagens (Pixabay) usado como fundo num vídeo do canal {canal}
 ({regras}). Trecho narrado: "{trecho}". Examine a imagem inteira, inclusive fundo e cantos.
 Reprove SÓ se houver algo destes: pessoa (mesmo pequena ao fundo) ou parte do corpo; prédio, casa, igreja, castelo ou
-qualquer construção; veículo ou máquina (carro, trator, barco a motor, avião); poste, fio elétrico, cerca, estrada
+qualquer construção; veículo ou máquina (carro, trator, barco a motor, avião), inclusive PARTE de barco ou navio
+visto de dentro (convés, grade, corrimão, cabo de amarração); poste, fio elétrico, cerca, estrada
 asfaltada; texto, letreiro, logotipo ou marca d'água. Paisagem natural, céu, mar, plantas e animais comuns estão OK.
 Responda só com JSON: {{"ok": true|false, "motivo": "curto"}}"""
 
