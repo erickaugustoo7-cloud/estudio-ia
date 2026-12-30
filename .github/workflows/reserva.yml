@@ -1,0 +1,61 @@
+name: Modo reserva (empresa sem o Claude)
+# Eric, 29/12: se a assinatura do Claude parar (ou as tarefas pararem de disparar), os canais seguem publicando.
+# Só age quando existe dados/modo_reserva.txt (o vigia cria; o Revisor do Claude apaga quando volta).
+on:
+  schedule:
+    - cron: "7 10 * * *"    # 07h07 SP: produz o próximo roteiro do banco do Mensageiro
+    - cron: "7 17 * * *"    # 14h07 SP: produz o próximo do Antes de Nós
+    - cron: "27 * * * *"    # de hora em hora: revisão de reserva (Gemini)
+    - cron: "31 23 * * *"   # 20h31 SP: publica a oração revisada da noite
+  workflow_dispatch:
+    inputs:
+      acao: {description: "produzir_mensageiro | produzir_antes_de_nos | revisar | oracao", required: true}
+permissions:
+  contents: write
+  issues: write
+  actions: write
+jobs:
+  reserva:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      IG_TOKEN_BIBLICO: ${{ secrets.IG_TOKEN_BIBLICO }}
+      IG_TOKEN_ESPACO: ${{ secrets.IG_TOKEN_ESPACO }}
+      META_TOKEN_BIBLICO: ${{ secrets.META_TOKEN_BIBLICO }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_REFRESH_TOKEN_CURIOSO: ${{ secrets.YT_REFRESH_TOKEN_CURIOSO }}
+      MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - id: acao
+        run: |
+          A="${{ inputs.acao }}"
+          case "${{ github.event.schedule }}" in
+            "7 10 * * *") A=produzir_mensageiro;; "7 17 * * *") A=produzir_antes_de_nos;;
+            "27 * * * *") A=revisar;; "31 23 * * *") A=oracao;;
+          esac
+          echo "acao=$A" >> "$GITHUB_OUTPUT"; echo "ação: $A"
+      - id: run
+        run: |
+          case "${{ steps.acao.outputs.acao }}" in
+            produzir_mensageiro) python ferramentas/modo_reserva.py produzir mensageiro;;
+            produzir_antes_de_nos) python ferramentas/modo_reserva.py produzir antes_de_nos;;
+            revisar) python ferramentas/modo_reserva.py revisar;;
+            oracao) python ferramentas/modo_reserva.py oracao;;
+          esac
+      - if: steps.run.outputs.issue != ''
+        uses: FedericoCarboni/setup-ffmpeg@v3
+        continue-on-error: true
+      - if: steps.run.outputs.issue != ''
+        run: pip install -q -r requirements.txt && python -m estudio.publicar --issue ${{ steps.run.outputs.issue }}

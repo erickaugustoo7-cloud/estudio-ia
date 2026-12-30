@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   actions: read
+  contents: write
 jobs:
   vigiar:
     runs-on: ubuntu-latest
@@ -16,6 +17,7 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
+      - uses: actions/checkout@v4
       - run: |
           ultimo=$(gh api "repos/${{ github.repository }}/actions/workflows/kaggle-wan.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')
           echo "última produção: $ultimo"
@@ -26,8 +28,16 @@ jobs:
           print(f"{horas:.1f} h sem produção")
           if horas > 20:
               texto = (f"⚠️ estudio-ia: nenhuma produção há {horas:.0f} horas (última: {u:%d/%m %H:%M} UTC). "
-                       "As tarefas agendadas do Claude podem ter parado. Abra a conversa com o Claude e escreva: 'parou tudo'.")
+                       "As tarefas agendadas do Claude podem ter parado. O MODO RESERVA foi ligado: os canais seguem publicando o banco de roteiros. Abra a conversa com o Claude e escreva: 'parou tudo'.")
               dados = urllib.parse.urlencode({"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": texto}).encode()
               urllib.request.urlopen(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage", dados, timeout=30)
               print("aviso enviado")
+              import pathlib, subprocess
+              f = pathlib.Path("dados/modo_reserva.txt")
+              if not f.exists():
+                  f.write_text(f"ativado pelo vigia em {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC ({horas:.0f} h sem produção)\n")
+                  for c in (["git","config","user.name","estudio-bot"],["git","config","user.email","estudio-bot@users.noreply.github.com"],
+                            ["git","add",str(f)],["git","commit","-qm","MODO RESERVA ligado pelo vigia"],["git","push","-q"]):
+                      subprocess.run(c)
+                  print("MODO RESERVA LIGADO")
           PY
