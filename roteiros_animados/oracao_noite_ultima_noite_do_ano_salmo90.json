@@ -1,0 +1,515 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: a última noite do ano com o Salmo 90 (Ensina-nos a contar os nossos dias)",
+ "titulo_youtube": "Na Última Noite do Ano, Entregue a Deus Cada Dia Que Passou | Salmo 90",
+ "gancho_tela": "Última noite do ano: entregue tudo a Deus",
+ "referencia": "Salmo 90:12",
+ "cena_capa": 41,
+ "texto_capa": [
+  "ÚLTIMA NOITE",
+  "*ENTREGUE",
+  "SEU ANO"
+ ],
+ "capa_prompt": "a Brazilian mother in her forties kneeling in prayer beside a bed at night, hands clasped, eyes closed, soft tears, warm golden lamp light, a window behind her showing a deep blue starry sky, cinematic photo, no signs, no writing, no logos",
+ "legenda": "Na última noite do ano, Moisés nos ensina a orar: “Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio” (Salmo 90:12). O Salmo 90 é a “Oração de Moisés, varão de Deus”, o único salmo com o nome dele — escrito por quem atravessou quarenta anos de deserto e não entrou na terra prometida (Deuteronômio 34:4). Primeiro, a história. Depois oramos juntos pelos dias que doeram, por quem partiu, pela família, pela saúde e pelas contas. E, no último terço, a resposta ao pedido que Moisés repetiu duas vezes: “confirma a obra das nossas mãos” (Salmo 90:17; Lucas 9:30-31). Escreva nos comentários o seu pedido para o ano que vem, e a gente ora por você. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo90",
+  "#OraçãoParaDormir",
+  "#ÚltimaNoiteDoAno",
+  "#OraçãoDaNoite",
+  "#AnoNovo"
+ ],
+ "fontes": [
+  "Salmo 90:1-4, 10, 12-17 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+dour/sl/90",
+  "Números 14:33-34 — os quarenta anos no deserto, um ano por dia de espionagem",
+  "Deuteronômio 34:1-7 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/dt/34",
+  "Mateus 17:1-3 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/kj2000+arc/mt/17/1-5",
+  "Lucas 9:28-31 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/lc/9",
+  "Lamentações 3:22-23 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/lm/3/22,23",
+  "Isaías 43:19 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/is/43/19"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "A última noite do ano"
+  },
+  {
+   "cena": 4,
+   "titulo": "A oração de Moisés"
+  },
+  {
+   "cena": 12,
+   "titulo": "Ensina-nos a contar os dias"
+  },
+  {
+   "cena": 15,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 16,
+   "titulo": "Os dias que doeram"
+  },
+  {
+   "cena": 25,
+   "titulo": "Por quem partiu"
+  },
+  {
+   "cena": 26,
+   "titulo": "Pela família"
+  },
+  {
+   "cena": 28,
+   "titulo": "Saúde e contas"
+  },
+  {
+   "cena": 33,
+   "titulo": "Confirma a obra das nossas mãos"
+  },
+  {
+   "cena": 44,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 49,
+   "titulo": "Salmo 90 devagar"
+  },
+  {
+   "cena": 53,
+   "titulo": "Bênção para a virada"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 38,
+  "o_que": "Moisés termina o Salmo 90 pedindo duas vezes 'confirma a obra das nossas mãos' (v.17). Ele morreu no monte Nebo depois de ouvir 'para lá não passarás' (Dt 34:4-5), como se a obra tivesse ficado pela metade. Séculos depois, num alto monte, 'lhes apareceram Moisés e Elias, falando com ele' (Mt 17:3), e falavam da morte de Jesus 'a qual havia de cumprir-se em Jerusalém' (Lc 9:31): Deus confirmou a obra das mãos de Moisés muito além dos dias dele."
+ },
+ "short_isca": {
+  "cenas": [
+   41
+  ],
+  "texto_topo": "ANO DIFÍCIL?",
+  "titulo": "Este ano te machucou? Deus não desperdiça nenhum dos seus dias 🙏 | Salmo 90",
+  "hashtags": [
+   "salmo90",
+   "oracao",
+   "anonovo"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "A última noite do ano pesa. Cada dia que passou volta à cabeça. O que deu certo, o que doeu, quem não está mais aqui com você.",
+   "prompt_imagem": "a clear night sky full of stars over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Moisés também olhou para trás um dia, para quarenta anos de deserto, e escreveu uma oração. No fim dela, ele pediu a mesma coisa duas vezes. E a resposta que Deus deu, séculos depois, é o que eu quero te mostrar hoje.",
+   "prompt_imagem": "moon rising over dark desert mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez o seu ano tenha sido assim. Uma conta que não fechou. Um diagnóstico. Um filho longe. Um casamento cansado. Uma cadeira vazia na mesa.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "E agora você tem medo de levar tudo isso para o ano que vem. Fica comigo um pouco. Primeiro, deixa eu te contar de onde veio essa oração.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O Salmo noventa tem um título antigo: Oração de Moisés, varão de Deus. É o único salmo da Bíblia com o nome de Moisés.",
+   "prompt_imagem": "sand dunes in the desert at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Moisés tinha tirado o povo do Egito. Mas, quando chegaram perto da terra prometida, o povo teve medo e não quis entrar.",
+   "prompt_imagem": "dark storm clouds over a barren plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o livro de Números conta o que veio depois: quarenta anos andando pelo deserto. Um ano para cada dia que os espias passaram na terra.",
+   "prompt_imagem": "rocky desert canyon at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Quarenta anos de tenda, de areia, de despedidas. Uma geração inteira foi ficando pelo caminho. Moisés viu muita gente partir antes de chegar.",
+   "prompt_imagem": "milky way over a dark horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Muitos estudiosos leem o Salmo noventa com esse deserto no fundo. Porque ele fala exatamente disso: do tempo que passa, e de um Deus que não passa.",
+   "prompt_imagem": "clouds drifting over distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Moisés começa assim: Senhor, tu tens sido o nosso refúgio, de geração em geração. Não diz: tu serás. Diz: tu tens sido. Ele olhou para trás e viu Deus lá.",
+   "prompt_imagem": "a lonely mountain peak glowing at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Antes que os montes nascessem, ou que tu formasses a terra e o mundo, sim, de eternidade a eternidade, tu és Deus.",
+   "prompt_imagem": "sea of clouds at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Porque mil anos são aos teus olhos como o dia de ontem que passou, e como a vigília da noite. O seu ano inteiro cabe numa vigília da noite para Deus.",
+   "prompt_imagem": "full moon behind thin clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E aí vem o verso que dá nome a esta oração: Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio.",
+   "prompt_imagem": "golden wheat field at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare: Moisés não pediu mais dias. Pediu para saber contar os que tinha. E ele mesmo não ia ver o fim da viagem. Deus já tinha dito a ele que não entraria na terra.",
+   "prompt_imagem": "a winding empty road through dry hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Toda noite a gente ora junto. E fica comigo, porque o pedido que Moisés repetiu no fim deste salmo teve uma resposta que ele não esperava.",
+   "prompt_imagem": "sunset over a calm ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora ajeite o travesseiro. Feche os olhos. Coloque a mão no peito e respire fundo, devagar. Solte o ar. E repita comigo, no seu coração.",
+   "prompt_imagem": "soft waves on a quiet beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, é a última noite do ano. Eu vou orar com as palavras de Moisés. E eu não vou fingir que este ano foi fácil. Tu sabes o que foi.",
+   "prompt_imagem": "a calm lake surrounded by mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu tens sido o meu refúgio. Em janeiro, quando eu começava cheio de planos. E nos meses em que eu nem sabia como ia levantar da cama. Tu estavas lá.",
+   "prompt_imagem": "morning mist over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu entrego os dias que doeram. O dia da notícia ruim. O dia da briga. O dia em que eu chorei escondido. Eu coloco cada um nas Tuas mãos.",
+   "prompt_imagem": "rain falling on a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Moisés escreveu: o melhor dos nossos dias é canseira e enfado, pois passa rapidamente, e nós voamos. Senhor, eu estou cansado. Este ano voou e me deixou sem fôlego.",
+   "prompt_imagem": "dry golden grass field in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Moisés orou: Volta-te para nós, Senhor; até quando? Eu também pergunto, Senhor. Até quando essa espera? Mesmo assim, eu fico aqui, perto de Ti.",
+   "prompt_imagem": "calm sea after a storm with sunlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E tem uma palavra no fim deste salmo que Moisés repete duas vezes, uma logo depois da outra. Fica comigo, que nós vamos chegar nela.",
+   "prompt_imagem": "clouds drifting over a mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelos dias perdidos. Senhor, teve tempo que eu desperdicei. Com raiva, com medo, com coisas que não importavam. Ensina-me a contar os meus dias.",
+   "prompt_imagem": "sand dunes with wind ripples at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Ensina-me a não gastar o ano que vem do mesmo jeito. A abraçar mais. A pedir perdão mais cedo. A orar antes de me preocupar.",
+   "prompt_imagem": "winding river through a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido para o ano que vem, escreva nos comentários. Pode ser só uma palavra: saúde, emprego, família. Eu vou orar por ele.",
+   "prompt_imagem": "sunrise over a field of wildflowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro por quem partiu este ano. Senhor, tem gente que começou o ano comigo e não vai terminar. Consola cada casa com uma cadeira vazia esta noite.",
+   "prompt_imagem": "a lonely tree on a hill at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela família. Pelos filhos, pelo marido, pela esposa, pelos pais. Moisés pediu: apareça a tua obra aos teus servos, e a tua glória, sobre seus filhos. Eu peço o mesmo, Senhor.",
+   "prompt_imagem": "gentle waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se o seu filho está longe, ore comigo: Senhor, que no ano que vem o meu filho veja a Tua glória. E não perca o que Moisés pediu duas vezes. Já está chegando.",
+   "prompt_imagem": "a quiet forest clearing in soft moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela saúde. Pelo corpo que cansou, pelo exame que preocupa, pela dor que não passa. Senhor, cuida de mim no ano que vem, dia por dia.",
+   "prompt_imagem": "mountain peak glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelo trabalho e pelas contas. Senhor, Tu conheces cada boleto, cada dívida. Moisés orou: sacia-nos de madrugada com a tua benignidade. Sacia a minha casa, Senhor.",
+   "prompt_imagem": "golden sunrise over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E Moisés pediu algo que eu nunca tinha reparado: Alegra-nos pelos dias em que nos afligiste, e pelos anos em que vimos o mal. Um dia de alegria para cada dia de dor.",
+   "prompt_imagem": "sunlight breaking through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu peço isso para o ano que vem. Alegria na medida da dor deste ano. Não porque eu mereço. Porque Tu és bom.",
+   "prompt_imagem": "calm lake reflecting pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra do pedido que Moisés repetiu? Agora chegou a hora. É o último verso do salmo.",
+   "prompt_imagem": "stars fading at dawn over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E seja sobre nós a graça do Senhor, nosso Deus; e confirma sobre nós a obra das nossas mãos; sim, confirma a obra das nossas mãos.",
+   "prompt_imagem": "a high desert mountain overlooking a wide valley at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Duas vezes: confirma a obra das nossas mãos. É o pedido de quem tem medo de que a vida inteira não tenha servido para nada.",
+   "prompt_imagem": "red sky at sunrise over the hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E o livro de Deuteronômio conta o fim de Moisés. Ele subiu ao monte Nebo, e o Senhor mostrou-lhe toda a terra. E disse: mostro-ta para a veres com os teus olhos; porém para lá não passarás.",
+   "prompt_imagem": "sun setting behind a mountain over a desert valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E ali morreu Moisés, com cento e vinte anos, de frente para a terra que esperou a vida inteira. Parecia que a obra das mãos dele tinha ficado pela metade.",
+   "prompt_imagem": "last light of dusk over quiet hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mas a história não termina no monte Nebo. Séculos depois, Jesus subiu a um alto monte para orar, com Pedro, Tiago e João. E o rosto dele resplandeceu como o sol.",
+   "prompt_imagem": "sun rising over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E a Bíblia diz: E eis que lhes apareceram Moisés e Elias, falando com ele. Moisés. O homem que ouviu: para lá não passarás.",
+   "prompt_imagem": "bright sunlight above the clouds on a mountain top",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E Lucas conta sobre o que eles conversavam: falavam da sua morte, a qual havia de cumprir-se em Jerusalém. Moisés estava ao lado de Jesus, falando da cruz, da maior obra de todas.",
+   "prompt_imagem": "sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A páscoa que Moisés celebrou no Egito, o cordeiro, a saída da escravidão, os quarenta anos de deserto. Tudo apontava para aquele momento. Deus confirmou a obra das mãos dele, muito além dos dias dele.",
+   "prompt_imagem": "a river shining in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se este ano te machucou e você acha que nada valeu a pena, ouça: Deus não desperdiça os seus dias. O que parece pela metade, Ele ainda vai confirmar.",
+   "prompt_imagem": "starry night sky over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então eu falo agora, Senhor: confirma a obra das minhas mãos. O que eu plantei com lágrimas este ano, faz florescer no Teu tempo.",
+   "prompt_imagem": "northern lights over snowy hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigado por cada dia deste ano. Pelos bons e pelos difíceis. Obrigado porque, em todos eles, Tu foste o meu refúgio.",
+   "prompt_imagem": "pink clouds over a calm bay at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo comigo. Devagar. Solte o ar. Agora ouça algumas promessas para a última noite do ano, uma de cada vez.",
+   "prompt_imagem": "soft waves on a beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "O livro de Lamentações, escrito depois que Jerusalém caiu, diz: As misericórdias do Senhor são a causa de não sermos consumidos; porque as suas misericórdias não têm fim.",
+   "prompt_imagem": "a gentle stream in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Novas são cada manhã; grande é a tua fidelidade. A misericórdia de Deus não acaba em dezembro. Amanhã de manhã, ela começa nova.",
+   "prompt_imagem": "misty mountains at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E Deus disse pelo profeta Isaías: Eis que farei uma coisa nova, e, agora, sairá à luz. Eis que porei um caminho no deserto e rios, no ermo.",
+   "prompt_imagem": "a river flowing through a desert canyon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Caminho no deserto. Moisés conhecia o deserto. E Deus promete abrir caminho exatamente ali, onde você achou que não havia saída.",
+   "prompt_imagem": "a calm sea under a full moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora eu leio devagar alguns versos do Salmo noventa. Só ouça. Senhor, tu tens sido o nosso refúgio, de geração em geração.",
+   "prompt_imagem": "a field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio. Volta-te para nós, Senhor.",
+   "prompt_imagem": "a still forest lake at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Sacia-nos de madrugada com a tua benignidade, para que nos regozijemos e nos alegremos todos os nossos dias.",
+   "prompt_imagem": "first sunlight through morning fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "E seja sobre nós a graça do Senhor, nosso Deus; e confirma sobre nós a obra das nossas mãos.",
+   "prompt_imagem": "moonlight over a snowy mountain range",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa quem escreveu um pedido nos comentários. Abençoa quem está sozinho nesta virada. Abençoa quem começa o ano com medo.",
+   "prompt_imagem": "a quiet meadow at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que você durma sabendo que nenhum dia deste ano passou longe de Deus. E que o ano que vem já tem um refúgio esperando por você. Você não está sozinho.",
+   "prompt_imagem": "a calm ocean at night with stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã, no primeiro dia do ano, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Deus confirma a obra das suas mãos. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
