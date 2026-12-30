@@ -32,10 +32,9 @@ Marcante | data: 31/12/2026 | Na última noite do ano, Jesus diria isto: não se
 Marcante | data: 01/01/2027 | Ninguém começa o ano do zero. As misericórdias de Deus se renovam cada manhã (Lamentações 3:22-23)
 Marcante | data: 05/01/2027 | No Dia de Reis, os magos não encontraram Jesus num presépio. A Bíblia diz onde foi (Mateus 2:9-11)
 # Sem data, mesmo ângulo ("a Bíblia diz / não diz"). A rotina usa estas nos dias sem data marcada.
-Marcante | Jonas não foi engolido por uma baleia, segundo o texto. Foi outra coisa (Jonas 1:17; 2:1-10)
-Marcante | O mar se abriu e eles passaram... sem molhar os pés? O detalhe do texto (Êxodo 14:21-22)
-Marcante | Davi não enfrentou Golias por coragem própria. Ele contou de onde veio a força (1 Samuel 17:34-37)
-Marcante | Jesus era carpinteiro? A palavra que o Evangelho usa diz mais que isso (Marcos 6:3)
+# pulada 30/12 (já há roteiros_animados/jonas_grande_peixe.json, Jonas 1:17–2:10, e a oração "fugiu de Deus" Jonas 2): Marcante | Jonas não foi engolido por uma baleia, segundo o texto. Foi outra coisa (Jonas 1:17; 2:1-10)
+# pulada 30/12 (já há roteiros_animados/moises_mar_vermelho.json e a Issue "Mar na frente, exército atrás"): Marcante | O mar se abriu e eles passaram... sem molhar os pés? O detalhe do texto (Êxodo 14:21-22)
+# pulada 30/12 (já há roteiros_animados/davi_golias.json, 1 Samuel 17): Marcante | Davi não enfrentou Golias por coragem própria. Ele contou de onde veio a força (1 Samuel 17:34-37)
 
 # ===== CALENDÁRIO 2027 (diretor, 26/12/2026). Cada linha só vale NA DATA indicada (DD/MM/AAAA); fora dela, pule. docs/calendario_2027.md
 Marcante | data: 12/01/2027 | Jonas ficou com raiva no fim da história. E não foi do peixe (Jonas 4:1-11)

@@ -1,0 +1,105 @@
+{
+ "titulo": "Chamaram Jesus de carpinteiro. Não era um elogio",
+ "gancho_tela": "Jesus carpinteiro? Não era elogio",
+ "referencia": "Marcos 6:3",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Galilee, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "first century Galilee, the small hill village of Nazareth, a handful of one-story rough fieldstone huts with flat mud roofs, terraced limestone hills, olive trees, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Em Nazaré, chamaram Jesus de carpinteiro. E não era um elogio.",
+   "prompt_imagem": "one rough wooden workbench covered with curled wood shavings and an old iron adze inside a dark fieldstone workshop, one brilliant shaft of golden light from an open doorway without a door falling on the bench, dust glowing in the beam",
+   "prompt_movimento": "dust swirls slowly in the shaft of light, the light brightens on the shavings, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Era sábado. Jesus voltou à sua cidade e ensinou na sinagoga.",
+   "prompt_imagem": "the tiny hill village of Nazareth at morning seen from very high above, a cluster of flat-roofed fieldstone huts on terraced limestone slopes, one slightly larger plain rectangular stone meeting house in the middle, a few tiny distant figures walking toward it, golden god rays through the haze",
+   "prompt_movimento": "morning haze drifts over the village, the god rays slowly widen, olive leaves shimmer, slow aerial camera descending",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Muitos se maravilhavam: de onde lhe vêm estas coisas?",
+   "prompt_imagem": "interior of a small plain first-century stone synagogue, rows of rough stone benches along bare limestone walls, one open scroll resting on a low wooden stand in the center, bright light pouring from a high narrow window",
+   "prompt_movimento": "the beam of light slowly moves across the open scroll, dust floats in the air, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E como se fazem tais milagres por suas mãos?",
+   "prompt_imagem": "close-up of two strong rough working hands resting open, palms up, on a worn wooden plank, small wood shavings on the plank, warm side light, dark stone wall behind",
+   "prompt_movimento": "warm light slowly grows across the open palms, tiny wood shavings stir, slow camera push in",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Até que alguém disse: Não é este o carpinteiro, filho de Maria?",
+   "prompt_imagem": "a long wooden roof beam freshly squared and lying across two stone blocks in an empty dusty village yard at dusk, an iron adze leaning against it, flat-roofed fieldstone huts and dark olive trees behind, long orange shadows",
+   "prompt_movimento": "the orange dusk light slowly fades along the beam, dust drifts, olive leaves stir, slow camera sliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Numa aldeia tão pequena, todos sabiam: ele trabalhava com as mãos.",
+   "prompt_imagem": "the small village of Nazareth seen from high on a rocky hillside at golden hour, a handful of flat-roofed fieldstone huts and narrow dirt paths among olive terraces, thin smoke rising from one roof, vast Galilean hills behind",
+   "prompt_movimento": "thin smoke rises slowly, the golden light shifts across the terraces, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A palavra grega é tékton: o artesão que constrói, sobretudo em madeira.",
+   "prompt_imagem": "a simple wooden door frame and a wooden yoke resting against a rough fieldstone wall, an iron adze and an iron saw lying on a wooden bench beside them, a shaft of light with floating sawdust",
+   "prompt_movimento": "sawdust drifts slowly in the shaft of light, the light breathes softly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Só Marcos chama o próprio Jesus assim. Mateus escreveu: filho do carpinteiro.",
+   "prompt_imagem": "an ancient papyrus scroll unrolled alone on bare grey stone, faint columns of brown ink, a reed pen beside it, one beam of warm light falling across the papyrus, deep shadows",
+   "prompt_movimento": "the beam of light slowly crosses the papyrus, dust floats in the air, slow camera drift sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E ficavam escandalizados por causa dele.",
+   "prompt_imagem": "the plain stone synagogue of a tiny hill village seen from high above at dusk, its doorway open and dark, the narrow dirt paths around it empty, heavy grey clouds over the terraced hills, one thin ray of light breaking through",
+   "prompt_movimento": "grey clouds roll slowly, the thin ray of light fades and returns, slow aerial camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ali não pôde fazer milagre, exceto impor as mãos sobre alguns doentes e curá-los.",
+   "prompt_imagem": "a woven straw sleeping mat on the stone floor of a dim fieldstone hut, a rough wool blanket folded on it, one bright shaft of golden light from an open doorway without a door falling across the mat",
+   "prompt_movimento": "the shaft of golden light slowly grows across the mat, dust glows in the beam, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E Jesus admirou-se da incredulidade deles. Marcos, capítulo seis, versículo três.",
+   "prompt_imagem": "a lonely dirt road leaving the small hill village of Nazareth at sunset, seen from very high above, one tiny distant figure in a white robe walking away toward the vast Galilean hills, golden god rays across the valley",
+   "prompt_movimento": "the golden god rays slowly sweep the valley, dust drifts on the road, slow aerial camera rising",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Para eles, só um carpinteiro. Para você, são as mãos que curam. Siga o Mensageiro.",
+   "prompt_imagem": "the same rough wooden workbench with curled wood shavings and an old iron adze, now flooded by an immense shaft of brilliant white-gold light from above, dust glowing like sparks in the beam",
+   "prompt_movimento": "the shaft of light slowly intensifies, dust sparkles and swirls, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, que eu veja o que as tuas mãos fazem 🪵🙏\nMarcos 6:1-6 · Mateus 13:55\nComente Amém e conte: você sabia que só Marcos chama Jesus de carpinteiro?",
+ "hashtags": ["#Jesus", "#Bíblia", "#CuriosidadesBíblicas", "#Nazaré", "#EvangelhoDeMarcos"],
+ "fontes": [
+  "Marcos 6:1-3 (Almeida, bibliaon.com/versiculo/marcos_6_1-7/): 'muitos, ao ouvi-lo, se maravilhavam, dizendo: Donde lhe vêm estas coisas? ... e como se fazem tais milagres por suas mãos?' 'Não é este o carpinteiro, filho de Maria...?'",
+  "Marcos 6:3,5-6 NVI (biblestudytools.com/nvip/marcos/6-3.html): 'E ficavam escandalizados por causa dele'; 'E não pôde fazer ali nenhum milagre, exceto impor as mãos sobre alguns doentes e curá-los'; ARC: 'E admirou-se da incredulidade deles'",
+  "Strong G5045 tektón (biblehub.com/greek/5045.htm): 'craftsman, carpenter', 'a craftsman in wood'; só 2 ocorrências: Mateus 13:55 ('filho do carpinteiro') e Marcos 6:3 ('o carpinteiro')"
+ ]
+}
