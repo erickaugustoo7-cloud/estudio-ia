@@ -1,21 +1,14 @@
 {
- "gerado": "2026-12-29T17:10+00:00",
+ "gerado": "2026-12-30T16:57+00:00",
  "canal": "Mensageiro de Fé | Orações e Estudos Bíblicos",
- "inscritos": 324,
- "views_total": 47286,
- "videos": 204,
+ "inscritos": 338,
+ "views_total": 48781,
+ "videos": 208,
  "periodo_dias": 90,
- "horas_longos": 123.5,
- "views_shorts": 44857,
- "views_longos": 2933,
+ "horas_longos": 123.6,
+ "views_shorts": 44903,
+ "views_longos": 2962,
  "por_dia": [
-  [
-   "2026-11-27",
-   337,
-   293,
-   3,
-   0
-  ],
   [
    "2026-11-28",
    137,
@@ -207,8 +200,8 @@
   ],
   [
    "2026-12-25",
-   2238,
-   1104,
+   2227,
+   1103,
    19,
    3
   ],
@@ -217,6 +210,13 @@
    462,
    147,
    4,
+   0
+  ],
+  [
+   "2026-12-27",
+   86,
+   16,
+   0,
    0
   ]
  ],
@@ -228,8 +228,8 @@
   ],
   [
    "SUBSCRIBER",
-   1351,
-   585
+   1378,
+   586
   ],
   [
    "YT_CHANNEL",
@@ -238,18 +238,18 @@
   ],
   [
    "YT_SEARCH",
-   1574,
-   652
+   1591,
+   655
   ],
   [
    "RELATED_VIDEO",
-   1607,
-   6182
+   1608,
+   6183
   ],
   [
    "YT_OTHER_PAGE",
-   116,
-   264
+   118,
+   266
   ],
   [
    "EXT_URL",
@@ -263,13 +263,13 @@
   ],
   [
    "NOTIFICATION",
-   32,
-   44
+   35,
+   46
   ],
   [
    "SHORTS",
-   42708,
-   13389
+   42741,
+   13397
   ],
   [
    "HASHTAGS",
@@ -289,12 +289,68 @@
  ],
  "lista": [
   {
+   "id": "WZ9QoMM53Vk",
+   "titulo": "Chamaram Jesus de carpinteiro. Não era um elogio",
+   "publicado": "2026-12-30T14:24",
+   "dur_s": 69,
+   "views": 101,
+   "likes": 9,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
+   "id": "w9U9H9vHueE",
+   "titulo": "Se você acha que Deus esqueceu de você neste Natal, ouça isto 🙏 #shorts",
+   "publicado": "2026-12-30T00:27",
+   "dur_s": 14,
+   "views": 738,
+   "likes": 53,
+   "coment": 2,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
+   "id": "x0rOCMZ06g4",
+   "titulo": "Se Hoje É Difícil Agradecer, Ore Isto Neste Natal | Salmo 98",
+   "publicado": "2026-12-29T23:35",
+   "dur_s": 677,
+   "views": 30,
+   "likes": 1,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
+   "id": "4zsQv_2PZVY",
+   "titulo": "O ano novo de Deus não começava em janeiro",
+   "publicado": "2026-12-29T20:18",
+   "dur_s": 70,
+   "views": 586,
+   "likes": 31,
+   "coment": 1,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "Io_wcwmduAE",
    "titulo": "Adão e Eva comeram maçã? A Bíblia nunca disse isso",
    "publicado": "2026-12-29T14:23",
    "dur_s": 72,
-   "views": 65,
-   "likes": 7,
+   "views": 296,
+   "likes": 24,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -310,10 +366,10 @@
    "views": 777,
    "likes": 51,
    "coment": 0,
-   "min_assistidos": 64,
+   "min_assistidos": 67,
    "media_s": 14,
-   "retencao_pct": 79.0,
-   "inscritos": 8,
+   "retencao_pct": 79.2,
+   "inscritos": 7,
    "shares": 2
   },
   {
@@ -327,7 +383,7 @@
    "min_assistidos": 68,
    "media_s": 182,
    "retencao_pct": 25.2,
-   "inscritos": 0,
+   "inscritos": 1,
    "shares": 0
   },
   {
@@ -338,7 +394,7 @@
    "views": 1217,
    "likes": 90,
    "coment": 3,
-   "min_assistidos": 568,
+   "min_assistidos": 570,
    "media_s": 58,
    "retencao_pct": 87.7,
    "inscritos": 8,
@@ -352,9 +408,9 @@
    "views": 281,
    "likes": 24,
    "coment": 2,
-   "min_assistidos": 216,
+   "min_assistidos": 221,
    "media_s": 100,
-   "retencao_pct": 89.3,
+   "retencao_pct": 89.1,
    "inscritos": 4,
    "shares": 2
   },
@@ -380,9 +436,9 @@
    "views": 131,
    "likes": 2,
    "coment": 0,
-   "min_assistidos": 218,
-   "media_s": 178,
-   "retencao_pct": 25.8,
+   "min_assistidos": 220,
+   "media_s": 176,
+   "retencao_pct": 25.6,
    "inscritos": 1,
    "shares": 1
   },
@@ -433,7 +489,7 @@
    "titulo": "Senhor, Faz Calar Minha Cabeça Cheia Esta Noite | Salmo 131",
    "publicado": "2026-12-23T23:34",
    "dur_s": 633,
-   "views": 95,
+   "views": 97,
    "likes": 5,
    "coment": 0,
    "min_assistidos": 153,
@@ -494,7 +550,7 @@
    "coment": 0,
    "min_assistidos": 279,
    "media_s": 49,
-   "retencao_pct": 80.9,
+   "retencao_pct": 81.7,
    "inscritos": 7,
    "shares": 4
   },
@@ -590,9 +646,9 @@
    "views": 41,
    "likes": 3,
    "coment": 0,
-   "min_assistidos": 19,
+   "min_assistidos": 20,
    "media_s": 76,
-   "retencao_pct": 94.2,
+   "retencao_pct": 94.5,
    "inscritos": 0,
    "shares": 0
   },
@@ -755,7 +811,7 @@
    "titulo": "O salmo que Pedro usou para provar que Jesus ressuscitou (Salmo 16)",
    "publicado": "2026-12-17T14:23",
    "dur_s": 87,
-   "views": 29,
+   "views": 30,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 6,
@@ -797,7 +853,7 @@
    "titulo": "Jesus na cruz: por que não quebraram as pernas dele?",
    "publicado": "2026-12-16T21:15",
    "dur_s": 70,
-   "views": 92,
+   "views": 93,
    "likes": 5,
    "coment": 0,
    "min_assistidos": 20,
@@ -912,9 +968,9 @@
    "views": 57,
    "likes": 0,
    "coment": 2,
-   "min_assistidos": 83,
-   "media_s": 132,
-   "retencao_pct": 21.0,
+   "min_assistidos": 84,
+   "media_s": 129,
+   "retencao_pct": 20.5,
    "inscritos": 0,
    "shares": 0
   },
@@ -1035,7 +1091,7 @@
    "titulo": "O salmo que Jesus pode ter cantado na noite em que foi preso (Salmo 116)",
    "publicado": "2026-12-13T13:39",
    "dur_s": 83,
-   "views": 206,
+   "views": 207,
    "likes": 14,
    "coment": 2,
    "min_assistidos": 110,
@@ -1164,9 +1220,9 @@
    "views": 55,
    "likes": 1,
    "coment": 0,
-   "min_assistidos": 82,
-   "media_s": 216,
-   "retencao_pct": 33.3,
+   "min_assistidos": 84,
+   "media_s": 204,
+   "retencao_pct": 31.4,
    "inscritos": 1,
    "shares": 0
   },
@@ -1595,7 +1651,7 @@
    "titulo": "Ela procurava um corpo. Jesus a chamou pelo nome",
    "publicado": "2026-12-03T20:53",
    "dur_s": 79,
-   "views": 49,
+   "views": 50,
    "likes": 3,
    "coment": 0,
    "min_assistidos": 12,
@@ -1637,7 +1693,7 @@
    "titulo": "Ele se chamou de cão morto. O rei o pôs à sua mesa",
    "publicado": "2026-12-03T12:54",
    "dur_s": 74,
-   "views": 75,
+   "views": 76,
    "likes": 4,
    "coment": 0,
    "min_assistidos": 33,
@@ -2314,7 +2370,7 @@
    "coment": 0,
    "min_assistidos": 3,
    "media_s": 15,
-   "retencao_pct": 71.4,
+   "retencao_pct": 74.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -2774,9 +2830,9 @@
    "views": 105,
    "likes": 6,
    "coment": 2,
-   "min_assistidos": 112,
-   "media_s": 166,
-   "retencao_pct": 191.0,
+   "min_assistidos": 113,
+   "media_s": 164,
+   "retencao_pct": 188.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -2981,12 +3037,12 @@
    "titulo": "Oração para quem está doente",
    "publicado": "2026-11-10T09:21",
    "dur_s": 83,
-   "views": 368,
-   "likes": 33,
+   "views": 376,
+   "likes": 34,
    "coment": 2,
    "min_assistidos": 256,
    "media_s": 97,
-   "retencao_pct": 118.1,
+   "retencao_pct": 117.3,
    "inscritos": 1,
    "shares": 15
   },
