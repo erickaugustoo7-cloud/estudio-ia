@@ -17,35 +17,35 @@
   "cenas": [
     {
       "trecho": "Este dinossauro andava coberto por uma armadura de placas com espinhos.",
-      "prompt_imagem": "one single low wide four-legged armored dinosaur with ONE head, filling the frame, side view, small head with a short toothless beak held low, broad back completely covered in rows of flat rectangular bony plates, each plate with one upright pointed spine, long sharp spikes sticking out from the shoulders and sides, short thick pillar-like legs, tail lined with flat bony blades, no tail club, in an empty wild fern plain with only dark conifers behind it, flat empty horizon, no debris, no ruins, warm golden light",
+      "prompt_imagem": "one single an ankylosaur dinosaur like Gastonia or Ankylosaurus, body as low and wide as a giant tortoise, belly almost touching the ground, standing on all four short thick legs, small flat triangular head with a turtle-like beak, whole back a shell of flat bony plates, each plate with one upright pointed spine, long sharp spikes sticking out sideways from the shoulders and flanks, tail lined with flat bony blades, filling the frame, side view, in an empty wild fern plain with only dark conifers behind it, flat empty horizon, warm golden light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Cada placa era mais larga que comprida, com um espinho em pé.",
-      "prompt_imagem": "extreme close-up of ONLY the broad armored back of one dinosaur seen from above at an angle, neat rows of flat grey-brown bony plates wider than they are long, each plate with one short upright cone-shaped spine rising from its rear center, rough pebbly skin between the plates, the head and legs out of frame, low golden side light casting long shadows from each spine",
+      "prompt_imagem": "extreme close-up of ONLY the shell-like armored back of an ankylosaur dinosaur seen from above at an angle, like the back of a giant crocodile or tortoise, neat rows of flat grey-brown bony plates wider than they are long, each plate with one short upright cone-shaped spine rising from its rear center, rough pebbly skin between the plates, the head and legs out of frame, low golden side light casting long shadows from each spine",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Ele viveu em Utah, há cerca de 142 milhões de anos.",
-      "prompt_imagem": "wide high view of one single low wide four-legged armored dinosaur with ONE head walking slowly across an empty wild fern plain, seen from the side, back covered in rows of plates with upright spines, long spikes along its sides, small head with a short beak, red sandstone cliffs far on the horizon, only dark conifers and ferns around it, flat empty land, no river, no houses, no road, no poles, hazy golden morning sky",
+      "prompt_imagem": "wide high view of one single an ankylosaur dinosaur like Gastonia or Ankylosaurus, body as low and wide as a giant tortoise, belly almost touching the ground, standing on all four short thick legs, small flat triangular head with a turtle-like beak, whole back a shell of flat bony plates, walking slowly on all fours across an empty wild fern plain, seen from the side, spikes sticking out sideways along its flanks, red sandstone cliffs far on the horizon, only dark conifers and ferns around it, flat empty land, hazy golden morning sky",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "No mesmo lugar havia ossos de três deles: provavelmente um adulto e dois jovens.",
-      "prompt_imagem": "three low wide four-legged armored dinosaurs walking in single file, seen from the side, one big one in front and two much smaller ones behind it, each with ONE small beaked head, backs covered in rows of plates with upright spines and short side spikes, no tail clubs, in an empty wild fern plain with only dark conifers behind them, flat empty horizon, no river, no houses, soft evening light",
+      "prompt_imagem": "three ankylosaur dinosaurs like Gastonia walking on all fours in single file, seen from the side, one big adult in front and two much smaller young ones behind it, each body as low and wide as a giant tortoise with the belly near the ground, small flat beaked heads, backs a shell of flat bony plates with upright spines and short side spikes, in an empty wild fern plain with only dark conifers behind them, flat empty horizon, soft evening light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
     },
     {
       "trecho": "Se inscreva: todo dia um segredo da pré-história, como este dinossauro.",
-      "prompt_imagem": "close-up of the head and front of one low armored dinosaur in three-quarter view, small head with a short toothless beak and one dark calm eye, thick neck covered with bony plates and short upright spines, long sharp spikes sticking out from the shoulder, rough grey-brown pebbly skin, blurred dark conifers behind, golden rim light",
+      "prompt_imagem": "close-up of the head and front of one ankylosaur dinosaur like Gastonia in three-quarter view, held low near the ground, small flat triangular head with a turtle-like beak and one dark calm eye, head and thick neck covered with bony plates and short upright spines, long sharp spikes sticking out sideways from the shoulder, front leg short and thick like an elephant's, rough grey-brown pebbly skin, blurred dark conifers behind, golden rim light",
       "vazia": false,
       "animar": false,
       "reconstituicao": true
