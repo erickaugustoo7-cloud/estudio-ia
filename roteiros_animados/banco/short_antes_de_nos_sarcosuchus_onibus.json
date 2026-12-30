@@ -1,0 +1,74 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este crocodilo do tamanho de um ônibus caçava dinossauros",
+  "gancho_tela": "CROCODILO DO TAMANHO DE UM ÔNIBUS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous period, about 110 million years ago, North Africa: green tropical lowland of ferns, cycads and tall conifers around wide still lagoons; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este crocodilo era do tamanho de um ônibus.",
+      "prompt_imagem": "one single giant Sarcosuchus, an enormous prehistoric crocodile, long low wide body completely covered in rows of bony armor plates like a crocodile's back, four short sprawling legs, very long narrow snout ending in a big rounded knob at the tip, filling the whole frame, side view, crawling out of shallow dark water onto mud, in an empty wild fern lowland, only ferns and dry conifers behind it, no huts, no houses, dramatic golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Só a cabeça media quase dois metros.",
+      "prompt_imagem": "extreme close-up of ONLY the head of one giant Sarcosuchus prehistoric crocodile, seen from the side, very long narrow snout with a big rounded knob at the tip, rows of thick conical teeth along the jaws, mouth closed, one yellow eye, armored scaly skin, the body out of frame, blurred ferns behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Tinha mais de cem dentes e pesava umas oito toneladas.",
+      "prompt_imagem": "front view of one single giant Sarcosuchus, an enormous prehistoric crocodile, long low wide body completely covered in rows of bony armor plates like a crocodile's back, four short sprawling legs, very long narrow snout ending in a big rounded knob at the tip, mouth wide open showing rows of thick conical teeth, lying on wet mud, low camera at ground level, only ferns and dark conifers behind it, warm side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu há 110 milhões de anos, onde hoje é o deserto do Níger.",
+      "prompt_imagem": "wide view from high above of one single giant Sarcosuchus, an enormous prehistoric crocodile, long low wide body completely covered in rows of bony armor plates like a crocodile's back, four short sprawling legs, very long narrow snout ending in a big rounded knob at the tip, half-submerged in a still dark lagoon surrounded only by ferns, cycads and dry conifers, its long armored back above the water, flat empty horizon, hazy morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E os cientistas acham que ele podia derrubar quase qualquer dinossauro.",
+      "prompt_imagem": "one single giant Sarcosuchus, an enormous prehistoric crocodile, long low wide body completely covered in rows of bony armor plates like a crocodile's back, four short sprawling legs, very long narrow snout ending in a big rounded knob at the tip, huge in the foreground, half in shallow water, staring at one single tall Suchomimus dinosaur walking on two legs far behind at the edge of the water, the two animals clearly separated, empty wild fern lowland, flat empty horizon, tense evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of the eye and armored head of one giant Sarcosuchus prehistoric crocodile, just above the surface of still dark water, ripples around it, the long narrow snout with the rounded knob at the tip stretching out, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Sarcosuchus imperator, apelidado de 'SuperCroc', viveu há cerca de 110 milhões de anos, no começo do Cretáceo, onde hoje fica o deserto de Ténéré, no Níger. Segundo a equipe de Paul Sereno (Universidade de Chicago), que descreveu os novos fósseis na revista Science em 2001, ele chegava a uns 12 metros (40 pés) e cerca de 8 toneladas — o dobro de um elefante. O crânio media cerca de 1,8 metro, com mais de 100 dentes. A espécie já tinha sido batizada em 1966 por France de Broin e Philippe Taquet. Ele continuava crescendo durante boa parte da vida, de 50 a 60 anos, e provavelmente conseguia derrubar quase qualquer dinossauro, como o Suchomimus, que vivia na mesma região. As imagens são reconstituições; cor e aspecto exato do corpo são desconhecidos.\n\nVocê teria coragem de beber água num rio desses? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#sarcosuchus",
+    "#supercroc",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "University of Chicago Chronicle (01/11/2001), 'SuperCroc': 40 pés, oito toneladas, crânio de seis pés, mais de 100 dentes, camada de 110 milhões de anos no deserto de Ténéré (Níger), vida de 50–60 anos, nomeado em 1966 por de Broin e Taquet: https://chronicle.uchicago.edu/011101/supercroc.shtml",
+    "Paul Sereno, 'Sarcosuchus imperator': 110 milhões de anos, 40 pés, Níger: https://paulsereno.uchicago.edu/discoveries/sarcosuchus_imperator/",
+    "Sereno, P. C. et al. (2001). The giant crocodyliform Sarcosuchus from the Cretaceous of Africa. Science 294: 1516–1519"
+  ]
+}

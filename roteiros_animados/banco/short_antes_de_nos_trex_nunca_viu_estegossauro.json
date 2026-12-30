@@ -1,0 +1,74 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "O T. rex nunca viu um Estegossauro: este dinossauro já era fóssil",
+  "gancho_tela": "O T. REX NUNCA VIU UM ESTEGOSSAURO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Mesozoic Earth, western North America: open plain of low ferns and scattered tall dark conifers under a hazy sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "O T. rex nunca viu um Estegossauro vivo.",
+      "prompt_imagem": "close-up of the head of one single huge Tyrannosaurus rex dinosaur, massive deep skull with large teeth, tiny two-fingered arms, walking on two thick hind legs, body held horizontal, long heavy tail straight back, mouth slightly open, one fierce eye, in an empty wild fern forest, only ferns and dark conifers behind it, flat empty horizon, dramatic golden side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O Estegossauro viveu há uns 150 milhões de anos.",
+      "prompt_imagem": "one single Stegosaurus dinosaur, standing on four thick legs, back high and arched, two rows of tall flat diamond-shaped bony plates standing upright along its back, small low narrow head held near the ground, four long sharp bony spikes at the tip of the tail, NOT a ceratopsian: NO neck frill, NO horns on the face, filling the frame, side view, walking slowly in an empty wild fern plain with only tall dark conifers behind it, flat empty horizon, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O T. rex só apareceu uns 80 milhões de anos depois.",
+      "prompt_imagem": "one single huge Tyrannosaurus rex dinosaur, massive deep skull with large teeth, tiny two-fingered arms, walking on two thick hind legs, body held horizontal, long heavy tail straight back, filling the frame, seen from the side, striding through an empty wild fern forest, only ferns and dry trees behind it, flat empty horizon, hazy evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E do último T. rex até hoje passaram uns 66 milhões.",
+      "prompt_imagem": "wide view from high above of one single huge Tyrannosaurus rex dinosaur, massive deep skull with large teeth, tiny two-fingered arms, walking on two thick hind legs, body held horizontal, long heavy tail straight back, small in an immense empty wild plain of ferns at sunset, long shadow on the ground, flat empty horizon, red and orange sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ou seja: o T. rex viveu mais perto de você do que do Estegossauro.",
+      "prompt_imagem": "outdoors in the wild, a row of large flat diamond-shaped fossil bony plates half buried in a cliff of red sandstone rock, cracked dark brown fossil bone, desert light, only bare rock around them, no museum, no display cases, no pedestal",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of the small low head and front of one single Stegosaurus dinosaur, standing on four thick legs, back high and arched, two rows of tall flat diamond-shaped bony plates standing upright along its back, small low narrow head held near the ground, four long sharp bony spikes at the tip of the tail, NOT a ceratopsian: NO neck frill, NO horns on the face, three-quarter view, one calm dark eye, the first tall upright plates on the neck and back visible, blurred dark conifers behind, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Stegosaurus viveu no fim do Jurássico, há cerca de 150 milhões de anos, no oeste da América do Norte (Formação Morrison). O Tyrannosaurus rex só apareceu por volta de 68–67 milhões de anos atrás, no fim do Cretáceo — uns 80 milhões de anos depois. E os últimos dinossauros não avianos sumiram há cerca de 66 milhões de anos. Por isso, menos tempo nos separa do T. rex do que separava o T. rex do Estegossauro. As imagens são reconstituições; cor e aspecto exato do corpo são desconhecidos.\n\nQual outro par de dinossauros você achava que vivia junto? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#trex",
+    "#estegossauro",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "AMNH, '11 Questions About Stegosaurus' (Roger Benson, 2025): 'Stegosaurus lived 150 million years ago'; 'T. rex lived around 70 million years ago'; 'they lived 80 million years apart': https://www.amnh.org/explore/videos/dinosaurs-and-fossils/11-questions-stegosaurus",
+    "Smithsonian Magazine, 'On Dinosaur Time' (Riley Black, 2012): Stegosaurus ~150 milhões de anos; Tyrannosaurus ~67 milhões; Era dos Mamíferos ~66 milhões; 'Less time separates us from Tyrannosaurus rex than separated T. rex from Stegosaurus': https://www.smithsonianmag.com/science-nature/on-dinosaur-time-65556840/",
+    "Gizmodo (2014): https://gizmodo.com/less-time-separates-us-from-t-rex-than-t-rex-from-stego-1614025559"
+  ]
+}
