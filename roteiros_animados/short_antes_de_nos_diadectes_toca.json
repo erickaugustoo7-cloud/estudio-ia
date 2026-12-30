@@ -1,0 +1,66 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Antes dos dinossauros, este bicho foi achado dentro da toca de outro",
+  "gancho_tela": "A TOCA NÃO ERA DELE",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Permian period, about 294 million years ago, central Germany: dry red-soil upland basin with sparse low seed ferns and scattered small early conifers under a pale hazy sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Antes dos dinossauros, este bicho foi achado dentro de uma toca.",
+      "prompt_imagem": "cut-away cross-section view of the underground: one long curved tunnel dug in compact red sandstone soil, and curled up at the end of the tunnel lies one single stocky four-legged prehistoric reptile-like animal, thick barrel-shaped body, broad short blunt head like a big iguana's, short sprawling legs, thick tail wrapped around the body, rough grey-brown scaly skin, the surface with low ferns visible as a thin strip at the top of the frame, NO fur, NO ears, NO whiskers, not a mammal, not a rabbit, not a mole, warm side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Uma toca de 294 milhões de anos, na Alemanha.",
+      "prompt_imagem": "outdoors in the wild, low view of one dark round burrow entrance dug into a bank of bare red soil, a small heap of loose red earth in front of it, sparse low seed ferns and a few small conifers around, empty flat red land behind, pale hazy morning sky, no animals, no people, no buildings, no fences",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Lá dentro: 130 ossos de um herbívoro com corpo de lagarto.",
+      "prompt_imagem": "one single stocky four-legged prehistoric reptile-like animal seen from the side, built like a giant heavy iguana, thick barrel-shaped body held low, broad short blunt head, short thick sprawling legs with stubby toes, thick tapering tail, rough grey-brown pebbly scaly skin, chewing a low fern frond, filling the frame, in an empty wild red-soil plain with only low ferns and small dark conifers behind it, NO fur, NO ears, NO whiskers, not a mammal, not a dinosaur, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Mas as marcas de garra eram largas demais para ele.",
+      "prompt_imagem": "extreme close-up of the inside wall of an underground tunnel in compact red sandstone soil, the wall covered with several deep wide parallel scratch grooves left by big digging claws, each groove as wide as a thumb, crumbs of red earth, dim warm light coming from the tunnel opening, no animals, no hands, no tools, no people",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Outro bicho cavou. Inscreva-se: um segredo da pré-história por dia.",
+      "prompt_imagem": "close-up of the broad short blunt head of one stocky prehistoric reptile-like animal peeking out of a dark round burrow entrance in a bank of red soil, head like a big iguana's, small dark eyes, rough grey-brown scaly skin, front feet with short stubby toes resting on the edge, low ferns at the edge of the frame, NO fur, NO ears, NO whiskers, not a mammal, not a rabbit, soft evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Diadectes absitus era um herbívoro pesado, de corpo de lagarto, parente dos primeiros ancestrais de répteis e mamíferos. O esqueleto (pelo menos 130 ossos de um só indivíduo, com cerca de 65 cm do focinho à base da cauda) foi achado dentro de uma toca fossilizada na pedreira de Bromacker, na Turíngia (Alemanha), com cerca de 294 milhões de anos (início do Permiano), dezenas de milhões de anos antes dos dinossauros. É o maior e mais antigo esqueleto de um animal de quatro patas já achado dentro de uma toca. As marcas de garra nas paredes têm até 2,8 cm de largura, largas demais para as unhas dele: provavelmente outro bicho, de garras longas, cavou a toca. É o caso mais antigo de vários animais usando a mesma toca, cerca de 40 milhões de anos antes do recorde anterior. Estudo de Lorenzo Marchetti e colegas na revista Communications Biology (dezembro de 2026). As imagens são reconstituições; a cor e o aspecto exato do corpo são desconhecidos.\n\nQuem você acha que cavou essa toca? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#permiano",
+    "#fosseis",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Marchetti, L. et al. (2026). Communications Biology 9, 1675. doi 10.1038/s42003-026-11396-1",
+    "Sci.News (18/12/2026) — pelo menos 130 ossos de um só Diadectes absitus; cerca de 65 cm do focinho à cloaca; 294 milhões de anos, Bromacker, Turíngia; marcas de garra de até 2,8 cm; caso mais antigo de vários animais na mesma toca (40 milhões de anos antes): https://www.sci.news/paleontology/diadectes-absitus-burrow-15276.html"
+  ]
+}
