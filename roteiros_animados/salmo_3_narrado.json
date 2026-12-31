@@ -1,0 +1,67 @@
+{
+  "titulo": "Davi fugia do próprio filho quando escreveu isto (Salmo 3)",
+  "gancho_tela": "DAVI FUGIA DO PRÓPRIO FILHO",
+  "referencia": "Salmos 3:1-8",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "fundo_video": "imagens",
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "untouched nature, no buildings, no modern objects",
+  "legenda": "Salmo 3 🙏 Eu me deitei e dormi; acordei, porque o Senhor me sustentou.\nSalmos 3:1-8 (Almeida)\nDavi escreveu este salmo quando fugia de Absalão, seu filho (2 Samuel 15). Escreva \"Amém\" se você também precisa dormir em paz no meio da luta.",
+  "hashtags": [
+    "#Salmo3",
+    "#Salmos",
+    "#Davi",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 3:1-8 — Almeida Revista e Corrigida (tradução de domínio público)",
+    "Título do Salmo 3: quando fugiu de diante da face de Absalão, seu filho",
+    "2 Samuel 15:13-30 — a fuga de Davi pela subida das Oliveiras, chorando, de cabeça coberta e pés descalços"
+  ],
+  "cenas": [
+    {
+      "trecho": "Davi fugia do próprio filho quando escreveu isto. Absalão tomou o reino, e o rei subiu o monte das Oliveiras chorando, de cabeça coberta e com os pés descalços. Salmo três. Ouça com calma.",
+      "prompt_imagem": "a steep stony dirt path climbing a hillside of ancient gnarled olive trees at dawn, dark storm clouds above, dust drifting in a beam of pale light, bare rocky limestone hills",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Senhor, como se têm multiplicado os meus adversários! São muitos os que se levantam contra mim. Muitos dizem da minha alma: Não há salvação para ele em Deus.",
+      "prompt_imagem": "a narrow rocky desert valley at dusk seen from high above, hundreds of small campfires glowing along the far ridge, dark sky, bare limestone hills",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Mas tu, Senhor, és um escudo para mim, a minha glória, e o que exalta a minha cabeça. Com a minha voz clamei ao Senhor, ele ouviu-me desde o seu santo monte. Davi subiu o monte de cabeça coberta; mas é Deus quem levanta a cabeça de quem chora.",
+      "prompt_imagem": "one round bronze shield lying alone on bare grey stone at the top of a rocky hill, golden sunrise light gleaming on its surface, clouds breaking open behind it",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Eu me deitei e dormi; acordei, porque o Senhor me sustentou. Em plena fuga, com o exército do filho atrás dele, Davi conseguiu dormir. Não terei medo de dez milhares de pessoas que se puseram contra mim ao meu redor.",
+      "prompt_imagem": "a quiet desert hollow under a deep starry night sky, the milky way bright above dark rocky hills, a small dying campfire with glowing embers on the sand",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Levanta-te, Senhor; salva-me, Deus meu, pois feriste a todos os meus inimigos nos queixos; quebraste os dentes aos ímpios. A salvação vem do Senhor; sobre o teu povo seja a tua bênção.",
+      "prompt_imagem": "first golden sunrise breaking over the bare rocky hills of the Judean wilderness, long rays of light pouring across the valley, morning mist lifting",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Davi fugia do próprio filho, e mesmo assim deitou e dormiu, porque sabia quem o sustentava. Se hoje você está cercado por todos os lados, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "a wooden cross on a rocky hilltop silhouetted against a glowing golden sunset sky with rays of light",
+      "vazia": true,
+      "animar": false
+    }
+  ]
+}
