@@ -2,3 +2,4 @@ Pendente, só com cota e SOZINHO (regra 33):
 redisparar amanhã: roteiros_animados/doc_antes_de_nos_11_madagascar.json (vetado 2x: #482 e #497; causa do #497 já corrigida no código. Ainda tem 84 cenas geradas x 2 opções, o que esgota a cota do dia: ANTES de disparar, reduzir para ≤35 cenas geradas como o T-Rex)
 26/12 06h43 (Revisor): Short Manipulonyx disparado SOZINHO (run 51930049189), 1ª produção do Antes de Nós no dia (a rotina das 10h17 conta como uma das 2 do dia). Madagascar continua esperando a redução para ≤35 cenas.
 29/12 12h58: doc 18 do Antes de Nós disparado (run 52558296507) — 1ª produção do canal no dia.
+31/12 13h40: Short Praearcturus do Antes de Nós disparado (run 52972587347) — 1ª produção do canal no dia. Doc não saiu: a pauta só tem DOCs de 'mês: 01/2027' (Brachiosaurus é o próximo, a partir de 01/01).
