@@ -14,7 +14,6 @@
 # ===== CALENDÁRIO 2027 (diretor, 26/12/2026). 'mês: MM/AAAA' = só use naquele mês, na ordem; 'data:' = só naquele dia.
 # Tendências do Radar e notícias de descobertas passam NA FRENTE. Todo DOC sai com o teaser de ~25 s.
 DOC | mês: 01/2027 | Brachiosaurus: como um animal de 50 toneladas bebia água?
-DOC | mês: 01/2027 | Stegosaurus: para que serviam as placas das costas?
 DOC | mês: 01/2027 | Allosaurus, o predador do Jurássico que reinou antes do T-Rex
 DOC | mês: 02/2027 | Giganotosaurus: o gigante da Patagônia que rivalizou com o T-Rex
 SHORT | mês: 02/2027 | data: 12/02/2027 | Dia de Darwin: os fósseis gigantes que Darwin desenterrou na Argentina

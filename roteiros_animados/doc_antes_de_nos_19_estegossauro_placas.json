@@ -1,0 +1,767 @@
+{
+ "canal": "antes_de_nos",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "selo_capa": "Documentário",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "titulo": "As Placas do Estegossauro",
+ "titulo_youtube": "As Placas do Estegossauro Não Eram Armadura | Documentário de Dinossauros",
+ "texto_capa": [
+  "NÃO ERA",
+  "*ARMADURA"
+ ],
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, side view, whole body inside the frame, placed entirely at the far right side of the frame, head pointing to the right, low golden sun behind the tall plates making them glow, the whole left half empty wild fern plain and warm hazy sky, flat empty horizon, no houses, no road, no poles, realistic, 16:9, no text",
+ "epoca_imagem": "Late Jurassic plain in the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+ "epoca_curta": "Late Jurassic",
+ "legenda": "As placas do Estegossauro não eram armadura: eram finas, cheias de canais de sangue e cresciam soltas na pele. A arma dele estava na cauda, e uma vértebra de Alossauro da pedreira Cleveland-Lloyd (UMNH 10781) tem um buraco que encaixa num espinho de Estegossauro (Carpenter et al., 2005). Neste documentário: o \"lagarto de telhado\" de Marsh (1877), as duas fileiras alternadas de Gilmore (1914), Sophie, o Estegossauro mais completo do mundo, no Museu de História Natural de Londres, o thagomizer que nasceu de uma tirinha de Gary Larson, a ideia do radiador (Farlow, Science, 1976) e o estudo que a derrubou (Main et al., Paleobiology, 2005), o \"segundo cérebro\" que nunca existiu, o Miragaia de Portugal e o Apex, vendido por 44,6 milhões de dólares em 2024.\n\nExibição é a explicação mais aceita para as placas, não uma certeza. Medidas e idades são estimativas. As cenas com animais extintos são reconstituições.\n\nSe você pudesse escolher, qual seria a cor das placas do Estegossauro? Escreva nos comentários.",
+ "hashtags": [
+  "#estegossauro",
+  "#dinossauros",
+  "#paleontologia",
+  "#préhistória",
+  "#documentário",
+  "#fósseis",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "UC Berkeley News (16/05/2005) — Main, Padian, Horner e de Ricqlès, Paleobiology 31(2): placas para exibição/reconhecimento da espécie, canais de crescimento que terminam em becos sem saída, escamas pequenas de Scutellosaurus/Scelidosaurus com a mesma 'tubulação': https://newsarchive.berkeley.edu/news/media/releases/2005/05/16_stego.shtml",
+  "Smithsonian (R. Black, 23/11/2012) — Farlow 1976 (túnel de vento), Farlow et al. 2010 (comparação com osteodermos de crocodilianos), fileira alternada de placas, quatro espinhos, placas pouco protegiam: https://www.smithsonianmag.com/science-nature/stegosaurus-plate-debate-142166929/",
+  "Scientific American, Tetrapod Zoology (D. Naish) — Christiansen & Tschopp 2010, capa de queratina numa placa de Hesperosaurus; críticas (Hone & Naish 2013): https://www.scientificamerican.com/blog/tetrapod-zoology/the-stegosaurus-plate-controversy/",
+  "Wikipedia — Stegosaurus: Marsh 1877, 'lagarto-telhado', placas como telhas; Arthur Lakes, Morrison (Colorado); Gilmore 1914, fileiras alternadas; 17–22 placas, as maiores >60 cm de largura e ~1 m de altura, presas na pele; cérebro ≤80 g, caixa do tamanho da de um cão; cabeça a ≤1 m do chão; 155–145 milhões de anos; Escaso et al. 2007 (Casal Novo, Portugal); Sophie: Bob Simon, 2003, Red Canyon Ranch (Shell, Wyoming), 360 ossos, 85%, 5,8 m x 2,9 m: https://en.wikipedia.org/wiki/Stegosaurus",
+  "Natural History Museum (Londres) — Sophie chegou no fim de 2013, exposta desde dezembro de 2014; dentes do tamanho de uma unha, mordida parecida com a de vaca/ovelha; o espaço no quadril não era segundo cérebro: https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html",
+  "Imperial College London (04/03/2015) — Sophie pesava ~1.600 kg, jovem adulta, Biology Letters (Brassey, Barrett, Maidment): https://www.imperial.ac.uk/news/164246/scientists-reveal-body-weight-worlds-most/",
+  "Wikipedia — Thagomizer: Gary Larson, The Far Side, 1982, 'Thag Simmons'; Kenneth Carpenter, 1993; quatro espinhos de 60–90 cm: https://en.wikipedia.org/wiki/Thagomizer",
+  "Smithsonian (R. Black, 30/03/2011) — Carpenter, Sanders, McWhinney & Wood 2005: vértebra UMNH 10781 de Alossauro (Cleveland-Lloyd) com buraco de ~4 cm que encaixa num espinho, osso remodelado; ~10% de 51 espinhos com ponta quebrada e curada; placa do pescoço com entalhe em U: https://www.smithsonianmag.com/science-nature/watch-out-for-that-thagomizer-98891562/",
+  "Smithsonian (R. Black, 02/08/2012) — mito do 'segundo cérebro': Marsh (1881, 'caixa cerebral posterior'), corpo de glicogênio das aves: https://www.smithsonianmag.com/science-nature/the-double-dinosaur-brain-myth-12155823/",
+  "NBC News — Miragaia longicollum, 17 vértebras no pescoço, Octávio Mateus (Universidade Nova de Lisboa), Miragaia, Lourinhã, Proceedings of the Royal Society B: https://www.nbcnews.com/id/wbna29388217",
+  "Colorado Public Radio (17/07/2024) — Apex: Jason Cooper, condado de Moffat, perto de Dinosaur (Colorado), achado em 2022; 3,3 m x 8,2 m; artrite; estimativa de 4–6 milhões; crítica de Cary Woodruff: https://www.cpr.org/2024/07/17/colorado-stegosaurus-fossil-fetched-a-record-44-6m-at-sothebys-should-they-be-auctioned",
+  "NPR (17/07/2024) — Apex vendido por US$ 44,6 milhões na Sotheby's, ~15 minutos de lances, 11 vezes a estimativa: https://www.npr.org/2024/07/17/nx-s1-5043576/apex-the-stegosaurus-sells-on-auction-for-record-44-6-million"
+ ],
+ "short_isca": {
+  "texto_topo": "ESTEGOSSAURO",
+  "titulo": "As placas deste dinossauro não eram armadura",
+  "hashtags": [
+   "dinossauros",
+   "estegossauro",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ],
+  "prompts": {
+   "0": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, walking slowly, low golden evening sun lighting the plates from behind, in an empty wild fern plain, only ferns and dry conifer trees behind it, flat empty horizon, no houses, no road, no poles"
+  }
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 65,
+  "o_que": "Para que serviam as placas: nem armadura nem radiador; a explicação mais aceita é exibição (reconhecer a espécie/o par), com capa de queratina (Main et al., Paleobiology, 2005; Christiansen & Tschopp, 2010)"
+ },
+ "cenas": [
+  {
+   "trecho": "As placas do Estegossauro não eram armadura. Olhe de novo para elas. Grandes, finas, de pé nas costas, em duas fileiras, como uma crista de pedra.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, walking slowly, low golden evening sun lighting the plates from behind, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Elas parecem um escudo. Mas eram cheias de vasos de sangue, finas demais para segurar uma mordida, e cresciam soltas na pele, sem encostar no esqueleto.",
+   "prompt_imagem": "extreme close-up of ONLY the top of the back of one Stegosaurus: a row of tall thin flat diamond-shaped bony plates standing upright from pebbly grey-brown skin, alternating left and right, fine branching grooves on the plate surface, head and legs out of frame, sky behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então para que servia uma coisa tão grande, tão cara para o corpo, e tão fácil de machucar? A resposta mais aceita hoje é a mais estranha de todas.",
+   "prompt_imagem": "three-quarter view from the front, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, head lowered toward the ferns, plates rising high above its back, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Imagine uma planície seca, com samambaias baixas e árvores esparsas. Um animal pesado anda devagar, de cabeça baixa, quase raspando o chão. As patas de trás são compridas.",
+   "prompt_imagem": "documentary photo, fern plain sunny, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "fern plain sunny"
+  },
+  {
+   "trecho": "As da frente, curtas. Por isso as costas sobem num arco alto, e lá em cima as placas recebem o sol da tarde. Atrás das árvores, um predador espera.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, walking with its head low almost touching the ground, plates catching the afternoon sun, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele anda em duas patas, tem a cabeça grande e dentes curvos como facas. É um Alossauro. O predador ataca pelo lado. E o Estegossauro não foge.",
+   "prompt_imagem": "one single Allosaurus with ONE head, a large predatory dinosaur standing on two strong hind legs, leaning far forward, head low, tail straight back like a seesaw, never upright, big long head with a small bony ridge above each eye, mouth closed, short arms with three hooked claws, pebbly scaly skin, half hidden behind dry conifer trees, watching, seen from the side, empty wild fern plain, flat empty horizon, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Ele gira o corpo e balança a cauda. Na ponta da cauda há quatro espinhos de osso, cada um do tamanho de um braço humano. É ali, e não nas costas, que mora a arma do Estegossauro.",
+   "prompt_imagem": "close-up of the end of the tail of one Stegosaurus swinging sideways, four long pointed bony spikes sticking out sideways and backward from the tail tip, pebbly grey-brown skin, motion blur of dust, body out of frame, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "E os ossos guardam a prova desse golpe. Um deles mostra um buraco que só um espinho daqueles poderia ter feito. Se você gosta de conhecer os animais que vieram antes de nós como eles eram de verdade, inscreva-se no Antes de Nós. Agora, vamos voltar ao dia em que esse animal ganhou o seu nome.",
+   "prompt_imagem": "documentary reconstruction, Allosaurus fragilis skeleton, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Allosaurus fragilis skeleton",
+   "prompt_reserva": "one complete fossil skeleton of a large two-legged predatory dinosaur mounted in a museum hall, big skull, long tail held straight back, NOT a mammal",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "A história começa no oeste dos Estados Unidos, nas colinas perto da cidade de Morrison, no Colorado. Ali, um professor e pintor chamado Arthur Lakes encontrou ossos enormes na rocha.",
+   "prompt_imagem": "documentary photo, red rock hills Colorado, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "red rock hills Colorado"
+  },
+  {
+   "trecho": "Os ossos foram mandados para o paleontólogo Othniel Charles Marsh, da Universidade Yale. Marsh era famoso, ambicioso e estava no meio de uma corrida para descrever o maior número de dinossauros possível.",
+   "prompt_imagem": "documentary photo, Othniel Charles Marsh, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Othniel Charles Marsh",
+   "prompt_reserva": "an old 19th-century naturalist's desk with a few large dark fossil bones, old papers and an inkwell, daylight from a window, no people",
+   "epoca_reserva": "United States, 1870s, realistic"
+  },
+  {
+   "trecho": "Em mil oitocentos e setenta e sete, ele deu o nome ao animal: Stegosaurus. Quer dizer lagarto de telhado. O nome vinha de uma ideia. Marsh achou que as placas ficavam deitadas sobre as costas do animal, umas por cima das outras, como as telhas de uma casa.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus Marsh restoration, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus Marsh restoration",
+   "prompt_reserva": "old 19th-century ink engraving of a dinosaur skeleton with flat plates on its back, on yellowed paper, no text",
+   "epoca_reserva": "an old 19th-century science book page, no text"
+  },
+  {
+   "trecho": "Era uma imagem lógica para a época. Uma couraça de placas, cobrindo o corpo inteiro, como um tatu gigante. Um tanque de guerra de pedra. Mas, com mais esqueletos, o próprio Marsh mudou de ideia.",
+   "prompt_imagem": "documentary photo, roof tiles close up, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "roof tiles close up"
+  },
+  {
+   "trecho": "As placas não ficavam deitadas. Ficavam de pé, viradas para o céu, ao longo das costas. E aí começou uma briga que durou décadas. Se elas ficavam de pé, como exatamente estavam arrumadas?",
+   "prompt_imagem": "low view from behind, three-quarter rear view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, its tall thin plates standing upright against a clear blue sky, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O problema era que as placas não se prendiam ao esqueleto. Elas cresciam dentro da pele, como as escamas de osso que o jacaré tem nas costas.",
+   "prompt_imagem": "documentary photo, crocodile back scales close up, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "crocodile back scales close up"
+  },
+  {
+   "trecho": "Quando o animal morria e a carne apodrecia, nada segurava as placas no lugar. Elas caíam, se espalhavam, se misturavam com os outros ossos. Uns pesquisadores montaram o Estegossauro com uma fileira só.",
+   "prompt_imagem": "outdoors in the wild, many thin flat diamond-shaped dark brown fossil bone plates lying scattered and mixed with a few long dark bones in pale rock, seen from above, no skulls, no museum, no people, no hands",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Outros, com duas fileiras lado a lado, como pares de asas. E houve quem pusesse as placas em cima da cauda. Em mil novecentos e catorze, o paleontólogo Charles Gilmore, do Museu Smithsonian, olhou para alguns esqueletos que tinham sido achatados na rocha, quase como um animal atropelado.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus skeleton mount, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus skeleton mount",
+   "prompt_reserva": "one complete fossil skeleton of a Stegosaurus mounted in a museum hall, two rows of tall flat plates on the back, four spikes on the tail, small head, NOT a mammal",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Neles, as placas ainda estavam perto do lugar original. E estavam em duas fileiras alternadas. Uma placa de um lado, a próxima do outro, como um zíper.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus stenops USNM 4934, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus stenops USNM 4934",
+   "prompt_reserva": "seen from above, a large slab of pale rock with the flattened fossil skeleton of a four-legged dinosaur lying on its side, many flat diamond-shaped plates still lying in a row along its back, no skull in focus",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Essa arrumação virou o padrão. É a que você vê hoje nos museus e nos livros. O Estegossauro tinha entre dezessete e vinte e duas placas e espinhos achatados, segundo as estimativas.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus Smithsonian, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus Smithsonian",
+   "prompt_reserva": "one complete fossil skeleton of a Stegosaurus in a museum hall, two alternating rows of tall flat plates on the back, NOT a mammal",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "As maiores ficavam em cima do quadril. Tinham mais de sessenta centímetros de largura e cerca de um metro de altura. Um metro de osso, de pé, nas costas de um animal. E fino, muito fino. Em muitos pontos, quase uma lâmina.",
+   "prompt_imagem": "close-up of the hips of one Stegosaurus, one huge tall thin flat diamond-shaped bony plate standing upright above the hips, taller than the thick hind leg below it, pebbly grey-brown skin, head out of frame, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante mais de um século, os esqueletos do Estegossauro foram aparecendo aos pedaços. Até que, em dois mil e três, um caçador de fósseis chamado Bob Simon escavou um quase inteiro num rancho chamado Red Canyon, perto da cidade de Shell, no Wyoming.",
+   "prompt_imagem": "documentary photo, Wyoming badlands, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Wyoming badlands"
+  },
+  {
+   "trecho": "O esqueleto recebeu um apelido: Sophie. Ela foi levada para o Museu de História Natural de Londres e está exposta lá desde dezembro de dois mil e catorze.",
+   "prompt_imagem": "documentary reconstruction, Sophie Stegosaurus Natural History Museum, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Sophie Stegosaurus Natural History Museum",
+   "prompt_reserva": "one complete fossil skeleton of a young Stegosaurus mounted in a museum hall, two rows of flat plates on the back, four tail spikes, NOT a mammal",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Segundo o museu, Sophie é o Estegossauro mais completo já encontrado. São trezentos e sessenta ossos, cerca de oitenta e cinco por cento do esqueleto. Ela mede cerca de cinco metros e oitenta de comprimento e dois metros e noventa de altura.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus Natural History Museum London, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus Natural History Museum London",
+   "prompt_reserva": "one complete fossil skeleton of a Stegosaurus seen from the side in a museum, small skull, high arched back with plates",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "E viveu há cerca de cento e cinquenta milhões de anos, no fim do período Jurássico. Os cientistas escanearam cada osso e montaram um modelo digital.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, a young slender individual standing still in morning mist, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Pelas contas, publicadas em dois mil e quinze, Sophie pesava cerca de mil e seiscentos quilos. Mais ou menos o peso de um rinoceronte pequeno. E ela nem era adulta completa.",
+   "prompt_imagem": "documentary photo, rhinoceros walking savanna, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "rhinoceros walking savanna"
+  },
+  {
+   "trecho": "Pelos ossos, era jovem, como uma adolescente. Ninguém sabe se era macho ou fêmea. O modelo também mostrou como ela comia. Os dentes eram pequenos, do tamanho da unha de um dedo mindinho.",
+   "prompt_imagem": "documentary photo, ferns forest from above, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ferns forest from above"
+  },
+  {
+   "trecho": "E a mordida, segundo os pesquisadores do museu, era parecida com a de uma vaca ou de uma ovelha. A cabeça, pequena, ficava baixa. Pelas estimativas, a boca não subia muito mais do que um metro acima do chão.",
+   "prompt_imagem": "documentary photo, cow eating grass close, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "cow eating grass close"
+  },
+  {
+   "trecho": "O Estegossauro era um comedor de plantas baixas: samambaias, cicas e outras folhas duras.",
+   "prompt_imagem": "close-up of ONLY the small long low narrow head of one Stegosaurus, mouth closed around a bunch of low fern leaves, small eyes, pebbly grey-brown skin, neck plates at the edge of the frame, no horns, no frill, no ears, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora vamos para a ponta da cauda. Ali ficavam quatro espinhos de osso, apontando para os lados e para trás. Cada um podia ter de sessenta a noventa centímetros.",
+   "prompt_imagem": "side view of ONLY the tail of one Stegosaurus, four long pointed bony spikes at the tail tip pointing sideways and backward, pebbly grey-brown skin, the rest of the body out of frame, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Durante muito tempo, essa parte do corpo nem tinha nome. Quem deu o nome foi um cartunista. Em mil novecentos e oitenta e dois, Gary Larson publicou uma tirinha da série The Far Side.",
+   "prompt_imagem": "documentary photo, pencil drawing sketchbook, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "pencil drawing sketchbook"
+  },
+  {
+   "trecho": "Nela, um homem das cavernas aponta para o desenho de uma cauda com espinhos e explica aos alunos: isso se chama thagomizer, em homenagem ao falecido Thag Simmons.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus thagomizer, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus thagomizer",
+   "prompt_reserva": "close-up of four long pointed fossil tail spikes of a Stegosaurus mounted on a museum skeleton, dark brown bone",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Era uma piada. Homens das cavernas nunca viram um Estegossauro vivo. Os dois estão separados por mais de cento e quarenta milhões de anos. Mas os paleontólogos gostaram.",
+   "prompt_imagem": "documentary photo, cave entrance rock, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "cave entrance rock"
+  },
+  {
+   "trecho": "Em mil novecentos e noventa e três, Kenneth Carpenter, do Museu de Natureza e Ciência de Denver, usou a palavra num congresso científico. E ela pegou.",
+   "prompt_imagem": "documentary photo, Denver city mountains, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Denver city mountains"
+  },
+  {
+   "trecho": "Hoje, thagomizer aparece em artigos de verdade. E a pergunta séria continuou: aquela cauda era só enfeite, ou ela batia de verdade?",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus ungulatus tail spikes, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus ungulatus tail spikes",
+   "prompt_reserva": "close-up of four long pointed dark fossil spikes at the end of a mounted dinosaur tail in a museum",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "A resposta veio de um lugar chamado Cleveland-Lloyd, uma pedreira no estado de Utah. Ali, os paleontólogos já tinham tirado milhares de ossos de Alossauro. Um deles é uma vértebra da cauda de um Alossauro.",
+   "prompt_imagem": "documentary reconstruction, Cleveland-Lloyd Dinosaur Quarry, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Cleveland-Lloyd Dinosaur Quarry",
+   "prompt_reserva": "a dry grey and pale badland hillside in the Utah desert with layered mudstone, no buildings, no people",
+   "epoca_reserva": "today, Utah desert, daylight, realistic"
+  },
+  {
+   "trecho": "Ela está guardada no Museu de História Natural de Utah, com o número dez mil, setecentos e oitenta e um. Na lateral da vértebra falta um pedaço.",
+   "prompt_imagem": "documentary photo, Salt Lake City valley, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Salt Lake City valley"
+  },
+  {
+   "trecho": "Um buraco de cerca de quatro centímetros de lado. Não há marcas de dentes, nem sinal de que o osso foi esmagado. Em dois mil e cinco, Kenneth Carpenter e colegas compararam o buraco com um espinho de Estegossauro.",
+   "prompt_imagem": "documentary photo, Utah desert canyon, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Utah desert canyon"
+  },
+  {
+   "trecho": "O formato encaixava. E as bordas do buraco tinham osso remodelado. Isso quer dizer que o Alossauro sobreviveu ao golpe, pelo menos por um tempo. O osso começou a se curar.",
+   "prompt_imagem": "wide view, two separate animals: in the foreground one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, swinging its spiked tail sideways; far in the background one Allosaurus with ONE head running away on two legs, leaning forward, tail straight back, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Os autores foram além. Como o fundo da ferida não se curou, eles sugeriram que um pedaço do espinho pode ter ficado preso lá dentro. Os próprios espinhos contam o outro lado da briga.",
+   "prompt_imagem": "extreme close-up of the tip of ONE long conical bony tail spike growing from the tail of a living Stegosaurus, rough grey-brown surface, pebbly skin at its base, blurred ferns behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Dos cinquenta e um espinhos de Estegossauro examinados no mesmo estudo, cerca de dez por cento tinham a ponta quebrada e curada. Eles batiam em alguma coisa, e com força.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus tail spikes fossil, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus tail spikes fossil",
+   "prompt_reserva": "four long pointed dark brown fossil spikes lying side by side on dark stone, one with a broken rounded tip, no skull",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Há ainda uma placa do pescoço de um Estegossauro, da mesma pedreira, com um entalhe em forma de U, que combina com a mordida de um Alossauro.",
+   "prompt_imagem": "close-up of the head of one single Allosaurus with ONE head, a large predatory dinosaur standing on two strong hind legs, leaning far forward, head low, tail straight back like a seesaw, never upright, big long head with a small bony ridge above each eye, mouth closed, short arms with three hooked claws, pebbly scaly skin, among ferns, looking to the side, eye visible, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Então a defesa existia. Ela estava na cauda. E isso deixa as placas das costas com um problema.",
+   "prompt_imagem": "side view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, standing firm with its tail raised and the four spikes pointing outward, plates upright, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Vamos olhar para as placas como um engenheiro olharia. Uma armadura precisa ser grossa, cobrir o corpo e ficar presa em alguma coisa firme. As placas do Estegossauro não faziam nada disso.",
+   "prompt_imagem": "front three-quarter view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, the sides of its body and belly bare pebbly skin, the plates only along the top of the back, standing in sunlight, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Elas ficavam no alto, de pé, deixando os lados da barriga e o pescoço livres. Eram finas. Por dentro, eram cheias de canais por onde passavam vasos de sangue.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus plate fossil, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus plate fossil",
+   "prompt_reserva": "one single tall thin flat diamond-shaped dark brown fossil bone plate standing alone on dark stone in a museum, fine grooves on its surface, no skull",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Uma mordida forte poderia quebrar uma placa e fazer o animal sangrar. E não estavam presas ao esqueleto. Cresciam na pele, soltas. Os pesquisadores que estudaram as placas a fundo chegaram à mesma conclusão: como proteção, elas ajudavam muito pouco.",
+   "prompt_imagem": "extreme close-up of the thin upper edge of one tall flat bony plate on the back of a Stegosaurus, sunlight shining through its thin edge showing fine branching lines like veins, sky behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A arma do Estegossauro era a cauda. As placas eram outra coisa. Mas o quê? Por volta dos anos setenta, uma ideia nova pareceu resolver o mistério.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, tail swinging, dust around the feet, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Lembra daqueles canais de sangue dentro das placas? Para alguns cientistas, eles eram a pista. Em mil novecentos e setenta e seis, o paleontólogo James Farlow e colegas fizeram um experimento num túnel de vento.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus plate cross section, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus plate cross section",
+   "prompt_reserva": "abstract pattern of many branching channels in amber-colored fossil bone, like a cut stone slice, no shapes, no animals, no figures",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Eles testaram modelos das placas para ver como elas trocavam calor com o ar. O resultado foi publicado na revista Science. As placas podiam, sim, soltar calor.",
+   "prompt_imagem": "documentary photo, wind blowing grass field, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "wind blowing grass field"
+  },
+  {
+   "trecho": "Como as aletas de um radiador, ou como as orelhas enormes de um elefante, que se enchem de sangue e esfriam o corpo. A ideia era bonita.",
+   "prompt_imagem": "documentary photo, elephant ears flapping, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "elephant ears flapping"
+  },
+  {
+   "trecho": "De manhã, o Estegossauro viraria as placas para o sol para se aquecer. Ao meio-dia, ficaria de lado para o vento para esfriar. Durante décadas, essa explicação apareceu em livros, museus e documentários.",
+   "prompt_imagem": "side view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, standing sideways to the rising sun, the plates glowing orange where the sun shines through them, thin morning mist, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Muita gente aprendeu assim na escola. Mas uma coisa poder fazer algo não quer dizer que ela surgiu para isso. E, em dois mil e cinco, uma equipe resolveu olhar para dentro das placas.",
+   "prompt_imagem": "documentary photo, old books library, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "old books library"
+  },
+  {
+   "trecho": "A equipe reunia Russell Main, Kevin Padian, da Universidade da Califórnia em Berkeley, Jack Horner, do Museu das Rochas, e Armand de Ricqlès, de Paris. Eles cortaram placas em lâminas finas e estudaram o osso no microscópio.",
+   "prompt_imagem": "documentary photo, microscope laboratory, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "microscope laboratory"
+  },
+  {
+   "trecho": "Os canais estavam lá. Mas muitos deles terminavam em becos sem saída. Não pareciam a tubulação de um radiador. Para os pesquisadores, esses canais eram de outra coisa: crescimento.",
+   "prompt_imagem": "abstract pattern of branching channels in amber bone seen under a microscope, some channels ending abruptly, no shapes, no animals, no figures",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As placas cresciam muito rápido, e um osso que cresce rápido precisa de muito sangue. É o que acontece com os chifres e as galhadas de muitos animais de hoje.",
+   "prompt_imagem": "documentary photo, deer antlers, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "deer antlers"
+  },
+  {
+   "trecho": "E havia uma prova ainda mais forte. Os parentes mais antigos do Estegossauro, dinossauros pequenos e cobertos de escamas de osso, tinham os mesmos canais. Só que as escamas deles eram pequenas demais para esquentar ou esfriar qualquer coisa.",
+   "prompt_imagem": "documentary reconstruction, Scelidosaurus, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Scelidosaurus",
+   "prompt_reserva": "one small four-legged plant-eating dinosaur with ONE head, small head, long tail, rows of small oval bony bumps along its back and sides, walking in an empty wild fern forest, only ferns and dry trees behind it, no houses, no road, no poles"
+  },
+  {
+   "trecho": "O estudo saiu na revista Paleobiology. A conclusão era que, como regra, as placas não eram um sistema de temperatura. Um papel pequeno no calor não podia ser descartado, mas não era o principal.",
+   "prompt_imagem": "close-up of a row of tall thin flat diamond-shaped plates standing on the back of one Stegosaurus, warm side light, head out of frame, sky behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Anos depois, em dois mil e dez, o próprio Farlow e colegas compararam as placas com as escamas de osso dos jacarés. E também não acharam sinal de que elas evoluíram para controlar o calor.",
+   "prompt_imagem": "documentary photo, alligator swamp, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "alligator swamp"
+  },
+  {
+   "trecho": "O radiador caiu. E, com ele, a última explicação prática. Restou uma ideia que parece pequena demais para uma estrutura tão grande. Mas é a que a maioria dos pesquisadores aceita hoje.",
+   "prompt_imagem": "side view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, standing still at dusk under an orange sky, the plates dark against the light, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Antes de chegar nela, existe outro mito que você talvez tenha ouvido. Dizem que o Estegossauro tinha dois cérebros. Um na cabeça e outro no quadril.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, the small head low near the ground and the big hips high, plates highest above the hips, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O cérebro da cabeça era mesmo pequeno. Pelo molde que Marsh tirou do crânio, ele não passava de uns oitenta gramas, num animal de várias toneladas.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus skull, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus skull",
+   "prompt_reserva": "one single detached bare skull, only the head bone, cleanly ending behind the jaw, empty hollow eye socket, of a Stegosaurus: long, very low and narrow, small toothless beak at the front, tiny leaf-shaped teeth, seen exactly from the side, NOT a mammal skull, NOT a human skull, lying alone on dark stone",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "A caixa do cérebro não era maior que a de um cachorro. E, no quadril, Marsh encontrou um espaço grande, um alargamento no canal da coluna, bem maior que a cavidade do cérebro.",
+   "prompt_imagem": "close-up of the hips of one Stegosaurus seen from the side, thick hind leg, the biggest plates standing above the hips, head out of frame, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Em mil oitocentos e oitenta e um, ele o descreveu como uma espécie de caixa cerebral de trás. A ideia se espalhou. Um cérebro no quadril para controlar a cauda e as patas de trás.",
+   "prompt_imagem": "documentary photo, old book pages turning, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "old book pages turning"
+  },
+  {
+   "trecho": "Virou piada, virou poema, virou curiosidade de almanaque. Só que nenhum dinossauro tinha um segundo cérebro. Hoje, a explicação mais aceita vem das aves, que são dinossauros vivos.",
+   "prompt_imagem": "documentary photo, bird walking on grass, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "bird walking on grass"
+  },
+  {
+   "trecho": "Muitas aves têm um espaço parecido no quadril, com uma estrutura chamada corpo de glicogênio. Ela guarda glicogênio, uma reserva de energia. Para que exatamente ela serve, nem nas aves os cientistas sabem ao certo.",
+   "prompt_imagem": "documentary photo, ostrich walking, today, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "ostrich walking"
+  },
+  {
+   "trecho": "O Museu de História Natural de Londres resume assim: aquele espaço no quadril não tinha nada a ver com um segundo cérebro. Era um lugar para guardar substâncias do corpo.",
+   "prompt_imagem": "documentary photo, London museum building, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "London museum building"
+  },
+  {
+   "trecho": "O Estegossauro nunca pensou com o quadril. Mas ele não precisava de um cérebro grande para fazer o que as placas faziam.",
+   "prompt_imagem": "three-quarter view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, walking calmly between ferns, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora, a resposta. As placas do Estegossauro serviam, segundo a maioria dos pesquisadores, para ser vistas. Elas eram um cartaz. Um sinal enorme, que dizia de longe: eu sou desta espécie.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, its tall plates covered in smooth glossy sheaths with bold red and orange color bands, shining in bright sunlight, clearly visible from far away, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Para um animal da mesma espécie, para um possível par, e talvez até para um predador que pensasse duas vezes. Foi essa a conclusão do estudo de dois mil e cinco.",
+   "prompt_imagem": "wide view from the side, two Stegosaurus standing far apart facing each other across the ferns, each with two rows of tall colorful plates on its back, each with ONE head, four legs, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "As placas eram exemplos extremos de exibição, para reconhecer a espécie ou o parceiro, como os chifres e cristas de muitos outros dinossauros. E elas provavelmente não eram cor de pedra.",
+   "prompt_imagem": "documentary photo, peacock tail display, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "peacock tail display"
+  },
+  {
+   "trecho": "Num Estegossauro parente, chamado Hesperossauro, pesquisadores encontraram em dois mil e dez a marca de uma capa contínua sobre a placa, com sulcos finos. Era uma capa de queratina, o mesmo material das unhas e dos chifres.",
+   "prompt_imagem": "documentary reconstruction, Hesperosaurus, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Hesperosaurus",
+   "prompt_reserva": "close-up of one tall flat fossil bone plate on dark stone with a thin smooth darker layer covering it, fine closely spaced parallel ridges on the surface, no skull",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Uma placa coberta de queratina fica maior, mais lisa e pode ter cor. Ninguém sabe qual era. Mas um cartaz assim podia ser visto de muito longe na planície.",
+   "prompt_imagem": "extreme close-up of ONE tall plate on the back of a living Stegosaurus, covered in a smooth glossy sheath with fine parallel ridges and red-orange color, sky behind, body out of frame",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Há quem vá além. Um estudo de dois mil e quinze sugeriu que machos e fêmeas tinham placas diferentes: umas mais largas, outras mais altas. A ideia é debatida, e muitos pesquisadores não concordam.",
+   "prompt_imagem": "documentary reconstruction, fossil bones museum, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "fossil bones museum"
+  },
+  {
+   "trecho": "E também há quem questione a própria ideia de reconhecer a espécie. Por isso, é bom dizer com honestidade: exibição é a explicação mais aceita, não uma certeza.",
+   "prompt_imagem": "documentary reconstruction, dinosaur museum hall, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dinosaur museum hall"
+  },
+  {
+   "trecho": "Mas repare no que os fósseis mostram. Cada grupo de estegossauro tinha um desenho diferente nas costas. Uns tinham placas grandes. Outros, fileiras de espinhos e placas pequenas.",
+   "prompt_imagem": "documentary reconstruction, Kentrosaurus, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Kentrosaurus",
+   "prompt_reserva": "one Kentrosaurus with ONE head, a plant-eating stegosaur dinosaur on four legs with small narrow plates on the neck and front of the back, then long sharp spikes along the hips and tail, walking in an empty wild fern plain, only ferns and dry trees behind it, no houses, no road, no poles"
+  },
+  {
+   "trecho": "Se as placas fossem armadura, todos teriam a melhor armadura. Como eram cartaz, cada um tinha o seu.",
+   "prompt_imagem": "three-quarter view from behind, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, walking away into the ferns, its two rows of plates rising high, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Esses cartazes não ficaram só na América. Em Portugal, perto da vila de Miragaia, no município da Lourinhã, o paleontólogo Octávio Mateus, da Universidade Nova de Lisboa, e colegas descreveram um estegossauro diferente de todos.",
+   "prompt_imagem": "documentary photo, Portugal coast cliffs, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Portugal coast cliffs"
+  },
+  {
+   "trecho": "Ele ganhou o nome de Miragaia longicollum, que quer dizer Miragaia de pescoço longo. O pescoço tinha dezessete vértebras, o mesmo número de alguns saurópodes da China, os dinossauros de pescoço comprido.",
+   "prompt_imagem": "documentary photo, Miragaia longicollum, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Miragaia longicollum",
+   "prompt_reserva": "one Miragaia with ONE head, a stegosaur dinosaur on four legs with a very long neck, small head, small plates along the neck and back, tail spikes, walking in an empty wild coastal fern plain, only ferns and dry trees behind it, no houses, no road, no poles"
+  },
+  {
+   "trecho": "Era um estegossauro com o pescoço de um gigante. As placas dele eram outras, menores. Mais uma prova de que, nesse grupo, as costas eram um lugar para variar.",
+   "prompt_imagem": "documentary photo, Museu da Lourinhã, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Museu da Lourinhã",
+   "prompt_reserva": "a fossil skeleton of a long-necked stegosaur dinosaur mounted in a small museum room, small plates on the back",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "E não para aí. Em dois mil e sete, pesquisadores descreveram em Portugal ossos de um Estegossauro muito parecido com os da América do Norte, num lugar chamado Casal Novo.",
+   "prompt_imagem": "documentary photo, Portugal countryside hills, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Portugal countryside hills"
+  },
+  {
+   "trecho": "Ou seja: no fim do Jurássico, o lagarto de telhado andou também pelo lugar onde hoje se fala português.",
+   "prompt_imagem": "documentary photo, Lourinha beach, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Lourinha beach"
+  },
+  {
+   "trecho": "E ele continua surpreendendo. Em dois mil e vinte e dois, um paleontólogo comercial chamado Jason Cooper encontrou um esqueleto de Estegossauro na própria terra, no condado de Moffat, no Colorado, perto de uma cidade que se chama Dinosaur.",
+   "prompt_imagem": "documentary photo, Colorado badlands, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "Colorado badlands"
+  },
+  {
+   "trecho": "O esqueleto, quase completo, recebeu o apelido de Apex. Tem cerca de oito metros e vinte de comprimento e três metros e trinta de altura. E mostra sinais de artrite.",
+   "prompt_imagem": "documentary reconstruction, Apex Stegosaurus, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Apex Stegosaurus",
+   "prompt_reserva": "one complete fossil skeleton of a large Stegosaurus mounted in a bright gallery, tall plates on its back, four tail spikes",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Em julho de dois mil e vinte e quatro, Apex foi a leilão na casa Sotheby's, em Nova York. A estimativa era de quatro a seis milhões de dólares.",
+   "prompt_imagem": "documentary photo, New York city street, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "New York city street"
+  },
+  {
+   "trecho": "Os lances duraram cerca de quinze minutos. E o martelo bateu em quarenta e quatro milhões e seiscentos mil dólares. Onze vezes a estimativa. O fóssil de dinossauro mais caro já vendido.",
+   "prompt_imagem": "documentary photo, auction gavel, empty scene, no animals, no dinosaurs, no people, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "auction gavel"
+  },
+  {
+   "trecho": "Muitos paleontólogos não gostaram. Cary Woodruff, curador de um museu de ciências em Miami, disse que fósseis não deveriam ir a leilão. A preocupação é que peças assim acabem longe dos museus e dos cientistas.",
+   "prompt_imagem": "documentary reconstruction, dinosaur skeleton museum, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "busca_video": "dinosaur skeleton museum"
+  },
+  {
+   "trecho": "E repare no que faz qualquer pessoa reconhecer o Apex de longe. Não é a cauda, nem o cérebro pequeno. São as costas. As placas que ninguém confunde com nenhum outro animal.",
+   "prompt_imagem": "close-up of the back of one Stegosaurus, its tall thin plates standing in two alternating rows, warm sunlight, head out of frame, sky behind",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "O Estegossauro não tinha uma armadura de telhas, como pensou Marsh. Nem um radiador nas costas, como se pensou por décadas. E nunca teve um segundo cérebro.",
+   "prompt_imagem": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, standing on a low rise above the ferns, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "A arma dele estava na cauda, e um Alossauro carregou a marca dela na vértebra. As placas eram outra coisa. Grandes, finas, cobertas de queratina, crescendo rápido com muito sangue.",
+   "prompt_imagem": "documentary reconstruction, Stegosaurus Allosaurus Denver, Late Jurassic, natural light",
+   "vazia": true,
+   "animar": false,
+   "acervo": "Stegosaurus Allosaurus Denver",
+   "prompt_reserva": "a museum mount of a Stegosaurus fossil skeleton facing an Allosaurus fossil skeleton, tail spikes raised, NOT mammals",
+   "epoca_reserva": "today, inside a natural history museum, plain dark background, soft light, realistic"
+  },
+  {
+   "trecho": "Um cartaz, cento e cinquenta milhões de anos atrás, dizendo para quem olhasse: eu sou um Estegossauro. Funcionou tão bem que, até hoje, é a primeira coisa que você reconhece nele.",
+   "prompt_imagem": "side view, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, its tall plates glowing against a red sunset sky, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  },
+  {
+   "trecho": "Agora me conte: se você pudesse escolher, qual seria a cor das placas do Estegossauro? Escreva nos comentários. Inscreva-se no Antes de Nós: um documentário novo toda semana sobre o mundo antes de nós.",
+   "prompt_imagem": "close-up of the head and front plates of one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, small head low, looking toward the viewer from the side, sunset light, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+   "vazia": false,
+   "animar": false
+  }
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Não era armadura"
+  },
+  {
+   "cena": 3,
+   "titulo": "Um vale perto de um rio"
+  },
+  {
+   "cena": 8,
+   "titulo": "O lagarto de telhado"
+  },
+  {
+   "cena": 13,
+   "titulo": "As placas de pé"
+  },
+  {
+   "cena": 19,
+   "titulo": "Sophie, a mais completa"
+  },
+  {
+   "cena": 27,
+   "titulo": "A arma da cauda"
+  },
+  {
+   "cena": 33,
+   "titulo": "O buraco no osso do Alossauro"
+  },
+  {
+   "cena": 41,
+   "titulo": "Uma armadura que não protegia"
+  },
+  {
+   "cena": 45,
+   "titulo": "O radiador de pedra"
+  },
+  {
+   "cena": 50,
+   "titulo": "O que havia dentro das placas"
+  },
+  {
+   "cena": 57,
+   "titulo": "O segundo cérebro que nunca existiu"
+  },
+  {
+   "cena": 65,
+   "titulo": "Um cartaz nas costas"
+  },
+  {
+   "cena": 74,
+   "titulo": "Um estegossauro em Portugal"
+  },
+  {
+   "cena": 79,
+   "titulo": "O fóssil mais caro do mundo"
+  },
+  {
+   "cena": 85,
+   "titulo": "O que as placas contam"
+  }
+ ]
+}

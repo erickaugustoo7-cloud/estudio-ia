@@ -1,0 +1,73 @@
+{
+ "canal": "antes_de_nos",
+ "tipo": "documentario",
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0.0,
+ "opcoes_imagem": 2,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "fonte_imagem": "modelscope",
+ "fundo_video": "pixabay",
+ "selo_capa": "Documentário",
+ "estilo_imagem": "photorealistic documentary reconstruction, National Geographic style, natural light, ultra detailed, horizontal 16:9, no text",
+ "prefixo_imagem": "documentary photo:",
+ "estilo_voz": "narrador de documentário, calmo, caloroso e curioso",
+ "titulo": "As Placas do Estegossauro",
+ "titulo_youtube": "As Placas do Estegossauro Não Eram Armadura | Documentário de Dinossauros",
+ "texto_capa": [
+  "NÃO ERA",
+  "*ARMADURA"
+ ],
+ "cena_capa": 0,
+ "capa_prompt": "cinematic documentary image of one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, side view, whole body inside the frame, placed entirely at the far right side of the frame, head pointing to the right, low golden sun behind the tall plates making them glow, the whole left half empty wild fern plain and warm hazy sky, flat empty horizon, no houses, no road, no poles, realistic, 16:9, no text",
+ "epoca_imagem": "Late Jurassic plain in the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+ "epoca_curta": "Late Jurassic",
+ "legenda": "As placas do Estegossauro não eram armadura: eram finas, cheias de canais de sangue e cresciam soltas na pele. A arma dele estava na cauda, e uma vértebra de Alossauro da pedreira Cleveland-Lloyd (UMNH 10781) tem um buraco que encaixa num espinho de Estegossauro (Carpenter et al., 2005). Neste documentário: o \"lagarto de telhado\" de Marsh (1877), as duas fileiras alternadas de Gilmore (1914), Sophie, o Estegossauro mais completo do mundo, no Museu de História Natural de Londres, o thagomizer que nasceu de uma tirinha de Gary Larson, a ideia do radiador (Farlow, Science, 1976) e o estudo que a derrubou (Main et al., Paleobiology, 2005), o \"segundo cérebro\" que nunca existiu, o Miragaia de Portugal e o Apex, vendido por 44,6 milhões de dólares em 2024.\n\nExibição é a explicação mais aceita para as placas, não uma certeza. Medidas e idades são estimativas. As cenas com animais extintos são reconstituições.\n\nSe você pudesse escolher, qual seria a cor das placas do Estegossauro? Escreva nos comentários.",
+ "hashtags": [
+  "#estegossauro",
+  "#dinossauros",
+  "#paleontologia",
+  "#préhistória",
+  "#documentário",
+  "#fósseis",
+  "#curiosidades"
+ ],
+ "fontes": [
+  "UC Berkeley News (16/05/2005) — Main, Padian, Horner e de Ricqlès, Paleobiology 31(2): placas para exibição/reconhecimento da espécie, canais de crescimento que terminam em becos sem saída, escamas pequenas de Scutellosaurus/Scelidosaurus com a mesma 'tubulação': https://newsarchive.berkeley.edu/news/media/releases/2005/05/16_stego.shtml",
+  "Smithsonian (R. Black, 23/11/2012) — Farlow 1976 (túnel de vento), Farlow et al. 2010 (comparação com osteodermos de crocodilianos), fileira alternada de placas, quatro espinhos, placas pouco protegiam: https://www.smithsonianmag.com/science-nature/stegosaurus-plate-debate-142166929/",
+  "Scientific American, Tetrapod Zoology (D. Naish) — Christiansen & Tschopp 2010, capa de queratina numa placa de Hesperosaurus; críticas (Hone & Naish 2013): https://www.scientificamerican.com/blog/tetrapod-zoology/the-stegosaurus-plate-controversy/",
+  "Wikipedia — Stegosaurus: Marsh 1877, 'lagarto-telhado', placas como telhas; Arthur Lakes, Morrison (Colorado); Gilmore 1914, fileiras alternadas; 17–22 placas, as maiores >60 cm de largura e ~1 m de altura, presas na pele; cérebro ≤80 g, caixa do tamanho da de um cão; cabeça a ≤1 m do chão; 155–145 milhões de anos; Escaso et al. 2007 (Casal Novo, Portugal); Sophie: Bob Simon, 2003, Red Canyon Ranch (Shell, Wyoming), 360 ossos, 85%, 5,8 m x 2,9 m: https://en.wikipedia.org/wiki/Stegosaurus",
+  "Natural History Museum (Londres) — Sophie chegou no fim de 2013, exposta desde dezembro de 2014; dentes do tamanho de uma unha, mordida parecida com a de vaca/ovelha; o espaço no quadril não era segundo cérebro: https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html",
+  "Imperial College London (04/03/2015) — Sophie pesava ~1.600 kg, jovem adulta, Biology Letters (Brassey, Barrett, Maidment): https://www.imperial.ac.uk/news/164246/scientists-reveal-body-weight-worlds-most/",
+  "Wikipedia — Thagomizer: Gary Larson, The Far Side, 1982, 'Thag Simmons'; Kenneth Carpenter, 1993; quatro espinhos de 60–90 cm: https://en.wikipedia.org/wiki/Thagomizer",
+  "Smithsonian (R. Black, 30/03/2011) — Carpenter, Sanders, McWhinney & Wood 2005: vértebra UMNH 10781 de Alossauro (Cleveland-Lloyd) com buraco de ~4 cm que encaixa num espinho, osso remodelado; ~10% de 51 espinhos com ponta quebrada e curada; placa do pescoço com entalhe em U: https://www.smithsonianmag.com/science-nature/watch-out-for-that-thagomizer-98891562/",
+  "Smithsonian (R. Black, 02/08/2012) — mito do 'segundo cérebro': Marsh (1881, 'caixa cerebral posterior'), corpo de glicogênio das aves: https://www.smithsonianmag.com/science-nature/the-double-dinosaur-brain-myth-12155823/",
+  "NBC News — Miragaia longicollum, 17 vértebras no pescoço, Octávio Mateus (Universidade Nova de Lisboa), Miragaia, Lourinhã, Proceedings of the Royal Society B: https://www.nbcnews.com/id/wbna29388217",
+  "Colorado Public Radio (17/07/2024) — Apex: Jason Cooper, condado de Moffat, perto de Dinosaur (Colorado), achado em 2022; 3,3 m x 8,2 m; artrite; estimativa de 4–6 milhões; crítica de Cary Woodruff: https://www.cpr.org/2024/07/17/colorado-stegosaurus-fossil-fetched-a-record-44-6m-at-sothebys-should-they-be-auctioned",
+  "NPR (17/07/2024) — Apex vendido por US$ 44,6 milhões na Sotheby's, ~15 minutos de lances, 11 vezes a estimativa: https://www.npr.org/2024/07/17/nx-s1-5043576/apex-the-stegosaurus-sells-on-auction-for-record-44-6-million"
+ ],
+ "short_isca": {
+  "texto_topo": "ESTEGOSSAURO",
+  "titulo": "As placas deste dinossauro não eram armadura",
+  "hashtags": [
+   "dinossauros",
+   "estegossauro",
+   "documentario"
+  ],
+  "cenas": [
+   0,
+   1
+  ],
+  "prompts": {
+   "0": "side view, whole body inside the frame, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, four long pointed bony spikes at the end of the tail, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, walking slowly, low golden evening sun lighting the plates from behind, in an empty wild fern plain, only ferns and dry conifer trees behind it, flat empty horizon, no houses, no road, no poles"
+  }
+ },
+ "revelacao": {
+  "promessa_cena": 2,
+  "entrega_cena": 65,
+  "o_que": "Para que serviam as placas: nem armadura nem radiador; a explicação mais aceita é exibição (reconhecer a espécie/o par), com capa de queratina (Main et al., Paleobiology, 2005; Christiansen & Tschopp, 2010)"
+ }
+}
