@@ -1,0 +1,108 @@
+{
+ "titulo": "Jesus disse que Salomão perdeu para uma flor",
+ "gancho_tela": "Salomão perdeu para uma flor?",
+ "referencia": "Mateus 6:28-30",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Galilee, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "first century Galilee, bare rocky limestone hills above the Sea of Galilee, olive and thorn bushes, open wild meadows, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Jesus disse que o rei Salomão perdeu para uma flor.",
+   "prompt_imagem": "a vast wild hillside meadow completely covered in blazing red anemone wildflowers and small white lilies, seen from high above at sunrise, immense golden god rays falling across the flowers, the Sea of Galilee shining far below",
+   "prompt_movimento": "the flowers sway gently in the wind, the golden god rays slowly widen across the meadow, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Num monte da Galileia, a multidão vivia preocupada com comida e roupa.",
+   "prompt_imagem": "a wide grassy mountainside above the Sea of Galilee seen from very high above, a few tiny distant figures sitting scattered on the grass far away in the distance, golden afternoon haze and god rays over the lake",
+   "prompt_movimento": "haze drifts slowly over the slope, the light shimmers on the lake, grass waves in the wind, slow aerial camera descending",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Jesus disse: não se preocupem com o que comer ou vestir.",
+   "prompt_imagem": "two round flat barley loaves and one folded rough wool cloak lying alone on bare grey stone on a hillside, one beam of warm light falling across them, wildflowers at the edge of the frame",
+   "prompt_movimento": "the beam of light slowly brightens on the loaves and the cloak, dust floats in the air, the wildflowers stir, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Observem as aves: não semeiam nem colhem, e o Pai as alimenta.",
+   "prompt_imagem": "a flock of small brown sparrows flying low over a golden unharvested wheat field on terraced limestone hills, wide shot, soft volumetric morning light breaking through clouds",
+   "prompt_movimento": "the birds glide slowly across the field, the wheat waves in the wind, the light rays shift, slow camera panning sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Quem, por mais que se preocupe, acrescenta uma hora à sua vida?",
+   "prompt_imagem": "long dark shadows of old olive trees stretching across a rocky hillside at sunset, the low orange sun behind the trees, wide shot from high above, dust glowing in the slanted light",
+   "prompt_movimento": "the shadows slowly lengthen across the rocks, the orange light fades gradually, olive leaves stir, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Então apontou os lírios do campo. Eles não trabalham nem tecem.",
+   "prompt_imagem": "close-up of a few delicate wild red anemone flowers and white lilies growing among grey rocks in a Galilean meadow, thin petals glowing translucent in a shaft of golden backlight, soft bokeh of more flowers behind",
+   "prompt_movimento": "the petals tremble gently in the breeze, the backlight glows softly through them, slow macro camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Salomão foi o rei mais rico de Israel: trono de marfim e ouro.",
+   "prompt_imagem": "a great royal throne of white ivory overlaid with gold standing on six wide stone steps, a carved golden lion on each side of every step, inside a vast dim hall of dark cedar wood pillars, one brilliant shaft of light from a high window falling on the throne",
+   "prompt_movimento": "the shaft of light slowly slides across the gold, dust glitters in the beam, slow camera rising toward the throne",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "tenth century BC royal palace of ancient Israel, massive cedar wood beams and dressed stone, ancient Near Eastern style, nothing modern"
+  },
+  {
+   "trecho": "Nem Salomão, em todo o seu esplendor, vestiu-se como um deles.",
+   "prompt_imagem": "one single small red anemone wildflower growing alone from a crack in a worn stone step, lit by a bright beam of golden light, a dim golden throne blurred far behind it in the shadows",
+   "prompt_movimento": "the little flower sways slowly, the golden beam brightens on its petals while the throne behind stays dark, slow camera push in",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "tenth century BC royal palace of ancient Israel, massive cedar wood beams and dressed stone, ancient Near Eastern style, nothing modern"
+  },
+  {
+   "trecho": "Só que, logo depois, Jesus diz: amanhã essa flor é lançada no forno.",
+   "prompt_imagem": "a hillside meadow of dry withered brown wildflowers and yellow dry grass under a hot pale sky, seen from high above, the petals fallen and curled, harsh midday light and drifting dust",
+   "prompt_movimento": "dry grass trembles in a hot wind, loose dry petals blow slowly away, dust drifts, slow aerial camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Sem lenha, queimavam capim seco e flores murchas para assar o pão.",
+   "prompt_imagem": "one round dome-shaped clay bread oven with orange fire glowing inside its opening, a big bundle of dry grass and withered flowers lying beside it on the bare earth of a stone village yard at dusk, smoke rising",
+   "prompt_movimento": "the fire flickers inside the clay oven, thin smoke rises slowly, dry grass stems stir, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Se Deus veste assim uma flor de um dia, quanto mais você? Mateus seis, trinta.",
+   "prompt_imagem": "a vast meadow of fresh red anemones and white lilies on the Galilean hills flooded by an immense column of brilliant white-gold light pouring down from an opening in the clouds, seen from high above",
+   "prompt_movimento": "the immense column of light slowly widens over the flowers, the clouds part gently, petals sway, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Não se preocupe com o amanhã: Salomão perdeu para uma flor. Siga o Mensageiro.",
+   "prompt_imagem": "the same small red anemone wildflower standing alone on a rocky hilltop at dawn, its petals glowing in the first sunlight, the whole flower-covered valley and the Sea of Galilee spread out below in golden mist",
+   "prompt_movimento": "the flower sways gently, the dawn light slowly rises over the valley, golden mist drifts, slow camera pulling back and rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, eu te entrego o meu amanhã 🌺🙏\nMateus 6:25-34\nComente Amém e conte: você sabia que a flor do campo ia para o forno?",
+ "hashtags": ["#Jesus", "#Bíblia", "#CuriosidadesBíblicas", "#SermãoDoMonte", "#LíriosDoCampo"],
+ "fontes": [
+  "Mateus 6:25-34 NVI (bibliaonline.com.br/nvi/mt/6/25-34): 'não se preocupem com a própria vida'; 'Vejam como crescem os lírios do campo'; 'Se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no fogo'",
+  "Mateus 6:30 ARC/Almeida Revisada (bibliaon.com/versiculo/mateus_6_28-30/): 'amanhã é lançada no forno'",
+  "Mateus 5:1 (Jesus subiu ao monte); 1 Reis 10:18-20 (trono de marfim revestido de ouro, seis degraus e leões)",
+  "Wikipedia, Matthew 6:30 (citando William Barclay): capim e flores secas eram lançados nos fornos de barro para aquecer o forno de assar pão; J. M. Freeman, Manners and Customs of the Bible n.º 646 'Grass for Fuel': 'even dried grass and withered flowers are used for making a fire'"
+ ]
+}
