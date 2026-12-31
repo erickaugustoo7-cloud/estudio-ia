@@ -1,0 +1,73 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Antes dos dinossauros, o maior escorpião do mundo talvez nem fosse escorpião",
+  "gancho_tela": "1 METRO. E NÃO ERA ESCORPIÃO?",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Devonian period, about 415 million years ago, southern Britain: wide flat floodplain of red mud and shallow braided river channels, only very small leafless green plant stems a few centimeters tall growing in patches along the water, no trees anywhere, pale hazy sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "O maior escorpião que já existiu tinha um metro.",
+      "prompt_imagem": "one single giant prehistoric scorpion filling the frame, about one meter long, crawling over wet red mud toward the camera, two big pincers raised, segmented tail curled up over its back ending in a curved stinger, dark brown glossy armor, low view from the ground, shallow river water and tiny green leafless plant stems behind it, dramatic side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Há 415 milhões de anos, antes dos dinossauros.",
+      "prompt_imagem": "wide high view of a vast flat floodplain of red mud cut by shallow braided river channels shining in the morning light, only tiny green leafless plant stems in patches along the water, no trees anywhere, one single giant dark brown armored arthropod with two big pincers small in the middle of the mudflat, pale hazy sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Só sobraram pedaços: a carapaça e pinças de 16 centímetros.",
+      "prompt_imagem": "outdoors, seen from directly above: one flat slab of red sandstone with the dark grey fossil impression of one single large arthropod pincer claw, two pointed fingers of the claw slightly open, lying alone on bare red stone, a wide lumpy fossil shell plate beside it, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Um estudo novo diz: talvez nem fosse escorpião.",
+      "prompt_imagem": "close-up of the head and two huge pincers of one giant prehistoric crayfish-like crustacean, wide rounded head shell with grooves and a lumpy bumpy surface, two long feelers, two thick claws as long as its head, dark reddish-brown armor, half in shallow clear river water over red mud, tiny green leafless plant stems at the edge of the frame",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Seria um crustáceo, parente das lagostas. E o maior escorpião?",
+      "prompt_imagem": "side view of one single giant prehistoric crayfish-like crustacean filling the frame, about one meter long, walking on many thin legs across wet red mud at the edge of a shallow river, wide rounded lumpy head shell, two thick claws held forward, long segmented body ending in a wide flat tail fan like a lobster's, two long feelers, dark reddish-brown armor, tiny green leafless plant stems behind it, golden evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "low view at mud level of one single giant prehistoric crayfish-like crustacean with two thick claws raised, wide rounded lumpy head shell, long feelers, dark reddish-brown armor glistening with water, standing on wet red mud in front of shallow river channels at sunset, tiny green leafless plant stems around",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Praearcturus gigas, do início do Devoniano (cerca de 415 milhões de anos, Inglaterra), já foi interpretado como escorpião-do-mar, como crustáceo parecido com tatuzinho-de-jardim, como parente gigante dos piolhos-de-cobra e, em junho de 2026, como um escorpião gigante de cerca de 1 metro, o maior já descrito. Um estudo novo de Simon Braddy (revista Lethaia, dezembro de 2026) propõe que ele talvez fosse um crustáceo malacóstraco, o grupo dos caranguejos, lagostas e camarões: a carapaça (cerca de 10 cm de largura) tem sulcos e ornamento granuloso típicos desses crustáceos, e as pinças de cerca de 16 cm seriam garras de crustáceo, não pedipalpos de escorpião. Se ele estiver certo, os escorpiões gigantes só apareceram no início do Carbonífero, por volta de 340 milhões de anos atrás. A questão segue em debate. As imagens são reconstituições; o corpo inteiro do animal nunca foi encontrado.\n\nEscorpião ou crustáceo: o que você acha? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#devoniano",
+    "#fosseis",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Braddy, S.J. (2026). Praearcturus gigas from the Early Devonian (Lochkovian) of Herefordshire may be a malacostracan crustacean. Lethaia 60(4): 1-10. doi 10.18261/let.60.4.1",
+    "Sci.News (30/12/2026) — cerca de 1 m, cerca de 415 milhões de anos, carapaça de ~10 cm, pinças de ~16 cm, escorpiões gigantes só no Carbonífero (~340 milhões de anos): https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html"
+  ]
+}
