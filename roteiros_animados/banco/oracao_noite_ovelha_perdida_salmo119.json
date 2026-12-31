@@ -1,0 +1,465 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: para quem foi se afastando de Deus aos poucos — a ovelha perdida (Salmo 119:176 e Lucas 15)",
+ "titulo_youtube": "Você Se Afastou de Deus Aos Poucos? Ele Vai Te Buscar | Salmo 119",
+ "gancho_tela": "Você foi se afastando aos poucos?",
+ "referencia": "Salmo 119:176",
+ "cena_capa": 38,
+ "texto_capa": [
+  "LONGE",
+  "*DE DEUS?",
+  "ELE BUSCA"
+ ],
+ "capa_prompt": "a tired Brazilian man in his forties sitting on the edge of a bed late at night, head slightly bowed, hands clasped in prayer, an old closed Bible on the bedside table, warm golden light, a window with a deep blue night sky behind him, cinematic photo, no signs, no writing, no logos",
+ "legenda": "Ovelha não foge de casa: ela vai comendo o capim de moita em moita, de cabeça baixa, e quando levanta os olhos o rebanho sumiu. Jesus contou que o pastor deixa as noventa e nove “e vai após a perdida até que venha a achá-la”, e quando a acha “a põe sobre seus ombros, cheio de júbilo” (Lucas 15:4-6). Esta é uma oração para dormir para quem foi se afastando de Deus sem perceber, para quem sente vergonha de voltar e para quem está com o coração frio. Oramos juntos o último versículo do maior capítulo da Bíblia: “Desgarrei-me como a ovelha perdida; busca o teu servo, pois não me esqueci dos teus mandamentos” (Salmo 119:176). Escreva “voltei” nos comentários — a gente ora por você pelo nome. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo119",
+  "#OraçãoParaDormir",
+  "#OvelhaPerdida",
+  "#OraçãoDaNoite",
+  "#VoltarParaDeus"
+ ],
+ "fontes": [
+  "Lucas 15:4-7 — Almeida Revista e Corrigida, https://www.bibliaon.com/versiculo/lucas_15_4-6/ (v.4 'Que homem dentre vós, tendo cem ovelhas e perdendo uma delas, não deixa no deserto as noventa e nove e não vai após a perdida até que venha a achá-la?'; v.5 'E, achando-a, a põe sobre seus ombros, cheio de júbilo'; v.6 'convoca os amigos e vizinhos, dizendo-lhes: Alegrai-vos comigo, porque já achei a minha ovelha perdida'; v.7 alegria no céu por um pecador que se arrepende)",
+  "Salmo 119:176 — Almeida Revista e Corrigida, https://www.bibliaon.com/versiculo/salmos_119_176/ ('Desgarrei-me como a ovelha perdida; busca o teu servo, pois não me esqueci dos teus mandamentos'); Salmo 119 tem 176 versículos, o maior capítulo da Bíblia; v.72 e v.103 (melhor que ouro, mais doce que o mel) e v.97 (medito nela todo o dia)",
+  "Ezequiel 34:16 — Almeida Revista e Corrigida, https://www.bibliaon.com/versiculo/ezequiel_34_16/ ('A perdida buscarei, e a desgarrada tornarei a trazer, e a quebrada ligarei, e a enferma fortalecerei')",
+  "Isaías 53:6 ('Todos nós andamos desgarrados como ovelhas'); Salmo 23:1,3 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Longe, aos poucos"
+  },
+  {
+   "cena": 5,
+   "titulo": "A ovelha que faltou"
+  },
+  {
+   "cena": 11,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 18,
+   "titulo": "Por quem se afastou"
+  },
+  {
+   "cena": 25,
+   "titulo": "Sobre os ombros"
+  },
+  {
+   "cena": 30,
+   "titulo": "Vergonha e culpa"
+  },
+  {
+   "cena": 35,
+   "titulo": "O fim do maior capítulo"
+  },
+  {
+   "cena": 44,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 48,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 37,
+  "o_que": "O Salmo 119, o maior capítulo da Bíblia (176 versículos), é todo sobre amar a palavra de Deus (melhor do que ouro e mais doce do que o mel, v.72 e 103). E não termina com vitória: o último versículo é uma confissão de quem se perdeu e pede para ser buscado — 'Desgarrei-me como a ovelha perdida; busca o teu servo, pois não me esqueci dos teus mandamentos' (v.176). Junto com Lucas 15:5: o pastor carrega a ovelha 'sobre seus ombros, cheio de júbilo'."
+ },
+ "short_isca": {
+  "cenas": [
+   29
+  ],
+  "texto_topo": "A FESTA É SUA",
+  "titulo": "Tem medo de voltar para Deus e ouvir cobrança? 🙏 | Salmo 119 e Lucas 15",
+  "hashtags": [
+   "salmo119",
+   "oracao",
+   "ovelhaperdida"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Você não foi embora de Deus de uma vez. Foi aos poucos. Uma oração que ficou para amanhã, um culto que ficou para depois, e quando você percebeu, já estava longe.",
+   "prompt_imagem": "a lone sheep on a misty hillside at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Jesus contou uma história sobre isso. E o maior capítulo da Bíblia inteira termina com uma frase que parece ter sido escrita para quem se sente assim, esta noite.",
+   "prompt_imagem": "fog drifting over dark green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você nem saiba dizer quando foi. Não teve uma briga com Deus, não teve um grande pecado. Só foi esfriando. A Bíblia fechada na gaveta, a fé guardada para depois.",
+   "prompt_imagem": "moon rising over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "E agora bate uma vergonha de voltar. Parece que você teria que explicar tudo, pedir desculpas por cada dia longe, antes de poder falar com Ele de novo.",
+   "prompt_imagem": "a dark sky with the first stars over a silent field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fique aqui um pouco. Não precisa explicar nada agora. Só respire devagar e escute a história que Jesus contou para gente exatamente como você.",
+   "prompt_imagem": "calm lake at night reflecting the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Um pastor tinha cem ovelhas. Numa tarde, contando o rebanho, ele chegou ao noventa e nove. Contou de novo. Faltava uma.",
+   "prompt_imagem": "a flock of sheep grazing on a green hillside at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Ovelha não foge de casa de propósito. Ela vai comendo o capim, de moita em moita, com a cabeça baixa. Quando levanta os olhos, o rebanho sumiu e ela não sabe voltar.",
+   "prompt_imagem": "a single sheep grazing alone on a rocky slope",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Foi isso que aconteceu com você? Um passo de cada vez, sempre com a cabeça baixa, ocupado com a vida, até olhar em volta e não reconhecer mais o caminho?",
+   "prompt_imagem": "a winding dirt path disappearing into the hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Jesus perguntou: Que homem dentre vós, tendo cem ovelhas e perdendo uma delas, não deixa no deserto as noventa e nove, e não vai após a perdida até que venha a achá-la?",
+   "prompt_imagem": "wild desert hills under a golden evening sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Repare na pergunta. Ele não diz: espera a ovelha voltar sozinha. Não diz: manda um recado. O pastor levanta e vai atrás dela. Até achar.",
+   "prompt_imagem": "a rocky ravine with long evening shadows",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Ovelha perdida não acha o caminho de volta sozinha. Quem acha é o pastor. E esta noite, talvez seja por isso que você chegou até esta oração.",
+   "prompt_imagem": "a narrow valley between dark hills at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Se esta oração já está falando com você, inscreva-se no canal, para orarmos juntos todas as noites. E agora, venha. Vamos orar.",
+   "prompt_imagem": "soft clouds drifting over hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Senhor, eu estou aqui. Faz tempo que eu não falo assim contigo. Eu não sei bem por onde começar, então eu começo do jeito que eu estou.",
+   "prompt_imagem": "a starry sky over a quiet meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Eu me afastei, Senhor. Não foi de uma vez. Foi uma desculpa por dia, um cansaço por semana, uma mágoa que eu fui deixando crescer. E quando eu vi, estava longe de ti.",
+   "prompt_imagem": "a lone tree on a hill under the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Eu troquei a oração pela tela do celular antes de dormir. Troquei a tua palavra pelas notícias. Troquei o teu silêncio pelo barulho, porque o silêncio me fazia pensar.",
+   "prompt_imagem": "dark forest under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Talvez quem está ouvindo se afastou por causa de uma decepção. Orou e não viu resposta. Alguém da igreja machucou. E foi mais fácil ir parando do que contar a dor.",
+   "prompt_imagem": "rain falling softly on a dark lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Senhor, tu sabes o que aconteceu. Tu viste cada passo. Eu não preciso fingir que estou bem para falar contigo. Eu só preciso voltar.",
+   "prompt_imagem": "mist rising slowly from a river at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Se você quiser, escreva nos comentários só esta palavra: voltei. A gente vai orar por você pelo nome, e você vai ver que não está voltando sozinho.",
+   "prompt_imagem": "a quiet river under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Senhor, eu oro agora por quem nem se lembra da última vez que orou. Por quem cresceu na igreja e hoje sente que aquilo ficou na infância.",
+   "prompt_imagem": "a field of tall grass under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Por quem foi embora com raiva de ti, e hoje sente falta, mas não sabe como pedir desculpa. Tu não estás de braços cruzados. Tu estás procurando.",
+   "prompt_imagem": "dark hills with a pale glow on the horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Pela mãe e pelo pai que se afastaram de ti e, no fundo, têm medo que os filhos sigam o mesmo caminho. Senhor, começa por esta casa esta noite.",
+   "prompt_imagem": "a small valley at night with the moon over the hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Por quem vive longe de casa, numa cidade estranha, e perdeu o costume de orar junto com a mudança. Senhor, tu não ficaste na cidade antiga. Tu foste junto. Tu estás no quarto alugado, no ônibus de madrugada, no trabalho pesado. Deixa essa pessoa sentir que nunca esteve sozinha.",
+   "prompt_imagem": "a long empty road through dark hills at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Pelo coração que ficou frio. Que já não sente nada quando ouve falar de ti. Senhor, quem tem frio não precisa sentir calor primeiro para se aproximar do fogo. Só precisa chegar perto.",
+   "prompt_imagem": "embers glowing under a starry sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Lá no Antigo Testamento, tu já tinhas prometido pelo profeta Ezequiel: A perdida buscarei, e a desgarrada tornarei a trazer, e a quebrada ligarei, e a enferma fortalecerei.",
+   "prompt_imagem": "sunrise light breaking over misty mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "A perdida buscarei. Senhor, essa sou eu. Esse sou eu. Eu me perdi, eu me desgarrei, e eu estou quebrado em lugares que ninguém vê. Busca-me.",
+   "prompt_imagem": "a single sheep standing on a misty ridge",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "E então, quando o pastor finalmente acha a ovelha, o que ele faz? Ele não bate nela. Não arrasta pelo pescoço. Não faz um sermão sobre o perigo.",
+   "prompt_imagem": "a shepherd's path through green hills at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Jesus disse: E, achando-a, a põe sobre seus ombros, cheio de júbilo. Sobre os ombros. A ovelha cansada não volta andando. Ela volta carregada.",
+   "prompt_imagem": "golden morning light over rolling hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "E repare: cheio de júbilo. Não é um pastor bravo que carrega a ovelha. É um pastor feliz. A volta dela é a alegria dele.",
+   "prompt_imagem": "sunbeams through clouds over a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "E, chegando à sua casa, convoca os amigos e vizinhos, dizendo-lhes: Alegrai-vos comigo, porque já achei a minha ovelha perdida.",
+   "prompt_imagem": "a warm sunset over quiet farmland",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contando uma história, voz calma e próxima"
+  },
+  {
+   "trecho": "Você tem medo de voltar e ser recebido com cobrança. Mas a história que Jesus contou termina numa festa. A festa é por você.",
+   "prompt_imagem": "colorful sky at sunset over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Senhor, eu estou cansado demais para voltar andando. Então me carrega. Põe-me sobre os teus ombros, como fizeste com aquela ovelha.",
+   "prompt_imagem": "soft evening clouds over hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Eu entrego a ti a vergonha. A vergonha de ter sumido, de ter prometido e não ter cumprido, de ter falado de ti para os outros e ter deixado de falar contigo.",
+   "prompt_imagem": "stars reflecting on still water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Eu entrego a ti a culpa que me afasta. Porque é sempre assim, Senhor: eu me sinto culpado e me afasto, e quanto mais me afasto, mais culpado me sinto.",
+   "prompt_imagem": "a dark sky slowly turning deep blue",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Quebra esse círculo esta noite. Em vez de fugir de ti por causa da culpa, eu corro para ti com a culpa na mão. Tu sabes o que fazer com ela.",
+   "prompt_imagem": "the first light of dawn over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Pelo profeta Isaías tu disseste que todos nós andamos desgarrados como ovelhas. Todos. Então eu não sou o único que se perdeu. E não sou o único que tu vais buscar.",
+   "prompt_imagem": "a flock of sheep on a hillside in the morning mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Agora a frase que eu prometi lá no começo. O Salmo 119 é o maior capítulo da Bíblia. São cento e setenta e seis versículos sobre amar a palavra de Deus.",
+   "prompt_imagem": "an old stone path through green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "Quem escreveu aquele salmo amava a palavra de Deus mais do que ouro, mais do que mel. Meditava nela o dia todo. Se alguém parecia firme na fé, era ele.",
+   "prompt_imagem": "golden sunlight on a field of wheat",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "E sabe como ele termina? Não termina com uma vitória. O último versículo do maior capítulo da Bíblia diz: Desgarrei-me como a ovelha perdida; busca o teu servo.",
+   "prompt_imagem": "a single sheep on a hill at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "Até quem mais amava a palavra se desgarrou. E a última coisa que ele fez foi exatamente o que você pode fazer agora: pedir para ser buscado.",
+   "prompt_imagem": "sunrise over a misty valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "Ele não disse: eu vou me consertar e depois volto. Ele disse: busca o teu servo. E logo depois: pois não me esqueci dos teus mandamentos.",
+   "prompt_imagem": "morning light on a quiet river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "Talvez seja o seu caso. Você se afastou, mas nunca esqueceu. Lá no fundo, ainda sabe o caminho de casa, ainda lembra das palavras. Isso é Deus segurando você por dentro.",
+   "prompt_imagem": "soft morning fog over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "Então diga comigo, devagar: Senhor, desgarrei-me como a ovelha perdida. Busca o teu servo. Busca a tua serva. Eu não me esqueci de ti.",
+   "prompt_imagem": "a calm lake at dawn with mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, voz emocionada e firme"
+  },
+  {
+   "trecho": "Senhor, esta noite eu não prometo que nunca mais vou me afastar. Eu prometo que, toda vez que eu me perder, eu vou pedir para ser buscado.",
+   "prompt_imagem": "a starry sky over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, oração lenta e sincera"
+  },
+  {
+   "trecho": "Cuida de mim enquanto eu durmo. Que amanhã eu acorde perto de ti. Que eu abra a tua palavra, nem que seja um versículo, e lembre que estou em casa.",
+   "prompt_imagem": "moonlight over a calm sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Promessas para levar para a cama. O Senhor é o meu pastor, nada me faltará. Refrigera a minha alma; guia-me pelas veredas da justiça, por amor do seu nome.",
+   "prompt_imagem": "quiet green pasture under the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "E ainda: Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo. Tu estás comigo, Senhor. Mesmo quando eu me afastei, tu nunca saíste de perto. Eu é que parei de olhar. Esta noite eu olho de novo para ti, e descanso.",
+   "prompt_imagem": "a deep valley in shadow with light on the peaks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Jesus disse que há alegria no céu por um pecador que se arrepende. Hoje pode ser essa alegria. Por você.",
+   "prompt_imagem": "a night sky full of stars over a valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "E agora, vamos orar devagar o versículo da noite, uma vez só, como quem se entrega: Desgarrei-me como a ovelha perdida; busca o teu servo, pois não me esqueci dos teus mandamentos.",
+   "prompt_imagem": "moon over calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Que o Pastor que deixou as noventa e nove encontre você esta noite onde você estiver. No sofá, na cama, no trabalho, longe de casa. Ele sabe o caminho até você.",
+   "prompt_imagem": "a quiet meadow under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Que ele coloque você sobre os ombros e carregue o peso que você não aguenta mais. E que você durma como uma ovelha que voltou para o rebanho.",
+   "prompt_imagem": "sheep resting in a field at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Se esta oração falou com você, inscreva-se no canal e volte amanhã à noite, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está perdido demais para ser achado. O Pastor já está a caminho. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  }
+ ]
+}

@@ -2,3 +2,4 @@
 short_antes_de_nos_trex_nunca_viu_estegossauro.json
 short_antes_de_nos_sarcosuchus_onibus.json
 short_antes_de_nos_seis_meses_no_ovo.json
+short_antes_de_nos_mil_dentes_edmontosaurus.json

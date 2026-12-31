@@ -1,0 +1,110 @@
+{
+ "titulo": "Ezequias pediu um sinal. A sombra andou para trás",
+ "gancho_tela": "A sombra voltou para trás?",
+ "referencia": "2 Reis 20:11",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Israel, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "eighth century BC ancient Judah, a royal palace of rough pale limestone blocks and cedar beams on a hill, bare limestone hills around, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "A sombra de um relógio de sol voltou dez degraus para trás.",
+   "prompt_imagem": "a wide outdoor stairway of pale limestone steps climbing the side of an ancient stone palace courtyard, one tall stone pillar at the top casting a long dark shadow down across the steps, the edge of the shadow sliding back up the steps, strong golden sunlight and god rays, dust in the air, seen from slightly below",
+   "prompt_movimento": "the long shadow slowly slides back up the stone steps, dust glitters in the sunbeams, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O rei Ezequias estava doente, à beira da morte.",
+   "prompt_imagem": "an empty low wooden bed with rumpled linen covers in a dim stone room of an ancient palace, a folded wool blanket, one narrow window letting in a thin shaft of grey light",
+   "prompt_movimento": "the thin shaft of light trembles, dust drifts slowly, the linen moves slightly in a draft, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O profeta Isaías disse: Ordena a tua casa, porque morrerás e não viverás.",
+   "prompt_imagem": "an open doorway without a door in a thick limestone wall, harsh white daylight pouring in across a dark stone floor, long shadows",
+   "prompt_movimento": "the light flickers as clouds pass, dust floats in the beam, slow camera sliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ezequias virou o rosto para a parede, orou e chorou muitíssimo.",
+   "prompt_imagem": "close-up of a bare rough limestone wall in a dim room, a few dark wet drops on the stone and on the edge of a linen cover below, cold faint light",
+   "prompt_movimento": "a single drop slides slowly down the stone, the faint light shifts, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Isaías nem tinha saído do pátio quando Deus o mandou voltar.",
+   "prompt_imagem": "wide view from high above of an empty paved stone courtyard of an ancient limestone palace, a long sharp shadow of a pillar across the paving stones, afternoon light",
+   "prompt_movimento": "shadows of clouds pass over the courtyard, dust swirls on the paving stones, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ouvi a tua oração e vi as tuas lágrimas. Acrescentarei aos teus dias quinze anos.",
+   "prompt_imagem": "the same dim stone room now filled with warm golden light streaming through the narrow window onto the linen bed covers, dust sparkling in the beam",
+   "prompt_movimento": "the golden beam slowly widens across the room, dust sparkles, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ezequias pediu um sinal. Isaías perguntou: a sombra adianta ou volta dez graus?",
+   "prompt_imagem": "a wide outdoor stairway of pale limestone steps climbing the side of an ancient stone palace courtyard, one tall stone pillar at the top casting a long dark shadow down across the steps, seen from the side, the shadow covering exactly the lower half of the steps, afternoon light",
+   "prompt_movimento": "sunlight shifts slowly on the steps, dust drifts, slow camera sliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "É fácil a sombra descer, respondeu o rei. Que ela volte dez graus.",
+   "prompt_imagem": "close-up of the edge of a dark shadow lying across worn pale limestone steps, the line between light and shadow sharp, warm sunlight",
+   "prompt_movimento": "the line of shadow trembles in the heat, tiny dust particles float, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Isaías clamou ao Senhor, e a sombra voltou dez graus no relógio de Acaz.",
+   "prompt_imagem": "a wide outdoor stairway of pale limestone steps climbing the side of an ancient stone palace courtyard, one tall stone pillar at the top casting a long dark shadow down across the steps, the shadow pulled back to the top steps, the lower steps now glowing in bright golden light, god rays pouring from the sky",
+   "prompt_movimento": "the shadow slowly retreats up the steps, the light brightens, rays shimmer, slow camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Em hebraico, graus é a mesma palavra de degraus: os degraus de Acaz.",
+   "prompt_imagem": "a long row of worn pale limestone steps seen from directly above, half in golden sunlight and half in shadow, dust on the stones",
+   "prompt_movimento": "the shadow edge shifts slightly, dust drifts across the steps, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus ouviu um rei que chorava virado para a parede. Segundo Reis vinte.",
+   "prompt_imagem": "an ancient limestone palace on a hill at sunset seen from far away, golden light on the walls, bare hills around under a glowing sky",
+   "prompt_movimento": "the golden light slowly fades on the walls, clouds drift, slow aerial camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Se hoje você só consegue chorar, Ele vê as lágrimas. Siga o Mensageiro.",
+   "prompt_imagem": "a wide outdoor stairway of pale limestone steps climbing the side of an ancient stone palace courtyard, one tall stone pillar at the top casting a long dark shadow down across the steps, lit by the first soft golden light of dawn, the shadow short and gentle, mist over the hills behind",
+   "prompt_movimento": "dawn light slowly climbs the steps, mist drifts, slow camera pulling back and rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, obrigado porque o Senhor vê as minhas lágrimas 🙏\n2 Reis 20:1-11 (e Isaías 38)\nComente Amém e conte: por que você está orando hoje?",
+ "hashtags": [
+  "#Ezequias",
+  "#Bíblia",
+  "#CuriosidadesBíblicas",
+  "#MilagresDaBíblia",
+  "#AntigoTestamento"
+ ],
+ "fontes": [
+  "2 Reis 20:1-11 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc/2rs/20 (v.1 'Ordena a tua casa, porque morrerás e não viverás'; v.2 'virou o rosto para a parede e orou ao Senhor'; v.3 'E chorou Ezequias muitíssimo'; v.4 Isaías ainda não tinha saído do meio do pátio; v.5 'Ouvi a tua oração e vi as tuas lágrimas'; v.6 'acrescentarei aos teus dias quinze anos'; v.9 'Adiantar-se-á a sombra dez graus ou voltará dez graus atrás?'; v.10 'É fácil que a sombra decline dez graus; não aconteça isso, mas volte a sombra dez graus'; v.11 'fez voltar a sombra dez graus, pelos graus que já tinha declinado no relógio de sol de Acaz')",
+  "Hebraico ma'alot ('degraus'), a mesma palavra dos títulos 'Cântico de degraus' (Salmos 120–134); traduções modernas trazem 'a escadaria de Acaz' (nota de 2 Reis 20:11 e Isaías 38:8)"
+ ]
+}

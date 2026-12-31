@@ -1,0 +1,76 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha mais de mil dentes — e nenhum na frente da boca",
+  "gancho_tela": "MAIS DE MIL DENTES",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 67 million years ago: wild coastal lowlands of ferns, horsetails and conifers along slow rivers; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro tinha mais de mil dentes na boca.",
+      "prompt_imagem": "one single Edmontosaurus, a large duck-billed hadrosaur dinosaur with a long low flat head without any crest, a broad flat toothless duck-like beak at the front of the snout, grey pebbly lizard-like scales, thick tail held straight back, standing on two strong hind legs, with ONE head, huge in the frame, side view, mouth closed, chewing a bunch of green conifer branches sticking out of the side of its beak, in an empty wild fern lowland, only ferns and conifers behind it, flat empty horizon, warm golden morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Na frente, só um bico sem dentes, para arrancar folhas.",
+      "prompt_imagem": "close-up side view of the front of the head of one single Edmontosaurus, a large duck-billed hadrosaur dinosaur with a long low flat head without any crest, a broad flat toothless duck-like beak at the front of the snout, grey pebbly lizard-like scales, thick tail held straight back, standing on two strong hind legs, the broad flat toothless duck-like beak closed around a green fern frond, pulling it from the plant, no teeth visible at the front, soft side light, ferns blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Lá atrás, centenas de dentes colados formavam uma lixa gigante.",
+      "prompt_imagem": "close-up of a flat slab of grey rock outdoors with one long fossil jaw bone lying on it, its inner side covered in a tight mosaic of hundreds of tiny dark brown diamond-shaped teeth packed in neat columns like a honeycomb, no skull, no face, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, outdoors at a fossil dig site in dry badlands, close-up macro view"
+    },
+    {
+      "trecho": "Ele mastigava de lado, moendo as plantas mais duras.",
+      "prompt_imagem": "one single Edmontosaurus, a large duck-billed hadrosaur dinosaur with a long low flat head without any crest, a broad flat toothless duck-like beak at the front of the snout, grey pebbly lizard-like scales, thick tail held straight back, standing on two strong hind legs, with ONE head, filling the frame, three-quarter view, mouth closed, cheeks full, a few chewed green conifer needles falling from the side of its beak, standing among horsetails and ferns by a slow river, hazy light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Quando um dente gastava, outro já vinha nascendo por baixo.",
+      "prompt_imagem": "close-up of a fossil jaw bone broken across, lying on bare grey stone outdoors, the cross section showing several small diamond-shaped teeth stacked one under the other in a vertical column, like a stack of coins, no skull, no face, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, outdoors at a fossil dig site in dry badlands, close-up macro view"
+    },
+    {
+      "trecho": "Milhares de dentes trocados por ano. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "low camera at ground level: a small herd of three Edmontosaurus duck-billed dinosaurs with long low flat crestless heads and broad flat toothless beaks, grey pebbly scales, grazing on low ferns at the edge of a slow river at sunset, one of them huge in the foreground, only ferns and conifers, flat empty horizon, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Edmontosaurus, um bico-de-pato que viveu no fim do Cretáceo na América do Norte, tinha mais de mil dentes em forma de losango, empilhados em colunas chamadas baterias dentárias (Guinness World Records). Cada metade de cada mandíbula tinha uma bateria: centenas de dentes colados formando uma superfície de moer (Museu Hooper, Universidade Carleton). Na frente da boca não havia dente nenhum: só um bico coberto de queratina, para cortar as plantas. As marcas de desgaste mostram que a mastigação era de um lado para o outro. Segundo o estudo de Gregory Erickson e colegas (Science, 2012), os hadrossauros tinham até 1.400 dentes em colunas que nasciam, gastavam e caíam a vida inteira — milhares de dentes trocados por ano. As imagens são reconstituições; cor e aspecto exato do animal são desconhecidos.\n\nVocê imaginava um dinossauro com mais de mil dentes? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#edmontosaurus",
+    "#curiosidades",
+    "#prehistoria"
+  ],
+  "fontes": [
+    "Guinness World Records, 'Dinosaur with most teeth': Edmontosaurus, dentes 'numbered more than a thousand in total, and were diamond-shaped', 'in columns known as tooth batteries': https://www.guinnessworldrecords.com/world-records/101443-dinosaur-with-most-teeth",
+    "Hooper Museum, Carleton University, 'Teeth and Chewing': 'Hadrosaurs have as many as 1000 teeth, packed tightly into four separate dental batteries'; dentes moviam 'from side to side'; bico 'covered with a tough keratinous sheath': https://hoopermuseum.earthsci.carleton.ca/hadrosaur/hadro6.html",
+    "EurekAlert / Erickson et al. (2012), Science — 'up to 1,400 teeth in columns that were constantly erupting, wearing down, and being shed throughout life. They shed thousands of teeth per year': https://www.eurekalert.org/multimedia/687478"
+  ]
+}

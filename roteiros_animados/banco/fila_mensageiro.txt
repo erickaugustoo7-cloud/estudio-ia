@@ -2,3 +2,5 @@
 oracao_noite_farinha_nao_acabou_salmo37.json
 eliseu_ferro_boiou_emprestado.json
 oracao_noite_deus_que_me_ve_agar_salmo142.json
+ezequias_sombra_voltou_dez_degraus.json
+oracao_noite_ovelha_perdida_salmo119.json
