@@ -95,3 +95,10 @@ Nunca publique nada, nunca mexa em segredos.
  "legenda": "1ª linha oração curta com 1–2 emojis\nReferência\nComente \"Amém\" ...",
  "hashtags": ["#Jesus", "..."], "fontes": ["Marcos 4:35-41"]}
 ```
+
+## Pré-história (Antes de Nós) — horizonte e fósseis (Revisor, 31/12, #607)
+- O gerador ignora negações: "no trees anywhere" pôs árvores e plantas folhosas no horizonte do Devoniano. Descreva o
+  horizonte de forma POSITIVA e não escreva a palavra do que não pode aparecer: "flat bare horizon of empty red mud
+  meeting a pale hazy sky", "only tiny green stick-like stems". Nada de "trees", "leaves", "grass" no prompt.
+- Fóssil: diga a forma real do pedaço ("one crab-like claw with two thick pointed fingers", "one rounded bumpy head shell
+  plate"); "shell plate" sozinho virou concha de vieira.
