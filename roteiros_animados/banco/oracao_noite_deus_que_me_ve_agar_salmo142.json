@@ -1,0 +1,487 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: o Deus que me vê — para quem se sente invisível (Salmo 142 e Agar)",
+ "titulo_youtube": "Quando Ninguém Te Enxerga, Deus Te Chama Pelo Nome | Salmo 142",
+ "gancho_tela": "Hoje ninguém disse o seu nome?",
+ "referencia": "Gênesis 16:13",
+ "cena_capa": 40,
+ "texto_capa": [
+  "NINGUÉM",
+  "*TE VÊ?",
+  "DEUS VÊ"
+ ],
+ "capa_prompt": "a tired Brazilian woman in her fifties sitting alone on a kitchen chair late at night, eyes closed in prayer, hands folded on her lap, clean dishes drying beside the sink, warm golden light, a window with a deep blue night sky behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "Uma serva egípcia, grávida, fugindo sozinha pelo deserto. Na casa de Abrão e Sarai, ninguém dizia o nome dela: era “a minha serva”, “a tua serva” (Gênesis 16:2-6). Junto a uma fonte no caminho de Sur, o Anjo do Senhor a encontrou e a chamou: “Agar, serva de Sarai, donde vens e para onde vais?” (16:8). E ela deu um nome a Deus: “Tu és Deus da vista” (16:13). Esta é uma oração para dormir para quem cuida de todo mundo e não tem quem cuide dele, para quem se sente sozinho dentro de casa e para quem sente que ninguém vê o que carrega. Oramos juntos o Salmo 142, que Davi fez escondido na caverna: “ninguém cuidou da minha alma… tu és o meu refúgio” (Salmo 142:4-5). Escreva o seu primeiro nome nos comentários — a gente ora por você pelo nome. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo142",
+  "#OraçãoParaDormir",
+  "#DeusQueMeVê",
+  "#OraçãoDaNoite",
+  "#Agar"
+ ],
+ "fontes": [
+  "Gênesis 16:1-16 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/gn/16 (v.2 'a minha serva', v.6 'Eis que tua serva está na tua mão', v.7 'junto a uma fonte de água no deserto', v.8 'Agar, serva de Sarai, donde vens e para onde vais?', v.11 Ismael 'porquanto o Senhor ouviu a tua aflição', v.13 'Tu és Deus da vista', v.14 poço de Laai-Roi)",
+  "Salmo 142 (título: 'Oração que fez quando estava na caverna'), v.1-5 e 7 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/roth+arc/sl/142",
+  "Salmo 139:1-2; Isaías 43:1; Mateus 10:29-31 — Almeida Revista e Corrigida",
+  "Ismael = 'Deus ouve' (hebr. Yishma'el); El Roi = 'Deus que me vê'; Beer-lahai-roi = 'poço do Vivente que me vê' (nota de Gênesis 16:11-14 nas traduções modernas)"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Quando ninguém vê"
+  },
+  {
+   "cena": 5,
+   "titulo": "Agar, a serva sem nome"
+  },
+  {
+   "cena": 12,
+   "titulo": "A fonte no deserto"
+  },
+  {
+   "cena": 14,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 19,
+   "titulo": "Por quem cuida de todos"
+  },
+  {
+   "cena": 24,
+   "titulo": "Pela solidão"
+  },
+  {
+   "cena": 28,
+   "titulo": "Trabalho e corpo cansado"
+  },
+  {
+   "cena": 31,
+   "titulo": "Deus chama pelo nome"
+  },
+  {
+   "cena": 43,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 46,
+   "titulo": "Salmo 142 devagar"
+  },
+  {
+   "cena": 51,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 33,
+  "o_que": "Em Gênesis 16, Sarai e Abrão só falam de Agar como 'a minha serva'/'a tua serva' (v.2, 5, 6). A primeira palavra do Anjo do Senhor, na fonte do deserto, é o nome dela: 'Agar, serva de Sarai, donde vens e para onde vais?' (v.8). Deus dá ao filho o nome Ismael, 'Deus ouve' (v.11), e a serva que ninguém chamava pelo nome dá um nome a Deus: 'Tu és Deus da vista' (El Roi, v.13); o poço vira Laai-Roi (v.14)."
+ },
+ "short_isca": {
+  "cenas": [
+   40
+  ],
+  "texto_topo": "DEUS SABE SEU NOME",
+  "titulo": "Para quem sente que ninguém vê o que carrega 🙏 | Salmo 142 e Gênesis 16",
+  "hashtags": [
+   "salmo142",
+   "oracao",
+   "deusquemeve"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Hoje ninguém disse o seu nome, não é? Você cuidou, resolveu, carregou o dia inteiro, e parece que ninguém percebeu.",
+   "prompt_imagem": "a clear night sky full of stars over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Na Bíblia, uma mulher fugiu para o deserto sentindo a mesma coisa. Na casa onde ela vivia, ninguém dizia o nome dela. E a primeira palavra que Deus disse a ela, lá no deserto, ainda serve para você esta noite.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você seja a pessoa que lembra de tudo na casa. O remédio, a conta, o aniversário de cada um. Mas quando é você que está mal, ninguém pergunta como você está.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez você trabalhe muito e ninguém agradeça. Ou ame alguém que nem olha mais nos seus olhos. Ou esteja num lugar cheio de gente e se sinta sozinho no meio de todos.",
+   "prompt_imagem": "a lonely tree on a hill under the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Fica aqui comigo um pouco. Respira devagar. Antes de orar, deixa eu te contar a história dessa mulher. O nome dela era Agar.",
+   "prompt_imagem": "calm lake at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Agar era egípcia. Era serva na casa de Abrão e de Sarai, um casal que esperava um filho havia muitos anos. E o filho não vinha.",
+   "prompt_imagem": "dry desert landscape at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Depois de dez anos morando em Canaã, Sarai fez o que se fazia naquele tempo: deu a sua serva a Abrão, para que o filho dela fosse contado como filho da casa.",
+   "prompt_imagem": "golden sand dunes in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ninguém perguntou a Agar o que ela queria. Ela era serva. Ela não escolhia nada. Nem o marido, nem o futuro, nem o próprio filho.",
+   "prompt_imagem": "empty desert under a hazy sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agar engravidou. E a casa virou uma guerra. Ela passou a desprezar a senhora, e Sarai foi se queixar com Abrão: o Senhor julgue entre mim e ti.",
+   "prompt_imagem": "dark storm clouds over the desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora repara numa coisa. Nessa conversa, Sarai e Abrão nunca falam o nome dela. Sarai diz: a minha serva. E Abrão responde: eis que tua serva está na tua mão.",
+   "prompt_imagem": "cracked dry desert ground under a hazy sun",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E Sarai a afligiu. A Bíblia não conta os detalhes. Só diz que foi tão duro que Agar fugiu. Grávida, sozinha, pelo deserto.",
+   "prompt_imagem": "a lonely dirt road through the desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Ela pegou o caminho de Sur, a estrada do deserto que levava para o Egito. Estava voltando para a terra dela. Sem ninguém, sem nada, com um filho na barriga.",
+   "prompt_imagem": "desert road at dusk with distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E lá, junto a uma fonte de água no deserto, alguém a encontrou. A Bíblia diz que o Anjo do Senhor a achou. Ela não foi procurar Deus. Deus foi atrás dela.",
+   "prompt_imagem": "a small spring of water in the desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Guarda essa fonte no coração, que daqui a pouco a gente volta para ela. E se esta oração está falando com você, inscreva-se no canal, para orarmos juntos de novo amanhã à noite.",
+   "prompt_imagem": "oasis with palm trees in the desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "íntimo e acolhedor, com ternura"
+  },
+  {
+   "trecho": "Agora vamos orar. Solta os ombros. Deixa o travesseiro segurar o peso da sua cabeça. Você não precisa ser forte agora. Aqui, com Deus, você pode ser só você.",
+   "prompt_imagem": "soft clouds moving across the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "íntimo e acolhedor, com ternura"
+  },
+  {
+   "trecho": "Davi também conheceu esse deserto. Fugindo do rei Saul, escondido numa caverna, ele fez uma oração que virou o Salmo cento e quarenta e dois. E nela tem uma frase que talvez seja a sua.",
+   "prompt_imagem": "entrance of a rocky cave in the mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "íntimo e acolhedor, com ternura"
+  },
+  {
+   "trecho": "Olhei para a minha direita e vi; mas não havia quem me conhecesse; refúgio me faltou; ninguém cuidou da minha alma.",
+   "prompt_imagem": "rocky canyon at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "íntimo e acolhedor, com ternura"
+  },
+  {
+   "trecho": "Ninguém cuidou da minha alma. Foi Davi, o ungido, o futuro rei, quem disse isso. Então você não está errado quando sente isso. Você só está sendo honesto com Deus.",
+   "prompt_imagem": "sunset over rocky hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "íntimo e acolhedor, com ternura"
+  },
+  {
+   "trecho": "E ele continua: Quando o meu espírito estava angustiado em mim, então, conheceste a minha vereda. Ninguém conhecia Davi naquela caverna. Mas Deus conhecia o caminho dele, passo por passo.",
+   "prompt_imagem": "a winding mountain trail at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "íntimo e acolhedor, com ternura"
+  },
+  {
+   "trecho": "Senhor, eu te trago agora quem cuida de todo mundo e não tem quem cuide dele. A mãe que é a última a comer. O pai que sorri para não preocupar ninguém.",
+   "prompt_imagem": "warm sunset over a quiet field",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "A filha que cuida do pai doente. O filho que segurou a família quando tudo caiu. Senhor, olha para essas pessoas. Chama cada uma pelo nome esta noite.",
+   "prompt_imagem": "gentle waves on a beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Se você é essa pessoa, saiba: Deus viu cada coisa que você fez hoje e ninguém agradeceu. O prato lavado. A conta paga. A paciência que você teve quando queria gritar.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Nada disso foi invisível para Ele. Nenhuma lágrima, nenhum esforço, nenhum cansaço se perdeu. Ele guardou tudo.",
+   "prompt_imagem": "stars reflected in a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "E se você está passando por isso agora, eu não vou te dizer para fingir que está tudo bem. Agar não fingiu. Ela fugiu, chorou, cansou. E foi justamente nesse estado que Deus a encontrou, no meio do caminho.",
+   "prompt_imagem": "a narrow path through a quiet forest at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Senhor, eu oro agora por quem se sente sozinho dentro de casa. Por quem dorme ao lado de alguém e mesmo assim se sente só. Por quem fala e ninguém escuta.",
+   "prompt_imagem": "moonlight over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Por quem foi trocado, esquecido, deixado de lado. Por quem não foi chamado para a festa, não foi escolhido, não foi lembrado no aniversário.",
+   "prompt_imagem": "autumn leaves falling in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Pai, entra nesse quarto agora. Senta do lado dessa pessoa. Que ela sinta, antes de dormir, que tem alguém olhando para ela com amor.",
+   "prompt_imagem": "soft morning mist over a meadow",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Se você quiser, escreva o seu nome nos comentários. Só o seu primeiro nome. A gente vai orar por você pelo nome, uma pessoa de cada vez.",
+   "prompt_imagem": "warm golden sunset glow over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Senhor, eu oro por quem trabalha muito e não é valorizado. Pelo chefe que não vê, pelo salário que não dá, pelo esforço que ninguém nota.",
+   "prompt_imagem": "sunrise over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Dá forças para amanhã. Abre portas que ninguém consegue fechar. E que essa pessoa trabalhe como quem trabalha para Ti, que vês tudo o que é feito em segredo.",
+   "prompt_imagem": "golden wheat field in the wind",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "E eu oro pelo corpo cansado. Pela dor nas costas, pela cabeça pesada, pelo remédio que você toma sem contar para ninguém. Descansa esse corpo, Senhor. Cura o que precisa ser curado.",
+   "prompt_imagem": "a gentle waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "oração íntima, voz baixa, ternura"
+  },
+  {
+   "trecho": "Agora volta comigo para aquela fonte no deserto. Agar está sentada perto da água. Cansada, grávida, sem ninguém. E alguém começa a falar com ela.",
+   "prompt_imagem": "a small spring of clear water among desert rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Durante toda a história, ninguém tinha dito o nome dela. Nem a senhora, nem o pai do filho que ela carregava. Era sempre: a serva. A minha serva. A tua serva.",
+   "prompt_imagem": "dry desert landscape at golden hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "E a primeira palavra que Deus diz a ela, no deserto, é o nome dela. Agar.",
+   "prompt_imagem": "sunlight breaking through clouds over the desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Agar, serva de Sarai, donde vens e para onde vais? Deus chamou pelo nome a mulher que ninguém chamava pelo nome.",
+   "prompt_imagem": "god rays over desert mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "E Ele não perguntou porque não sabia. Perguntou para que ela pudesse falar. E ela falou a verdade: Venho fugida da face de Sarai, minha senhora.",
+   "prompt_imagem": "clear water flowing over stones",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Então Deus deu nome ao filho dela: chamarás o seu nome Ismael, porquanto o Senhor ouviu a tua aflição. Em hebraico, Ismael quer dizer: Deus ouve.",
+   "prompt_imagem": "sunrise over the desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "E aí vem uma das coisas mais bonitas da Bíblia. A serva que ninguém chamava pelo nome deu um nome a Deus.",
+   "prompt_imagem": "golden light over sand dunes",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Ela disse: Tu és Deus da vista. Em hebraico, El Roi: o Deus que me vê. E o poço daquele lugar ficou com o nome de Laai-Roi: o poço daquele que vive e me vê.",
+   "prompt_imagem": "a desert oasis with palm trees and clear water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Você entendeu? Toda vez que alguém chamasse aquele menino, Ismael, ia lembrar: Deus ouviu. E toda vez que alguém bebesse daquele poço: Deus viu.",
+   "prompt_imagem": "clear water flowing in a desert stream",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Se hoje ninguém disse o seu nome, Deus disse. Ele sabe de onde você vem e para onde vai. Você não é invisível para Ele.",
+   "prompt_imagem": "sunrise light over a quiet lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Agar não voltou para uma vida fácil. A Bíblia é honesta: a história dela ainda teve dor. Mas ela voltou sabendo uma coisa que ninguém podia tirar dela: eu sou vista. Deus me vê.",
+   "prompt_imagem": "morning light over desert hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Então, antes de dormir, faz igual a ela. Fala com Deus de onde você está. Diz de onde você vem e para onde não sabe ir. Ele não se assusta com a sua verdade. Ele já viu, e continua aqui.",
+   "prompt_imagem": "a peaceful lake at dawn with mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "revelação, a voz se abre, esperança"
+  },
+  {
+   "trecho": "Leva essas promessas para o travesseiro. Salmo cento e trinta e nove: Senhor, tu me sondaste e me conheces. Tu conheces o meu assentar e o meu levantar.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Isaías quarenta e três: não temas, porque eu te remi; chamei-te pelo teu nome; tu és meu. Ele chamou o seu nome também.",
+   "prompt_imagem": "milky way over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "E Jesus disse que nenhum passarinho cai em terra sem o Pai saber. E até mesmo os cabelos da vossa cabeça estão todos contados. Não temais, pois; mais valeis vós do que muitos passarinhos.",
+   "prompt_imagem": "small birds flying at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Agora ora comigo, bem devagar, a oração de Davi na caverna. Com a minha voz clamei ao Senhor; com a minha voz ao Senhor supliquei.",
+   "prompt_imagem": "moonlight on calm water",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave, bem devagar"
+  },
+  {
+   "trecho": "Derramei a minha queixa perante a sua face; expus-lhe a minha angústia. Derrama a sua também, agora, sem pressa. Ele está ouvindo.",
+   "prompt_imagem": "a calm river at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave, bem devagar"
+  },
+  {
+   "trecho": "Quando o meu espírito estava angustiado em mim, então, conheceste a minha vereda. Ele conhece o seu caminho, até o pedaço que ninguém viu.",
+   "prompt_imagem": "a quiet forest path in soft light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave, bem devagar"
+  },
+  {
+   "trecho": "A ti, ó Senhor, clamei; eu disse: tu és o meu refúgio e a minha porção na terra dos viventes.",
+   "prompt_imagem": "stars over a dark mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave, bem devagar"
+  },
+  {
+   "trecho": "Tira a minha alma da prisão, para que louve o teu nome; os justos me rodearão, pois me fizeste bem.",
+   "prompt_imagem": "dawn breaking over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave, bem devagar"
+  },
+  {
+   "trecho": "Que você durma sabendo que o Deus que encontrou Agar no deserto sabe exatamente onde você está deitado agora. Ele vê. Ele ouve. Ele sabe o seu nome.",
+   "prompt_imagem": "a calm ocean at night with stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã à noite, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não é invisível. O Deus que vê está com você. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, promessa, voz suave"
+  }
+ ]
+}

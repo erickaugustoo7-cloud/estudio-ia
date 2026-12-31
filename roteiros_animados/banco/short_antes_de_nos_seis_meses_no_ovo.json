@@ -1,0 +1,74 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Um filhote de dinossauro passava até seis meses dentro do ovo",
+  "gancho_tela": "SEIS MESES DENTRO DO OVO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 75 million years ago: wild lowlands of ferns and conifers and open sandy plains; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Um filhote de dinossauro podia passar seis meses dentro do ovo.",
+      "prompt_imagem": "one single Hypacrosaurus, a large duck-billed hadrosaur dinosaur with a flat wide toothless duck-like beak, a tall rounded hollow bony crest on top of its head, a tall ridge along its back, thick tail held straight back, standing on two strong hind legs, huge in the frame, side view, bending its head down over large round pale grey dinosaur eggs with rough pebbly shells arranged in a ring inside a low mound nest of mud and dry plants, in an empty wild fern lowland, only ferns and dry conifers behind it, flat empty horizon, warm golden morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Nenhuma ave de hoje leva tanto para chocar.",
+      "prompt_imagem": "close-up from directly above of large round pale grey dinosaur eggs with rough pebbly shells arranged in a ring inside a low mound nest of mud and dry plants, one egg slightly cracked, soft green ferns at the edge of the frame, warm side light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Cientistas contaram linhas nos dentes de embriões fósseis: cada linha, um dia.",
+      "prompt_imagem": "microscope photo of a thin polished slice of fossil tooth: an abstract pattern of very fine parallel curved growth lines in amber and brown, like tree rings, no shapes, no animals, no figures",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, scientific microscope photograph in a laboratory, close-up macro view"
+    },
+    {
+      "trecho": "O Protoceratops, do tamanho de um porco, levava quase três meses.",
+      "prompt_imagem": "one single Protoceratops, a small stocky four-legged dinosaur the size of a pig, sharp hooked parrot-like beak, a short wide bony frill at the back of the head, NO horns, NO ears, filling the frame, side view, lying beside a shallow sand nest of small elongated eggs, in an empty wild desert of red sand dunes, only sand and sky behind it, flat empty horizon, warm evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O Hypacrosaurus, um bico-de-pato, levava quase seis meses.",
+      "prompt_imagem": "low camera at ground level: one single Hypacrosaurus, a large duck-billed hadrosaur dinosaur with a flat wide toothless duck-like beak, a tall rounded hollow bony crest on top of its head, a tall ridge along its back, thick tail held straight back, standing on two strong hind legs, towering huge in the background, standing guard over large round pale grey dinosaur eggs with rough pebbly shells arranged in a ring inside a low mound nest of mud and dry plants in the foreground, in an empty wild fern lowland, only ferns and conifers, hazy morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Meio ano só para nascer. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of one tiny baby Hypacrosaurus duck-billed dinosaur, flat little beak and a small bump of a crest on its head, poking its head out of a cracked large round pale grey egg in a mound nest of mud and dry plants, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Em 2017, Gregory Erickson (Universidade Estadual da Flórida), Darla Zelenitsky, David Kay e Mark Norell (Museu Americano de História Natural) contaram as linhas de von Ebner — camadas que o dente deposita uma por dia — nos dentes de embriões fossilizados. Resultado: os embriões de Protoceratops (do Deserto de Gobi, na Mongólia; um dinossauro do tamanho de um porco) tinham cerca de 3 meses (mínimo de ~83 dias) e os de Hypacrosaurus, um bico-de-pato de Alberta, no Canadá, cerca de 6 meses (mínimo de ~171 dias). As aves de hoje chocam em 11 a 85 dias: a incubação dos dinossauros estudados era lenta, como a dos répteis. As imagens são reconstituições; cor e aspecto exato dos animais e dos ovos são desconhecidos.\n\nVocê imaginava que um dinossauro esperava tanto para nascer? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#ovosdedinossauro",
+    "#curiosidades",
+    "#prehistoria"
+  ],
+  "fontes": [
+    "AMNH, 'Research on Dinosaur Embryos Reveals that Eggs Took 3 to 6 Months to Hatch': Protoceratops 'about three months old', Hypacrosaurus 'about six months old', linhas 'put down daily', 'pig-sized', Gobi (Mongólia) e Alberta (Canadá), aves 'hatch within 11 to 85 days': https://amnh.org/about/press-center/dinosaur-eggs-took-3-to-6-months-to-hatch",
+    "Erickson, G. M.; Zelenitsky, D. K.; Kay, D. I.; Norell, M. A. (2017). Dinosaur incubation periods directly determined from growth-line counts in embryonic teeth show reptilian-grade development. PNAS 114(3): 540–545 (83,16 d mínimo para P. andrewsi; 171,47 d para H. stebingeri): https://pmc.ncbi.nlm.nih.gov/articles/PMC5255600"
+  ]
+}

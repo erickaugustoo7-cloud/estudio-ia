@@ -1,2 +1,4 @@
 # Banco do MODO RESERVA — Mensageiro (um arquivo .json desta pasta por linha; alterna oração e animação).
 oracao_noite_farinha_nao_acabou_salmo37.json
+eliseu_ferro_boiou_emprestado.json
+oracao_noite_deus_que_me_ve_agar_salmo142.json

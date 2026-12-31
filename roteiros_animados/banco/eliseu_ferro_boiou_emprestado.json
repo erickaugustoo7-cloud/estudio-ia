@@ -1,0 +1,109 @@
+{
+ "titulo": "Eliseu fez o ferro boiar. Ele era emprestado",
+ "gancho_tela": "Eliseu fez o ferro boiar?",
+ "referencia": "2 Reis 6:6",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Israel, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "ninth century BC ancient Israel, the Jordan river valley, green thickets and tall trees along muddy banks, bare limestone hills, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Eliseu fez um pedaço de ferro boiar no rio Jordão.",
+   "prompt_imagem": "one heavy dark wedge-shaped iron blade with a round hole for a handle, its wooden handle missing, floating flat on the surface of a calm green river, a beam of golden god rays falling on it, tall trees on the banks, seen from slightly above",
+   "prompt_movimento": "the iron blade bobs gently on the water, ripples spread slowly in rings, light shimmers, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os filhos dos profetas disseram: o lugar onde moramos ficou pequeno demais.",
+   "prompt_imagem": "a handful of one-story rough fieldstone huts with flat mud roofs crowded tightly together on a dry hillside, seen from close, warm afternoon light and dust in the air",
+   "prompt_movimento": "dust drifts slowly in the warm light, thin smoke rises from one roof, slow camera sliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Então desceram ao Jordão para cortar vigas e construir uma casa nova.",
+   "prompt_imagem": "wide view from high above of the winding Jordan river between thick green trees, a few freshly cut long tree trunks lying side by side on the muddy bank, morning mist",
+   "prompt_movimento": "the mist drifts slowly over the river, leaves stir in the wind, the water flows, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Um deles derrubava uma viga quando o ferro escapou e caiu na água.",
+   "prompt_imagem": "a sudden splash of water in a green river right next to the muddy bank, droplets flying in the sunlight, one freshly cut tree trunk lying across the bank",
+   "prompt_movimento": "the splash rises and falls back slowly in slow motion, droplets sparkle, rings spread across the water",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ele gritou: Ai, meu senhor! Ele era emprestado!",
+   "prompt_imagem": "one empty wooden axe handle lying alone on the wet muddy riverbank, its iron head gone, dark ripples spreading on the river water behind it, cold grey light",
+   "prompt_movimento": "the ripples spread slowly and fade on the water, reeds tremble, slow camera push in on the empty handle",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ferro era raro e caro. E aquela ferramenta nem era dele.",
+   "prompt_imagem": "close-up of the deep greenish-brown river water where something sank, a few last bubbles rising to the surface, reeds at the edge of the frame, dim light",
+   "prompt_movimento": "small bubbles rise slowly and burst on the surface, the water swirls gently, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Eliseu perguntou: Onde caiu? E ele mostrou o lugar.",
+   "prompt_imagem": "one spot on the calm river surface marked by fading circles of ripples, seen from high above, sunlight breaking through the trees onto the water",
+   "prompt_movimento": "the last circles of ripples widen slowly, light rays shift across the river, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Eliseu cortou um pedaço de pau e o lançou ali.",
+   "prompt_imagem": "one freshly cut thin wooden stick falling through the air and touching the calm river water exactly at the center of fading ripples, golden light",
+   "prompt_movimento": "the stick touches the water and makes a small splash, rings spread outward, slow motion",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E o ferro subiu do fundo e ficou boiando na água.",
+   "prompt_imagem": "one heavy dark wedge-shaped iron blade with a round hole for a handle, its wooden handle missing, rising out of the green water and floating on the surface beside one thin wooden stick, glowing in a shaft of golden light breaking through the trees",
+   "prompt_movimento": "the iron blade slowly rises and settles floating on the surface, water drips from its edges, the light rays brighten, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Levanta-o, disse Eliseu. E ele estendeu a mão e o pegou.",
+   "prompt_imagem": "close-up of one rough hand reaching down from the muddy riverbank and taking one heavy dark wedge-shaped iron blade with a round hole for a handle, its wooden handle missing floating on the water, warm golden light",
+   "prompt_movimento": "the hand closes slowly around the floating iron, water drips, ripples spread, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Deus não ignorou o prejuízo de quem nem era dono do ferro. Segundo Reis seis.",
+   "prompt_imagem": "the Jordan river at sunset seen from high above, golden light reflecting on the water between dark trees, a few cut logs on the bank",
+   "prompt_movimento": "the golden reflection shimmers on the river, leaves sway, slow aerial camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Se o seu problema parece pequeno demais para Deus, lembre do ferro. Siga o Mensageiro.",
+   "prompt_imagem": "one heavy dark wedge-shaped iron blade with a round hole for a handle, its wooden handle missing, resting on a flat stone on the riverbank, dry and safe, lit by the first golden light of dawn, the misty Jordan river behind it",
+   "prompt_movimento": "dawn light slowly rises across the stone and the river, mist drifts, slow camera pulling back and rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, obrigado por cuidar até das minhas perdas pequenas 🙏\n2 Reis 6:1-7\nComente Amém e conte: qual problema você achou pequeno demais para levar a Deus?",
+ "hashtags": [
+  "#Eliseu",
+  "#Bíblia",
+  "#CuriosidadesBíblicas",
+  "#MilagresDaBíblia",
+  "#AntigoTestamento"
+ ],
+ "fontes": [
+  "2 Reis 6:1-7 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/roth+arc/2rs/6 (v.1 'o lugar em que habitamos... nos é estreito'; v.2 'Vamos, pois, até ao Jordão'; v.5 'o ferro caiu na água; e clamou e disse: Ai! Meu senhor!' — era emprestado; v.6 'Onde caiu?', cortou um pau e 'fez nadar o ferro'; v.7 'Levanta-o. Então, ele estendeu a sua mão e o tomou')"
+ ]
+}

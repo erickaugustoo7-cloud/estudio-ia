@@ -1,3 +1,4 @@
 # Banco do MODO RESERVA — Antes de Nós (só Shorts de 13–25 s; um arquivo .json desta pasta por linha).
 short_antes_de_nos_trex_nunca_viu_estegossauro.json
 short_antes_de_nos_sarcosuchus_onibus.json
+short_antes_de_nos_seis_meses_no_ovo.json
