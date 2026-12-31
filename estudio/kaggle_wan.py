@@ -665,7 +665,11 @@ def _pixabay_video(prompt: str, seg: float, destino: Path, usados: set, horizont
                      "surf", "surfer", "surfing", "surfboard", "swim", "swimmer", "bikini", "tourist", "hiker",
                      "silhouette", "child", "family", "couple", "kite", "sport", "beach volleyball",
                      # 2026-12-21 (Revisor, #557): rastro de navio na cena "profundezas" da oração
-                     "ship", "cruise", "ferry", "yacht", "vessel", "wake")
+                     "ship", "cruise", "ferry", "yacht", "vessel", "wake",
+                     # 2026-12-31 (Revisor, #605/#604): veleiros de marina atrás do cisne no Short isca do Salmo 147
+                     # e um gato no meio da floresta na oração: barco/porto e bicho doméstico não entram
+                     "boat", "boats", "sailboat", "sailboats", "sailing", "sail", "marina", "harbor", "harbour", "port",
+                     "pier", "dock", "jetty", "lighthouse", "cat", "kitten", "dog", "puppy", "pet")
         natureza = ("nature", "landscape", "water", "sea", "ocean", "forest", "tree", "mountain", "lake", "river",
                     "waterfall", "sky", "cloud", "sunset", "sunrise", "beach", "wave", "field", "flower", "grass",
                     "star", "night", "moon", "desert", "meadow", "hill", "rain", "valley", "aurora", "fog", "mist")
