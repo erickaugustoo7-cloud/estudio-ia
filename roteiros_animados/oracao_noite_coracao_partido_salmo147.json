@@ -1,0 +1,486 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: Ele sara os quebrantados de coração (Salmo 147)",
+ "titulo_youtube": "Se Seu Coração Está Partido, Durma Ouvindo Isto | Salmo 147",
+ "gancho_tela": "Coração partido dói de verdade",
+ "referencia": "Salmo 147:3",
+ "cena_capa": 38,
+ "texto_capa": [
+  "CORAÇÃO",
+  "*PARTIDO?",
+  "ORE COMIGO"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties sitting on the edge of her bed at night, one hand pressed over her heart, eyes closed in prayer, a tear on her cheek, soft warm lamp light, a window behind her with a deep blue starry sky, cinematic photo, no signs, no writing, no logos",
+ "legenda": "“Sara os quebrantados de coração e liga-lhes as feridas” (Salmo 147:3). O Salmo 147 fala de uma Jerusalém sendo reconstruída e de um povo disperso voltando para casa — e, logo depois das feridas, do Deus que “conta o número das estrelas, chamando-as a todas pelos seus nomes” (v.4). Primeiro, a história do salmo. Depois oramos juntos por quem foi ferido por alguém que amava, pela família, por quem perdeu alguém, pelo corpo cansado e pelas contas. E, no último terço, a ligação entre a palavra “ligar as feridas” e o livro que Jesus abriu na sinagoga de Nazaré (Isaías 61:1; Lucas 4:16-21). Escreva nos comentários o seu pedido de oração, e a gente ora por você. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+ "hashtags": [
+  "#Salmo147",
+  "#OraçãoParaDormir",
+  "#CoraçãoPartido",
+  "#OraçãoDaNoite",
+  "#Fé"
+ ],
+ "fontes": [
+  "Salmo 147:1-14 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/kjv+arc/sl/147",
+  "Salmo 147:3 — hebraico וּמְחַבֵּשׁ (chavash, Strong 2280: 'enrolar firme, atar; ligar uma ferida'), https://biblehub.com/lexicon/psalms/147-3.htm e https://biblehub.com/hebrew/strongs_2280.htm (o mesmo verbo em Isaías 61:1)",
+  "Isaías 61:1 — Almeida Corrigida Fiel, https://www.bibliaonline.com.br/asv+acf/is/61",
+  "Lucas 4:16-21 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/kjv+arc/lc/4",
+  "Mateus 5:4; Salmo 34:18 — Almeida Revista e Corrigida",
+  "Contexto: destruição de Jerusalém pela Babilônia e volta do exílio (2 Reis 25; Esdras; Neemias) — leitura comum dos comentaristas para o Salmo 147:2,13"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Coração partido"
+  },
+  {
+   "cena": 4,
+   "titulo": "Uma cidade em ruínas"
+  },
+  {
+   "cena": 10,
+   "titulo": "O Deus das estrelas e das feridas"
+  },
+  {
+   "cena": 13,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 18,
+   "titulo": "Ferido por quem amava"
+  },
+  {
+   "cena": 22,
+   "titulo": "Pela família e pelos filhos"
+  },
+  {
+   "cena": 26,
+   "titulo": "Por quem perdeu alguém"
+  },
+  {
+   "cena": 28,
+   "titulo": "Corpo cansado e contas"
+  },
+  {
+   "cena": 30,
+   "titulo": "Liga-lhes as feridas"
+  },
+  {
+   "cena": 41,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 45,
+   "titulo": "Salmo 147 devagar"
+  },
+  {
+   "cena": 49,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 36,
+  "o_que": "Salmo 147:3 usa 'os quebrantados de coração' e o verbo chavash ('liga-lhes as feridas', enrolar a faixa firme na ferida). A mesma expressão e o mesmo verbo voltam em Isaías 61:1 ('restaurar os contritos de coração'), o trecho que Jesus leu na sinagoga de Nazaré; ao fechar o livro Ele disse: 'Hoje se cumpriu esta Escritura em vossos ouvidos' (Lucas 4:21). O Deus que liga as feridas ganhou mãos."
+ },
+ "short_isca": {
+  "cenas": [
+   38
+  ],
+  "texto_topo": "CORAÇÃO PARTIDO?",
+  "titulo": "Se o seu coração está partido esta noite, ouça isto 🙏 | Salmo 147",
+  "hashtags": [
+   "salmo147",
+   "oracao",
+   "coracaopartido"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Coração partido dói de verdade. Dói no peito, na garganta, até no corpo.",
+   "prompt_imagem": "a clear night sky full of stars over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Tem um salmo antigo que diz que Deus cuida exatamente disso. E tem uma palavra nele que depois apareceu no livro que Jesus abriu numa sinagoga. O que Ele disse ao fechar aquele livro é o que eu quero te mostrar hoje.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez o seu coração tenha se partido de um jeito que ninguém viu. Uma traição. Um filho que se afastou. Um casamento que esfriou. Uma despedida no hospital. Uma promessa que alguém quebrou. Você sabe do que eu estou falando.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "E você continua de pé, trabalhando, cuidando de todo mundo. Mas, quando a casa fica em silêncio, a dor volta. Fica comigo um pouco. Primeiro, deixa eu te contar de onde veio esse salmo.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O Salmo cento e quarenta e sete começa com louvor: Louvai ao Senhor, porque é bom cantar louvores ao nosso Deus. Mas, logo no segundo verso, aparece uma cidade.",
+   "prompt_imagem": "rocky hills at dusk under a pale sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O Senhor edifica Jerusalém; congrega os dispersos de Israel. Edifica. Quer dizer que a cidade estava sendo levantada de novo. E os dispersos estavam voltando para casa.",
+   "prompt_imagem": "golden light over ancient stone ruins in a dry valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Muitos estudiosos leem este salmo com a volta do exílio no fundo. Jerusalém tinha sido destruída pela Babilônia. O templo, queimado. Os muros, no chão. Famílias inteiras levadas para longe.",
+   "prompt_imagem": "dark storm clouds over a barren plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Quem voltou encontrou pedra queimada e mato crescendo onde antes era casa. Imagine chegar e não reconhecer a própria rua. Era um povo inteiro de coração partido. E foi para gente assim que este salmo foi cantado.",
+   "prompt_imagem": "dry grass blowing over rocky hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o salmo fala até das portas. Mais adiante ele diz: porque ele fortaleceu os ferrolhos das tuas portas; abençoa aos teus filhos dentro de ti. Portas que antes estavam arrombadas, agora com tranca de novo.",
+   "prompt_imagem": "sunrise over rocky desert hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas antes das portas, antes dos muros, o salmista escreve o verso que dá nome a esta oração: sara os quebrantados de coração e liga-lhes as feridas.",
+   "prompt_imagem": "a calm lake at dawn with mist",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E repare no verso logo depois: conta o número das estrelas, chamando-as a todas pelos seus nomes. Uma linha fala de feridas. A seguinte, de estrelas.",
+   "prompt_imagem": "milky way over a dark horizon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O mesmo Deus que sabe o nome de cada estrela no céu se abaixa para cuidar de uma ferida. Ele não está longe demais para a sua dor. Ele sabe o seu nome. E sabe onde dói.",
+   "prompt_imagem": "starry sky over a mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta oração está falando com você, inscreva-se no canal. Toda noite a gente ora junto. E fica comigo, porque aquela palavra, liga-lhes as feridas, ainda tem uma história que vai te surpreender.",
+   "prompt_imagem": "sunset over a calm ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Agora ajeite o travesseiro. Feche os olhos. Coloque a mão no peito, bem em cima do lugar que dói. Respire fundo, devagar. Solte o ar. E repita comigo, no seu coração.",
+   "prompt_imagem": "soft waves on a quiet beach at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu chego do jeito que eu estou. Eu não vou fingir que estou bem. O meu coração está partido, e Tu sabes exatamente onde está cada pedaço.",
+   "prompt_imagem": "a calm lake surrounded by mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tem dias em que eu sorrio para todo mundo e choro no banheiro. Tem noites em que eu nem sei explicar o que dói. Mas Tu disseste que saras os quebrantados de coração. Então eu venho.",
+   "prompt_imagem": "rain falling on a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não peço que Tu me expliques tudo esta noite. Eu só peço que Tu fiques. Que a Tua mão fique em cima da minha ferida até eu conseguir dormir.",
+   "prompt_imagem": "morning mist over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E tem um detalhe nessa palavra, ligar as feridas, que muda o jeito de ler esse salmo. Já vamos chegar nele.",
+   "prompt_imagem": "clouds drifting over a mountain lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro por quem foi ferido por alguém que amava. Senhor, foi de perto que veio o golpe. Da pessoa em quem eu confiava. E isso dói de um jeito diferente. Porque a gente nunca espera a ferida de quem a gente ama.",
+   "prompt_imagem": "a lonely tree on a hill at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tu conheces essa dor. Foste traído com um beijo, por alguém que comia à Tua mesa. Então Tu entendes o que eu sinto quando lembro do que me fizeram.",
+   "prompt_imagem": "dark clouds over the sea at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não consigo perdoar sozinho, Senhor. Mas eu coloco essa pessoa nas Tuas mãos. Tira de mim o veneno da amargura, antes que ele estrague o resto da minha vida.",
+   "prompt_imagem": "a gentle stream in a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Pode ser só uma palavra: casamento, filho, saúde, perdão. Eu vou orar por ele.",
+   "prompt_imagem": "sunrise over a field of wildflowers",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pela família. Senhor, tem uma rachadura na minha casa. Palavras duras que ficaram no ar. Gente que mora debaixo do mesmo teto e não se fala.",
+   "prompt_imagem": "gentle waterfall in a green forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se o seu filho está longe, ore comigo: Senhor, Tu que congregas os dispersos de Israel, traz o meu filho de volta. Para Ti, e para casa.",
+   "prompt_imagem": "a quiet forest clearing in soft moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O salmo diz que Deus abençoa aos teus filhos dentro de ti. Abençoa os meus, Senhor. Os que estão perto e os que estão longe. Fortalece as trancas da minha porta.",
+   "prompt_imagem": "a calm bay at sunset with pink clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E a palavra que eu prometi está cada vez mais perto. Ela vai te levar até uma sinagoga numa cidade pequena. Fica comigo.",
+   "prompt_imagem": "winding river through a green valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro por quem perdeu alguém. Senhor, tem gente que está chorando de saudade esta noite. Uma cadeira vazia. Um telefone que não toca mais. Uma voz que não volta.",
+   "prompt_imagem": "last light of dusk over quiet hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Jesus disse: Bem-aventurados os que choram, porque eles serão consolados. Senhor, consola cada pessoa que está com saudade agora. Senta ao lado dela no escuro.",
+   "prompt_imagem": "a still forest lake at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Agora eu oro pelo corpo cansado. A dor do coração passa para o corpo, Senhor. Aperto no peito, falta de ar, insônia. Cuida de mim por inteiro. Do coração ao corpo, Senhor. Me dá uma noite de sono de verdade.",
+   "prompt_imagem": "mountain peak glowing at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O salmo diz que Deus cobre o céu de nuvens e prepara a chuva para a terra. Que dá aos filhos dos corvos o sustento quando clamam. Se Tu ouves um filhote de corvo, Senhor, ouve também as minhas contas e o meu trabalho. Tu conheces cada boleto que me tira o sono.",
+   "prompt_imagem": "rain clouds over green mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Lembra da palavra do começo? Liga-lhes as feridas. Agora chegou a hora.",
+   "prompt_imagem": "stars fading at dawn over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Em hebraico, o verbo é chavásh. É a palavra de enrolar uma faixa bem firme em volta de uma ferida. Não é cura de longe. É mão de quem chega perto, aperta o curativo e fica.",
+   "prompt_imagem": "sunlight breaking through dark clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E essa mesma expressão, os quebrantados de coração, junto com esse mesmo verbo, aparece de novo num lugar muito especial: no profeta Isaías, capítulo sessenta e um.",
+   "prompt_imagem": "a river shining in morning light",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Isaías escreveu: O Espírito do Senhor Deus está sobre mim; porque o Senhor me ungiu; enviou-me a restaurar os contritos de coração. A ligar os quebrantados de coração.",
+   "prompt_imagem": "red sky at sunrise over the hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Séculos depois, Jesus voltou a Nazaré, onde fora criado. Num sábado, entrou na sinagoga e levantou-se para ler. E foi-lhe dado o livro do profeta Isaías.",
+   "prompt_imagem": "sun rising over a mountain valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Ele abriu o livro e achou o lugar em que estava escrito: O Espírito do Senhor é sobre mim, pois que me ungiu; enviou-me a curar os quebrantados do coração.",
+   "prompt_imagem": "bright sunlight above the clouds on a mountain top",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Depois, cerrando o livro, assentou-se. E os olhos de todos na sinagoga estavam fitos nele. E Ele disse: Hoje se cumpriu esta Escritura em vossos ouvidos.",
+   "prompt_imagem": "sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Entende o que isso quer dizer? O Deus do Salmo cento e quarenta e sete, que liga as feridas, ganhou mãos. Mãos de carpinteiro de Nazaré. Mãos que depois foram feridas por você, na cruz. Por isso Ele sabe ligar as suas.",
+   "prompt_imagem": "golden sunrise over the ocean",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se o seu coração está partido esta noite, ouça: Jesus disse que veio exatamente para isso. Ele não tem medo da sua ferida. Ele chega perto, liga cada pedaço e fica com você.",
+   "prompt_imagem": "starry night sky over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então eu falo agora, Senhor Jesus: liga as minhas feridas. As antigas e as de hoje. As que eu mostro e as que eu escondo. Eu não tiro mais a Tua mão daqui.",
+   "prompt_imagem": "northern lights over snowy hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Obrigado porque Tu sabes o nome das estrelas e sabes o meu. Obrigado porque nenhuma lágrima minha caiu sem Tu ver. Obrigado porque esta dor não é o fim da minha história.",
+   "prompt_imagem": "pink clouds over a calm bay at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Respire fundo comigo. Devagar. Solte o ar. Agora ouça algumas promessas para esta noite, uma de cada vez.",
+   "prompt_imagem": "soft waves on a beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Perto está o Senhor dos que têm o coração quebrantado e salva os contritos de espírito. Perto. Não do outro lado do céu. Perto de você agora.",
+   "prompt_imagem": "misty mountains at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "O Senhor agrada-se dos que o temem e dos que esperam na sua misericórdia. Você não precisa chegar forte. Basta esperar Nele.",
+   "prompt_imagem": "a field of lavender at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Grande é o nosso Senhor e de grande poder; o seu entendimento é infinito. O que você não consegue entender da sua dor, Ele entende inteiro.",
+   "prompt_imagem": "sea of clouds at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora eu leio devagar alguns versos do Salmo cento e quarenta e sete. Só ouça. O Senhor edifica Jerusalém; congrega os dispersos de Israel.",
+   "prompt_imagem": "first sunlight through morning fog",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Sara os quebrantados de coração e liga-lhes as feridas; conta o número das estrelas, chamando-as a todas pelos seus nomes.",
+   "prompt_imagem": "full moon behind thin clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ele é que cobre o céu de nuvens, que prepara a chuva para a terra e que faz produzir erva sobre os montes.",
+   "prompt_imagem": "green hills under soft rain clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Porque ele fortaleceu os ferrolhos das tuas portas; abençoa aos teus filhos dentro de ti. Ele é quem pacifica os teus termos.",
+   "prompt_imagem": "moonlight over a snowy mountain range",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, abençoa quem escreveu um pedido nos comentários. Abençoa quem está chorando escondido. Abençoa quem vai dormir hoje com o coração em pedaços.",
+   "prompt_imagem": "a quiet meadow at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Que você durma sabendo que o mesmo Deus que dá nome às estrelas está segurando o curativo do seu coração. Você não está sozinho.",
+   "prompt_imagem": "a calm ocean at night with stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã à noite, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Ele sara os quebrantados de coração. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
