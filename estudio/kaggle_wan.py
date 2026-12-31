@@ -803,7 +803,15 @@ def _short_isca(r, canal, imgs, tempos, palavras, mp3, pasta, cfg=None, sufixo="
                             "-t", f"{seg:.3f}", "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", str(pt)], check=True)
             partes.append(pt)
             continue
-        vert = _vertical(i) or (None if imgs[i] else _vertical(i))  # sem imagem horizontal: tenta de novo
+        # 2026-12-31 (Revisor, #609): no Short isca do Estegossauro a imagem vertical nova (que não passa pela
+        # checagem de imagem do longo) virou um bicho de uma placa só e um "tricerátops" cinza — enquanto as
+        # cenas horizontais do Wan, já checadas, estavam certas. Animal/reconstituição (Antes de Nós) ou
+        # "recortar_horizontal" no roteiro: usa o recorte da horizontal aprovada e só gera vertical se ela faltar.
+        if imgs[i] and (cfg.get("recortar_horizontal") or r.get("canal") == "antes_de_nos"
+                        or c_i.get("reconstituicao")):
+            vert = None
+        else:
+            vert = _vertical(i) or (None if imgs[i] else _vertical(i))  # sem imagem horizontal: tenta de novo
         fonte = vert or imgs[i]
         if fonte is None:
             raise RuntimeError(f"short isca: nenhuma imagem para a cena {i + 1}")
