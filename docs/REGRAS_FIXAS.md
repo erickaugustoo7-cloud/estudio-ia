@@ -158,6 +158,7 @@ Se algum item falhar, corrija antes de produzir. É melhor 1 vídeo bom do que 2
   - Roteirista de orações: em `pautas/oracoes_longas.txt`, "data: DD/MM" é o dia em que vai AO AR. Roteirize essa linha no dia ANTERIOR (ex.: "data: 31/12" → roteiro em 30/12).
   - Publicador das 20h31: antes de pegar a oração mais antiga, procure uma oração revisada cujo título/legenda/pauta seja do dia de HOJE (Natal, véspera, último dia do ano, Ano Novo…) e publique ESSA; a outra espera.
   - Oração com data que já passou não vai ao ar com a data no título: antes de pôr "aprovado", comente na Issue "Título novo: …" sem a data (o publicar.py usa o último "Título novo:").
+  - **30/12 (melhoria contínua): agora vale no CÓDIGO.** Mesmo com a regra acima, o Salmo 98 "no dia de Natal" foi ao ar em 29/12 com "Neste Natal" no título. O `publicar.py` (`trava_data_oracao`) agora: oração com data no título (Natal, véspera, última noite do ano, Ano Novo) só sai no dia certo; se a aprovada for outra e houver uma oração revisada do dia, publica a do dia no lugar e a outra espera. Publicador: continue escolhendo a oração do dia; a trava é só a rede de segurança.
 - Visual de Natal bíblico: estábulo de pedra/caverna, manjedoura de madeira, lamparinas, céu estrelado do Oriente Médio, pastores ao longe. Nada de Papai Noel, neve, pinheiro, presentes embrulhados ou luzes modernas. Jesus (bebê ou adulto), Maria e José sem rosto visível.
 - Capas de Natal: luz quente dourada + céu azul-noite; título fala com quem assiste ("Se Você Vai Passar o Natal Sozinho…").
 

@@ -47,6 +47,92 @@ def longo_da_isca(dados: dict) -> tuple[str, str] | None:
     return None
 
 
+# 30/12 (melhoria contínua): a oração "no dia de Natal" (Salmo 98, #581) foi ao ar em 29/12 com "Neste Natal" no título,
+# apesar da regra (REGRAS_FIXAS, bloco Natal) mandar trocar o título ou escolher a oração do dia. Regra só no texto não
+# bastou; agora a trava fica no código: oração com data no título só sai no dia certo, e a oração do dia passa na frente.
+DATAS_ORACAO = [  # (padrão no título, dias (mês, dia) em que pode ir ao ar)
+    (r"v[ée]spera de natal|noite de natal", {(12, 24), (12, 25)}),
+    (r"dia de natal", {(12, 25)}),
+    (r"natal", {(12, d) for d in range(18, 26)}),
+    (r"[úu]ltim[oa] (noite|dia) do ano|r[ée]veillon|virada do ano", {(12, 31)}),
+    (r"ano novo|primeir[oa] (noite|dia) do ano", {(12, 31), (1, 1), (1, 2)}),
+]
+
+
+def dias_da_oracao(titulo: str) -> set | None:
+    """Dias em que uma oração com data no título pode sair; None se o título não tem data."""
+    t = titulo.lower()
+    for padrao, dias in DATAS_ORACAO:
+        if re.search(padrao, t):
+            return dias
+    return None
+
+
+def eh_oracao(titulo: str) -> bool:
+    t = titulo.lower()
+    return "oração para dormir" in t and "short isca" not in t
+
+
+def hoje_br() -> tuple[int, int]:
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    d = datetime.now(ZoneInfo("America/Sao_Paulo"))
+    return d.month, d.day
+
+
+def titulo_final(titulo_issue: str, comentarios: list) -> str:
+    t = titulo_issue
+    for c in comentarios:
+        m = re.search(r"^\s*T[íi]tulo novo:\s*(.+?)\s*$", c.get("body", ""), re.M | re.I)
+        if m:
+            t = m.group(1).strip()
+    return t
+
+
+def trava_data_oracao(n: str, titulo_issue: str, comentarios: list) -> bool:
+    """True = esta oração NÃO deve sair hoje (já tratada: outra foi publicada no lugar ou ficou aviso)."""
+    if not eh_oracao(titulo_issue) or os.getenv("PUB_TROCA"):
+        return False
+    hoje = hoje_br()
+    dias = dias_da_oracao(titulo_final(titulo_issue, comentarios))
+    if dias is not None and hoje in dias:
+        return False  # é a oração do dia
+    try:
+        abertas = json.loads(gh("issue", "list", "--state", "open", "--label", "revisado", "--limit", "100",
+                                "--json", "number,title,labels,comments"))
+    except Exception:  # noqa: BLE001
+        abertas = []
+    outra = None
+    for i in sorted(abertas, key=lambda x: x["number"]):
+        nomes = {l["name"] for l in i["labels"]}
+        if str(i["number"]) == str(n) or nomes & {"vetado", "rejeitado", "publicado"} or not eh_oracao(i["title"]):
+            continue
+        d2 = dias_da_oracao(titulo_final(i["title"], i.get("comments", [])))
+        if d2 is not None and hoje in d2:
+            outra = i  # a oração de HOJE passa na frente de qualquer outra
+            break
+        if dias is not None and d2 is None and outra is None:
+            outra = i  # esta tem data vencida/futura: sai a sem data mais antiga
+    if dias is None and (outra is None or dias_da_oracao(titulo_final(outra["title"], outra.get("comments", []))) is None):
+        return False  # oração comum e nenhuma oração do dia esperando
+    subprocess.run(["gh", "issue", "edit", n, "--remove-label", "publicando", "--remove-label", "aprovado"],
+                   capture_output=True)
+    if outra is None:
+        gh("issue", "comment", n, "--body", "⏸️ Não publicado hoje: o título tem data e hoje não é o dia. "
+           "Comente \"Título novo: …\" sem a data e aprove de novo (REGRAS_FIXAS, bloco Natal).")
+        publicador.telegram_mensagem(f"⏸️ Oração #{n} não saiu: o título tem data e hoje não é o dia (sem outra na fila).")
+        log("publicar", "oração com data fora do dia e nenhuma outra revisada — não publico")
+        return True
+    m = outra["number"]
+    gh("issue", "comment", n, "--body", f"⏭️ Hoje vai ao ar a #{m} no lugar desta"
+       + (" (é a oração do dia)." if dias is None else " (o título desta tem data e hoje não é o dia: comente "
+          "\"Título novo: …\" sem a data).") + " Esta continua revisada, esperando a vez.")
+    subprocess.run(["gh", "issue", "edit", str(m), "--add-label", "aprovado"], capture_output=True)
+    log("publicar", f"oração trocada pela data: publico a #{m} no lugar da #{n}")
+    subprocess.run(["python", "-m", "estudio.publicar", "--issue", str(m)], env={**os.environ, "PUB_TROCA": "1"})
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--issue", required=True)
@@ -68,6 +154,7 @@ def main():
     # 14/12 (melhoria contínua): o Short isca "Se você está atravessando uma dor que não entende" saiu 2x no YouTube
     # (#500 em 13/12 e #508 em 14/12, mesmo roteiro redisparado). A fila já pulava títulos repetidos, mas o Revisor
     # põe "fila" direto e pulava essa checagem. Agora a trava fica aqui, no único caminho de publicação.
+    titulo_issue = ""
     try:
         titulo_issue = json.loads(gh("issue", "view", n, "--json", "title"))["title"]
         ja = [i for i in json.loads(gh("issue", "list", "--state", "closed", "--label", "publicado", "--limit", "500",
@@ -85,6 +172,9 @@ def main():
         for et in ("aprovado", "fila", "fila-erro"):
             subprocess.run(["gh", "issue", "edit", n, "--remove-label", et], capture_output=True)
         log("publicar", f"título repetido (já publicado na #{ja[0]['number']}) — não publico de novo")
+        return
+
+    if trava_data_oracao(n, titulo_issue, info.get("comments", [])):
         return
 
     trecho = info["body"].split(MARCA_INI, 1)[1].split(MARCA_FIM, 1)[0]

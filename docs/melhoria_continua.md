@@ -196,3 +196,14 @@ Auditoria desde 23/12 (24–25/12): 9 produções, nenhuma falha; todas revisada
 |---|---|---|---|---|
 | 3 dias sem nenhuma produção (26–29/12) | os 2 | as tarefas agendadas do Claude pararam de disparar sozinhas (nenhuma execução registrada); os crons do GitHub continuaram | disparo manual das rotinas; cada tarefa salva de novo com o mesmo horário, e o Revisor voltou a disparar sozinho às 14h43Z | corrigido |
 | ninguém percebeu a parada por 3 dias | os 2 | todo alarme dependia das próprias tarefas do Claude | .github/workflows/vigia-producao.yml: cron do GITHUB, todo dia às 14h07, avisa o Eric no Telegram se passar 20 h sem produção | corrigido |
+
+## 2026-12-30
+
+Auditoria desde 29/12: nenhuma execução com falha; 5 produções (29–30/12). Publicados: doc. "Os Monstros do Mar" + isca, Shorts Joaquinraptor, Diadectes, Adão e Eva (maçã), Ano novo de Deus, Jesus carpinteiro, orações Salmo 98 e Salmo 112. Prévias conferidas: Diadectes, Jesus carpinteiro, oração Salmo 90 (capa "Última noite, entregue seu ano") — ok.
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Oração de Natal no ar em 29/12, 4 dias depois: "Se Hoje É Difícil Agradecer, Ore Isto Neste Natal" (youtu.be/x0rOCMZ06g4, #581) | Mensageiro | **voltou** (25/12): a regra "data vencida → Título novo" e "publicar a oração do dia" estava só nas instruções e o publicador das 20h31 pôs "aprovado" na mais antiga sem trocar o título | `publicar.py` (`trava_data_oracao`): oração com data no título só sai no dia; a oração revisada do dia passa na frente (testado: em 31/12, se aprovarem o Salmo 86 #592, sai o Salmo 90 "última noite do ano" #597); REGRAS_FIXAS (bloco Natal) | corrigido (causa) / trocar o título do vídeo já no ar = decisão do Eric |
+| Short Crosspelta vetado 2x (#600 terópode, #601 ceratopsiano); Antes de Nós teve só 1 Short em 30/12 | Antes de Nós | o gerador não conhece anquilossauro; Revisor já corrigiu prompts e controle (3f2c123, dace74f) e não redisparou | — | observação |
+| Instagram 2207076 em todos os envios (#599 e 10 Issues em fila-erro) | Mensageiro | lado da Meta (32º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Ressalvas da oração Salmo 90 (#597): cena "deserto" com coqueiros e grade de barco na cena 41 | Mensageiro | já anotadas e corrigidas pelo Revisor (filtro de barco) | — | observação |
