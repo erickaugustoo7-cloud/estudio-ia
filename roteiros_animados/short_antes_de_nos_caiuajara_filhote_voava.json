@@ -1,0 +1,66 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Na época dos dinossauros, este filhote já voava antes de crescer",
+  "gancho_tela": "JÁ VOAVA ANTES DE CRESCER",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 2,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Cretaceous desert in the age of dinosaurs, southern Brazil: wide pale orange sand dunes around a small green oasis lake with shrubs and low trees, clear sky; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este filhote já voava antes de terminar de crescer.",
+      "prompt_imagem": "one single young pterosaur flying low toward the camera, filling the frame, wide wings of thin brown skin stretched open, each wing membrane attached to ONE single very long fourth finger, no bat fingers, no feathers, short deep toothless beak curved downward, a small rounded crest of bone rising from the front of the head, big eyes, seen from the side and slightly below, only clear blue sky and the top of pale orange sand dunes behind it, bright morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "No Paraná, na época dos dinossauros, havia um oásis no deserto.",
+      "prompt_imagem": "wide high view of a small green oasis lake surrounded by shrubs and low trees in the middle of huge pale orange sand dunes, one single small pterosaur with wide skin wings flying over the water, its shadow on the sand, flat empty horizon, no debris, no ruins, golden evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Lá acharam dezenas de répteis voadores, quase todos filhotes.",
+      "prompt_imagem": "outdoors, seen from directly above: one flat slab of pale sandstone with the flattened dark brown fossil bones of several small winged reptiles pressed into the rock, long thin wing finger bones spread out, small toothless pointed jaws, lying on bare orange sand, soft daylight, no skulls of mammals, no museum",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "As asas de um deles já estavam prontas. O quadril, não.",
+      "prompt_imagem": "three young pterosaurs flying in single file over pale orange sand dunes, seen from the side, wide wings of thin brown skin, each wing membrane attached to ONE single very long fourth finger, no bat fingers, short deep toothless beaks curved downward, small rounded crests on the heads, thin legs trailing behind, only clear blue sky",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of one single young pterosaur gliding past the camera, the head and one open wing filling the frame, short deep toothless beak curved downward, small rounded crest of bone on the front of the head, big eye, wing of thin brown skin attached to ONE single very long fourth finger, no bat fingers, warm sunset light, pale orange sand dunes far below",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Caiuajara dobruskii era um pterossauro (réptil voador, parente dos dinossauros, mas não um dinossauro) da família dos tapejarídeos, que viveu no Cretáceo onde hoje fica Cruzeiro do Oeste, no oeste do Paraná. Ali, num antigo deserto (o paleodeserto Caiuá), havia oásis úmidos entre as dunas, e o sítio guarda dezenas de exemplares, a maioria filhotes. Um estudo publicado em dezembro de 2026 na revista Palaeoworld (Alex Aires e colegas, UFRGS) descreveu um filhote quase completo e parcialmente articulado: os ossos do braço e da asa já estavam bem formados e fundidos, enquanto os ossos da bacia ainda estavam pouco unidos. Para os autores, isso sugere que os filhotes talvez já voassem enquanto outras partes do esqueleto ainda cresciam. As imagens são reconstituições.\n\nVocê sabia que o Brasil tinha um deserto cheio de répteis voadores? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#pterossauro",
+    "#paleontologia",
+    "#fosseis",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Aires, A.S. et al. (2026). A partially articulated juvenile Caiuajara dobruskii (Pterosauria; Tapejaridae) reveals a mosaic developmental strategy in a Cretaceous paleodesert. Palaeoworld, publicado online em 17/12/2026. doi 10.1016/j.palwor.2026.201236",
+    "Sci.News (24/12/2026) — filhote quase completo, asas com ossos fundidos, bacia pouco unida, Cruzeiro do Oeste (PR), dezenas de exemplares, a maioria filhotes: https://www.sci.news/paleontology/juvenile-caiuajara-dobruskii-15290.html"
+  ]
+}
