@@ -102,3 +102,10 @@ Nunca publique nada, nunca mexa em segredos.
   meeting a pale hazy sky", "only tiny green stick-like stems". Nada de "trees", "leaves", "grass" no prompt.
 - Fóssil: diga a forma real do pedaço ("one crab-like claw with two thick pointed fingers", "one rounded bumpy head shell
   plate"); "shell plate" sozinho virou concha de vieira.
+
+## Milagres com água e a arca (Revisor, 01/01, #613)
+- "water piled up into a wall" virou barranco de pedra/terra: parecia cânion seco, não água parada. Descreva a parede
+  como ÁGUA de frente e translúcida: "a towering vertical wall of clear shining brown water, light passing through it,
+  fish and reeds visible inside the water, foam on its top edge", com o leito seco logo abaixo.
+- Arca "carried by tiny distant figures" saiu sozinha boiando/andando. Use figuras médias e nomeie o gesto:
+  "four priests in white linen, seen from behind, carrying the poles on their shoulders".
