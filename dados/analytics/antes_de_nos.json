@@ -1,21 +1,14 @@
 {
- "gerado": "2027-01-01T17:17+00:00",
+ "gerado": "2027-01-01T23:06+00:00",
  "canal": "Antes de Nós",
- "inscritos": 108,
+ "inscritos": 109,
  "views_total": 39184,
- "videos": 75,
+ "videos": 76,
  "periodo_dias": 90,
- "horas_longos": 112.3,
- "views_shorts": 35144,
- "views_longos": 2196,
+ "horas_longos": 112.5,
+ "views_shorts": 36119,
+ "views_longos": 2237,
  "por_dia": [
-  [
-   "2026-11-30",
-   1770,
-   549,
-   8,
-   1
-  ],
   [
    "2026-12-01",
    176,
@@ -218,6 +211,13 @@
    74,
    3,
    2
+  ],
+  [
+   "2026-12-30",
+   1016,
+   218,
+   7,
+   1
   ]
  ],
  "trafego": [
@@ -228,27 +228,27 @@
   ],
   [
    "SUBSCRIBER",
-   1027,
-   637
+   1048,
+   639
   ],
   [
    "YT_CHANNEL",
-   236,
-   98
+   257,
+   103
   ],
   [
    "YT_SEARCH",
-   1564,
-   549
+   1598,
+   554
   ],
   [
    "RELATED_VIDEO",
-   1086,
-   5757
+   1105,
+   5769
   ],
   [
    "YT_OTHER_PAGE",
-   76,
+   79,
    62
   ],
   [
@@ -268,8 +268,8 @@
   ],
   [
    "SHORTS",
-   33272,
-   7840
+   34190,
+   8035
   ],
   [
    "HASHTAGS",
@@ -289,12 +289,26 @@
  ],
  "lista": [
   {
+   "id": "a8mEqZvDd6M",
+   "titulo": "Na época dos dinossauros, este filhote já voava antes de crescer",
+   "publicado": "2027-01-01T20:04",
+   "dur_s": 26,
+   "views": 87,
+   "likes": 2,
+   "coment": 0,
+   "min_assistidos": 0,
+   "media_s": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
+   "shares": 0
+  },
+  {
    "id": "zzPQuhrrjEY",
    "titulo": "As placas deste dinossauro não eram armadura",
    "publicado": "2027-01-01T14:25",
    "dur_s": 29,
-   "views": 68,
-   "likes": 3,
+   "views": 250,
+   "likes": 7,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -307,7 +321,7 @@
    "titulo": "As Placas do Estegossauro Não Eram Armadura | Documentário de Dinossauros",
    "publicado": "2027-01-01T13:25",
    "dur_s": 1174,
-   "views": 88,
+   "views": 185,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 0,
@@ -321,8 +335,8 @@
    "titulo": "Antes dos dinossauros, o maior escorpião do mundo talvez nem fosse escorpião",
    "publicado": "2026-12-31T14:25",
    "dur_s": 29,
-   "views": 393,
-   "likes": 23,
+   "views": 460,
+   "likes": 25,
    "coment": 0,
    "min_assistidos": 0,
    "media_s": 0,
@@ -335,13 +349,13 @@
    "titulo": "Antes dos dinossauros, este bicho foi achado dentro da toca de outro",
    "publicado": "2026-12-30T20:51",
    "dur_s": 26,
-   "views": 1047,
-   "likes": 38,
+   "views": 1064,
+   "likes": 39,
    "coment": 1,
-   "min_assistidos": 0,
-   "media_s": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
+   "min_assistidos": 145,
+   "media_s": 26,
+   "retencao_pct": 102.7,
+   "inscritos": 5,
    "shares": 0
   },
   {
@@ -352,10 +366,10 @@
    "views": 372,
    "likes": 14,
    "coment": 0,
-   "min_assistidos": 20,
-   "media_s": 14,
-   "retencao_pct": 53.7,
-   "inscritos": 2,
+   "min_assistidos": 54,
+   "media_s": 17,
+   "retencao_pct": 63.5,
+   "inscritos": 4,
    "shares": 0
   },
   {
@@ -366,9 +380,9 @@
    "views": 289,
    "likes": 12,
    "coment": 0,
-   "min_assistidos": 16,
-   "media_s": 18,
-   "retencao_pct": 67.4,
+   "min_assistidos": 38,
+   "media_s": 16,
+   "retencao_pct": 58.7,
    "inscritos": 1,
    "shares": 0
   },
@@ -377,12 +391,12 @@
    "titulo": "Na Era dos Dinossauros, o Mosassauro de Verdade Não Era o do Filme | Documentário",
    "publicado": "2026-12-29T19:25",
    "dur_s": 1106,
-   "views": 91,
+   "views": 97,
    "likes": 0,
    "coment": 0,
-   "min_assistidos": 36,
-   "media_s": 92,
-   "retencao_pct": 8.4,
+   "min_assistidos": 49,
+   "media_s": 69,
+   "retencao_pct": 6.3,
    "inscritos": 0,
    "shares": 0
   },
@@ -410,7 +424,7 @@
    "coment": 2,
    "min_assistidos": 137,
    "media_s": 15,
-   "retencao_pct": 106.5,
+   "retencao_pct": 106.2,
    "inscritos": 0,
    "shares": 0
   },
@@ -452,7 +466,7 @@
    "coment": 0,
    "min_assistidos": 68,
    "media_s": 24,
-   "retencao_pct": 94.4,
+   "retencao_pct": 93.9,
    "inscritos": 1,
    "shares": 0
   },
@@ -466,7 +480,7 @@
    "coment": 0,
    "min_assistidos": 14,
    "media_s": 23,
-   "retencao_pct": 40.6,
+   "retencao_pct": 39.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -479,8 +493,8 @@
    "likes": 0,
    "coment": 0,
    "min_assistidos": 0,
-   "media_s": 11,
-   "retencao_pct": 40.7,
+   "media_s": 10,
+   "retencao_pct": 35.8,
    "inscritos": 0,
    "shares": 0
   },
@@ -492,9 +506,9 @@
    "views": 274,
    "likes": 17,
    "coment": 0,
-   "min_assistidos": 113,
-   "media_s": 43,
-   "retencao_pct": 65.2,
+   "min_assistidos": 115,
+   "media_s": 44,
+   "retencao_pct": 66.0,
    "inscritos": 1,
    "shares": 0
   },
@@ -578,7 +592,7 @@
    "coment": 0,
    "min_assistidos": 68,
    "media_s": 20,
-   "retencao_pct": 33.1,
+   "retencao_pct": 32.9,
    "inscritos": 1,
    "shares": 0
   },
@@ -643,7 +657,7 @@
    "titulo": "O Espinossauro Nadava? O Que os Filmes Erraram e a Descoberta de 2026 | Documentário",
    "publicado": "2026-12-18T13:27",
    "dur_s": 1085,
-   "views": 54,
+   "views": 55,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 150,
@@ -713,7 +727,7 @@
    "titulo": "O T-Rex Conseguia Te Alcançar? O Que o Cinema Errou Sobre o Tiranossauro | Documentário",
    "publicado": "2026-12-16T13:24",
    "dur_s": 1139,
-   "views": 64,
+   "views": 65,
    "likes": 1,
    "coment": 0,
    "min_assistidos": 176,
@@ -786,7 +800,7 @@
    "views": 726,
    "likes": 22,
    "coment": 0,
-   "min_assistidos": 440,
+   "min_assistidos": 441,
    "media_s": 59,
    "retencao_pct": 95.6,
    "inscritos": 0,
@@ -811,7 +825,7 @@
    "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
    "publicado": "2026-12-09T19:23",
    "dur_s": 1170,
-   "views": 50,
+   "views": 51,
    "likes": 0,
    "coment": 0,
    "min_assistidos": 86,
@@ -830,7 +844,7 @@
    "coment": 0,
    "min_assistidos": 74,
    "media_s": 20,
-   "retencao_pct": 32.9,
+   "retencao_pct": 33.0,
    "inscritos": 2,
    "shares": 0
   },
@@ -1133,7 +1147,7 @@
    "titulo": "O fóssil do “primeiro réptil” do mundo tinha guelras",
    "publicado": "2026-11-27T19:40",
    "dur_s": 63,
-   "views": 963,
+   "views": 965,
    "likes": 20,
    "coment": 0,
    "min_assistidos": 364,
