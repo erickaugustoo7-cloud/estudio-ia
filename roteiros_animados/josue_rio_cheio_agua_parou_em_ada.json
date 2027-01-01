@@ -1,0 +1,115 @@
+{
+ "titulo": "Josué mandou pisar no rio cheio. A água parou a 28 km",
+ "gancho_tela": "Josué mandou pisar no rio cheio",
+ "referencia": "Josué 3:15-16",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Jordan valley, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "ancient Jordan River valley in the Late Bronze Age, muddy banks with tamarisk thickets and tall reeds, bare brown desert hills of the rift valley, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Josué mandou os sacerdotes pisarem num rio cheio.",
+   "prompt_imagem": "a wide furious brown river in flood seen from high above at dawn, swirling muddy water overflowing both banks into the tamarisk thickets, on the near bank a tiny distant gold-covered chest draped in a blue cloth resting on two long wooden poles, immense golden god rays through the dust",
+   "prompt_movimento": "the muddy flood water rushes and swirls, reeds bend in the current, the god rays slowly widen, slow aerial camera descending toward the river",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Primeiro mês do ano, tempo de colheita: o Jordão transbordava pelas margens.",
+   "prompt_imagem": "golden ripe barley fields on the edge of a river valley, the swollen brown river spilling over its banks and flooding the reeds and tamarisk bushes, wide shot from high above, warm spring morning light and drifting haze",
+   "prompt_movimento": "the barley waves in the wind, the flood water spreads slowly over the banks, haze drifts, slow camera panning sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Do outro lado estava Jericó. O povo inteiro precisava atravessar.",
+   "prompt_imagem": "across a wide flooded brown river, a small ancient walled city of mud brick on a low mound surrounded by tall date palms, seen from very high above in the far distance, countless tiny tents on the near bank, golden evening light",
+   "prompt_movimento": "the river flows slowly, palm leaves stir in the wind, thin campfire smoke rises from the tents, slow aerial camera gliding forward",
+   "vazia": false,
+   "sem_banco": true,
+   "epoca_imagem": "ancient Jordan River valley in the Late Bronze Age, Canaanite mud brick walls and date palm oasis, bare desert hills, nothing modern"
+  },
+  {
+   "trecho": "Josué avisou: sigam a arca, pois vocês nunca passaram por lá.",
+   "prompt_imagem": "an unknown narrow dirt path disappearing into thick reeds and tamarisk bushes toward a roaring flooded river, early morning mist, a shaft of light falling on the path, wide shot from above",
+   "prompt_movimento": "mist drifts slowly along the path, the reeds sway, the shaft of light brightens, slow camera moving forward along the path",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E disse: santifiquem-se, porque amanhã o Senhor fará maravilhas.",
+   "prompt_imagem": "a vast camp of hundreds of small dark goat-hair tents on a plain beside the river at night, seen from high above, a few small campfires glowing, a huge starry sky and the first blue light of dawn on the eastern hills",
+   "prompt_movimento": "the campfires flicker, smoke rises slowly, stars twinkle as the dawn light grows on the hills, slow aerial camera drifting forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os sacerdotes desceram na frente, levando nos ombros a arca da aliança.",
+   "prompt_imagem": "a gold-covered chest draped in a deep blue cloth carried on two long wooden poles by a few tiny distant figures in white linen walking toward a flooded brown river, seen from high above and far away, long morning shadows and dust in the golden light",
+   "prompt_movimento": "the blue cloth stirs in the wind, dust glows in the light, the river rushes ahead, slow aerial camera following from high above",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A água não abriu antes. Só quando os pés tocaram a beira.",
+   "prompt_imagem": "close-up of the muddy edge of a rushing brown river, one fresh sandal footprint pressed into the wet mud right at the waterline, a first ripple spreading on the water from it, the lower end of a long wooden carrying pole hanging just above, warm low sunlight on the water",
+   "prompt_movimento": "the ripple spreads slowly from the footprint, the muddy water swirls along the edge, sunlight glitters on the surface, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "A correnteza parou, e as águas de cima se amontoaram como parede.",
+   "prompt_imagem": "a flooded river stopped in its course, the brown water piled up into a towering smooth shining wall across the riverbed upstream, wet mud and stones of the riverbed exposed below, dramatic god rays and mist, seen from high above",
+   "prompt_movimento": "the wall of water trembles and glistens, mist rises from its face, water drips from the exposed stones, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os sacerdotes ficaram firmes no meio do rio, em terra seca, até todos passarem.",
+   "prompt_imagem": "a dry cracked riverbed between reed banks seen from very high above, in its center a tiny distant gold chest draped in blue cloth on long poles held by a few tiny figures in white, a long thin line of tiny distant travelers crossing the dry bed, golden light",
+   "prompt_movimento": "dust drifts across the dry riverbed, the reeds sway on the banks, the light slowly brightens, slow aerial camera pulling back",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Mas a água não parou ali. Parou numa cidade chamada Adã.",
+   "prompt_imagem": "far upstream, a tiny cluster of one-story mud brick huts with flat roofs on a low mound beside the river, the brown river water heaped up high and motionless beside the village, bare desert hills behind, seen from very high above in soft morning haze",
+   "prompt_movimento": "the heaped water glistens and trembles, haze drifts over the huts, a few birds circle, slow aerial camera gliding forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Quase trinta quilômetros rio acima, onde ninguém estava vendo. Josué três, dezesseis.",
+   "prompt_imagem": "an immense aerial view of the winding Jordan river valley between bare desert hills, the river dry and shining in the south and the water stopped far away to the north, one giant column of golden light falling on the distant stopped water",
+   "prompt_movimento": "the column of golden light slowly widens, clouds drift over the valley, slow aerial camera rising higher",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Caminho nunca percorrido? Deus já agiu lá na frente. Dê o passo. Siga o Mensageiro.",
+   "prompt_imagem": "a wet riverbank at sunrise with fresh footprints in the mud leading into the shallow water, the river valley and the far bank glowing in golden mist ahead, one warm beam of light on the footprints",
+   "prompt_movimento": "the water laps gently at the footprints, golden mist drifts over the far bank, the sunrise light grows, slow camera moving forward over the water",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, no caminho novo, eu dou o primeiro passo 🌊🙏\nJosué 3:1-17\nComente Amém e conte: você sabia que o Jordão parou lá longe, em Adã?",
+ "hashtags": [
+  "#Jesus",
+  "#Bíblia",
+  "#CuriosidadesBíblicas",
+  "#Josué",
+  "#AnoNovo"
+ ],
+ "fontes": [
+  "Josué 3:3-4 NVI (biblestudytools.com/nvip/josue/3-4.html; bibleserver.com/NVIP.OL/Josué3): 'Quando virem a arca da aliança do Senhor... saberão que caminho seguir, pois vocês nunca passaram por lá'",
+  "Josué 3:5 NVI/NAA (bibliaonline.com.br/kjv+nvi/js/3): 'Santifiquem-se, pois amanhã o Senhor fará maravilhas entre vocês'",
+  "Josué 3:13,15-17 NVI/NAA: pés dos sacerdotes tocam a água; 'O Jordão transborda em ambas as margens na época da colheita'; a correnteza 'formou uma parede a grande distância, perto de Adã'; sacerdotes parados em terra seca até todo o Israel passar a pé enxuto",
+  "Josué 4:19: no décimo dia do primeiro mês o povo subiu do Jordão e acampou em Gilgal (biblestudytools.com/nvip/josue/4-19.html)",
+  "Números 4:5-6: a arca era coberta com pano azul para o transporte",
+  "Insight on the Scriptures, 'Adam' n.º 2 (jw.org): a cidade de Adã (Tell ed-Damiyeh) fica cerca de 28 km a NNE de Jericó; Wikipedia 'City of Adam' (identificação com Tell ed-Damiyeh)"
+ ]
+}

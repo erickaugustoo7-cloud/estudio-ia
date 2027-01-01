@@ -28,7 +28,7 @@
 # ===== fim do bloco de Natal
 # pulada 17/12 (já há roteiros_animados/jose_do_egito.json e roteiros/jose.json, com a venda por vinte peças de prata e Gênesis 50:20; pauta sem outra linha válida hoje → Moisés e a rocha, Números 20): Marcante | Os irmãos venderam José por vinte moedas de prata. Anos depois ele disse: Deus tornou em bem (Gênesis 37:26-28; 50:19-21)
 # Diretor 26/12: o Natal mostrou o que funciona. Os Shorts de curiosidade que contrariam o que todo mundo acha da data venceram ("Jesus nasceu em 25 de dezembro? A Bíblia não diz": 1.189 views em 1 dia; "Maria e José não tinham um cordeiro. Ou tinham?": 757). Próximas datas no mesmo ângulo. Gancho em pergunta; resposta conferida no texto.
-Marcante | data: 01/01/2027 | Ninguém começa o ano do zero. As misericórdias de Deus se renovam cada manhã (Lamentações 3:22-23)
+# pulada 01/01/2027 (Lamentações 3:22-23 já saiu como oração "as misericórdias que se renovam cada manhã", 26/12; demais linhas têm data futura) → passagem escolhida fora da pauta: Josué e o Jordão cheio que parou em Adã (Josué 3:1-17): Marcante | data: 01/01/2027 | Ninguém começa o ano do zero. As misericórdias de Deus se renovam cada manhã (Lamentações 3:22-23)
 Marcante | data: 05/01/2027 | No Dia de Reis, os magos não encontraram Jesus num presépio. A Bíblia diz onde foi (Mateus 2:9-11)
 # Sem data, mesmo ângulo ("a Bíblia diz / não diz"). A rotina usa estas nos dias sem data marcada.
 # pulada 30/12 (já há roteiros_animados/jonas_grande_peixe.json, Jonas 1:17–2:10, e a oração "fugiu de Deus" Jonas 2): Marcante | Jonas não foi engolido por uma baleia, segundo o texto. Foi outra coisa (Jonas 1:17; 2:1-10)
