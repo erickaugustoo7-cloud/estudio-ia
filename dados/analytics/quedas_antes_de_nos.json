@@ -3,7 +3,7 @@
   "id": "Lu-XQu2YX6Y",
   "titulo": "O Dia em Que os Dinossauros Morreram: Minuto a Minuto | Documentário",
   "dur": "19:25",
-  "views": 517,
+  "views": 523,
   "retencao_pct": 31,
   "em_30s": 68,
   "no_meio": 28,
@@ -12,17 +12,71 @@
    {
     "de": "0:23",
     "ate": "0:34",
-    "perde_pp": 12.1
+    "perde_pp": 12.3
    },
    {
     "de": "0:34",
     "ate": "0:46",
-    "perde_pp": 8.5
+    "perde_pp": 8.3
    },
    {
     "de": "0:46",
     "ate": "0:58",
-    "perde_pp": 4.4
+    "perde_pp": 4.7
+   }
+  ]
+ },
+ {
+  "id": "wJFFx9ZVp10",
+  "titulo": "O Maior Animal que Já Voou Não Era um Dinossauro | Documentário",
+  "dur": "18:37",
+  "views": 281,
+  "retencao_pct": 23.3,
+  "em_30s": 64,
+  "no_meio": 19,
+  "no_fim": 15,
+  "quedas": [
+   {
+    "de": "0:22",
+    "ate": "0:33",
+    "perde_pp": 14.4
+   },
+   {
+    "de": "0:33",
+    "ate": "0:44",
+    "perde_pp": 7.6
+   },
+   {
+    "de": "1:07",
+    "ate": "1:18",
+    "perde_pp": 5.1
+   }
+  ]
+ },
+ {
+  "id": "OiewDsO0fXo",
+  "titulo": "O Maior Dinossauro do Mundo Vivia na Água? O Erro de 100 Anos | Documentário",
+  "dur": "18:33",
+  "views": 237,
+  "retencao_pct": 16.9,
+  "em_30s": 60,
+  "no_meio": 13,
+  "no_fim": 7,
+  "quedas": [
+   {
+    "de": "0:22",
+    "ate": "0:33",
+    "perde_pp": 23.3
+   },
+   {
+    "de": "0:44",
+    "ate": "0:55",
+    "perde_pp": 8.3
+   },
+   {
+    "de": "0:55",
+    "ate": "1:06",
+    "perde_pp": 10.0
    }
   ]
  },
@@ -30,26 +84,53 @@
   "id": "VExLg7onZdE",
   "titulo": "Como os Dinossauros Realmente Eram? O Que os Filmes Erraram | Documentário",
   "dur": "20:12",
-  "views": 199,
-  "retencao_pct": 31.8,
-  "em_30s": 75,
-  "no_meio": 30,
-  "no_fim": 14,
+  "views": 214,
+  "retencao_pct": 33.7,
+  "em_30s": 77,
+  "no_meio": 32,
+  "no_fim": 17,
   "quedas": [
    {
     "de": "0:24",
     "ate": "0:36",
-    "perde_pp": 10.2
+    "perde_pp": 7.7
    },
    {
     "de": "0:36",
     "ate": "0:48",
-    "perde_pp": 5.8
+    "perde_pp": 6.4
    },
    {
-    "de": "1:12",
-    "ate": "1:24",
-    "perde_pp": 5.8
+    "de": "0:48",
+    "ate": "1:00",
+    "perde_pp": 5.1
+   }
+  ]
+ },
+ {
+  "id": "a-tBRzHdiSc",
+  "titulo": "Depois dos Dinossauros, Uma Ave de 2 Metros Caçava no Brasil | Documentário",
+  "dur": "18:03",
+  "views": 169,
+  "retencao_pct": 13.8,
+  "em_30s": 71,
+  "no_meio": 8,
+  "no_fim": 3,
+  "quedas": [
+   {
+    "de": "0:21",
+    "ate": "0:32",
+    "perde_pp": 16.7
+   },
+   {
+    "de": "0:32",
+    "ate": "0:43",
+    "perde_pp": 7.7
+   },
+   {
+    "de": "0:43",
+    "ate": "0:54",
+    "perde_pp": 11.5
    }
   ]
  },
@@ -57,7 +138,7 @@
   "id": "CBxG3_n5L0s",
   "titulo": "Os Dinossauros do Brasil: O Que Viveu Aqui Antes de Nós | Documentário",
   "dur": "18:06",
-  "views": 132,
+  "views": 134,
   "retencao_pct": 26.8,
   "em_30s": 69,
   "no_meio": 24,
@@ -84,26 +165,53 @@
   "id": "QI9U5fdHgRc",
   "titulo": "O Que Existia Antes dos Dinossauros? A Extinção Que Quase Acabou com a Vida | Documentário",
   "dur": "19:21",
-  "views": 97,
-  "retencao_pct": 26.3,
-  "em_30s": 80,
+  "views": 99,
+  "retencao_pct": 27.3,
+  "em_30s": 81,
   "no_meio": 27,
-  "no_fim": 13,
+  "no_fim": 15,
   "quedas": [
    {
     "de": "0:34",
     "ate": "0:46",
-    "perde_pp": 13.3
+    "perde_pp": 12.5
    },
    {
     "de": "0:46",
     "ate": "0:58",
-    "perde_pp": 8.9
+    "perde_pp": 8.3
    },
    {
-    "de": "2:19",
-    "ate": "2:30",
-    "perde_pp": 6.7
+    "de": "1:09",
+    "ate": "1:21",
+    "perde_pp": 6.2
+   }
+  ]
+ },
+ {
+  "id": "EaBWVjrq-Lg",
+  "titulo": "Na Era dos Dinossauros, o Mosassauro de Verdade Não Era o do Filme | Documentário",
+  "dur": "18:26",
+  "views": 91,
+  "retencao_pct": 8.4,
+  "em_30s": 59,
+  "no_meio": 5,
+  "no_fim": 3,
+  "quedas": [
+   {
+    "de": "0:22",
+    "ate": "0:33",
+    "perde_pp": 24.3
+   },
+   {
+    "de": "0:33",
+    "ate": "0:44",
+    "perde_pp": 13.5
+   },
+   {
+    "de": "1:17",
+    "ate": "1:28",
+    "perde_pp": 8.1
    }
   ]
  },
@@ -111,26 +219,26 @@
   "id": "qOeEQKGBXTs",
   "titulo": "O Predador Mais Forte da História Não Foi o T-Rex | Documentário",
   "dur": "18:31",
-  "views": 82,
-  "retencao_pct": 19.7,
+  "views": 85,
+  "retencao_pct": 20.8,
   "em_30s": 65,
-  "no_meio": 16,
-  "no_fim": 11,
+  "no_meio": 18,
+  "no_fim": 12,
   "quedas": [
    {
     "de": "0:22",
     "ate": "0:33",
-    "perde_pp": 9.1
+    "perde_pp": 10.5
    },
    {
     "de": "0:33",
     "ate": "0:44",
-    "perde_pp": 9.1
+    "perde_pp": 8.8
    },
    {
-    "de": "1:06",
-    "ate": "1:17",
-    "perde_pp": 9.1
+    "de": "0:44",
+    "ate": "0:55",
+    "perde_pp": 8.8
    }
   ]
  },
@@ -138,26 +246,107 @@
   "id": "7cQQwVkmq4I",
   "titulo": "Uma Cidade Sem Portas, Mais Velha Que as Pirâmides | Documentário",
   "dur": "18:54",
-  "views": 63,
-  "retencao_pct": 35.4,
+  "views": 65,
+  "retencao_pct": 34.6,
   "em_30s": 84,
-  "no_meio": 32,
-  "no_fim": 23,
+  "no_meio": 31,
+  "no_fim": 22,
   "quedas": [
    {
     "de": "0:22",
     "ate": "0:34",
-    "perde_pp": 9.1
+    "perde_pp": 6.7
    },
    {
     "de": "0:45",
     "ate": "0:56",
-    "perde_pp": 6.8
+    "perde_pp": 6.7
    },
    {
     "de": "1:08",
     "ate": "1:19",
+    "perde_pp": 11.1
+   }
+  ]
+ },
+ {
+  "id": "MZ_XzbFjDd0",
+  "titulo": "O T-Rex Conseguia Te Alcançar? O Que o Cinema Errou Sobre o Tiranossauro | Documentário",
+  "dur": "18:59",
+  "views": 64,
+  "retencao_pct": 23.6,
+  "em_30s": 59,
+  "no_meio": 18,
+  "no_fim": 12,
+  "quedas": [
+   {
+    "de": "0:22",
+    "ate": "0:34",
+    "perde_pp": 14.7
+   },
+   {
+    "de": "0:34",
+    "ate": "0:45",
+    "perde_pp": 11.8
+   },
+   {
+    "de": "3:02",
+    "ate": "3:13",
+    "perde_pp": 3.0
+   }
+  ]
+ },
+ {
+  "id": "5I2DL5d41GU",
+  "titulo": "O Megalodonte Ainda Existe? O Que os Filmes Erraram Sobre o Maior Tubarão da História | Documentário",
+  "dur": "18:18",
+  "views": 62,
+  "retencao_pct": 28.7,
+  "em_30s": 71,
+  "no_meio": 23,
+  "no_fim": 17,
+  "quedas": [
+   {
+    "de": "0:21",
+    "ate": "0:32",
     "perde_pp": 11.4
+   },
+   {
+    "de": "0:43",
+    "ate": "0:54",
+    "perde_pp": 8.6
+   },
+   {
+    "de": "2:11",
+    "ate": "2:22",
+    "perde_pp": 8.6
+   }
+  ]
+ },
+ {
+  "id": "dwikBjzXbac",
+  "titulo": "O Espinossauro Nadava? O Que os Filmes Erraram e a Descoberta de 2026 | Documentário",
+  "dur": "18:05",
+  "views": 54,
+  "retencao_pct": 16.8,
+  "em_30s": 57,
+  "no_meio": 14,
+  "no_fim": 7,
+  "quedas": [
+   {
+    "de": "0:21",
+    "ate": "0:32",
+    "perde_pp": 29.5
+   },
+   {
+    "de": "0:32",
+    "ate": "0:43",
+    "perde_pp": 6.8
+   },
+   {
+    "de": "0:43",
+    "ate": "0:54",
+    "perde_pp": 9.1
    }
   ]
  },
@@ -166,25 +355,25 @@
   "titulo": "Como os Primeiros Humanos Sobreviviam ao Frio Sem Roupas? | Documentário",
   "dur": "20:05",
   "views": 51,
-  "retencao_pct": 39.9,
-  "em_30s": 62,
-  "no_meio": 46,
-  "no_fim": 25,
+  "retencao_pct": 38.3,
+  "em_30s": 64,
+  "no_meio": 44,
+  "no_fim": 24,
   "quedas": [
+   {
+    "de": "0:48",
+    "ate": "1:00",
+    "perde_pp": 8.0
+   },
    {
     "de": "4:01",
     "ate": "4:13",
-    "perde_pp": 8.3
+    "perde_pp": 8.0
    },
    {
-    "de": "5:01",
-    "ate": "5:13",
-    "perde_pp": 8.3
-   },
-   {
-    "de": "16:28",
-    "ate": "16:40",
-    "perde_pp": 8.3
+    "de": "5:37",
+    "ate": "5:49",
+    "perde_pp": 8.0
    }
   ]
  },
@@ -192,7 +381,7 @@
   "id": "dhoPWTT12eI",
   "titulo": "Quando os Insetos Eram Gigantes: o Mundo Antes dos Dinossauros (Carbonífero) | Documentário",
   "dur": "19:30",
-  "views": 49,
+  "views": 50,
   "retencao_pct": 16.5,
   "em_30s": 67,
   "no_meio": 14,
@@ -219,7 +408,7 @@
   "id": "IrGdzcMHq3M",
   "titulo": "Os Animais Gigantes Que Nossos Ancestrais Enfrentaram | Documentário",
   "dur": "18:46",
-  "views": 42,
+  "views": 46,
   "retencao_pct": 51.0,
   "em_30s": 81,
   "no_meio": 48,
