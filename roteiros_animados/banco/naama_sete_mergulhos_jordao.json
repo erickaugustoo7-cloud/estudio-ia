@@ -1,0 +1,109 @@
+{
+ "titulo": "Naamã achou pouco mergulhar no Jordão. Sete vezes depois, estava curado",
+ "gancho_tela": "Só mergulhar sete vezes?",
+ "referencia": "2 Reis 5:14",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, ancient Near East, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "ninth century BC ancient Israel and Aram, bare limestone hills, the Jordan valley with reeds and tamarisk bushes, rough fieldstone houses with flat mud roofs, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Um general estrangeiro mergulhou sete vezes num rio e saiu curado.",
+   "prompt_imagem": "the narrow green-brown Jordan river winding between tall reeds and tamarisk bushes, the water surface broken by wide spreading rings as if something just went under, warm golden light and god rays, mist over the water",
+   "prompt_movimento": "the rings slowly spread across the water, reeds sway, mist drifts, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Naamã chefiava o exército da Síria. Era um grande homem, porém leproso.",
+   "prompt_imagem": "an ancient bronze scale armor and a round bronze shield lying alone on bare grey stone in a dim room, a folded pale linen cloth beside them, cold shaft of light from a high narrow window",
+   "prompt_movimento": "dust floats in the cold shaft of light, the bronze glints faintly, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Uma menina de Israel, levada cativa, servia na casa dele.",
+   "prompt_imagem": "a small simple clay water jar and a folded plain wool shawl resting on the stone threshold of an ancient courtyard house of rough stone, morning light, a fig tree in the courtyard",
+   "prompt_movimento": "morning light slowly spreads over the threshold, fig leaves tremble, slow camera sliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Ela disse: tomara que o meu senhor estivesse diante do profeta de Samaria.",
+   "prompt_imagem": "bare rocky limestone hills of Samaria at dawn seen from a dusty ancient road, olive and thorn bushes, soft pink light and mist in the valleys",
+   "prompt_movimento": "mist slowly drifts through the valleys, the light warms, slow aerial camera moving forward",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Naamã chegou com cavalos e carro à porta de Eliseu.",
+   "prompt_imagem": "two horses harnessed to an ancient wooden war chariot with bronze fittings, standing in front of the low wooden door of a humble fieldstone house with a flat mud roof, dust in the air, afternoon light",
+   "prompt_movimento": "the horses shake their manes, dust swirls around the wheels, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Eliseu nem saiu. Mandou dizer: vai e lava-te sete vezes no Jordão.",
+   "prompt_imagem": "close-up of the closed rough wooden door of a humble fieldstone house, warm light leaking through the gaps of the planks, dust on the stone step",
+   "prompt_movimento": "the light through the gaps flickers, dust drifts on the step, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Naamã se indignou: esperava que o profeta saísse e passasse a mão sobre ele.",
+   "prompt_imagem": "close-up of the wooden wheels of an ancient war chariot spinning fast on a dirt track, thick dust flying up behind, harsh afternoon sun",
+   "prompt_movimento": "the wheels spin and dust sprays behind, fast tracking camera alongside",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os rios de Damasco não são melhores do que todas as águas de Israel?",
+   "prompt_imagem": "a wide clear mountain river rushing over smooth boulders in a green valley below high rocky mountains, bright blue water, white rapids, sunny sky",
+   "prompt_movimento": "the clear water rushes and foams over the boulders, slow camera sliding sideways",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Os servos disseram: se o profeta mandasse uma grande coisa, não a farias?",
+   "prompt_imagem": "an ancient war chariot standing still on a dusty road at a fork, two horses resting with lowered heads, one path leading down toward a narrow green river valley with reeds, late afternoon light",
+   "prompt_movimento": "the horses' tails swish, dust settles slowly, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Então ele desceu e mergulhou no Jordão sete vezes.",
+   "prompt_imagem": "close-up of the surface of the green-brown Jordan river among reeds, a burst of splashing water and wide rings spreading, droplets glittering in golden sunlight",
+   "prompt_movimento": "water splashes and rings spread again and again, droplets sparkle, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "E a sua carne tornou como a carne de um menino. Segundo Reis cinco.",
+   "prompt_imagem": "the calm Jordan river surface now glowing with warm golden light, clear water drops falling from above into it, sunbeams breaking through the reeds",
+   "prompt_movimento": "drops fall in slow motion and the golden light brightens, slow camera rising",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Às vezes a resposta de Deus é simples demais para o nosso orgulho. Siga o Mensageiro.",
+   "prompt_imagem": "the quiet Jordan river at sunrise seen from a low riverbank, mist over the water, reeds and tamarisk bushes, soft golden light on the ripples",
+   "prompt_movimento": "mist drifts slowly over the water, ripples shimmer, slow camera pulling back and rising",
+   "vazia": true,
+   "sem_banco": true
+  }
+ ],
+ "legenda": "Senhor, me dá humildade para obedecer mesmo quando a resposta parece simples demais 🙏\n2 Reis 5:1-14\nComente Amém e conte: qual resposta de Deus você está esperando?",
+ "hashtags": [
+  "#Naamã",
+  "#Bíblia",
+  "#CuriosidadesBíblicas",
+  "#MilagresDaBíblia",
+  "#AntigoTestamento"
+ ],
+ "fontes": [
+  "2 Reis 5:1-14 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc/2rs/5 (v.1 'Naamã, chefe do exército do rei da Síria, era um grande homem diante do seu senhor... porém leproso'; v.2 uma menina levada cativa da terra de Israel servia a mulher de Naamã; v.3 'Tomara que o meu senhor estivesse diante do profeta que está em Samaria'; v.9 'Veio, pois, Naamã com os seus cavalos e com o seu carro e parou à porta da casa de Eliseu'; v.10 Eliseu mandou um mensageiro: 'Vai, e lava-te sete vezes no Jordão'; v.11 'Naamã muito se indignou' — esperava que o profeta saísse e 'passará a sua mão sobre o lugar'; v.12 'Não são, porventura, Abana e Farpar, rios de Damasco, melhores do que todas as águas de Israel?'; v.13 'se o profeta te dissera alguma grande coisa, porventura, não a farias?'; v.14 'desceu e mergulhou no Jordão sete vezes... e a sua carne tornou, como a carne de um menino, e ficou purificado')"
+ ]
+}

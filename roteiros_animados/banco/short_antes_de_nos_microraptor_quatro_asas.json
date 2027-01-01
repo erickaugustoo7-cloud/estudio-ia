@@ -1,0 +1,75 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha quatro asas — e era preto brilhante",
+  "gancho_tela": "QUATRO ASAS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous period, more than 120 million years ago, in what is now northeastern China: misty forest of conifers and ginkgo trees around a quiet lake; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro tinha quatro asas: penas longas nos braços e nas pernas.",
+      "prompt_imagem": "one single Microraptor, a small four-winged feathered dinosaur with a long low reptile snout full of tiny sharp teeth, three clawed fingers on each wing, long glossy black flight feathers on both arms AND both hind legs, a long stiff bony tail ending in two long narrow feathers, black plumage with an iridescent blue metallic sheen, with ONE head, gliding toward the camera between tall conifer trunks, all four feathered wings spread wide, huge in the frame, shafts of morning light through the mist",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O Microraptor era do tamanho de um corvo.",
+      "prompt_imagem": "one single Microraptor, a small four-winged feathered dinosaur with a long low reptile snout full of tiny sharp teeth, three clawed fingers on each wing, long glossy black flight feathers on both arms AND both hind legs, a long stiff bony tail ending in two long narrow feathers, black plumage with an iridescent blue metallic sheen, with ONE head, perched on a thick mossy ginkgo branch, side view, wings folded, long tail hanging down, ginkgo leaves around it, soft light, forest blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Cientistas olharam as penas fósseis no microscópio.",
+      "prompt_imagem": "close-up of a flat slab of pale grey shale lying on bare stone with the fossil skeleton of a small feathered dinosaur, dark feather impressions fanned around its arms and legs, long tail, no skull close-up, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, outdoors in a quarry of pale grey shale, close-up macro view"
+    },
+    {
+      "trecho": "Acharam melanossomos, as bolsinhas de cor das penas.",
+      "prompt_imagem": "extreme magnified microscope view of a fossil feather surface: thousands of tiny dark sausage-shaped grains packed side by side in neat parallel rows, grey-black tones, scientific micrograph style",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "scientific micrograph, extreme magnification"
+    },
+    {
+      "trecho": "O formato revelou: ele era preto, com brilho azulado, como um corvo.",
+      "prompt_imagem": "close-up of the outstretched wing feathers of one single Microraptor, a small four-winged feathered dinosaur, glossy black feathers shining with an iridescent blue metallic sheen in a beam of sunlight, three small clawed fingers at the wing edge, dark forest blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu na China há mais de 120 milhões de anos. Se inscreva para mais pré-história.",
+      "prompt_imagem": "wide view from above: one single Microraptor, a small four-winged glossy black feathered dinosaur with a long stiff tail, gliding down over a quiet misty lake surrounded by conifers and ginkgo trees at sunrise, reflection on the water, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Microraptor, um pequeno dinossauro do tamanho de um pombo ou de um corvo, viveu no Cretáceo Inferior, no nordeste da China, há mais de 120 milhões de anos. Tinha penas longas nos braços e nas pernas: quatro asas. Em 2012, um estudo publicado na revista Science (Li e colegas) comparou os melanossomos — estruturas microscópicas que guardam o pigmento das penas — de um fóssil com os de aves atuais. Resultado: o Microraptor era preto, com um brilho azulado iridescente, como o de um corvo (Museu Americano de História Natural). As imagens são reconstituições; a cor vem do estudo, os detalhes do corpo são estimados.\n\nVocê imaginava um dinossauro preto e brilhante? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#microraptor",
+    "#curiosidades",
+    "#prehistoria"
+  ],
+  "fontes": [
+    "AMNH, 'New Finding: Dinosaur's Feathers Were Black with Iridescent Sheen' — 'pigeon-sized, four-winged dinosaur', 'completely black with a glossy, weakly iridescent blue sheen like a crow', melanossomos comparados aos de aves vivas, Science, 9 de março (2012): https://www.amnh.org/explore/news-blogs/research-posts/new-finding-dinosaur-s-feathers-were-black-with-iridescent-sheen",
+    "National Geographic (Ed Yong, 2012) — 'about the size of a crow', penas longas nos braços e nas pernas, melanossomos, Li et al. 2012, Science: https://www.nationalgeographic.com/science/article/a-shiny-dinosaur-four-winged-microraptor-gets-colour-and-gloss"
+  ]
+}

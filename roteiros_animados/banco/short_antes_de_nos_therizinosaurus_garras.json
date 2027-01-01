@@ -1,0 +1,75 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha garras de meio metro — e comia plantas",
+  "gancho_tela": "GARRAS DE MEIO METRO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Cretaceous period, about 70 million years ago, in what is now Mongolia: humid wooded lowland of tall conifers, ferns and broad-leaf trees; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro tinha garras de meio metro em cada mão.",
+      "prompt_imagem": "one single Therizinosaurus, a huge plant-eating theropod dinosaur standing upright on two thick hind legs, heavy round belly, long neck, small head with a toothless beak, very long arms ending in three enormous straight scythe-shaped claws, covered in pebbly lizard-like scales with a thin coat of short stiff brown quills on the back and arms, short tail, with ONE head, huge in the frame, three-quarter view from slightly below, both long arms raised with the giant scythe claws spread open, in an empty wild conifer forest, only ferns and tall trees behind it, dramatic golden morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "O nome dele, Therizinosaurus, quer dizer lagarto-foice.",
+      "prompt_imagem": "close-up of one giant fossil claw bone, long, flat and gently curved like a scythe blade, lying alone on bare grey stone beside a small field brush for scale, no skull, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, outdoors at a fossil dig site in dry Gobi badlands, close-up macro view"
+    },
+    {
+      "trecho": "Mas ele não caçava: comia plantas.",
+      "prompt_imagem": "close-up side view of the small head of one single Therizinosaurus, a huge plant-eating theropod dinosaur with a small head and a toothless beak on a long neck, pebbly lizard-like scales, the beak closed around a bunch of green leaves torn from a branch, soft side light, green leaves blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "As garras talvez puxassem galhos para perto da boca.",
+      "prompt_imagem": "low camera: one single Therizinosaurus, a huge upright plant-eating theropod dinosaur with a long neck and heavy round belly, one very long arm stretched high hooking a leafy tree branch with its enormous scythe claws and pulling it down toward its beak, among broad-leaf trees and ferns, hazy light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Ou serviam para assustar quem chegasse perto.",
+      "prompt_imagem": "wide view: one single Therizinosaurus, a huge upright plant-eating theropod dinosaur with very long arms and three enormous scythe claws, arms spread wide in a threat display, facing one Tarbosaurus, a big tyrannosaur dinosaur with a huge head full of sharp teeth and tiny arms, standing a few meters away, in an empty wild fern lowland, only ferns and conifers behind them, dusty evening light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu na Mongólia, há 70 milhões de anos. Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "one single Therizinosaurus, a huge plant-eating theropod dinosaur standing upright on two thick hind legs, heavy round belly, long neck, small head with a toothless beak, very long arms ending in three enormous straight scythe-shaped claws, covered in pebbly lizard-like scales with a thin coat of short stiff brown quills on the back and arms, short tail, with ONE head, seen from behind and to the side, walking slowly between tall conifers and ferns at sunset, long shadow on the ground, golden rim light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Therizinosaurus ('lagarto-foice') viveu no fim do Cretáceo, há cerca de 70 milhões de anos, onde hoje é a Mongólia. As garras das mãos chegavam a cerca de 50 centímetros (Museu de História Natural de Londres; estudo de 2014 na Proc. R. Soc. B) — há estimativas de até 1 metro. Apesar do tamanho delas, era um dinossauro herbívoro que andava sobre duas pernas. Para que serviam as garras ainda se discute: puxar galhos para perto da boca, defesa ou exibição. Ele é conhecido só por ossos dos braços, pernas e costelas, então a aparência completa é reconstituída por parentes próximos. As imagens são reconstituições; cor e aspecto exato do animal são desconhecidos.\n\nPara você, as garras eram para comer ou para se defender? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#therizinosaurus",
+    "#curiosidades",
+    "#prehistoria"
+  ],
+  "fontes": [
+    "Natural History Museum (Londres), Dino Directory — Therizinosaurus: 'scythe lizard', garras 'At 50 centimetres long', 'large plant-eating dinosaur that walked on two legs', 'Late Cretaceous, 70 million years ago', Mongólia; garras talvez para puxar vegetação ou 'threat display': https://www.nhm.ac.uk/discover/dino-directory/therizinosaurus.html",
+    "National Geographic (2015) — garras 'possibly 3.2-foot (1-meter) long', estudo de 2014 'over 1.6 feet (0.5 meter)', herbívoro que usava as mãos para defesa e para pegar vegetação: https://www.nationalgeographic.com/adventure/article/151226-animals-dinosaurs-claws-ancient-science-paleontology",
+    "IFLScience — as garras 'were adapted for pulling down branches, manipulating vegetation, and potentially even for defense or display': https://www.iflscience.com/the-longest-claws-of-any-land-animal-ever-were-over-a-meter-long-what-was-the-frankenstein-of-dinosaurs-using-them-for-84975"
+  ]
+}
