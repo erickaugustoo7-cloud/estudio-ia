@@ -1,0 +1,470 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: Eu me deitei e dormi (Salmo 3)",
+ "titulo_youtube": "Cercado de Problemas? Deite Ouvindo Isto e Durma em Paz | Salmo 3",
+ "gancho_tela": "Cercado de problemas, o sono some",
+ "referencia": "Salmo 3:5",
+ "cena_capa": 38,
+ "texto_capa": [
+  "DEUS É",
+  "*ESCUDO",
+  "AO SEU REDOR"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties lying in bed at night, hands folded on her chest in prayer, eyes closed with a peaceful expression, soft warm lamp light, a window behind her with a deep blue starry sky, cinematic photo, no signs, no writing, no logos",
+ "legenda": "“Eu me deitei e dormi; acordei, porque o Senhor me sustentou” (Salmo 3:5). Esta é a versão completa do salmo narrado “Davi fugia do próprio filho quando escreveu isto (Salmo 3)”. Davi escreveu o Salmo 3 fugindo de Absalão, traído pelo próprio filho e pelo conselheiro Aitofel (2 Samuel 15). Primeiro, a história daquela noite. Depois oramos juntos por quem está cercado de problemas, por quem foi ferido por alguém de perto, pela família, pelas contas e pelo corpo cansado. E, no último terço, o lugar por onde Davi passou chorando — e quem passou por ele de novo mil anos depois (João 18:1). Escreva seu pedido nos comentários: eu vou orar por ele. Inscreva-se para orarmos juntos toda noite. 🙏",
+ "hashtags": [
+  "#Salmo3",
+  "#OraçãoParaDormir",
+  "#OraçãoDaNoite",
+  "#Proteção",
+  "#Fé"
+ ],
+ "fontes": [
+  "Salmo 3:1-8 (título incluído) — Almeida Revista e Corrigida 1969, https://www.bibliaonline.com.br/kj2000+rc69/sl/3",
+  "2 Samuel 15:6, 12-14, 23, 30-31 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+dour/2sm/15",
+  "2 Samuel 17:23 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/2sm/17",
+  "João 18:1-2 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/jo/18",
+  "Salmo 41:9; João 13:18 — https://www.biblestudytools.com/aa/salmos/41-9.html, https://www.biblestudytools.com/aa/joao/13-18.html",
+  "Mateus 26:30, 36-40; Mateus 27:5 — Almeida Revista e Corrigida",
+  "Isaías 41:10; Salmo 4:8; Provérbios 3:24 — Almeida Revista e Corrigida"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "Cercado de problemas"
+  },
+  {
+   "cena": 4,
+   "titulo": "A noite em que Davi fugiu"
+  },
+  {
+   "cena": 12,
+   "titulo": "Eu me deitei e dormi"
+  },
+  {
+   "cena": 15,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 17,
+   "titulo": "Problemas de todos os lados"
+  },
+  {
+   "cena": 21,
+   "titulo": "Ferido por alguém de perto"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pela família e pelos filhos"
+  },
+  {
+   "cena": 28,
+   "titulo": "Contas, trabalho e saúde"
+  },
+  {
+   "cena": 31,
+   "titulo": "Seu pedido"
+  },
+  {
+   "cena": 32,
+   "titulo": "O mesmo ribeiro"
+  },
+  {
+   "cena": 39,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 43,
+   "titulo": "Salmo 3 devagar"
+  },
+  {
+   "cena": 47,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 33,
+  "o_que": "Davi fugiu de Absalão passando o ribeiro de Cedrom e subindo o monte das Oliveiras chorando, traído pelo conselheiro Aitofel, que depois se enforcou (2 Sm 15:23,30-31; 17:23). Mil anos depois Jesus saiu 'para além do ribeiro de Cedrom, onde havia um horto' (Jo 18:1), traído por Judas, que conhecia o lugar e também se enforcou (Mt 27:5). Davi dormiu (Sl 3:5); Jesus ficou acordado orando ('nem uma hora pudestes vigiar comigo?', Mt 26:40) — atravessou o Cedrom antes de você."
+ },
+ "short_isca": {
+  "cenas": [
+   38
+  ],
+  "texto_topo": "CERCADO DE PROBLEMAS?",
+  "titulo": "Se você está cercado de problemas esta noite, ouça isto 🙏 | Salmo 3",
+  "hashtags": [
+   "salmo3",
+   "oracao",
+   "oracaoparadormir"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Quando os problemas cercam você por todos os lados, o sono some.",
+   "prompt_imagem": "a clear night sky full of stars over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Davi escreveu um salmo numa noite assim, fugindo do próprio filho. E o caminho que ele fez chorando, mil anos depois, outro Homem fez de novo. Quem foi, e por quê, é o que eu quero te mostrar hoje.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez hoje seja a conta que não fecha, o exame que você está esperando, o filho que não atende o telefone, o casamento em silêncio, o emprego por um fio. Tudo ao mesmo tempo.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "E, quando você deita, a cabeça não para. Fica comigo um pouco. Primeiro, deixa eu te contar a noite em que esse salmo nasceu.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "O Salmo três tem um título antigo: Salmo de Davi, quando fugiu de diante da face de Absalão, seu filho. Não foi um inimigo de fora. Foi alguém de dentro de casa.",
+   "prompt_imagem": "rocky hills at dusk under a pale sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Absalão passou anos sentado junto à porta da cidade, conquistando o povo, um por um. A Bíblia diz que ele furtava o coração dos homens de Israel. Até que um dia se declarou rei.",
+   "prompt_imagem": "golden light over dry hills and olive trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Então, veio um mensageiro a Davi, dizendo: O coração de cada um em Israel segue a Absalão. Davi não ficou para brigar. Disse aos seus: Levantai-vos, e fujamos.",
+   "prompt_imagem": "dark storm clouds over a barren plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E ainda veio a notícia que mais doeu. Também Aitofel está entre os que se conjuraram com Absalão. Aitofel era o conselheiro de confiança do rei. O homem em quem Davi mais acreditava.",
+   "prompt_imagem": "wind blowing dry grass on a hillside at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Davi saiu de Jerusalém a pé. A Bíblia diz que toda a terra chorava a grandes vozes, e que o rei passou o ribeiro de Cedrom. Guarde esse nome: Cedrom. Nós vamos voltar a ele.",
+   "prompt_imagem": "a small stream flowing through a rocky valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Depois, Davi subiu pela subida das Oliveiras, subindo e chorando, com a cabeça coberta e os pés descalços. O rei de Israel, chorando num monte, fugindo de quem ele amava.",
+   "prompt_imagem": "olive trees on a hillside under a grey sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Lá em cima, ele fez uma oração de uma linha só: Ó Senhor, enlouquece o conselho de Aitofel. Cercado, traído e sem casa, foi só isso que ele conseguiu dizer.",
+   "prompt_imagem": "rain clouds drifting over distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E é dessa noite que vem o salmo. Senhor, como se têm multiplicado os meus adversários! Muitos dizem da minha alma: Não há salvação para ele em Deus.",
+   "prompt_imagem": "a dark canyon under heavy clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Mas, logo depois, ele escreve uma frase que não faz sentido para quem está em fuga. Eu me deitei e dormi; acordei, porque o Senhor me sustentou.",
+   "prompt_imagem": "stars slowly turning over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare. O exército do filho ainda estava atrás dele. Nada tinha se resolvido. Davi não tinha cama, nem muro, nem guarda no portão. Só o chão do caminho. E mesmo assim ele dormiu. Não porque o problema acabou, mas porque sabia quem segurava a noite.",
+   "prompt_imagem": "first light of dawn over quiet hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta história está falando com você, inscreva-se no canal, para orarmos juntos toda noite. Agora vem orar comigo.",
+   "prompt_imagem": "soft clouds glowing at sunset over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Solte os ombros. Coloque a mão no peito e respire fundo, devagar. Solte o ar. Mais uma vez. Sinta o peso do corpo afundando no colchão.",
+   "prompt_imagem": "gentle waves washing over a sandy beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Você não precisa ter as palavras certas. Davi só tinha uma linha. Repita comigo, no seu coração, do jeito que você está. Pode ser em silêncio.",
+   "prompt_imagem": "a calm mountain lake at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu não vou fingir que está tudo bem. Os problemas se multiplicaram. São muitos de uma vez, e eu não sei por onde começar. Eu cansei de fingir que dou conta.",
+   "prompt_imagem": "mist over a green valley at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Tem a conta. Tem a preocupação. Tem aquela notícia que eu ainda estou esperando. E tem uma voz dentro de mim dizendo que desta vez não tem saída.",
+   "prompt_imagem": "a waterfall in a misty forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas o Senhor é um escudo para mim. Não um escudo na frente só. Um escudo ao meu redor. Então eu Te peço: fica em volta da minha casa esta noite. Cobre a minha mente, que não para de pensar.",
+   "prompt_imagem": "a wide starry sky over open fields",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não consigo resolver tudo hoje. Então eu deixo, uma por uma, as coisas que me cercam nas Tuas mãos. E guarde isto: Davi orou por uma pessoa com nome e sobrenome. Já vamos chegar nela.",
+   "prompt_imagem": "calm river reflecting a golden sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, talvez a dor maior não seja o problema. Seja quem causou. Alguém de perto. Alguém que comia à minha mesa. Alguém em quem eu confiava.",
+   "prompt_imagem": "autumn leaves floating on a still pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Como Davi com o filho. Como Davi com o amigo. Tem gente aqui hoje que foi traída pelo marido, pela esposa, por um irmão, por um sócio, por um amigo de anos.",
+   "prompt_imagem": "a lone tree on a hill under a cloudy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu não vou mentir: isso ainda dói. Eu Te entrego a mágoa, e Te entrego essa pessoa. Faz justiça do Teu jeito, não do meu. E guarda o meu coração de virar pedra. Eu escolho não carregar isso para dentro do meu sono.",
+   "prompt_imagem": "gentle snow falling on a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi não se vingou. Ele entregou. Enlouquece o conselho, Senhor. E o que aconteceu com esse conselho é justamente a revelação desta noite. Fica comigo.",
+   "prompt_imagem": "moonlight over a misty lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, agora eu Te trago a minha família. Os que moram comigo, e os que estão longe. O filho que se afastou, como Absalão se afastou de Davi.",
+   "prompt_imagem": "a field of wildflowers at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não tenho controle sobre o coração deles. Mas o Senhor tem. Fala com eles hoje, onde eles estiverem. Traz de volta quem saiu de casa. E cura o que se quebrou entre nós. Cobre os meus filhos com o Teu escudo, na rua, na escola, no trabalho, no quarto deles.",
+   "prompt_imagem": "a sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se eu errei com eles, me mostra onde. Me dá humildade para pedir perdão primeiro. Ainda tem uma parte deste salmo para o amanhecer. Nós vamos chegar nela.",
+   "prompt_imagem": "quiet ocean at blue hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego também o trabalho, as contas e o corpo cansado. As dívidas que me tiram o sono. O medo de perder o emprego. A dor que não passa. Dá sabedoria para as decisões de amanhã, e coragem para pedir ajuda quando eu precisar.",
+   "prompt_imagem": "a mountain stream over mossy rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Davi saiu de casa sem nada. Sem palácio, sem trono, descalço. E o Senhor sustentou cada passo dele. Então sustenta os meus também. Um dia de cada vez. E cura o meu corpo, Senhor, do jeito que só o Senhor sabe.",
+   "prompt_imagem": "a path through a sunlit forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não sei como essas contas vão fechar. Mas eu sei quem me sustenta. E hoje isso basta para eu deitar.",
+   "prompt_imagem": "clouds moving slowly over a wide valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Pode ser uma palavra só, um nome. Eu vou orar por ele, e quem ler vai orar também. Agora, a promessa que eu fiz no começo.",
+   "prompt_imagem": "a night sky with the milky way over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Lembra do ribeiro de Cedrom? O pequeno vale que Davi atravessou chorando, traído pelo conselheiro em quem mais confiava, subindo o monte das Oliveiras na pior noite da vida dele.",
+   "prompt_imagem": "a small stream flowing under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mil anos depois, numa quinta-feira à noite, Jesus saiu da ceia com os discípulos. E o Evangelho de João diz assim: saiu com os seus discípulos para além do ribeiro de Cedrom, onde havia um horto.",
+   "prompt_imagem": "olive trees under a full moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O mesmo ribeiro. O mesmo monte das Oliveiras. E a mesma dor: o Evangelho diz que Judas, que o traía, também conhecia aquele lugar. Um amigo que comia do mesmo pão.",
+   "prompt_imagem": "a dark valley with moonlit hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E tem mais. Aitofel, o traidor de Davi, foi para casa e se enforcou. Judas, o traidor de Jesus, também. A história de Davi naquela noite era uma sombra do que Jesus ia atravessar.",
+   "prompt_imagem": "storm clouds parting to reveal the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mas repare na diferença. Davi conseguiu dormir. Jesus, naquele horto, ficou acordado, orando. Enquanto todos dormiam, Ele orava. Os discípulos dormiram, e Ele perguntou: Nem uma hora pudestes vigiar comigo?",
+   "prompt_imagem": "stars over a quiet olive grove",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Jesus passou a noite em claro no mesmo lugar onde Davi chorou. Para que você, cercado de problemas, pudesse deitar. Ele já atravessou o seu Cedrom antes de você.",
+   "prompt_imagem": "the first light of dawn breaking over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se você está cercado de problemas esta noite, ouça: você pode deitar e dormir. Não porque tudo se resolveu, mas porque quem te sustenta já passou por esse caminho e não dorme.",
+   "prompt_imagem": "a calm sea under a starry night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então agora descansa nas promessas. Eu vou falar devagar, com pausas. Você não precisa fazer nada. Só receba, e deixa a Palavra deitar com você.",
+   "prompt_imagem": "a glowing sunset over a quiet lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Isaías quarenta e um, dez: Não temas, porque eu sou contigo; não te assombres, porque eu sou teu Deus; eu te fortaleço, e te ajudo, e te sustento.",
+   "prompt_imagem": "fog over a calm river at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Salmo quatro, oito: Em paz também me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança.",
+   "prompt_imagem": "moonlight over a snowy mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Provérbios três, vinte e quatro: Quando te deitares, não temerás; sim, tu te deitarás, e o teu sono será suave.",
+   "prompt_imagem": "gentle waves on a moonlit beach",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora, o Salmo três, devagar. Senhor, como se têm multiplicado os meus adversários! São muitos os que se levantam contra mim.",
+   "prompt_imagem": "a starry sky over a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Muitos dizem da minha alma: Não há salvação para ele em Deus. Mas tu, Senhor, és um escudo para mim, a minha glória, e o que exalta a minha cabeça.",
+   "prompt_imagem": "soft clouds over green hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Com a minha voz clamei ao Senhor, ele ouviu-me desde o seu santo monte. Eu me deitei e dormi; acordei, porque o Senhor me sustentou.",
+   "prompt_imagem": "a calm lake reflecting the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Não terei medo de dez milhares de pessoas que se puseram contra mim ao meu redor. A salvação vem do Senhor; sobre o teu povo seja a tua bênção.",
+   "prompt_imagem": "the moon above a misty forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor seja escudo ao redor da sua cama esta noite. Que Ele levante a sua cabeça amanhã. E que você acorde dizendo, como Davi: o Senhor me sustentou. E que o medo desta noite não tenha a última palavra.",
+   "prompt_imagem": "a peaceful meadow under the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã à noite, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
