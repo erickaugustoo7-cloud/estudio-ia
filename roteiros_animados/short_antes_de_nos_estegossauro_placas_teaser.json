@@ -1,0 +1,74 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "As placas deste dinossauro não eram armadura",
+  "gancho_tela": "NÃO ERA ARMADURA",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 2,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Jurassic plain in the age of dinosaurs, untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "As placas deste dinossauro não eram armadura.",
+      "prompt_imagem": "three-quarter view from the front, one single Stegosaurus with ONE head, a large plant-eating dinosaur standing on all four legs, thick hind legs much longer than the short front legs so the back rises in a high arch, small long low narrow head held close to the ground, two rows of tall thin flat diamond-shaped bony plates standing upright along the neck, back and tail, alternating left and right, the biggest plates above the hips, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, low golden evening sun behind the tall plates making them glow, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no debris, no ruins, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Chegavam a um metro de altura, e eram finas, quase lâminas.",
+      "prompt_imagem": "extreme close-up of ONLY the top of the back of one Stegosaurus: a row of tall thin flat diamond-shaped bony plates standing upright from pebbly grey-brown skin, alternating left and right, each plate thin like a blade seen edge-on, head and legs out of frame, clear blue sky behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Por dentro, cheias de vasos de sangue, e soltas na pele.",
+      "prompt_imagem": "macro close-up of the flat surface of ONE tall thin diamond-shaped bony plate on the back of a Stegosaurus, fine branching grooves like veins running across the plate, the plate growing out of pebbly grey-brown skin at the bottom of the frame, warm sunlight shining through the thin edge, no head in the frame",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "A arma do Estegossauro estava na cauda: quatro espinhos de osso.",
+      "prompt_imagem": "close-up of ONLY the end of the tail of one Stegosaurus: four long pointed bony spikes sticking out sideways and backward from the tail tip, two on each side, pebbly grey-brown skin, the tail swinging low over ferns, the body out of frame, in an empty wild fern plain, only ferns and dry conifer trees behind, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Para os cientistas, eram um cartaz, feito para ser visto de longe.",
+      "prompt_imagem": "three-quarter view from behind, one single Stegosaurus with ONE head standing on all four legs, the back rising in a high arch, two rows of tall thin flat diamond-shaped plates standing upright along the back and tail, the plates covered in smooth glossy sheaths with bold red and orange color bands, shining in bright sunlight, small long low narrow head, NOT a Triceratops, no horns on the face, no neck frill, no ears, in an empty wild fern plain, only ferns, cycads and a few dry conifer trees behind it, flat empty horizon, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "close-up of the head and front plates of one single Stegosaurus with ONE head, small long low narrow head held close to the ground, seen from the side, tall thin flat diamond-shaped bony plates rising from the neck and shoulders behind it, pebbly grey-brown skin, NOT a Triceratops, no horns on the face, no neck frill, no ears, the plates glowing against a red sunset sky, ferns around, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "As placas do Estegossauro (fim do Jurássico, cerca de 150 milhões de anos) não eram armadura: as maiores tinham mais de 60 cm de largura e cerca de 1 m de altura, eram finas, cheias de canais de sangue e cresciam soltas na pele, sem se prender ao esqueleto. A arma dele era a cauda, com quatro espinhos de osso. A explicação mais aceita hoje é que as placas serviam para exibição, para reconhecer a espécie (Main, Padian, Horner e de Ricqlès, Paleobiology, 2005) — é a hipótese mais aceita, não uma certeza. As imagens são reconstituições.\n\nO documentário completo \"As Placas do Estegossauro Não Eram Armadura\" está no canal.\n\nDe que cor você acha que eram as placas? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#estegossauro",
+    "#paleontologia",
+    "#jurassico",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "UC Berkeley News (16/05/2005) — Main, Padian, Horner e de Ricqlès, Paleobiology 31(2): placas para exibição/reconhecimento da espécie, canais de crescimento: https://newsarchive.berkeley.edu/news/media/releases/2005/05/16_stego.shtml",
+    "Wikipedia — Stegosaurus: 17–22 placas, as maiores com mais de 60 cm de largura e ~1 m de altura, presas na pele; quatro espinhos na cauda: https://en.wikipedia.org/wiki/Stegosaurus",
+    "Smithsonian (R. Black, 30/03/2011) — Carpenter et al. 2005, vértebra de Alossauro com buraco de espinho de Estegossauro: https://www.smithsonianmag.com/science-nature/watch-out-for-that-thagomizer-98891562/"
+  ]
+}
