@@ -1,0 +1,78 @@
+{
+  "titulo": "Jesus olhou para os líderes do templo e citou este salmo: a pedra que rejeitaram (Salmo 118)",
+  "gancho_tela": "JESUS CITOU PARA OS LÍDERES",
+  "referencia": "Salmos 118:1-24",
+  "serie": "Salmos narrados",
+  "tipo": "salmo",
+  "voz": "eric",
+  "fonte_imagem": "cloudflare",
+  "duracao_max": 180,
+  "volume_musica": 0.12,
+  "estilo_imagem": "cinematic photorealistic landscape, golden hour light, soft volumetric rays, peaceful and reverent, rich warm colors, vertical 9:16",
+  "prefixo_imagem": "cinematic photorealistic film still:",
+  "prefixo_video": "Cinematic slow subtle motion.",
+  "epoca_imagem": "Judea in the first century, bare rocky limestone hills and terraced valleys, untouched ancient land, nothing modern",
+  "legenda": "Salmo 118 🙏 A pedra que os edificadores rejeitaram se tornou a cabeça da esquina.\nSalmos 118:22 (Almeida) — citado por Jesus em Mateus 21:42\nJá se sentiu deixado de lado? Escreva \"Amém\" se você crê que Deus não rejeita quem os homens rejeitaram.",
+  "hashtags": [
+    "#Salmo118",
+    "#Salmos",
+    "#Jesus",
+    "#PalavraDeDeus",
+    "#Fé"
+  ],
+  "fontes": [
+    "Salmos 118:1,5-6,8,13-14,17-18,22-24 — Almeida (tradução de domínio público)",
+    "Mateus 21:9 — a multidão canta \"Bendito o que vem em nome do Senhor\" (Salmo 118:26) na entrada de Jesus",
+    "Mateus 21:23,42-46 — os chefes dos sacerdotes questionam Jesus; ele cita Salmo 118:22-23; eles entendem que falava deles, querem prendê-lo e temem a multidão",
+    "Atos 4:10-11 — Pedro: Jesus é a pedra rejeitada pelos edificadores"
+  ],
+  "cenas": [
+    {
+      "trecho": "Jesus citou este salmo diante dos líderes do templo. Poucos dias antes, a multidão tinha cantado um verso dele quando Jesus entrou na cidade: bendito o que vem em nome do Senhor. Salmo cento e dezoito. Ouça com calma.",
+      "prompt_imagem": "a massive pale limestone platform with high plain walls and a tall flat-roofed rectangular sanctuary with a golden facade glowing at sunrise, colonnaded porticoes along the outer walls, no triangular pediment, no Greek temple, seen from high above",
+      "vazia": true,
+      "sem_banco": true,
+      "animar": false
+    },
+    {
+      "trecho": "Louvai ao Senhor, porque ele é bom, porque a sua benignidade dura para sempre. Invoquei o Senhor na angústia; o Senhor me ouviu, e me tirou para um lugar largo. O Senhor está comigo; não temerei o que me pode fazer o homem. É melhor confiar no Senhor do que confiar no homem.",
+      "prompt_imagem": "a narrow dark rocky canyon opening onto a wide sunlit green valley, golden morning light flooding through the gap, bare limestone walls",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Com força me impeliste para me fazeres cair, porém o Senhor me ajudou. O Senhor é a minha força e o meu cântico, e se fez a minha salvação. Não morrerei, mas viverei, e contarei as obras do Senhor. O Senhor me castigou muito, mas não me entregou à morte.",
+      "prompt_imagem": "one old twisted olive tree clinging to a steep bare rocky slope, bent by the wind but full of green leaves, first golden light of dawn behind it",
+      "vazia": true,
+      "animar": false
+    },
+    {
+      "trecho": "Nas construções antigas, a pedra da esquina era a mais importante: segurava duas paredes e alinhava a casa inteira. Agora ouça o que o salmo diz da pedra que ninguém quis.",
+      "prompt_imagem": "one huge squared limestone cornerstone at the meeting of two rough fieldstone walls, warm side light showing its sharp clean edges, bare ground around",
+      "vazia": true,
+      "sem_banco": true,
+      "animar": false
+    },
+    {
+      "trecho": "A pedra que os edificadores rejeitaram se tornou a cabeça da esquina. Da parte do Senhor se fez isso; maravilhoso é aos nossos olhos. Este é o dia que fez o Senhor; regozijemo-nos, e alegremo-nos nele.",
+      "prompt_imagem": "one rough discarded limestone block lying alone on bare dry ground among scattered stone chips, a single beam of golden sunlight falling on it",
+      "vazia": true,
+      "sem_banco": true,
+      "animar": false
+    },
+    {
+      "trecho": "Os líderes entenderam que Jesus falava deles e quiseram prendê-lo, mas temeram o povo. Dias depois, rejeitaram Jesus numa cruz. Deus o levantou, e Pedro anunciou em Jerusalém: a pedra rejeitada é Jesus.",
+      "prompt_imagem": "a dark square doorway cut into a flat vertical rock cliff face at sunrise, a huge round flat stone disc like a millstone leaning beside it, golden light pouring into the opening",
+      "vazia": true,
+      "sem_banco": true,
+      "animar": false
+    },
+    {
+      "trecho": "Talvez alguém já tenha te deixado de lado. O que os homens jogam fora, Deus pode pôr na esquina. Se você crê, escreva Amém. E siga o Mensageiro de Fé para ouvir um salmo por dia.",
+      "prompt_imagem": "one rough wooden cross on a bare rocky hill at golden sunrise, rays of light spreading across the sky",
+      "vazia": true,
+      "animar": false
+    }
+  ],
+  "fundo_video": "imagens"
+}
