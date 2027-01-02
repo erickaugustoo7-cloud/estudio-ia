@@ -207,3 +207,15 @@ Auditoria desde 29/12: nenhuma execução com falha; 5 produções (29–30/12).
 | Short Crosspelta vetado 2x (#600 terópode, #601 ceratopsiano); Antes de Nós teve só 1 Short em 30/12 | Antes de Nós | o gerador não conhece anquilossauro; Revisor já corrigiu prompts e controle (3f2c123, dace74f) e não redisparou | — | observação |
 | Instagram 2207076 em todos os envios (#599 e 10 Issues em fila-erro) | Mensageiro | lado da Meta (32º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
 | Ressalvas da oração Salmo 90 (#597): cena "deserto" com coqueiros e grade de barco na cena 41 | Mensageiro | já anotadas e corrigidas pelo Revisor (filtro de barco) | — | observação |
+
+## 2027-01-01
+
+Auditoria desde 30/12 (31/12 e 01/01): 10 produções, nenhuma execução com falha. Publicados: doc. 19 "As Placas do Estegossauro" + Short-teaser, Shorts Praearcturus e Caiuajara, Salmo 3 e Salmo 118 narrados, Salomão e a flor, Josué no Jordão, orações Salmo 90 (31/12, no dia certo) e Salmo 86 (01/01). Capas conferidas: doc. 19, orações Salmo 147 e Salmo 3; prévias das 10 produções. Antes de Nós 2 vídeos/dia nos dois dias.
+
+| problema | canal | causa | correção | status |
+| --- | --- | --- | --- | --- |
+| Capa do doc. 19 (youtu.be/FBobbxLMh3E, no ar) com estegossauro de CABEÇA DE HADROSSAURO (focinho de pato, pescoço alto) | Antes de Nós | as 3 tentativas foram reprovadas por anatomia, mas `_capa_tentativas` só considerava grave deformidade/texto/moderno e usou a t0 como "reserva de defeito leve" | `kaggle_wan.py` (GRAVE_ANATOMIA): no documentário, bicho errado/híbrido não vira reserva e a capa sai da `cena_capa` (já aprovada na revisão) — commit 8739755; REGRAS_FIXAS 01/01 (enquadrar as placas, esconder a cabeça). Prévia com 3 seeds (redesenhar 53225964568): mesma cabeça e texto sobre o bicho — **não apliquei**, capa mantida | corrigido (causa) / capa mantida |
+| Fila de orações com 2 de folga (Salmo 147 #604 e Salmo 3 #611 esperando; a do dia 29/12 saiu só em 01/01) | Mensageiro | produz 1 por dia e publica 1 por dia; a folga subiu de 1 para 2 | só observar; tema com data precisa roteirizar 2 dias antes | observação |
+| Instagram 2207076 em todos os envios (#599, #603, #610, #613 e mais 10 em fila-erro) | Mensageiro | lado da Meta (34º dia) | conferir a conta no Meta Business Suite | proposta (repetida) |
+| Tema "afastou de Deus" pela 4ª vez em um mês (Shorts 04/12 e 05/12, longo 30/11, oração Salmo 86 em 01/01) | Mensageiro | pauta sem checar repetição recente | observar; a oração teve isca com 930+ views antes, então não é defeito grave | observação |
+| Conferidas sem defeito novo: capas "Coração partido? Ore comigo" e "Deus é escudo ao seu redor"; prévias Praearcturus, Caiuajara, teaser do estegossauro (#609 vetado e refeito pelo Revisor), Josué, Salomão | os dois | — | — | observação |
