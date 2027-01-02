@@ -1,0 +1,66 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este filhote de dinossauro já tinha quatro metros",
+  "gancho_tela": "FILHOTE DE 4 METROS",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 2,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Early Cretaceous in the age of dinosaurs, northeastern Thailand: dense wild fern forest with tall conifers and low cycads, warm humid air; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este filhote de dinossauro já media uns quatro metros.",
+      "prompt_imagem": "one single young spinosaurid dinosaur with ONE head, full body seen from the side, standing on two strong hind legs, body leaning far forward, head low, tail straight back, small arms with one big hooked thumb claw, long low narrow skull with straight conical teeth, a low ridge of skin along the back, long deep tail, greenish-brown pebbly scales, in an empty wild fern forest, only ferns and tall conifers behind it, no river, no houses, no road, no poles, soft morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Na Tailândia, acharam quatro dentes e um osso das costas.",
+      "prompt_imagem": "outdoors, close-up of ONE long straight cone-shaped fossil dinosaur tooth with fine vertical grooves running along it, glossy dark brown enamel, the whole tooth outline visible, pointed tip, NOT a molar, no roots, no skull, no jaw, lying alone half buried in pale grey sandstone, no frame, no tray, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Pelo osso, ainda era jovem. Ia crescer muito mais.",
+      "prompt_imagem": "in an empty wild fern forest: one young spinosaurid dinosaur small in the foreground walking on two hind legs, body horizontal, long low narrow skull, and far behind it one much bigger adult spinosaurid dinosaur standing on two hind legs, long low narrow skull, small arms with hooked thumb claws, both with ONE head each, seen from the side, only ferns and tall conifers, no river, no houses, no road",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É o primeiro filhote desse grupo achado na Ásia.",
+      "prompt_imagem": "extreme close-up of ONLY the head and neck of one young spinosaurid dinosaur, seen from the side, long low narrow skull, nostrils set far back on the snout, straight conical teeth visible along the closed mouth, big amber eye, greenish-brown pebbly scales, body out of frame, green ferns blurred behind, warm light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Se inscreva: todo dia um segredo da pré-história.",
+      "prompt_imagem": "one single young spinosaurid dinosaur with ONE head walking away between giant ferns, seen from behind and slightly from the side, standing on two hind legs, leaning forward, long deep tail held straight back, a low ridge of skin along the back, golden sunset light through tall conifers, no river, no houses, no road, no poles",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "Fósseis achados em Phu Wiang, no nordeste da Tailândia (Formação Sao Khua, Cretáceo Inferior), são os primeiros restos conhecidos de espinossaurídeos jovens na Ásia. São quatro dentes com sulcos verticais e o corpo de uma vértebra das costas. Pelo tamanho dos ossos e pelas partes da vértebra ainda não soldadas, os pesquisadores concluíram que era um jovem, com cerca de 3,5 a 4,7 metros de comprimento. Os fósseis estavam junto com restos de saurópodes jovens; os autores lembram que isso não prova que o lugar fosse um berçário. Estudo de Adun Samathi e colegas na Acta Palaeontologica Polonica (2026). As imagens são reconstituições.\n\nSe o filhote tinha quatro metros, quanto media o adulto? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#espinossauro",
+    "#paleontologia",
+    "#fosseis",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "Samathi, A. et al. (2026). Acta Palaeontologica Polonica 71 (4): 855-867. doi 10.4202/app.01325.2025 — https://www.app.pan.pl/article/item/app013252025.html",
+    "Sci.News (31/12/2026) — primeiros espinossaurídeos jovens da Ásia, 4 dentes e 1 centro vertebral, Phu Wiang, Formação Sao Khua, 3,5–4,7 m: https://www.sci.news/paleontology/juvenile-spinosaurid-fossils-thailand-15300.html"
+  ]
+}
