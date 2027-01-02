@@ -1,0 +1,110 @@
+{
+ "titulo": "Pedro achou uma moeda na boca do peixe. Dava para dois",
+ "gancho_tela": "Pedro achou moeda num peixe",
+ "referencia": "Mateus 17:27",
+ "duracao_max": 90,
+ "volume_musica": 0.14,
+ "estilo_imagem": "cinematic photorealistic epic film still, dramatic volumetric god rays, floating dust particles, deep chiaroscuro, first century Galilee, muted earthy tones, vertical 9:16",
+ "prefixo_imagem": "cinematic photorealistic film still:",
+ "prefixo_video": "Cinematic epic film shot, slow and subtle motion.",
+ "epoca_imagem": "first century Galilee, shore of a large calm freshwater lake with green hills around it, small fishing town of black basalt stone one-story houses with flat mud roofs, nothing modern",
+ "fundo_video": "imagens",
+ "cenas": [
+  {
+   "trecho": "Pedro pagou um imposto com a moeda de um peixe.",
+   "prompt_imagem": "extreme close-up of one freshly caught silvery-grey lake fish lying on wet dark pebbles at the water's edge, one thick round ancient silver coin held in its open mouth, the coin glinting in a beam of golden dawn light, calm lake blurred behind",
+   "prompt_movimento": "the silver coin glints as the light shifts, tiny waves lap at the pebbles, water droplets shine on the scales, slow camera push in",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Cafarnaum, beira do mar da Galileia. Chegam os cobradores do templo.",
+   "prompt_imagem": "a small fishing town of black basalt stone one-story houses with flat roofs on the shore of a wide calm lake, seen from very high above at morning, wooden fishing boats pulled up on the beach, two tiny distant figures walking on the dirt road into town, golden haze",
+   "prompt_movimento": "the lake shimmers, thin smoke rises from the roofs, the haze drifts, slow aerial camera gliding forward over the town",
+   "vazia": false,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Desde Moisés, todo homem pagava duas dracmas para o templo.",
+   "prompt_imagem": "a small heap of ancient small silver coins on a worn pale limestone step in bright sunlight, in the far blurred background a massive pale limestone platform with high plain walls and a tall flat-roofed sanctuary with a golden facade, god rays through the dust",
+   "prompt_movimento": "dust floats in the god rays, the coins glint softly, slow camera tilting up toward the distant sanctuary",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "first century Judea, Herod's temple: massive pale limestone platform, colonnaded porticoes, no triangular pediment, no Greek temple, nothing modern"
+  },
+  {
+   "trecho": "Perguntaram a Pedro: o mestre de vocês não paga? Ele disse: paga.",
+   "prompt_imagem": "a narrow dusty lane between black basalt stone houses in a fishing town, an open doorway without a door in bright morning sun, a fishing net hanging on the wall beside it, the lake glittering at the end of the lane, wide shot from above",
+   "prompt_movimento": "the net sways slightly in the breeze, dust drifts in the sunlight, the lake glitters, slow camera moving down the lane",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Em casa, Jesus perguntou primeiro: os reis cobram dos filhos ou dos outros?",
+   "prompt_imagem": "interior of a simple dark room of rough black basalt stone, one shaft of daylight from an open doorway falling across a woven reed mat and one clay water jar on the earth floor, dust floating in the beam",
+   "prompt_movimento": "dust particles float slowly in the beam of light, the light shifts gently, slow camera push in toward the doorway",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Pedro respondeu: dos outros. E Jesus: então os filhos estão isentos.",
+   "prompt_imagem": "a rough wooden tax collector's table at an ancient stone town gate by a lake, scattered ancient silver coins and a small bronze balance scale on it, long morning shadows, warm light",
+   "prompt_movimento": "the balance scale sways very slightly, the coins glint, shadows move slowly, slow camera panning across the table",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "O templo era a casa do Pai dele. Jesus não devia aquele imposto.",
+   "prompt_imagem": "a tall flat-roofed rectangular sanctuary with a shining gold-plated facade on a vast walled pale limestone platform, seen from high above at sunrise, immense golden god rays falling on it through clouds",
+   "prompt_movimento": "the god rays slowly widen, clouds drift, the golden facade glows brighter, slow aerial camera descending",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "first century Judea, Herod's temple: massive pale limestone platform, colonnaded porticoes, no triangular pediment, no Greek temple, nothing modern"
+  },
+  {
+   "trecho": "Mas, para não escandalizar, mandou: vá ao mar e jogue o anzol.",
+   "prompt_imagem": "a wide calm lake at dawn seen from high above, pale mist on the water, green hills on the far shore, one small wooden fishing boat near the shore of black basalt rocks, first golden light breaking through clouds",
+   "prompt_movimento": "the mist drifts over the water, the boat rocks gently, the light grows, slow aerial camera gliding toward the boat",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Pedro, pescador de redes, jogou um anzol só. Veio o primeiro peixe.",
+   "prompt_imagem": "close-up of a thin fishing line with one small bronze hook going down into clear green lake water from the side of a wooden boat, a folded fishing net lying on the wet planks, one silvery fish rising toward the hook, sunlight rays in the water",
+   "prompt_movimento": "the line trembles, light rays ripple through the water, the fish moves slowly upward, slow camera tilting down",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Na boca do peixe, uma moeda de quatro dracmas: o imposto de dois.",
+   "prompt_imagem": "close-up of one silvery-grey lake fish lying on the wet wooden planks of a fishing boat, one large thick round ancient silver coin shining in its open mouth, a beam of golden light falling on the coin",
+   "prompt_movimento": "the coin shines as the light intensifies, water droplets glitter on the planks, slow camera push in on the coin",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Dava para dois. Jesus disse: pague o meu e o seu. Mateus dezessete, vinte e sete.",
+   "prompt_imagem": "two ancient silver coins side by side on a flat black basalt stone at the shore of a calm lake at sunrise, golden light on them, gentle water behind",
+   "prompt_movimento": "tiny waves lap near the stone, the coins catch the rising light, slow camera pulling back",
+   "vazia": true,
+   "sem_banco": true
+  },
+  {
+   "trecho": "Quem não devia pagou a parte de Pedro. Na cruz, pagou a sua. Siga o Mensageiro.",
+   "prompt_imagem": "one rough wooden cross on a bare rocky hill seen from far away, immense golden god rays falling from the clouds behind it, the light spreading over the hills below",
+   "prompt_movimento": "the god rays slowly widen, clouds drift behind the cross, the light spreads over the hills, slow aerial camera rising",
+   "vazia": true,
+   "sem_banco": true,
+   "epoca_imagem": "first century Judea, bare rocky limestone hills, olive and thorn bushes, no pine trees, nothing modern"
+  }
+ ],
+ "legenda": "Senhor, obrigado por pagar o que eu devia 🐟🙏\nMateus 17:24-27\nComente Amém e conte: você conhecia a moeda na boca do peixe?",
+ "hashtags": ["#Jesus", "#Bíblia", "#CuriosidadesBíblicas", "#Pedro", "#MilagresDeJesus"],
+ "fontes": [
+  "Mateus 17:24-27 NVI (bibliaon.com/versiculo/mateus_17_24-27/; biblestudytools.com/nvip/mateus/17-27.html): em Cafarnaum os cobradores do 'imposto de duas dracmas' perguntam a Pedro se o mestre não paga 'o imposto do templo'; Pedro: 'Sim, paga'; em casa Jesus fala primeiro: os reis cobram dos filhos ou dos outros? 'Dos outros'. 'Então os filhos estão isentos'; 'para não escandalizá-los, vá ao mar e jogue o anzol'; no primeiro peixe, 'uma moeda de quatro dracmas' (grego: estáter) 'para pagar o meu imposto e o seu'",
+  "ARA/ARC: 'didracmas'; 'encontrarás um estáter' (bibliaon.com)",
+  "Êxodo 30:13-16: meio siclo por pessoa recenseada, para o serviço da tenda do encontro (origem do imposto do templo)",
+  "Mateus 4:18: Pedro e André lançavam redes ao mar, 'pois eram pescadores'",
+  "Lucas 2:49: o templo como 'casa de meu Pai'"
+ ]
+}
