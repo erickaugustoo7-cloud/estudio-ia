@@ -1,0 +1,485 @@
+{
+ "formato": "horizontal",
+ "duracao_max": 999,
+ "volume_musica": 0,
+ "opcoes_imagem": 1,
+ "palavras_por_bloco": 600,
+ "plataformas": [
+  "youtube"
+ ],
+ "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+ "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+ "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+ "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+ "fonte_imagem": "cloudflare",
+ "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+ "tipo": "oracao",
+ "fundo_video": "pixabay",
+ "selo_capa": "Oração da noite",
+ "titulo": "Oração para dormir: A pedra que os edificadores rejeitaram (Salmo 118)",
+ "titulo_youtube": "Se Te Fizeram Sentir Que Você Não Serve, Ouça Isto Antes de Dormir | Salmo 118",
+ "gancho_tela": "Jesus falou de uma pedra descartada",
+ "referencia": "Salmo 118:22",
+ "cena_capa": 41,
+ "texto_capa": [
+  "PARA DEUS,",
+  "*PRECIOSO",
+  "É VOCÊ"
+ ],
+ "capa_prompt": "a Brazilian woman in her forties sitting on the edge of her bed at night, holding a small smooth stone in her open hands, eyes closed in prayer, a single tear, soft warm lamp light, a window with a deep blue night sky behind her, cinematic photo, no signs, no writing, no logos",
+ "legenda": "“A pedra que os edificadores rejeitaram tornou-se cabeça de esquina” (Salmo 118:22). Esta é a versão completa do salmo narrado “Jesus olhou para os líderes do templo e citou este salmo: a pedra que rejeitaram (Salmo 118)”. Primeiro, o dia em que Jesus citou essa frase diante de quem o rejeitava (Mateus 21:42-46). Depois oramos juntos por quem foi deixado de lado, pelas pessoas que nos feriram, pela família, pelo trabalho e pelo corpo cansado. E, no último terço, o hino que Jesus muito provavelmente cantou na noite em que foi traído (Mateus 26:30) — e o que Pedro escreveu sobre essa pedra anos depois (1 Pedro 2:4-5). Escreva seu pedido nos comentários: eu vou orar por ele. Inscreva-se para orarmos juntos toda noite. 🙏",
+ "hashtags": [
+  "#Salmo118",
+  "#OraçãoParaDormir",
+  "#OraçãoDaNoite",
+  "#Rejeição",
+  "#Fé"
+ ],
+ "fontes": [
+  "Salmo 118:1, 5-6, 8, 13-14, 17-18, 22-24, 26 — Almeida Revista e Corrigida, https://www.bibliaonline.com.br/arc+kjv/sl/118",
+  "Mateus 21:9, 42, 45-46; Mateus 26:30, 34, 75 — Almeida, https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=por e https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=por; https://www.biblestudytools.com/aa/mateus/26-30.html",
+  "1 Pedro 2:4-5, 7 — Almeida, https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/2?lang=por",
+  "Hallel (Salmos 113–118) cantado na Páscoa; 'provavelmente' o hino de Mateus 26:30 — Easton's Bible Dictionary, https://www.biblegateway.com/resources/eastons-bible-dictionary/Hallel",
+  "Salmo 27:10 (ARC), https://www.bibliaonline.com.br/roth+arc/sl/27; João 6:37 (AA), https://www.biblestudytools.com/aa/joao/6-37.html; Salmo 34:18 (AA), https://www.biblestudytools.com/aa/salmos/34-18.html"
+ ],
+ "capitulos": [
+  {
+   "cena": 0,
+   "titulo": "A pedra descartada"
+  },
+  {
+   "cena": 4,
+   "titulo": "O dia em que Jesus citou o salmo"
+  },
+  {
+   "cena": 14,
+   "titulo": "Respire e venha orar"
+  },
+  {
+   "cena": 17,
+   "titulo": "Quando você se sente deixado de lado"
+  },
+  {
+   "cena": 21,
+   "titulo": "Por quem te rejeitou"
+  },
+  {
+   "cena": 25,
+   "titulo": "Pela família e pelos filhos"
+  },
+  {
+   "cena": 28,
+   "titulo": "Trabalho, contas e saúde"
+  },
+  {
+   "cena": 31,
+   "titulo": "Seu pedido"
+  },
+  {
+   "cena": 32,
+   "titulo": "O hino daquela noite"
+  },
+  {
+   "cena": 42,
+   "titulo": "Promessas para a noite"
+  },
+  {
+   "cena": 46,
+   "titulo": "Salmo 118 devagar"
+  },
+  {
+   "cena": 50,
+   "titulo": "Bênção final"
+  }
+ ],
+ "revelacao": {
+  "promessa_cena": 1,
+  "entrega_cena": 35,
+  "o_que": "Na Páscoa os judeus cantavam o Hallel (Salmos 113–118), e o hino de Mateus 26:30 ('tendo cantado um hino, saíram para o Monte das Oliveiras') foi muito provavelmente esse (Easton). O último salmo é o 118: na noite em que seria traído e negado, Jesus cantou 'a pedra que os edificadores rejeitaram'. Pedro, que cantou com Ele e horas depois o negou três vezes (Mt 26:34,75), escreveu anos depois que Jesus é 'pedra viva, reprovada pelos homens, mas para com Deus eleita e preciosa' e que 'vós também, como pedras vivas, sois edificados' (1 Pe 2:4-5): colocou você dentro da frase."
+ },
+ "short_isca": {
+  "cenas": [
+   41
+  ],
+  "texto_topo": "PARA QUEM FOI REJEITADO",
+  "titulo": "Se hoje alguém te fez sentir que você não serve, ouça isto 🙏 | Salmo 118",
+  "hashtags": [
+   "salmo118",
+   "oracao",
+   "oracaoparadormir"
+  ]
+ },
+ "cenas": [
+  {
+   "trecho": "Diante de quem o rejeitava, Jesus falou de uma pedra descartada. E talvez hoje alguém tenha feito você se sentir assim: descartado.",
+   "prompt_imagem": "a clear night sky full of stars over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Essa frase vem de um salmo que Jesus, muito provavelmente, cantou na noite em que foi traído. E um homem que cantou com Ele escreveu sobre essa pedra anos depois, e colocou você dentro dela.",
+   "prompt_imagem": "moon rising over dark mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Talvez tenha sido no trabalho, quando escolheram outra pessoa. Na família, quando ninguém lembrou de você. No casamento, quando você falou e ninguém ouviu. Ou naquele grupo em que você sempre fica de fora.",
+   "prompt_imagem": "fog drifting over a dark pine forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "E agora, deitado, a frase volta: eu não sirvo, eu não faço falta. Fica comigo um pouco. Primeiro, deixa eu te contar aquele dia em Jerusalém.",
+   "prompt_imagem": "a quiet river under moonlight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+  },
+  {
+   "trecho": "Era a última semana de Jesus antes da cruz. Poucos dias antes, a multidão tinha recebido Jesus na entrada de Jerusalém gritando: Hosana ao Filho de Davi; bendito o que vem em nome do Senhor.",
+   "prompt_imagem": "golden light over dry hills and olive trees",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Essa frase não era nova. Ela vem do Salmo cento e dezoito. O povo conhecia esse salmo de cor: ele era cantado nas festas, no templo e nas casas, na Páscoa.",
+   "prompt_imagem": "rocky hills at dusk under a pale sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Depois, no templo, os chefes dos sacerdotes vieram perguntar com que autoridade Ele fazia aquelas coisas. Jesus contou uma parábola sobre uma vinha e sobre os lavradores que rejeitaram o filho do dono.",
+   "prompt_imagem": "a vineyard on a hillside at sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E então olhou para eles e perguntou: Nunca lestes nas Escrituras? A pedra, que os edificadores rejeitaram, essa foi posta por cabeça da esquina.",
+   "prompt_imagem": "dark storm clouds over a barren plain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Nas construções antigas, a pedra da esquina era a mais importante. Ela segurava duas paredes ao mesmo tempo e deixava a casa inteira no prumo.",
+   "prompt_imagem": "a lone large rock in a golden meadow at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "E o salmo fala de uma pedra que os construtores olharam, examinaram e jogaram de lado. Não serve. E foi justamente essa pedra que Deus colocou na esquina.",
+   "prompt_imagem": "wind blowing dry grass on a hillside at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "A Bíblia diz que os principais dos sacerdotes e os fariseus entenderam que falava deles. E pretendiam prendê-lo, mas tinham medo do povo.",
+   "prompt_imagem": "a dark canyon under heavy clouds",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Repare. Jesus não disse isso depois de tudo dar certo. Disse no meio da rejeição, dias antes da cruz. Porque Ele sabia quem tinha a última palavra sobre a pedra. Não eram os construtores. Era Deus.",
+   "prompt_imagem": "rain clouds drifting over distant mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "O salmo continua assim: Foi o Senhor que fez isto, e é coisa maravilhosa aos nossos olhos. O que os homens jogaram fora, Deus escolheu.",
+   "prompt_imagem": "first light of dawn over quiet hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Talvez alguém tenha olhado para você e dito, com palavras ou com silêncio: você não serve. Mas quem te rejeitou não é quem decide o seu valor.",
+   "prompt_imagem": "stars slowly turning over a calm lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "contador de histórias, tensão crescente"
+  },
+  {
+   "trecho": "Se esta história está falando com você, inscreva-se no canal, para orarmos juntos toda noite. Agora vem orar comigo.",
+   "prompt_imagem": "soft clouds glowing at sunset over the sea",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Ajeite o travesseiro. Solte os ombros. Coloque a mão no peito e respire fundo, devagar. Solte o ar. Mais uma vez. Sinta o peso do corpo afundando no colchão.",
+   "prompt_imagem": "gentle waves washing over a sandy beach at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Você não precisa de palavras bonitas. Repita comigo, no seu coração, do jeito que você está. Pode ser em silêncio.",
+   "prompt_imagem": "a calm mountain lake at twilight",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Senhor, eu não vou fingir que não doeu. Hoje eu me senti deixado de lado. Como se eu não fizesse falta para ninguém.",
+   "prompt_imagem": "mist over a green valley at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu me esforcei, eu me doei, e parece que não foi suficiente. E tem uma voz dentro de mim dizendo que eu sou a pedra que sobrou no canto.",
+   "prompt_imagem": "a waterfall in a misty forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Mas o Teu salmo diz: Invoquei o Senhor na angústia; o Senhor me ouviu e me pôs em um lugar largo. Então eu Te invoco agora, deste aperto. Me tira desse canto e me põe no Teu lugar largo.",
+   "prompt_imagem": "a wide starry sky over open fields",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E guarda isto: nesse mesmo salmo tem uma frase que Jesus, muito provavelmente, cantou numa noite escura, com a voz firme. Já vamos chegar nela.",
+   "prompt_imagem": "calm river reflecting a golden sunset",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te trago as pessoas que me rejeitaram. O chefe que não me viu. O parente que me humilhou. O amigo que sumiu. Quem me trocou por outra pessoa.",
+   "prompt_imagem": "autumn leaves floating on a still pond",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O Teu salmo diz: O Senhor está comigo; não temerei o que me pode fazer o homem. É melhor confiar no Senhor do que confiar no homem. Eu coloquei o meu valor nas mãos das pessoas, Senhor. Hoje eu tiro de lá e entrego ao Senhor.",
+   "prompt_imagem": "a lone tree on a hill under a cloudy sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Eu não consigo perdoar sozinho. Mas eu não quero dormir com essa pedra no peito. Cura a mágoa, do Teu jeito e no Teu tempo. E guarda o meu coração de ficar duro.",
+   "prompt_imagem": "gentle snow falling on a quiet forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Com força me impeliste para me fazeres cair, mas o Senhor me ajudou. Alguém empurrou. Deus segurou. E quem cantou essa frase naquela noite também ia ser empurrado. Fica comigo.",
+   "prompt_imagem": "moonlight over a misty lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, agora eu Te trago a minha casa. Se alguém da minha família se sente rejeitado, um filho que acha que não é amado, uma filha que se compara o tempo todo, cuida deles esta noite.",
+   "prompt_imagem": "a field of wildflowers at sunrise",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Protege os meus filhos das palavras que ferem, na escola, na internet, nos grupos onde eles ficam de fora. E me ajuda a ser, dentro de casa, o lugar onde ninguém é descartado.",
+   "prompt_imagem": "a sunrise over rolling green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E se eu mesmo rejeitei alguém sem perceber, me mostra. Me dá coragem para pedir perdão primeiro. Ainda falta a parte mais bonita desta noite. Ela está chegando.",
+   "prompt_imagem": "quiet ocean at blue hour",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Senhor, eu Te entrego o trabalho e as portas que se fecharam. O currículo sem resposta. A vaga que foi para outro. A conta que chega antes do salário.",
+   "prompt_imagem": "a mountain stream over mossy rocks",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "O Teu salmo diz: Não morrerei, mas viverei; e contarei as obras do Senhor. Então eu declaro isso sobre a minha vida. Ainda não acabou. Um dia eu vou contar o que o Senhor fez.",
+   "prompt_imagem": "a path through a sunlit forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "E cuida do meu corpo cansado. Da dor que eu não conto para ninguém. O Senhor castigou-me muito, mas não me entregou à morte. Não me entregou, Senhor. E eu sei que não vai me entregar agora.",
+   "prompt_imagem": "clouds moving slowly over a wide valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "ternura, voz embargada nas dores, frases curtas"
+  },
+  {
+   "trecho": "Se você tem um pedido, escreva nos comentários. Pode ser um nome, uma palavra só. Eu vou orar por ele, e quem ler vai orar também. Agora, aquilo que eu te prometi no começo.",
+   "prompt_imagem": "a night sky with the milky way over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Lembra da frase que Jesus citou no templo? Alguns dias depois, era a noite da Páscoa. Jesus estava à mesa com os discípulos, na noite em que seria traído.",
+   "prompt_imagem": "warm golden sunset over a quiet bay",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "O Evangelho de Mateus fecha aquela ceia com uma linha só: E tendo cantado um hino, saíram para o Monte das Oliveiras.",
+   "prompt_imagem": "olive trees under a full moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Que hino era esse? Na Páscoa, os judeus cantavam um grupo de salmos chamado Hallel, do Salmo cento e treze ao cento e dezoito. Os estudiosos entendem que esse foi, muito provavelmente, o hino daquela noite. E o último deles é o cento e dezoito.",
+   "prompt_imagem": "a dark valley with moonlit hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Pensa nisso. Judas já tinha saído para entregá-lo. Pedro, antes que o galo cantasse, ia negá-lo três vezes. E Jesus cantou com eles: A pedra que os edificadores rejeitaram tornou-se cabeça de esquina.",
+   "prompt_imagem": "storm clouds parting to reveal the moon",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E cantou também: Não morrerei, mas viverei. Este é o dia que fez o Senhor. Na noite em que seria rejeitado por todos, Ele cantou sobre a pedra rejeitada. Ele sabia que a pedra era Ele.",
+   "prompt_imagem": "stars over a quiet olive grove",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Mas ainda tem a outra parte. Um dos homens que cantou com Jesus naquela noite foi Pedro. O mesmo Pedro que, horas depois, disse três vezes que não O conhecia, e saiu chorando amargamente.",
+   "prompt_imagem": "rain falling on a calm lake at night",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Anos depois, Pedro escreveu uma carta. E lá está a mesma pedra. Ele chama Jesus de pedra viva, reprovada, na verdade, pelos homens, mas para com Deus eleita e preciosa.",
+   "prompt_imagem": "the first light of dawn breaking over mountains",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "E logo em seguida, ele escreve: vós também, como pedras vivas, sois edificados casa espiritual. Vós também. O homem que rejeitou Jesus aprendeu que Deus não joga fora pedra rejeitada. Ele coloca na construção.",
+   "prompt_imagem": "sunlight breaking through clouds over green hills",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "A frase que Jesus cantou na noite mais escura, Pedro escreveu depois para você. Você não é a pedra que sobrou no canto. Você é pedra viva.",
+   "prompt_imagem": "golden sunrise over a misty river",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Se hoje alguém te fez sentir que você não serve, ouça: quem te rejeitou não decide o seu valor. Para Deus, você é pedra viva, escolhida e preciosa. Pode deitar em paz.",
+   "prompt_imagem": "a calm sea under a starry night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "emoção forte e esperança, mais firme"
+  },
+  {
+   "trecho": "Então agora descansa nas promessas. Eu vou falar devagar, com pausas. Você não precisa fazer nada. Só receba, e deixa a Palavra deitar com você.",
+   "prompt_imagem": "a glowing sunset over a quiet lake",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Salmo vinte e sete, dez: Porque, quando meu pai e minha mãe me desampararem, o Senhor me recolherá.",
+   "prompt_imagem": "fog over a calm river at dawn",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "João seis, trinta e sete: Todo o que o Pai me dá virá a mim; e o que vem a mim de maneira nenhuma o lançarei fora.",
+   "prompt_imagem": "moonlight over a snowy mountain",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Salmo trinta e quatro, dezoito: Perto está o Senhor dos que têm o coração quebrantado, e salva os contritos de espírito.",
+   "prompt_imagem": "gentle waves on a moonlit beach",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Agora, o Salmo cento e dezoito, devagar. Louvai ao Senhor, porque ele é bom, porque a sua benignidade é para sempre. Invoquei o Senhor na angústia; o Senhor me ouviu e me pôs em um lugar largo.",
+   "prompt_imagem": "a starry sky over a quiet desert",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "O Senhor está comigo; não temerei o que me pode fazer o homem. Com força me impeliste para me fazeres cair, mas o Senhor me ajudou. O Senhor é a minha força e o meu cântico.",
+   "prompt_imagem": "soft clouds over green hills at dusk",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Não morrerei, mas viverei; e contarei as obras do Senhor. A pedra que os edificadores rejeitaram tornou-se cabeça de esquina. Foi o Senhor que fez isto, e é coisa maravilhosa aos nossos olhos.",
+   "prompt_imagem": "a calm lake reflecting the stars",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Este é o dia que fez o Senhor; regozijemo-nos e alegremo-nos nele.",
+   "prompt_imagem": "the moon above a misty forest",
+   "vazia": true,
+   "animar": false,
+   "emocao": "calmo e lento, quase sussurrado"
+  },
+  {
+   "trecho": "Que o Senhor te recolha esta noite, do jeito que você está. Que Ele tire você do canto e te ponha em um lugar largo. E que amanhã você acorde lembrando: para Deus, você é precioso.",
+   "prompt_imagem": "a peaceful meadow under the night sky",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Se esta oração te ajudou, inscreva-se no canal e volte amanhã à noite, para orarmos juntos de novo.",
+   "prompt_imagem": "moonlight on calm ocean waves",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  },
+  {
+   "trecho": "Durma em paz. Você não está sozinho. Em nome de Jesus. Amém.",
+   "prompt_imagem": "a starry sky over a quiet valley",
+   "vazia": true,
+   "animar": false,
+   "emocao": "paz, voz suave"
+  }
+ ]
+}
