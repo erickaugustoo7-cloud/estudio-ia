@@ -1,0 +1,432 @@
+{
+  "formato": "horizontal",
+  "duracao_max": 999,
+  "volume_musica": 0,
+  "opcoes_imagem": 1,
+  "palavras_por_bloco": 600,
+  "plataformas": [
+    "youtube"
+  ],
+  "estilo_imagem": "breathtaking real-world nature landscape photography, peaceful and serene, soft natural light, rich colors, ultra detailed, horizontal 16:9 widescreen",
+  "prefixo_imagem": "beautiful peaceful nature landscape photo:",
+  "prefixo_video": "Peaceful nature shot, very slow and gentle motion.",
+  "epoca_imagem": "real natural landscapes, pristine uninhabited land, soft natural light",
+  "fonte_imagem": "cloudflare",
+  "estilo_voz": "emocionado e íntimo, como quem ora de verdade por alguém que sofre; voz baixa, pausada, com ternura",
+  "tipo": "oracao",
+  "fundo_video": "pixabay",
+  "selo_capa": "Oração da noite",
+  "titulo": "Oração para dormir: leva-me para a rocha que é mais alta do que eu — para quem está sem forças (Salmo 61 e 1 Samuel 30)",
+  "titulo_youtube": "Quando Acabou a Força de Ser Forte, Deixe Deus Te Levar | Salmo 61",
+  "gancho_tela": "Acabou a força de ser forte?",
+  "referencia": "Salmo 61:2",
+  "cena_capa": 33,
+  "texto_capa": [
+    "SEM FORÇAS?",
+    "*LEVA-ME",
+    "À ROCHA"
+  ],
+  "capa_prompt": "a tired Brazilian woman in her forties sitting on the edge of a bed late at night, eyes closed, hands clasped in prayer, an old closed Bible on the bedside table, warm golden light, a window with a deep blue night sky behind her, cinematic photo, no signs, no writing, no logos",
+  "legenda": "Davi e seus homens voltaram a Ziclague e encontraram a cidade queimada e as famílias levadas. “Choraram, até que neles não houve mais força para chorar” (1 Samuel 30:4) — e, mesmo com o povo falando em apedrejá-lo, Davi se fortaleceu no Senhor, seu Deus (30:6). Esta é uma oração para dormir para quem foi forte por tempo demais e chegou ao fim do dia sem nada. Oramos pelo corpo cansado, pela mente que não desliga e por quem depende de nós, e descansamos na oração de uma linha do Salmo 61: “Desde a extremidade da terra clamo a ti, estando abatido o meu coração; leva-me para a rocha que é mais alta do que eu” (Salmo 61:2). Escreva “força” nos comentários, ou o nome de quem precisa — a gente ora pelo nome. Para orar com a gente toda noite, inscreva-se no canal. 🙏",
+  "hashtags": [
+    "#Salmo61",
+    "#OraçãoParaDormir",
+    "#SemForças",
+    "#OraçãoDaNoite",
+    "#Davi"
+  ],
+  "fontes": [
+    "Salmo 61:1-4 — Almeida (domínio público), https://ebible.com/almeida/psalms/61 (v.2 'Desde a extremidade da terra clamo a ti, estando abatido o meu coração; leva-me para a rocha que é mais alta do que eu'; v.3 'Pois tu és o meu refúgio, uma torre forte contra o inimigo'; v.4 'Deixa-me habitar no teu tabernáculo para sempre; dá que me abrigue no esconderijo das tuas asas')",
+    "1 Samuel 30:1-8 e 18-19 — Almeida Revista e Corrigida, https://www.bible.com/bible-verses/215/1SA.30.ARC (v.4 'Então David e o povo que se achava com ele alçaram a sua voz, e choraram, até que neles não houve mais força para chorar'; v.6 'E David muito se angustiou, porque o povo falava em apedrejá-lo' — e Davi se fortaleceu no Senhor seu Deus; v.8 Davi consulta o Senhor: persegue, alcançarás e tudo libertarás; v.18 'Assim livrou David tudo quanto tomaram os amalequitas: também as suas duas mulheres livrou David'; v.19 'E ninguém lhes faltou, desde o menor até ao maior')",
+    "Isaías 40:29 ('Dá vigor ao cansado e multiplica as forças ao que não tem nenhum vigor') e Mateus 11:28 ('Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei') — Almeida Revista e Corrigida"
+  ],
+  "capitulos": [
+    {
+      "cena": 0,
+      "titulo": "Quando a força acaba"
+    },
+    {
+      "cena": 5,
+      "titulo": "A cidade em cinzas"
+    },
+    {
+      "cena": 13,
+      "titulo": "Respire e venha orar"
+    },
+    {
+      "cena": 21,
+      "titulo": "Ninguém lhes faltou"
+    },
+    {
+      "cena": 27,
+      "titulo": "Força para quem não tem"
+    },
+    {
+      "cena": 31,
+      "titulo": "A oração de uma linha"
+    },
+    {
+      "cena": 40,
+      "titulo": "Promessas para a noite"
+    },
+    {
+      "cena": 43,
+      "titulo": "Bênção final"
+    }
+  ],
+  "revelacao": {
+    "promessa_cena": 1,
+    "entrega_cena": 32,
+    "o_que": "A oração de uma linha de Davi no Salmo 61:2: 'leva-me para a rocha que é mais alta do que eu'. Ele não pede força para subir nem para ser forte como uma rocha: pede para ser LEVADO até uma rocha maior do que ele — como em Ziclague, onde a força não veio de dentro dele, mas do Senhor (1 Samuel 30:6)."
+  },
+  "short_isca": {
+    "cenas": [
+      36
+    ],
+    "texto_topo": "DEIXE DEUS TE LEVAR",
+    "titulo": "Se você foi forte por tempo demais, pode parar de ser a rocha 🙏 | Salmo 61",
+    "hashtags": [
+      "salmo61",
+      "oracao",
+      "semforcas"
+    ]
+  },
+  "cenas": [
+    {
+      "trecho": "Davi voltou para casa e encontrou a cidade em cinzas. E talvez você também tenha chegado ao fim deste dia olhando para alguma coisa que desabou, sem forças nem para entender o que aconteceu.",
+      "prompt_imagem": "smoke rising slowly over dry hills at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Davi, o rei dos salmos, chorou até não ter mais força para chorar. E depois ele fez uma oração de uma linha só, com um pedido que muda tudo para quem está no limite, como você, esta noite.",
+      "prompt_imagem": "a lone rocky hill under a darkening sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Talvez o seu cansaço não seja de corpo. É um cansaço que o sono não resolve. Você dorme e acorda pesado, porque a alma não descansou. Você segura tudo e ninguém segura você.",
+      "prompt_imagem": "moon rising over a silent desert valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Talvez você tenha sido forte por tempo demais. Forte para os filhos, forte no trabalho, forte para quem depende de você. E hoje acabou a força de ser forte.",
+      "prompt_imagem": "first stars appearing over a wide empty plain",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Então fique aqui um pouco. Não precisa falar bonito. Não precisa ter fé de gigante. Só precisa deixar o peso no chão por alguns minutos e ouvir uma história antiga.",
+      "prompt_imagem": "a calm lake at night reflecting the stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "misterioso e baixo no começo, depois íntimo e acolhedor"
+    },
+    {
+      "trecho": "Davi ainda não era rei. Fugia de Saul havia anos, morando com seiscentos homens e suas famílias numa pequena cidade chamada Ziclague, no sul, quase na fronteira do deserto.",
+      "prompt_imagem": "dry rocky hills of a southern desert at sunset",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "Um dia, Davi e seus homens saíram e ficaram fora alguns dias. Quando voltaram, no terceiro dia, viram a fumaça de longe. Os amalequitas tinham passado por ali.",
+      "prompt_imagem": "a thin column of smoke over a distant desert ridge",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "A cidade estava queimada a fogo. As mulheres, os filhos e as filhas tinham sido levados. Inclusive as duas mulheres de Davi. Não sobrou ninguém para contar.",
+      "prompt_imagem": "charred blackened earth and ashes on a dry hillside",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "E a Bíblia descreve aquele momento com uma frase que dói: \"Então Davi e o povo que se achava com ele alçaram a sua voz, e choraram, até que neles não houve mais força para chorar.\"",
+      "prompt_imagem": "dark storm clouds over barren hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "Até não haver mais força para chorar. Talvez você conheça esse lugar. Aquele ponto em que nem as lágrimas vêm mais, e fica só um vazio cansado no peito.",
+      "prompt_imagem": "a dry riverbed under a grey sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "E como se não bastasse, a dor dos homens virou raiva contra Davi. A Bíblia diz que Davi muito se angustiou, porque o povo falava em apedrejá-lo.",
+      "prompt_imagem": "jagged rocks on a lonely slope at twilight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "Sozinho. Sem casa, sem família, sem apoio dos próprios amigos. Mas aí vem a frase que eu quero que você leve para a cama hoje: Davi se fortaleceu no Senhor, seu Deus.",
+      "prompt_imagem": "a single shaft of light breaking through dark clouds over hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "Repare: a força não veio de dentro dele. Dentro dele não tinha mais nada. A força veio de Deus. Se esta oração está falando com você, inscreva-se no canal, para orarmos juntos todas as noites.",
+      "prompt_imagem": "sunlight slowly spreading over a rocky valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "Agora respire devagar. Puxe o ar, segure um instante, e solte. Solte os ombros. Solte a mandíbula. Deixe as mãos ficarem pesadas. Vamos orar juntos.",
+      "prompt_imagem": "soft clouds drifting over hills at dusk",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Senhor, eu chego aqui como Davi chegou em Ziclague. Sem força para chorar, sem força para explicar. Eu não tenho nada para te oferecer esta noite além do meu cansaço.",
+      "prompt_imagem": "a starry sky over a quiet meadow",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Tu conheces o que desabou na minha vida. O que pegou fogo, o que foi levado, o que eu tentei segurar e não consegui. Eu não preciso fingir que está tudo bem diante de ti.",
+      "prompt_imagem": "a lone tree on a hill under the night sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Eu te entrego o corpo cansado. As costas doloridas, a cabeça pesada, os olhos que ardem. Deita a tua mão sobre mim, Senhor, e faz este corpo descansar de verdade, como quem finalmente chegou em casa depois de uma longa viagem.",
+      "prompt_imagem": "mist rising slowly from a river at night",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Eu te entrego a mente que não desliga. As contas, as conversas, as decisões de amanhã. Tira de cima de mim o que não é para esta noite. Amanhã eu cuido de amanhã, contigo.",
+      "prompt_imagem": "a quiet river under a starry sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "E eu te entrego as pessoas que dependem de mim. Tu cuidas delas melhor do que eu. Enquanto eu durmo, tu não dormes. Guarda a minha casa, guarda os meus filhos, guarda quem eu amo.",
+      "prompt_imagem": "a small valley at night with the moon over the hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Senhor, eu confesso que tentei ser a rocha de todo mundo. E me esqueci de que eu sou barro. Perdoa por eu ter carregado sozinho o que tu querias carregar comigo.",
+      "prompt_imagem": "dark hills with a pale glow on the horizon",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Se você está orando comigo agora, escreva nos comentários a palavra \"força\", ou o nome de quem precisa de força. A gente vai orar por você pelo nome.",
+      "prompt_imagem": "a field of tall grass under moonlight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Agora volte comigo a Ziclague. Davi, fortalecido em Deus, não saiu correndo atrás dos inimigos por conta própria. Primeiro, ele perguntou ao Senhor o que fazer.",
+      "prompt_imagem": "a rocky desert path disappearing into the hills at dawn",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "E Deus respondeu: persegue, porque alcançarás e tudo libertarás. Davi foi. E a Bíblia diz: \"Assim livrou Davi tudo quanto tomaram os amalequitas: também as suas duas mulheres livrou Davi.\"",
+      "prompt_imagem": "golden morning light over rolling desert hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "E ainda acrescenta que ninguém lhes faltou, desde o menor até ao maior. Ninguém. Nenhuma criança ficou para trás. Aquilo que parecia perdido para sempre voltou para casa.",
+      "prompt_imagem": "sunbeams through clouds over a wide valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "contando uma história, voz calma"
+    },
+    {
+      "trecho": "Eu não sei o que pegou fogo na sua vida. Mas eu sei que o Deus de Ziclague continua o mesmo. Ele não perdeu a lista de nada do que é seu. Ele sabe o nome de cada pessoa, de cada sonho e de cada coisa que você acha que nunca mais vai ver.",
+      "prompt_imagem": "a warm sunset over quiet hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Pode ser que a resposta não venha amanhã. Davi esperou anos para ser rei. Mas naquela noite, no meio das cinzas, a primeira vitória foi dentro dele: ele se fortaleceu em Deus.",
+      "prompt_imagem": "colorful sky at sunset over a calm lake",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Então esta noite a gente não pede tudo resolvido. A gente pede só força para a próxima respiração. E Deus é especialista em dar força para quem não tem nenhuma.",
+      "prompt_imagem": "soft evening clouds over hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Isaías escreveu sobre isso: \"Dá vigor ao cansado e multiplica as forças ao que não tem nenhum vigor.\" Repare para quem é a promessa. Não é para quem tem pouca força. É para quem não tem nenhuma.",
+      "prompt_imagem": "stars reflecting on still water",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Se você chegou ao fim desta semana sem nada, você é exatamente a pessoa de quem Isaías estava falando. Não precisa juntar força para chegar a Deus. Ele traz a força até você.",
+      "prompt_imagem": "a dark sky slowly turning deep blue",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "E Jesus disse a mesma coisa com outras palavras: \"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.\" Ele não disse: venham quando melhorarem. Disse: venham cansados.",
+      "prompt_imagem": "the first light of dawn over a quiet valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Senhor, eu vou cansado. Do jeito que eu estou. Com a fé pequena, com a oração curta, com o coração abatido. Recebe-me assim e alivia o que eu não consigo mais carregar.",
+      "prompt_imagem": "morning mist over green hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "E agora a oração de uma linha que eu prometi no começo. Davi deixou escrita no Salmo 61 uma oração para os dias em que o coração desmaia. Ouça com calma.",
+      "prompt_imagem": "an old stone path through rocky hills",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "\"Desde a extremidade da terra clamo a ti, estando abatido o meu coração; leva-me para a rocha que é mais alta do que eu.\"",
+      "prompt_imagem": "a tall rock cliff glowing in golden light above a valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "Repare no pedido. Ele não diz: me dá força para subir na rocha. Ele não diz: me faz forte como uma rocha. Ele diz: leva-me. Ele pede para ser carregado.",
+      "prompt_imagem": "golden sunlight on a high rocky summit",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "Quem está com o coração abatido não consegue escalar nada. E Davi sabia disso. Por isso ele não pede para subir. Ele pede que Deus o leve até lá em cima.",
+      "prompt_imagem": "sunrise over a misty valley seen from a high rock",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "E a rocha é mais alta do que eu. Não é a minha força, não é a minha fé, não é a minha capacidade de aguentar. É algo maior do que eu, onde a enchente não alcança.",
+      "prompt_imagem": "morning light on a towering stone peak above the clouds",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "Por isso você pode parar de tentar ser a rocha. Você não foi feito para ser a rocha de ninguém. Você foi feito para ser levado até a Rocha. E a Rocha é Deus.",
+      "prompt_imagem": "soft morning fog around a high cliff",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "E o salmo continua: \"Pois tu és o meu refúgio, uma torre forte contra o inimigo. Deixa-me habitar no teu tabernáculo para sempre; dá que me abrigue no esconderijo das tuas asas.\"",
+      "prompt_imagem": "a calm lake at dawn with mist",
+      "vazia": true,
+      "animar": false,
+      "emocao": "revelação, voz emocionada e firme"
+    },
+    {
+      "trecho": "Então diga comigo, devagar: Senhor, leva-me para a rocha que é mais alta do que eu. Eu não consigo subir sozinho. Leva-me. Esta noite, eu só quero ser levado.",
+      "prompt_imagem": "a starry sky over mountains",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "Leva-me para longe da preocupação. Leva-me para longe da culpa. Leva-me para o alto, onde eu consiga ver que a minha vida ainda está nas tuas mãos.",
+      "prompt_imagem": "a high mountain ridge under a clear night sky",
+      "vazia": true,
+      "animar": false,
+      "emocao": "ternura, oração lenta e sincera"
+    },
+    {
+      "trecho": "E agora, descanse nas promessas. Deus é a sua rocha. Ele não se move, não cansa, não desiste. Quando você não aguenta mais, Ele continua de pé.",
+      "prompt_imagem": "moonlight over a calm sea",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "Ele é a torre forte. Nenhum inimigo da sua paz entra onde Ele guarda. Nenhum pensamento ruim tem a última palavra sobre você esta noite.",
+      "prompt_imagem": "quiet green pasture under the stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "E Ele te cobre com as asas. Como um pássaro cobre os filhotes no ninho, Deus cobre você enquanto você dorme. Você pode fechar os olhos. Alguém está acordado por você.",
+      "prompt_imagem": "a night sky full of stars over a valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "Que o Senhor, que fortaleceu Davi no meio das cinzas, fortaleça você no meio do que desabou. Que Ele devolva o que foi levado e restaure o que pegou fogo.",
+      "prompt_imagem": "moon over calm water",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "Que o seu corpo descanse, que a sua mente silencie, e que amanhã você acorde com uma força que não veio de você, mas veio dele. Uma força nova, suficiente para o dia de amanhã, nem mais, nem menos.",
+      "prompt_imagem": "a quiet meadow under moonlight",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "Que Deus te leve para a rocha que é mais alta do que você. E que você durma abrigado no esconderijo das asas dele.",
+      "prompt_imagem": "a high rocky hill under a sky full of stars",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "Se esta oração falou com você, inscreva-se no canal e volte amanhã à noite, para orarmos juntos de novo.",
+      "prompt_imagem": "moonlight on calm ocean waves",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    },
+    {
+      "trecho": "Durma em paz. Você não precisa ser forte esta noite. Deixe Deus te levar. Em nome de Jesus. Amém.",
+      "prompt_imagem": "a starry sky over a quiet valley",
+      "vazia": true,
+      "animar": false,
+      "emocao": "paz, promessa, voz suave"
+    }
+  ]
+}

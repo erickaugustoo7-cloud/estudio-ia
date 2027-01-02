@@ -1,0 +1,75 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Antes dos dinossauros, este peixe tinha uma espiral de dentes na boca",
+  "gancho_tela": "ESPIRAL DE DENTES",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Permian period, about 270 million years ago: open dark blue ancient ocean, shafts of sunlight from the surface, untouched wild sea with no boats, no ships, no buildings, no people, no divers",
+  "cenas": [
+    {
+      "trecho": "Antes dos dinossauros, um peixe tinha uma espiral de dentes na boca.",
+      "prompt_imagem": "one single Helicoprion, a large sleek shark-like fish with a blunt rounded snout, a smooth grey body, two large pectoral fins, a tall triangular dorsal fin, and a lower jaw holding a spiral whorl of many triangular serrated teeth coiled like a snail shell, with NO teeth in the upper jaw, with ONE head, swimming straight toward the camera with its mouth slightly open, the spiral of teeth clearly visible, huge in the frame, deep blue water, light rays from above",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Por décadas, ninguém sabia onde ficava essa espiral.",
+      "prompt_imagem": "close-up of a fossil spiral of many dark triangular serrated teeth coiled like a snail shell, half buried in pale grey sand, no frame, no tray, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, outdoors on a bare hillside of pale grey phosphate rock, close-up macro view"
+    },
+    {
+      "trecho": "Uma tomografia de um fóssil de Idaho respondeu.",
+      "prompt_imagem": "glowing blue scan image of a fish jaw on a black background showing a spiral whorl of teeth coiled inside the lower jaw, scientific X-ray style, no text, no numbers",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "scientific X-ray scan image on a plain black background"
+    },
+    {
+      "trecho": "Ela enchia a mandíbula de baixo, como uma serra.",
+      "prompt_imagem": "one single Helicoprion, a large sleek shark-like fish with a blunt rounded snout, a smooth grey body, two large pectoral fins, a tall triangular dorsal fin, and a lower jaw holding a spiral whorl of many triangular serrated teeth coiled like a snail shell, with NO teeth in the upper jaw, with ONE head, side view close-up of the head only, the spiral whorl of serrated teeth filling the whole lower jaw like a circular saw, upper jaw toothless, background only blurred blue water",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "E o Helicoprion nem era tubarão: era parente das quimeras.",
+      "prompt_imagem": "one single Helicoprion, a large sleek shark-like fish with a blunt rounded snout, a smooth grey body, two large pectoral fins, a tall triangular dorsal fin, and a lower jaw holding a spiral whorl of many triangular serrated teeth coiled like a snail shell, with NO teeth in the upper jaw, with ONE head, swimming slowly beside a small pale ratfish with big eyes and a long thin tail, both in side view, deep blue water, soft light rays",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Viveu há 270 milhões de anos. Se inscreva para mais pré-história.",
+      "prompt_imagem": "one single Helicoprion, a large sleek shark-like fish with a blunt rounded snout, a smooth grey body, two large pectoral fins, a tall triangular dorsal fin, and a lower jaw holding a spiral whorl of many triangular serrated teeth coiled like a snail shell, with NO teeth in the upper jaw, with ONE head, chasing a small squid through deep blue water, wide view from below, sunlight shimmering at the surface",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Helicoprion viveu no período Permiano, há cerca de 270 milhões de anos — antes dos dinossauros. Por décadas, os cientistas só conheciam a espiral de dentes e discutiam onde ela ficava. Em 2013, Leif Tapanila e colegas fizeram tomografias de um fóssil achado em 1950 numa mina de fosfato perto de Montpelier, em Idaho (EUA), guardado no Museu de História Natural de Idaho. Resultado: a espiral ocupava toda a mandíbula de baixo, e quase não havia dentes em cima. A anatomia do crânio mostrou que ele não era tubarão: era um parente antigo das quimeras, os peixes-rato. Um Helicoprion grande teria de 6 a 7,5 metros e provavelmente comia lulas e outros animais de corpo mole. As imagens são reconstituições.\n\nVocê já tinha visto um peixe com uma serra na boca? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#helicoprion",
+    "#curiosidades",
+    "#prehistoria"
+  ],
+  "fontes": [
+    "National Geographic (Brian Switek, 26/02/2013) — '270 million year old', fóssil da mina Waterloo perto de Montpelier, Idaho, no Idaho Museum of Natural History; tomografia: a espiral 'totally filled the lower jaw', quase sem dentes em cima; 'an archaic member of the wider ratfish group'; 'about 20 to 25 feet long'; lulas: https://www.nationalgeographic.com/science/article/buzzsaw-jaw-helicoprion-was-a-freaky-ratfish",
+    "Live Science (Stephanie Pappas, 2013) — espiral 'took up Helicoprion's entire lower jaw', fóssil 'found in Idaho in 1950', 'distant relative of today's rabbitfish, ratfish and other chimaeras', dieta de lulas: https://www.livescience.com/27508-spiral-jaw-ancient-fish.html"
+  ]
+}

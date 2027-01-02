@@ -5,3 +5,4 @@ oracao_noite_deus_que_me_ve_agar_salmo142.json
 ezequias_sombra_voltou_dez_degraus.json
 oracao_noite_ovelha_perdida_salmo119.json
 naama_sete_mergulhos_jordao.json
+oracao_noite_rocha_mais_alta_salmo61.json

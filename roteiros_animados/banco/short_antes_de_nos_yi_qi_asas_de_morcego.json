@@ -1,0 +1,74 @@
+{
+  "canal": "antes_de_nos",
+  "titulo": "Este dinossauro tinha asas de pele, como um morcego",
+  "gancho_tela": "ASAS DE MORCEGO",
+  "referencia": "",
+  "duracao_max": 60,
+  "volume_musica": 0.1,
+  "plataformas": [
+    "youtube"
+  ],
+  "fonte_imagem": "modelscope",
+  "fundo_video": "imagens",
+  "opcoes_imagem": 1,
+  "estilo_imagem": "photorealistic documentary photo, National Geographic style, natural light, ultra detailed, vertical 9:16, no text",
+  "prefixo_imagem": "documentary photo:",
+  "epoca_imagem": "Late Jurassic period, about 160 million years ago, in what is now northern China: humid forest of tall conifers and tree ferns; untouched ancient wilderness with no buildings, no houses, no towns, no roads, no vehicles, no power lines, no people",
+  "cenas": [
+    {
+      "trecho": "Este dinossauro tinha asas de pele, como um morcego.",
+      "prompt_imagem": "one single Yi qi, a tiny pigeon-sized dinosaur with a short blunt head, small teeth, a body covered in dark brown bristle-like filament feathers, and on each hand a very long thin bony rod growing from the wrist, longer than the forearm, supporting a thin leathery skin membrane stretched between the rod, the fingers and the body like a bat wing, with ONE head, gliding toward the camera between tall conifer trunks, both skin wings spread wide, huge in the frame, misty morning light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "É o Yi qi, que em chinês quer dizer \"asa estranha\".",
+      "prompt_imagem": "one single Yi qi, a tiny pigeon-sized dinosaur with a short blunt head, small teeth, a body covered in dark brown bristle-like filament feathers, and on each hand a very long thin bony rod growing from the wrist, longer than the forearm, supporting a thin leathery skin membrane stretched between the rod, the fingers and the body like a bat wing, with ONE head, clinging to a mossy conifer trunk, side view, wings half folded, looking around, soft green forest light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Era do tamanho de um pombo e viveu há 160 milhões de anos.",
+      "prompt_imagem": "one single Yi qi, a tiny pigeon-sized dinosaur with a short blunt head, small teeth, a body covered in dark brown bristle-like filament feathers, and on each hand a very long thin bony rod growing from the wrist, longer than the forearm, supporting a thin leathery skin membrane stretched between the rod, the fingers and the body like a bat wing, with ONE head, perched on a thin branch next to a large tree fern frond that dwarfs it, showing how small it is, side view, soft light, forest blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Do pulso saía um osso comprido, maior que o antebraço.",
+      "prompt_imagem": "close-up of the wing of one single Yi qi, a tiny feathered dinosaur: a very long thin bony rod growing from the wrist, longer than the forearm, beside three slender clawed fingers, thin skin membrane between them, backlit by the sun so the membrane glows, forest blurred behind",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    },
+    {
+      "trecho": "Esse osso esticava uma membrana de pele entre os dedos.",
+      "prompt_imagem": "close-up of a flat slab of pale shale half buried in the sand with the fossil of a tiny feathered dinosaur, thin rod-like bones at the wrists and dark patches of membrane impressions around the hands, no frame, no tray, no museum, soft daylight",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": false,
+      "epoca_imagem": "today, outdoors on bare rock, close-up macro view"
+    },
+    {
+      "trecho": "Ele provavelmente planava entre as árvores. Se inscreva para mais pré-história.",
+      "prompt_imagem": "wide view: one single Yi qi, a tiny pigeon-sized dinosaur with a short blunt head, small teeth, a body covered in dark brown bristle-like filament feathers, and on each hand a very long thin bony rod growing from the wrist, longer than the forearm, supporting a thin leathery skin membrane stretched between the rod, the fingers and the body like a bat wing, with ONE head, gliding down from a tall conifer over a misty forest valley at sunrise, wings spread, golden light",
+      "vazia": false,
+      "animar": false,
+      "reconstituicao": true
+    }
+  ],
+  "legenda": "O Yi qi (pronuncia-se “í tchí”, “asa estranha” em mandarim) foi descrito em 2015 na revista Nature por Xu Xing e colegas. Do tamanho de um pombo, viveu no Jurássico Superior, há cerca de 160 milhões de anos, no norte da China — uns 10 milhões de anos antes do Archaeopteryx. O fóssil, achado por um agricultor na província de Hebei, tem um osso longo em forma de bastão saindo de cada pulso, maior que o antebraço, e restos de uma membrana de pele em volta dos dedos: asas parecidas com as de um morcego. As penas eram filamentos duros, mais parecidos com pelos. Os pesquisadores acham que ele planava, talvez batendo as asas de vez em quando. As imagens são reconstituições.\n\nVocê imaginava um dinossauro com asas de morcego? Comente 👇",
+  "hashtags": [
+    "#dinossauros",
+    "#paleontologia",
+    "#yiqi",
+    "#curiosidades",
+    "#prehistoria"
+  ],
+  "fontes": [
+    "National Geographic (Ed Yong, 29/04/2015) — 'pigeon-sized', Jurássico Superior, achado em Hebei, bastão ósseo do pulso 'longer than its forearm' que sustentava uma membrana, 'strange wing' em mandarim, 'probably relied more on gliding'; Xu et al. 2015, Nature, doi 10.1038/nature14423: https://www.nationalgeographic.com/science/article/chinese-dinosaur-had-bat-like-wings-and-feathers",
+    "NBC News/Reuters (2015) — 'about 160 million years', 'about 10 million years before the earliest-known bird, Archaeopteryx', 'membranous wings made of skin', penas parecidas com pelos, planava: https://www.nbcnews.com/science/science-news/pigeon-size-dinosaur-bat-wings-strange-true-n350546"
+  ]
+}
