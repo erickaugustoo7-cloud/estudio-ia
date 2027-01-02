@@ -1047,7 +1047,11 @@ def _capa_tentativas(r, canal_c, cena, pasta, chave):
         # rosto" — detalhes que não estragam a capa; caiu num quadro borrado de cena. Reprovação só por idade/pose/
         # roupa fica como reserva (melhor que uma cena qualquer); deformidade, texto ou algo moderno nunca.
         motivo = (res.get("motivo") or "").lower()
-        if reserva is None and not any(k in motivo for k in GRAVE_CAPA):
+        # 01/01 (melhoria contínua): doc. 19 saiu com capa de estegossauro com cabeça de hadrossauro — as 3 tentativas
+        # reprovadas por ANATOMIA ("mistura", "característica anatômica") viraram "defeito leve". No documentário o
+        # bicho errado é grave: sem reserva, a capa vem da `cena_capa` (cena 0 = o bicho, já aprovado na revisão).
+        grave = GRAVE_CAPA + (GRAVE_ANATOMIA if canal_c.get("documentario") else ())
+        if reserva is None and not any(k in motivo for k in grave):
             reserva = jpg
     if reserva is not None:
         log("wan", f"foto da miniatura: usando a reserva {reserva.name} (defeito leve, sem deformidade/texto)")
@@ -1114,6 +1118,8 @@ def _separar_epocas(cenas_img: list, r: dict) -> int:
     return n
 
 
+GRAVE_ANATOMIA = ("anatom", "híbrid", "hibrid", "mistur", "combinad", "outro animal", "outros dinossauros",
+                  "animal errado", "espécie errada", "cabeças", "chifre")
 GRAVE_CAPA = ("deform", "distor", "borrad", "texto", "letra", "escrit", "letreiro", "logo", "dedo", "membro",
               "moderno", "moderna", "celular", "rosto de jesus", "duplic", "extra", "nud", "assustador", "sangue")
 
