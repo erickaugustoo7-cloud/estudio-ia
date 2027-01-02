@@ -49,6 +49,7 @@ elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_L
     lim_c, lim_p, lim_t, max_anim = ((40, 90), (1200, 1900), (6, 60), 0) if r.get("canal") == "e_se" else \
                                     ((30, 70), (1450, 1800), (12, 70), 6) if oracao else \
                                     ((30, 70), (1450, 1800), (12, 70), 0) if r.get("tipo") == "estudo" else \
+                                    ((45, 70), (1700, 2200), (12, 90), 0) if r.get("tipo") == "documentario" else \
                                     ((60, 160), (2600, 6000), (12, 90), 0) if estudo else \
                                     ((60, 110), (900, 1400), (3, 30), 10)
     if estudo:
@@ -60,6 +61,14 @@ elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_L
             erros.append("estudo: convite para se inscrever nas 3 últimas cenas")
         if r.get("tipo") != "documentario" and sum(bool(c.get("busca_video") or c.get("acervo")) for c in cenas) < len(cenas) * 0.8:
             erros.append("estudo: cada cena precisa de busca_video (Pixabay) ou acervo (museu), em inglês")
+    # 01/01/2027 (análise): do ep. 12 ao 18, 1/4 a 1/3 das cenas viraram vídeo genérico de banco (praia, oceano,
+    # deserto) e a retenção no meio do documentário caiu de ~28% (eps 5–9, quase sem banco) para 5–8%.
+    # Documentário: 10–13 min, no máximo 6 cenas de banco, o resto imagem própria do bicho/lugar.
+    if r.get("tipo") == "documentario":
+        n_banco = sum(bool(c.get("busca_video")) for c in cenas)
+        if n_banco > 6:
+            erros.append(f"documentário: {n_banco} cenas de vídeo de banco (máx. 6) — o público sai quando o bicho some "
+                         "da tela (eps 17–18: meio do vídeo a 5–8%). Troque por imagem própria (prompt_imagem).")
     for campo in ("titulo_youtube", "texto_capa", "cena_capa", "legenda", "hashtags"):
         if not r.get(campo) and r.get(campo) != 0:
             erros.append(f"falta o campo {campo}")
@@ -83,8 +92,17 @@ elif r.get("formato") == "horizontal":  # vídeo longo do YouTube (docs/MANUAL_L
                      "neste vídeo", "no vídeo de hoje"):
             if ruim in abertura0:
                 erros.append(f"gancho: abertura genérica proibida ('{ruim}') — comece pelo fato/dor específico do título")
+        # 01/01/2027: orações que abrem repetindo o título como PERGUNTA ("A culpa não te deixa dormir?") seguram
+        # 34–42% aos 30 s; as que abrem com um personagem bíblico num momento concreto ("Davi agradeceu a Deus no dia
+        # mais humilhante da vida dele.") seguram 58–71%. A 1ª frase não pode ser pergunta.
+        if oracao and primeira.rstrip().endswith("?"):
+            erros.append("oração: a 1ª frase não pode ser pergunta que repete o título — abra com um personagem bíblico "
+                         "num momento concreto e ligue à pessoa na frase seguinte (ex.: 'Davi agradeceu a Deus no dia "
+                         "mais humilhante da vida dele. E talvez o seu dia também tenha sido pesado.')")
         # 16/12: a maior queda de retenção de 35 longos fica em 0:13–0:47, na frase de ANÚNCIO. Promessa só em meia frase.
-        for i_c, c in enumerate(cenas[:5]):
+        # 01/01/2027: nas orações a regra não se confirmou (as de "No fim desta oração, eu vou te mostrar qual é…"
+        # foram as melhores, 58–71% aos 30 s): vale só para documentário e estudo.
+        for i_c, c in enumerate(cenas[:5] if not oracao else []):
             for fr in _re.split(r"(?<=[.!?…])\s+", c["trecho"].strip()):
                 f0 = fr.lower().lstrip("\"'“ ")
                 if f0.startswith(("no fim deste", "no fim desta", "no final deste", "no final desta", "neste documentário",
